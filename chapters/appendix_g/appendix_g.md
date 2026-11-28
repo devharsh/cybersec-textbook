@@ -2,7 +2,7 @@
 
 This page reports the size of each chapter and of each section within it, measured in markdown words (the prose; code and figures are additional and reported separately per chapter). It is generated automatically from the book source. Approximate pages assume about 500 words per page.
 
-Last generated: 2026-11-27.
+Last generated: 2026-11-28.
 
 ## Summary by Chapter
 
@@ -29,7 +29,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 13,725 | 818 | 27.4 |
 | Chapter 17: Emerging Threats and Future Challenges | 106,727 | 10,228 | 213.5 |
-| Chapter 18: Privacy, Law, and Information Governance | 7,871 | 387 | 15.7 |
+| Chapter 18: Privacy, Law, and Information Governance | 11,302 | 387 | 22.6 |
 | Chapter 19: Security Governance, Policy, and Culture | 17,348 | 482 | 34.7 |
 | Chapter 20: Industrial Control Systems and OT Security | 14,749 | 442 | 29.5 |
 | Appendix A: Security Command Reference | 2,022 | 0 | 4.0 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **489,451** | **27,091** | **979** |
+| **TOTAL** | **492,882** | **27,091** | **986** |
 
 ## Detailed Word Count by Section
 
@@ -1278,12 +1278,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 18: Privacy, Law, and Information Governance
 
-*7,871 markdown words (15.7 pages); 387 code words.*
+*11,302 markdown words (22.6 pages); 387 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 129 |
-| Key Terms | 333 |
+| Learning Objectives | 173 |
+| Key Terms | 486 |
 | 18.1 Foundational Privacy Principles | 53 |
 |     The 1973 HEW Report and Fair Information Practice Principles | 91 |
 |     The OECD Privacy Guidelines | 109 |
@@ -1292,16 +1292,17 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Lawful Bases for Processing | 115 |
 |     Data Subject Rights | 135 |
 |     GDPR Breach Notification | 108 |
-| 18.3 US Privacy Law | 50 |
-|     HIPAA | 104 |
+| 18.3 US Privacy Law | 57 |
+|     HIPAA | 1,035 |
 |     CCPA and the California Privacy Rights Act (CPRA) | 60 |
 |     FERPA and COPPA | 45 |
-| 18.4 PCI DSS | 51 |
+| 18.4 PCI DSS | 59 |
 |     Scope and Requirements | 73 |
-|     Scoping and Cardholder Data Environment | 110 |
-| 18.5 Privacy by Design | 51 |
+|     Scoping and Cardholder Data Environment | 109 |
+|     Card Data in Call Recordings | 283 |
+| 18.5 Privacy by Design | 68 |
 |     The Seven Foundational Principles | 60 |
-|     Data Protection Impact Assessments | 70 |
+|     Data Protection Impact Assessments | 480 |
 | 18.6 The Fourth Amendment and the Reasonable Expectation of Privacy | 54 |
 |     The Katz Reasonable-Expectation-of-Privacy Test | 197 |
 |     The Third-Party Doctrine and Its Erosion | 147 |
@@ -1317,12 +1318,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 18.12 Mass Surveillance and the Reasonable Expectation of Privacy: Automated License Plate Readers | 575 |
 |     Exercises | 119 |
 |     Answer Key | 218 |
-| Chapter Summary | 107 |
+| 18.13 Case Study: An AI Scribe Across Germany and the United States | 273 |
+|     The Four Controls | 364 |
+|     Why the Shortcuts Fail | 184 |
+| Chapter Summary | 126 |
 | Why This Matters | 50 |
 | News in Focus: Billion-Euro GDPR Enforcement | 76 |
-| Review Questions (MCQ) | 376 |
-| Lab Assignment | 249 |
-| References | 101 |
+| Review Questions (MCQ) | 655 |
+| Lab Assignment | 263 |
+| References | 529 |
 
 ### Chapter 19: Security Governance, Policy, and Culture
 
