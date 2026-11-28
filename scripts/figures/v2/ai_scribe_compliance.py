@@ -19,7 +19,7 @@ LABELS = {
         "flow": [("videocall", "Consultation recorded", ["clinics in Germany", "and the United States"]),
                  ("robot", "Scribe built on Bedrock", ["transcribes the audio and", "drafts the clinical note"]),
                  ("user", "Physician reviews", ["the draft is preliminary", "until a clinician signs it"])],
-        "contracts": ["AWS BAA via AWS Artifact", "AWS GDPR DPA with SCCs;", "AWS is DPF-certified"],
+        "contracts": ["AWS BAA via AWS Artifact;", "AWS GDPR DPA with SCCs;", "AWS is DPF-certified"],
     },
 }
 
