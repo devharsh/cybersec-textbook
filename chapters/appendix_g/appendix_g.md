@@ -28,7 +28,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 14: Incident Response | 11,840 | 828 | 23.7 |
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 13,725 | 818 | 27.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 110,798 | 10,898 | 221.6 |
+| Chapter 17: Emerging Threats and Future Challenges | 112,644 | 11,153 | 225.3 |
 | Chapter 18: Privacy, Law, and Information Governance | 12,620 | 501 | 25.2 |
 | Chapter 19: Security Governance, Policy, and Culture | 17,348 | 482 | 34.7 |
 | Chapter 20: Industrial Control Systems and OT Security | 14,749 | 442 | 29.5 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **502,418** | **28,864** | **1005** |
+| **TOTAL** | **504,264** | **29,119** | **1009** |
 
 ## Detailed Word Count by Section
 
@@ -1157,12 +1157,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*110,798 markdown words (221.6 pages); 10,898 code words.*
+*112,644 markdown words (225.3 pages); 11,153 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 382 |
-| Key Terms | 5,540 |
+| Learning Objectives | 409 |
+| Key Terms | 5,635 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 213 |
@@ -1206,6 +1206,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Cloud Compute Audit and Security | 181 |
 |     VPC and Cloud Network Isolation | 272 |
 |     Cloud Compute Models: VMs, Containers, Serverless, and Edge | 348 |
+|     Infrastructure as Code, Containers, and Monitoring: Terraform, Docker Compose, and Prometheus | 1,364 |
 |     Cloud Service Scope, Resiliency, and Data Protection | 304 |
 |     Reliability Properties: Availability, Resiliency, Reliability, Scalability, Elasticity, Durability | 270 |
 |     Cloud Storage Models: Object, Block, and File | 862 |
@@ -1277,9 +1278,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 72 |
-| Review Questions (MCQ) | 6,389 |
+| Review Questions (MCQ) | 6,615 |
 | Lab Assignment | 360 |
-| References | 10,517 |
+| References | 10,651 |
 
 ### Chapter 18: Privacy, Law, and Information Governance
 
