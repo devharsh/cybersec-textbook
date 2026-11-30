@@ -19,11 +19,11 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 5: Risk Management | 20,371 | 989 | 40.7 |
 | Chapter 6: Penetration Testing Methodology | 10,187 | 265 | 20.4 |
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 7,950 | 464 | 15.9 |
-| Chapter 8: Scanning and Enumeration | 7,611 | 816 | 15.2 |
+| Chapter 8: Scanning and Enumeration | 8,885 | 1,071 | 17.8 |
 | Chapter 9: Exploitation and Post-Exploitation | 27,915 | 1,134 | 55.8 |
 | Chapter 10: Web Application Security | 10,571 | 516 | 21.1 |
 | Chapter 11: Network Defense and Hardening | 26,748 | 529 | 53.5 |
-| Chapter 12: Intrusion Detection and Prevention Systems | 13,543 | 1,114 | 27.1 |
+| Chapter 12: Intrusion Detection and Prevention Systems | 14,597 | 1,500 | 29.2 |
 | Chapter 13: Digital Forensics | 11,704 | 875 | 23.4 |
 | Chapter 14: Incident Response | 11,840 | 828 | 23.7 |
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **494,830** | **27,554** | **990** |
+| **TOTAL** | **497,158** | **28,195** | **994** |
 
 ## Detailed Word Count by Section
 
@@ -422,12 +422,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 8: Scanning and Enumeration
 
-*7,611 markdown words (15.2 pages); 816 code words.*
+*8,885 markdown words (17.8 pages); 1,071 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 152 |
-| Key Terms | 222 |
+| Learning Objectives | 187 |
+| Key Terms | 304 |
 | 8.1 From Reconnaissance to Active Probing | 301 |
 | 8.2 The Scanning Taxonomy and the Tyranny of Time | 177 |
 |     Why Scanning Time Dominates Planning | 304 |
@@ -452,13 +452,14 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Scanning IPv6 | 143 |
 |     The Pentester's Toolkit: Kali and BackTrack | 262 |
 | 8.15 Attack Surface Management and Continuous Exposure Management | 230 |
+|     Vulnerability Register versus Exposure Register | 923 |
 | Chapter Summary | 119 |
 | Why This Matters | 125 |
 | News in Focus: Internet-Scale Scanning as an Early-Warning Signal | 253 |
-| Review Questions (MCQ) | 349 |
-|     Answer Key | 73 |
+| Review Questions (MCQ) | 467 |
+|     Answer Key | 103 |
 | Lab Assignment | 310 |
-| References | 218 |
+| References | 304 |
 
 ### Chapter 9: Exploitation and Post-Exploitation
 
@@ -725,12 +726,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 12: Intrusion Detection and Prevention Systems
 
-*13,543 markdown words (27.1 pages); 1,114 code words.*
+*14,597 markdown words (29.2 pages); 1,500 code words.*
 
 | Section | Words |
 |---|---:|
 | Learning Objectives | 123 |
-| Key Terms | 333 |
+| Key Terms | 379 |
 | 12.1 Detection System Types | 127 |
 |     Network-Based IDS and IPS | 141 |
 |     Host-Based IDS | 49 |
@@ -746,7 +747,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     SIEM Challenges | 59 |
 |     SIEM, SOAR, XDR, and EDR: The Detection Stack | 269 |
 | 12.4 UEBA and Threat Hunting | 54 |
-|     User and Entity Behavior Analytics | 58 |
+|     User and Entity Behavior Analytics | 939 |
 |     Threat Hunting | 168 |
 |     Detection Engineering, Threat Hunting, and Deception | 350 |
 | 12.5 The Cyber Kill Chain and MITRE ATT&CK | 610 |
@@ -794,9 +795,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 91 |
 | Why This Matters | 85 |
 | News in Focus: Breaches That Were Detectable but Missed | 69 |
-| Review Questions (MCQ) | 345 |
+| Review Questions (MCQ) | 434 |
 | Lab Assignment | 216 |
-| References | 205 |
+| References | 243 |
 
 ### Chapter 13: Digital Forensics
 
