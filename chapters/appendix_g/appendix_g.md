@@ -12,7 +12,7 @@ The table lists every part of the book with its prose word count, the words in i
 |---|---:|---:|---:|
 | Introduction | 2,047 | 0 | 4.1 |
 | Preface | 486 | 0 | 1.0 |
-| Chapter 1: Introduction to Cybersecurity | 19,338 | 679 | 38.7 |
+| Chapter 1: Introduction to Cybersecurity | 21,112 | 1,021 | 42.2 |
 | Chapter 2: Cryptography | 52,007 | 4,728 | 104.0 |
 | Chapter 3: Networking and Network Attacks | 17,819 | 374 | 35.6 |
 | Chapter 4: Social Engineering and the Human Element | 12,503 | 1,000 | 25.0 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **504,264** | **29,119** | **1009** |
+| **TOTAL** | **506,038** | **29,461** | **1012** |
 
 ## Detailed Word Count by Section
 
@@ -78,12 +78,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 1: Introduction to Cybersecurity
 
-*19,338 markdown words (38.7 pages); 679 code words.*
+*21,112 markdown words (42.2 pages); 1,021 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 229 |
-| Key Terms | 550 |
+| Learning Objectives | 283 |
+| Key Terms | 709 |
 | 1.1 What Is Cybersecurity? | 636 |
 | 1.2 The CIA Triad and Its Extensions | 852 |
 |     The DIE Model: A Modern Complement to CIA | 266 |
@@ -96,6 +96,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Why Rings 1 and 2 Were Meant for Device Drivers | 936 |
 |     Beneath Ring 0: The Hypervisor, System Management Mode, and the Security Processor | 755 |
 |     The Trusted Platform Module Up Close | 566 |
+|     From BIOS to UEFI: How a PC Starts | 1,258 |
 |     Platform Configuration Registers: How Measured Boot Works | 1,485 |
 |     Trusted Execution Environments: Enclaves, Secure Worlds, and Confidential Virtual Machines | 978 |
 |     The Trusted Computing Base and the Reference Monitor | 170 |
@@ -117,10 +118,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 | News in Focus: The Colonial Pipeline Ransomware Incident (2021) | 215 |
 |     A Second Case: The SolarWinds Supply-Chain Compromise (2020) | 266 |
 | News in Focus: Cyber Warfare and the US-Iran Cyber Conflict | 535 |
-| Review Questions (MCQ) | 738 |
-|     Answer Key | 49 |
+| Review Questions (MCQ) | 891 |
+|     Answer Key | 53 |
 | Lab Assignment | 290 |
-| References | 1,196 |
+| References | 1,342 |
 
 ### Chapter 2: Cryptography
 
