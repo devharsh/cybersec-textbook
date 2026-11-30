@@ -23,13 +23,13 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 9: Exploitation and Post-Exploitation | 27,915 | 1,134 | 55.8 |
 | Chapter 10: Web Application Security | 10,571 | 516 | 21.1 |
 | Chapter 11: Network Defense and Hardening | 26,748 | 529 | 53.5 |
-| Chapter 12: Intrusion Detection and Prevention Systems | 14,597 | 1,500 | 29.2 |
+| Chapter 12: Intrusion Detection and Prevention Systems | 14,599 | 1,500 | 29.2 |
 | Chapter 13: Digital Forensics | 11,704 | 875 | 23.4 |
 | Chapter 14: Incident Response | 11,840 | 828 | 23.7 |
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 13,725 | 818 | 27.4 |
 | Chapter 17: Emerging Threats and Future Challenges | 108,675 | 10,691 | 217.3 |
-| Chapter 18: Privacy, Law, and Information Governance | 11,302 | 387 | 22.6 |
+| Chapter 18: Privacy, Law, and Information Governance | 12,620 | 501 | 25.2 |
 | Chapter 19: Security Governance, Policy, and Culture | 17,348 | 482 | 34.7 |
 | Chapter 20: Industrial Control Systems and OT Security | 14,749 | 442 | 29.5 |
 | Appendix A: Security Command Reference | 2,022 | 0 | 4.0 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **497,158** | **28,195** | **994** |
+| **TOTAL** | **498,478** | **28,309** | **997** |
 
 ## Detailed Word Count by Section
 
@@ -726,7 +726,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 12: Intrusion Detection and Prevention Systems
 
-*14,597 markdown words (29.2 pages); 1,500 code words.*
+*14,599 markdown words (29.2 pages); 1,500 code words.*
 
 | Section | Words |
 |---|---:|
@@ -747,7 +747,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     SIEM Challenges | 59 |
 |     SIEM, SOAR, XDR, and EDR: The Detection Stack | 269 |
 | 12.4 UEBA and Threat Hunting | 54 |
-|     User and Entity Behavior Analytics | 939 |
+|     User and Entity Behavior Analytics | 941 |
 |     Threat Hunting | 168 |
 |     Detection Engineering, Threat Hunting, and Deception | 350 |
 | 12.5 The Cyber Kill Chain and MITRE ATT&CK | 610 |
@@ -1280,12 +1280,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 18: Privacy, Law, and Information Governance
 
-*11,302 markdown words (22.6 pages); 387 code words.*
+*12,620 markdown words (25.2 pages); 501 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 173 |
-| Key Terms | 486 |
+| Learning Objectives | 199 |
+| Key Terms | 626 |
 | 18.1 Foundational Privacy Principles | 53 |
 |     The 1973 HEW Report and Fair Information Practice Principles | 91 |
 |     The OECD Privacy Guidelines | 109 |
@@ -1295,7 +1295,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Data Subject Rights | 135 |
 |     GDPR Breach Notification | 108 |
 | 18.3 US Privacy Law | 57 |
-|     HIPAA | 1,035 |
+|     HIPAA | 1,950 |
 |     CCPA and the California Privacy Rights Act (CPRA) | 60 |
 |     FERPA and COPPA | 45 |
 | 18.4 PCI DSS | 59 |
@@ -1326,9 +1326,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 126 |
 | Why This Matters | 50 |
 | News in Focus: Billion-Euro GDPR Enforcement | 76 |
-| Review Questions (MCQ) | 655 |
+| Review Questions (MCQ) | 795 |
 | Lab Assignment | 263 |
-| References | 529 |
+| References | 626 |
 
 ### Chapter 19: Security Governance, Policy, and Culture
 

@@ -557,6 +557,7 @@ CHAPTER_LITERAL = {
     ("17_emerging", "OIRA"): "Office of Information and Regulatory Affairs, named only in a reference title",
     ("17_emerging", "UGESP"): "Uniform Guidelines on Employee Selection Procedures, named only in a reference title",
     ("18_privacy_law", "NJ"): "New Jersey, in the title of a cited state agency page",
+    ("18_privacy_law", "SDK"): "software development kit, only in a reference title",
     ("17_emerging", "OX"): "a company name, OX Security",
     ("17_emerging", "CIO"): "part of the publication name CIO Influence (chief information officer)",
     ("17_emerging", "IDaaS"): "identity as a service, in a cited article title",
