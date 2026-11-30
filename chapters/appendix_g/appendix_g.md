@@ -21,14 +21,14 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 7,950 | 464 | 15.9 |
 | Chapter 8: Scanning and Enumeration | 8,885 | 1,071 | 17.8 |
 | Chapter 9: Exploitation and Post-Exploitation | 27,915 | 1,134 | 55.8 |
-| Chapter 10: Web Application Security | 10,571 | 516 | 21.1 |
+| Chapter 10: Web Application Security | 12,388 | 864 | 24.8 |
 | Chapter 11: Network Defense and Hardening | 26,748 | 529 | 53.5 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 14,599 | 1,500 | 29.2 |
 | Chapter 13: Digital Forensics | 11,704 | 875 | 23.4 |
 | Chapter 14: Incident Response | 11,840 | 828 | 23.7 |
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 13,725 | 818 | 27.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 110,688 | 10,898 | 221.4 |
+| Chapter 17: Emerging Threats and Future Challenges | 110,798 | 10,898 | 221.6 |
 | Chapter 18: Privacy, Law, and Information Governance | 12,620 | 501 | 25.2 |
 | Chapter 19: Security Governance, Policy, and Culture | 17,348 | 482 | 34.7 |
 | Chapter 20: Industrial Control Systems and OT Security | 14,749 | 442 | 29.5 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **500,491** | **28,516** | **1001** |
+| **TOTAL** | **502,418** | **28,864** | **1005** |
 
 ## Detailed Word Count by Section
 
@@ -573,12 +573,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 10: Web Application Security
 
-*10,571 markdown words (21.1 pages); 516 code words.*
+*12,388 markdown words (24.8 pages); 864 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 109 |
-| Key Terms | 291 |
+| Learning Objectives | 139 |
+| Key Terms | 384 |
 | 10.1 How the Web Works: HTTP, Sessions, and the Same-Origin Policy | 286 |
 | 10.2 The OWASP Top 10 | 62 |
 |     Broken Access Control | 169 |
@@ -603,6 +603,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 10.11 Web Application Firewalls and Their Limits | 40 |
 |     WAF Bypass Techniques | 97 |
 | 10.12 The OWASP API Security Top 10 | 332 |
+|     Rate Limiting and HTTP 429 Too Many Requests | 1,353 |
 | 10.13 Database Systems in Depth: Engines, Replication, and Security | 41 |
 |     Relational Database Management Systems | 247 |
 |     Non-Relational, In-Memory, and Graph Databases | 197 |
@@ -618,9 +619,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 162 |
 | Why This Matters | 79 |
 | News in Focus: SQL Injection Breaches That Persist | 78 |
-| Review Questions (MCQ) | 353 |
+| Review Questions (MCQ) | 516 |
 | Lab Assignment | 187 |
-| References | 299 |
+| References | 477 |
 
 ### Chapter 11: Network Defense and Hardening
 
@@ -1156,7 +1157,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*110,688 markdown words (221.4 pages); 10,898 code words.*
+*110,798 markdown words (221.6 pages); 10,898 code words.*
 
 | Section | Words |
 |---|---:|
@@ -1246,7 +1247,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Model Integrity and Provenance: Signing, AI Bills of Materials, and Watermarks | 1,439 |
 |     Model Cards and System Cards: The Model Versus the Deployed System | 1,049 |
 |     Lab: Verifying a Model File Before Loading It | 134 |
-|     Pickle Scanning: How Scanners Work and How They Are Evaded | 838 |
+|     Pickle Scanning: How Scanners Work and How They Are Evaded | 948 |
 |     Trusting Derived Models: Quantized, Converted, and Fine-Tuned Copies | 886 |
 |     Build Provenance for Model Files | 307 |
 |     Content Credentials: Showing Where Media Came From | 1,111 |
