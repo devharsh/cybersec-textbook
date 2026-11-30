@@ -28,7 +28,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 14: Incident Response | 11,840 | 828 | 23.7 |
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 13,725 | 818 | 27.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 108,675 | 10,691 | 217.3 |
+| Chapter 17: Emerging Threats and Future Challenges | 110,688 | 10,898 | 221.4 |
 | Chapter 18: Privacy, Law, and Information Governance | 12,620 | 501 | 25.2 |
 | Chapter 19: Security Governance, Policy, and Culture | 17,348 | 482 | 34.7 |
 | Chapter 20: Industrial Control Systems and OT Security | 14,749 | 442 | 29.5 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **498,478** | **28,309** | **997** |
+| **TOTAL** | **500,491** | **28,516** | **1001** |
 
 ## Detailed Word Count by Section
 
@@ -1156,12 +1156,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*108,675 markdown words (217.3 pages); 10,691 code words.*
+*110,688 markdown words (221.4 pages); 10,898 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 357 |
-| Key Terms | 5,436 |
+| Learning Objectives | 382 |
+| Key Terms | 5,540 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 213 |
@@ -1246,6 +1246,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Model Integrity and Provenance: Signing, AI Bills of Materials, and Watermarks | 1,439 |
 |     Model Cards and System Cards: The Model Versus the Deployed System | 1,049 |
 |     Lab: Verifying a Model File Before Loading It | 134 |
+|     Pickle Scanning: How Scanners Work and How They Are Evaded | 838 |
 |     Trusting Derived Models: Quantized, Converted, and Fine-Tuned Copies | 886 |
 |     Build Provenance for Model Files | 307 |
 |     Content Credentials: Showing Where Media Came From | 1,111 |
@@ -1254,7 +1255,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Identity Security Posture Management: Watching Every Identity at Once | 2,030 |
 |     Designing Agents to Contain Prompt Injection | 857 |
 |     MCP Tool Poisoning: When Tool Metadata Is the Attack | 1,208 |
-|     Threat Modeling AI Systems, from STRIDE to MAESTRO | 1,200 |
+|     Threat Modeling AI Systems, from STRIDE to MAESTRO | 1,264 |
 |     One System, Five Lenses: STRIDE, PASTA, MAESTRO, and the Two OWASP Lists | 1,409 |
 |     Building and Running AI Platforms Securely | 2,850 |
 |     NIST SP 800-218A: The SSDF Profile for Generative AI | 636 |
@@ -1267,6 +1268,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 17.14 Big Data Security and Access Control | 441 |
 | 17.15 Sandbox and Virtual-Machine Escape, and What "AI Escaped the Sandbox" Really Means | 1,139 |
 |     Seccomp Profiles: Filtering System Calls | 1,544 |
+|     gVisor, Kata Containers, and MicroVMs: A Second Kernel Between the Workload and the Host | 639 |
 |     Exercises | 177 |
 |     Answer Key | 306 |
 |     Election Security and Electronic Voting | 500 |
@@ -1274,9 +1276,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 72 |
-| Review Questions (MCQ) | 6,240 |
+| Review Questions (MCQ) | 6,389 |
 | Lab Assignment | 360 |
-| References | 10,323 |
+| References | 10,517 |
 
 ### Chapter 18: Privacy, Law, and Information Governance
 

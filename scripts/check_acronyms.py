@@ -551,7 +551,7 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q111"): "a review question number",
     ("17_emerging", "Q112"): "a review question number",
     ("17_emerging", "Q113"): "a review question number",
-    ("17_emerging", "Q114"): "question label", ("17_emerging", "Q115"): "question label", ("17_emerging", "Q116"): "question label",
+    ("17_emerging", "Q114"): "question label", ("17_emerging", "Q117"): "question label", ("17_emerging", "Q118"): "question label", ("17_emerging", "Q119"): "question label", ("17_emerging", "Q115"): "question label", ("17_emerging", "Q116"): "question label",
     ("17_emerging", "VII"): "Roman numeral in Title VII of the Civil Rights Act",
     ("17_emerging", "OFCCP"): "Office of Federal Contract Compliance Programs, named only in a reference title",
     ("17_emerging", "OIRA"): "Office of Information and Regulatory Affairs, named only in a reference title",
