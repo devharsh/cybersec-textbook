@@ -28,7 +28,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 14: Incident Response | 12,834 | 1,076 | 25.7 |
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 13,752 | 818 | 27.5 |
-| Chapter 17: Emerging Threats and Future Challenges | 118,298 | 12,142 | 236.6 |
+| Chapter 17: Emerging Threats and Future Challenges | 120,153 | 12,810 | 240.3 |
 | Chapter 18: Privacy, Law, and Information Governance | 12,629 | 501 | 25.3 |
 | Chapter 19: Security Governance, Policy, and Culture | 17,354 | 482 | 34.7 |
 | Chapter 20: Industrial Control Systems and OT Security | 14,749 | 442 | 29.5 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **552,745** | **45,998** | **1105** |
+| **TOTAL** | **554,600** | **46,666** | **1109** |
 
 ## Detailed Word Count by Section
 
@@ -1181,12 +1181,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*118,298 markdown words (236.6 pages); 12,142 code words.*
+*120,153 markdown words (240.3 pages); 12,810 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 539 |
-| Key Terms | 5,987 |
+| Learning Objectives | 588 |
+| Key Terms | 6,125 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 213 |
@@ -1215,10 +1215,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     A Specialized Case: Soliton Distributions in Fountain Codes | 182 |
 |     Exercises | 484 |
 |     Answer Key | 777 |
-| 17.8 Supply Chain Attacks | 73 |
+| 17.8 Supply Chain Attacks | 95 |
 |     Why Supply Chain Is a High-Value Target | 32 |
 |     Notable Supply Chain Attack Patterns | 157 |
-|     SBOM and Dependency Management | 55 |
+|     SBOM and Dependency Management | 1,265 |
 |     Build Provenance with in-toto and SLSA | 1,931 |
 |     Case Study: The LiteLLM 1.107.0 Release (October 2026) | 836 |
 | 17.9 Cloud Security | 64 |
@@ -1271,7 +1271,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Differential Privacy for AI Training: Composition, Local DP, and DP-SGD | 731 |
 |     Attacks on Models: Inversion, Extraction, Membership Inference, and Poisoning | 1,622 |
 |     Model Extraction Versus Model Inversion: Stealing the Model or Its Data | 2,249 |
-|     Model Integrity and Provenance: Signing, AI Bills of Materials, and Watermarks | 1,439 |
+|     Model Integrity and Provenance: Signing, AI Bills of Materials, and Watermarks | 1,435 |
 |     Model Cards and System Cards: The Model Versus the Deployed System | 1,049 |
 |     Lab: Verifying a Model File Before Loading It | 134 |
 |     Pickle Scanning: How Scanners Work and How They Are Evaded | 948 |
@@ -1305,9 +1305,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 72 |
-| Review Questions (MCQ) | 7,155 |
+| Review Questions (MCQ) | 7,441 |
 | Lab Assignment | 360 |
-| References | 11,353 |
+| References | 11,507 |
 
 ### Chapter 18: Privacy, Law, and Information Governance
 
