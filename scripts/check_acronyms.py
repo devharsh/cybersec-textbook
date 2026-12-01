@@ -604,6 +604,8 @@ CHAPTER_LITERAL = {
     ("02_cryptography", "KEA"): "inside the title of a cited NIST specification",
     ("02_cryptography", "MIME"): "part of the standard name S/MIME",
     ("02_cryptography", "PRF"): "inside the title of a cited paper",
+    ("02_cryptography", "BLAKE2s"): "the name of a hash function, not an acronym",
+    ("02_cryptography", "EAV"): "the security notion EAV-secure, defined in place as security against an eavesdropper",
     ("02_cryptography", "CESG"): "the UK agency name in a 1973 report citation",
     ("appendix_i", "WEP"): "a protocol reference; the table row below each section intro gives the full name",
     ("appendix_i", "DNP3"): "a protocol reference; the table row below each section intro gives the full name",
