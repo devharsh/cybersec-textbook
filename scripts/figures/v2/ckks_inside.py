@@ -96,7 +96,7 @@ def draw(name):
         p.text(626, 448, "Private scoring next to a Bedrock agent", 15, INK, "bold", anchor="start")
         p.icon("user-laptop", 660, 500, 44, None, None, step=5)
         p.text(694, 488, "Client encrypts features and keeps the secret key", 12.5, INK, anchor="start", step=5)
-        p.text(694, 506, "Payload: ciphertext plus public keys (about 331 KB)", 12.5, INK, anchor="start", step=5)
+        p.text(694, 506, "The ciphertext of 4 features alone is about 331 KB", 12.5, INK, anchor="start", step=5)
         p.badge(5, 1146, 448, step=5, color=BLUE)
         p.icon("robot", 660, 578, 44, None, None, step=6)
         p.badge(6, 1146, 566, step=6, color=BLUE)
