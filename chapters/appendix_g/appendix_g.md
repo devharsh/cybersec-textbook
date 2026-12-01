@@ -13,7 +13,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Introduction | 2,047 | 0 | 4.1 |
 | Preface | 486 | 0 | 1.0 |
 | Chapter 1: Introduction to Cybersecurity | 21,112 | 1,021 | 42.2 |
-| Chapter 2: Cryptography | 79,322 | 16,366 | 158.6 |
+| Chapter 2: Cryptography | 80,793 | 17,060 | 161.6 |
 | Chapter 3: Networking and Network Attacks | 20,123 | 960 | 40.2 |
 | Chapter 4: Social Engineering and the Human Element | 12,503 | 1,000 | 25.0 |
 | Chapter 5: Risk Management | 20,371 | 989 | 40.7 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **551,274** | **45,304** | **1103** |
+| **TOTAL** | **552,745** | **45,998** | **1105** |
 
 ## Detailed Word Count by Section
 
@@ -125,12 +125,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 2: Cryptography
 
-*79,322 markdown words (158.6 pages); 16,366 code words.*
+*80,793 markdown words (161.6 pages); 17,060 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 778 |
-| Key Terms | 2,641 |
+| Learning Objectives | 817 |
+| Key Terms | 2,767 |
 | 2.1 What Cryptography Is and What It Promises | 387 |
 |     Encoding versus Encryption versus Hashing | 900 |
 |     Codes, Ciphers, Cryptology, and the Words Around Them | 310 |
@@ -187,7 +187,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     ElGamal in Code | 266 |
 | 2.12 Elliptic-Curve Cryptography | 495 |
 |     Elliptic Curves Up Close: Group Law, the ECDLP, and the Curve Zoo | 777 |
-|     Inside Elliptic Curves: Point Arithmetic, ECDH, ECDSA, and the Reused Nonce | 1,273 |
+|     Inside Elliptic Curves: Point Arithmetic, ECDH, ECDSA, and the Reused Nonce | 1,274 |
+|     Hybrid Encryption the KEM/DEM Way: HPKE, ML-KEM, and Hybrid Key Exchange | 900 |
 | 2.13 Digital Signatures, Certificates, and PKI | 834 |
 |     Generating a Digital Signature in Code | 146 |
 |     The Digital Signature Standard, Certificate Authorities, and PGP | 429 |
@@ -230,10 +231,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 206 |
 | Why This Matters | 161 |
 | News in Focus: Heartbleed (2014) | 202 |
-| Review Questions (MCQ) | 4,224 |
-|     Answer Key | 190 |
+| Review Questions (MCQ) | 4,464 |
+|     Answer Key | 200 |
 | Lab Assignment | 622 |
-| References | 6,302 |
+| References | 6,457 |
 
 ### Chapter 3: Networking and Network Attacks
 
