@@ -13,7 +13,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Introduction | 2,047 | 0 | 4.1 |
 | Preface | 486 | 0 | 1.0 |
 | Chapter 1: Introduction to Cybersecurity | 21,112 | 1,021 | 42.2 |
-| Chapter 2: Cryptography | 68,768 | 11,061 | 137.5 |
+| Chapter 2: Cryptography | 70,716 | 11,787 | 141.4 |
 | Chapter 3: Networking and Network Attacks | 20,123 | 960 | 40.2 |
 | Chapter 4: Social Engineering and the Human Element | 12,503 | 1,000 | 25.0 |
 | Chapter 5: Risk Management | 20,371 | 989 | 40.7 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **540,720** | **39,999** | **1081** |
+| **TOTAL** | **542,668** | **40,725** | **1085** |
 
 ## Detailed Word Count by Section
 
@@ -125,12 +125,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 2: Cryptography
 
-*68,768 markdown words (137.5 pages); 11,061 code words.*
+*70,716 markdown words (141.4 pages); 11,787 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 560 |
-| Key Terms | 2,019 |
+| Learning Objectives | 610 |
+| Key Terms | 2,137 |
 | 2.1 What Cryptography Is and What It Promises | 387 |
 |     Encoding versus Encryption versus Hashing | 900 |
 |     Codes, Ciphers, Cryptology, and the Words Around Them | 310 |
@@ -148,7 +148,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Insecure versus Cryptographically Secure Randomness in Code | 168 |
 |     Case Study: Private Keys Made from Numbers Under 256 (eMudhra, October 2026) | 754 |
 |     Pseudorandom Generators and Pseudorandom Functions: The Definitions Behind Stream and Block Ciphers | 1,755 |
-|     The Pseudorandom Vocabulary: PRG, PRNG, CSPRNG, DRBG, TRNG, PRF, PRP, MAC, KDF, XOF, and Random Oracle | 2,031 |
+|     The Pseudorandom Vocabulary: PRG, PRNG, CSPRNG, DRBG, TRNG, PRF, PRP, MAC, KDF, XOF, and Random Oracle | 2,032 |
+|     Keyed or Not, Invertible or Not: Hashes, PRFs, PRPs, Encryption Schemes, and Encodings | 1,409 |
 | 2.5 Symmetric Encryption: Stream and Block Ciphers | 1,007 |
 |     The Feistel Network: A Blueprint for Block Ciphers | 224 |
 |     Legacy Symmetric Ciphers: DES, Triple DES, IDEA, RC4, and Skipjack | 414 |
@@ -224,10 +225,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 206 |
 | Why This Matters | 161 |
 | News in Focus: Heartbleed (2014) | 202 |
-| Review Questions (MCQ) | 2,694 |
-|     Answer Key | 130 |
+| Review Questions (MCQ) | 2,968 |
+|     Answer Key | 140 |
 | Lab Assignment | 622 |
-| References | 5,373 |
+| References | 5,459 |
 
 ### Chapter 3: Networking and Network Attacks
 
