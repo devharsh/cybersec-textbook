@@ -98,7 +98,7 @@ def draw(name):
         p.text(626, 476, "Ranking Inspector findings for a Bedrock app", 15, INK, "bold", anchor="start")
         rows = [("gear", "ListFindings for the Lambda tools: CVSS by source,", "EPSS score, exploit available, Inspector score"),
                 ("search", "SearchVulnerabilities per CVE: cisaData shows", "the date CISA added it to KEV"),
-                ("checklist", "Rank KEV first, then EPSS, then Inspector score,", "and note which CVSS version and scorer"),
+                ("checklist", "Rank by KEV, exposure, EPSS, then Inspector", "score, and note which CVSS version and scorer"),
                 ("shield", "Exposure decides urgency: a function behind a", "public API route is not an internal batch job")]
         for j, (ic, a, b) in enumerate(rows):
             y = 498 + j * 64
