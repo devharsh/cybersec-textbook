@@ -13,7 +13,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Introduction | 2,047 | 0 | 4.1 |
 | Preface | 486 | 0 | 1.0 |
 | Chapter 1: Introduction to Cybersecurity | 21,112 | 1,021 | 42.2 |
-| Chapter 2: Cryptography | 63,310 | 7,950 | 126.6 |
+| Chapter 2: Cryptography | 63,362 | 7,950 | 126.7 |
 | Chapter 3: Networking and Network Attacks | 17,819 | 374 | 35.6 |
 | Chapter 4: Social Engineering and the Human Element | 12,503 | 1,000 | 25.0 |
 | Chapter 5: Risk Management | 20,371 | 989 | 40.7 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **526,840** | **34,478** | **1054** |
+| **TOTAL** | **526,892** | **34,478** | **1054** |
 
 ## Detailed Word Count by Section
 
@@ -125,7 +125,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 2: Cryptography
 
-*63,310 markdown words (126.6 pages); 7,950 code words.*
+*63,362 markdown words (126.7 pages); 7,950 code words.*
 
 | Section | Words |
 |---|---:|
@@ -184,7 +184,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 2.13 Digital Signatures, Certificates, and PKI | 834 |
 |     Generating a Digital Signature in Code | 146 |
 |     The Digital Signature Standard, Certificate Authorities, and PGP | 429 |
-|     Merkle Trees, Authenticated Data Structures, and Certificate Transparency | 1,433 |
+|     Merkle Trees, Authenticated Data Structures, and Certificate Transparency | 1,458 |
 | 2.14 Putting It Together: The TLS Handshake | 538 |
 | 2.15 Advanced and Emerging Cryptography | 841 |
 |     Computing Paradigms: Mainframes, Classical, DNA, and Quantum | 395 |
@@ -224,7 +224,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Review Questions (MCQ) | 1,983 |
 |     Answer Key | 100 |
 | Lab Assignment | 622 |
-| References | 4,824 |
+| References | 4,851 |
 
 ### Chapter 3: Networking and Network Attacks
 
