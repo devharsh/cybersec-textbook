@@ -13,10 +13,11 @@ k = Fig(1100, 600, "Where each Kerberos attack breaks in",
 k.icon("user-laptop", 90, 160, 90, "Client")
 k.zone(330, 50, 260, 250, "Key Distribution Center", BLUE, "#eef5fc")
 k.icon("server", 460, 115, 70, "AS"); k.icon("server", 460, 225, 70, "TGS")
-k.icon("server", 900, 140, 90, "Service")
+k.icon("server", 900, 140, 90, None)
+k.text(900, 76, "Service", 15, INK, "bold")
 k.arrow([(140, 125), (420, 115)], "AS-REQ / AS-REP: TGT", BLUE, step=1, size=12, both=True, label_at=.33)
 k.arrow([(140, 190), (420, 225)], "TGS: service ticket", BLUE, step=2, size=12, both=True, label_at=.36, label_dy=22)
-k.arrow([(90, 230), (90, 315), (900, 315), (900, 214)], "AP-REQ / AP-REP: the KDC is not contacted", BLUE, step=3, size=12, both=True, label_at=.6, label_dy=-8)
+k.arrow([(90, 230), (90, 315), (920, 315), (920, 192)], "AP-REQ / AP-REP: the KDC is not contacted", BLUE, step=3, size=12, both=True, label_at=.74, label_dy=-8)
 k.badge(1, 150, 104, step=1); k.badge(2, 150, 212, step=2); k.badge(3, 70, 300, step=3)
 atk = [("Kerberoasting", "against step 2", "any valid account", "request a service ticket,\ncrack it offline", "hourglass", ORANGE, 2),
        ("Pass-the-ticket", "steps 2 and 3", "a ticket from host memory", "reuse a stolen ticket;\nno password needed", "memory", RED, 2.5),
@@ -29,7 +30,7 @@ for i, (name, where, needs, does, ic, col, target) in enumerate(atk):
     k.text(x + 122, 460, name, 17, col, "bold", step=4 + i); k.text(x + 122, 480, where, 13, col, "bold", step=4 + i)
     k.text(x + 122, 504, "needs: " + needs, 12, INK, "bold", step=4 + i); k.text(x + 122, 526, does, 12, INK, step=4 + i)
     k.badge(4 + i, x + 227, 366, step=4 + i, color=col)
-    tx, ty = {2: (372, 214), 2.5: (420, 321), 1: (500, 126), 3: (880, 200)}[target]
+    tx, ty = {2: (372, 214), 2.5: (300, 321), 1: (505, 240), 3: (872, 194)}[target]
     k.arrow([(x + 122, 350), (tx, ty)], None, col, step=4 + i, dash=True, width=2)
 k.text(550, 590, "None breaks the cryptography: each uses a key or ticket the attacker should not hold.", 13, MUTED, italic=True, step=7)
 k.save(OUT + "ch09_kerberos_attacks_v2")
