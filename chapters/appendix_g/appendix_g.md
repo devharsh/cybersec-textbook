@@ -19,7 +19,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 5: Risk Management | 20,371 | 989 | 40.7 |
 | Chapter 6: Penetration Testing Methodology | 10,187 | 265 | 20.4 |
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 7,950 | 464 | 15.9 |
-| Chapter 8: Scanning and Enumeration | 8,885 | 1,071 | 17.8 |
+| Chapter 8: Scanning and Enumeration | 11,137 | 2,057 | 22.3 |
 | Chapter 9: Exploitation and Post-Exploitation | 27,915 | 1,134 | 55.8 |
 | Chapter 10: Web Application Security | 17,261 | 2,159 | 34.5 |
 | Chapter 11: Network Defense and Hardening | 32,769 | 2,300 | 65.5 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **558,426** | **48,111** | **1117** |
+| **TOTAL** | **560,678** | **49,097** | **1121** |
 
 ## Detailed Word Count by Section
 
@@ -440,12 +440,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 8: Scanning and Enumeration
 
-*8,885 markdown words (17.8 pages); 1,071 code words.*
+*11,137 markdown words (22.3 pages); 2,057 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 187 |
-| Key Terms | 304 |
+| Learning Objectives | 236 |
+| Key Terms | 420 |
 | 8.1 From Reconnaissance to Active Probing | 301 |
 | 8.2 The Scanning Taxonomy and the Tyranny of Time | 177 |
 |     Why Scanning Time Dominates Planning | 304 |
@@ -470,14 +470,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Scanning IPv6 | 143 |
 |     The Pentester's Toolkit: Kali and BackTrack | 262 |
 | 8.15 Attack Surface Management and Continuous Exposure Management | 230 |
-|     Vulnerability Register versus Exposure Register | 923 |
+|     Vulnerability Register versus Exposure Register | 938 |
+|     Inside the Numbers: CVE Records, CVSS 3.1, EPSS, KEV, LEV, and BOD 26-04 | 1,490 |
 | Chapter Summary | 119 |
 | Why This Matters | 125 |
 | News in Focus: Internet-Scale Scanning as an Early-Warning Signal | 253 |
-| Review Questions (MCQ) | 467 |
-|     Answer Key | 103 |
+| Review Questions (MCQ) | 802 |
+|     Answer Key | 199 |
 | Lab Assignment | 310 |
-| References | 304 |
+| References | 455 |
 
 ### Chapter 9: Exploitation and Post-Exploitation
 
