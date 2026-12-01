@@ -2,7 +2,7 @@
 
 This page reports the size of each chapter and of each section within it, measured in markdown words (the prose; code and figures are additional and reported separately per chapter). It is generated automatically from the book source. Approximate pages assume about 500 words per page.
 
-Last generated: 2026-11-30.
+Last generated: 2026-12-01.
 
 ## Summary by Chapter
 
@@ -21,7 +21,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 7,950 | 464 | 15.9 |
 | Chapter 8: Scanning and Enumeration | 8,885 | 1,071 | 17.8 |
 | Chapter 9: Exploitation and Post-Exploitation | 27,915 | 1,134 | 55.8 |
-| Chapter 10: Web Application Security | 12,388 | 864 | 24.8 |
+| Chapter 10: Web Application Security | 13,864 | 1,152 | 27.7 |
 | Chapter 11: Network Defense and Hardening | 26,748 | 529 | 53.5 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 14,599 | 1,500 | 29.2 |
 | Chapter 13: Digital Forensics | 11,704 | 875 | 23.4 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **506,038** | **29,461** | **1012** |
+| **TOTAL** | **507,514** | **29,749** | **1015** |
 
 ## Detailed Word Count by Section
 
@@ -574,13 +574,14 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 10: Web Application Security
 
-*12,388 markdown words (24.8 pages); 864 code words.*
+*13,864 markdown words (27.7 pages); 1,152 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 139 |
-| Key Terms | 384 |
-| 10.1 How the Web Works: HTTP, Sessions, and the Same-Origin Policy | 286 |
+| Learning Objectives | 169 |
+| Key Terms | 473 |
+| 10.1 How the Web Works: HTTP, Sessions, and the Same-Origin Policy | 287 |
+|     Status Codes Through a Security Lens: 200, 401, 403, and 404 | 1,045 |
 | 10.2 The OWASP Top 10 | 62 |
 |     Broken Access Control | 169 |
 |     The OWASP Top 10:2025 | 513 |
@@ -620,9 +621,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 162 |
 | Why This Matters | 79 |
 | News in Focus: SQL Injection Breaches That Persist | 78 |
-| Review Questions (MCQ) | 516 |
+| Review Questions (MCQ) | 744 |
 | Lab Assignment | 187 |
-| References | 477 |
+| References | 560 |
 
 ### Chapter 11: Network Defense and Hardening
 
