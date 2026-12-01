@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 640" width="1180" height="640" role="img" aria-labelledby="t d"><title id="t">MACs for long messages: three shortcuts that fail, and two constructions that work</title><desc id="d">The top panel tags each block of a message separately and shows the reorder, truncation, and mix-and-match attacks. The middle panel adds a fresh nonce, the block index, and the message length to every tagged block. The bottom panel hashes the message and tags the digest with a fixed-length MAC.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}.s5{animation-delay:3.60s}.s6{animation-delay:4.50s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter><marker id="a-1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2933"/></marker><marker id="a-1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1f4e9c"/></marker><marker id="a-6a3d9a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#6a3d9a"/></marker>
+
+<linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5361"/><stop offset=".5" stop-color="#2b313a"/><stop offset="1" stop-color="#1c2027"/></linearGradient>
+<linearGradient id="g-steel-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#4a5361"/></linearGradient>
+<linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#b9c0c9"/></linearGradient>
+<linearGradient id="g-silver-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8dde3"/><stop offset="1" stop-color="#9aa3ae"/></linearGradient>
+<linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc3ff"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient>
+<linearGradient id="g-router" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6e8"/><stop offset="1" stop-color="#1f5f99"/></linearGradient>
+<linearGradient id="g-router-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4fc"/><stop offset="1" stop-color="#a9cdea"/></linearGradient>
+<linearGradient id="g-db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e99a6"/><stop offset=".45" stop-color="#e3e7eb"/><stop offset="1" stop-color="#7b8693"/></linearGradient>
+<linearGradient id="g-brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2774f"/><stop offset="1" stop-color="#b2472a"/></linearGradient>
+<linearGradient id="g-cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b8dcf5"/></linearGradient>
+<linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#e2b394"/></linearGradient>
+<linearGradient id="g-suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#1f2733"/></linearGradient>
+<linearGradient id="g-suit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5ea7"/><stop offset="1" stop-color="#46336b"/></linearGradient>
+<linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient>
+<linearGradient id="g-robot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef5"/><stop offset="1" stop-color="#9fb0c3"/></linearGradient>
+<linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d49a1f"/></linearGradient>
+<linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9ef"/></linearGradient>
+<linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd38b"/><stop offset="1" stop-color="#2e8b45"/></linearGradient>
+<linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+<radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-suit3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e86c1"/><stop offset="1" stop-color="#1b4f72"/></linearGradient>
+<symbol id="i-warning" viewBox="0 0 100 100">
+<path d="M50 10 L92 86 H8 Z" fill="url(#g-gold)" stroke="#a5760e" stroke-width="3" stroke-linejoin="round"/>
+<rect x="46" y="36" width="8" height="28" rx="3" fill="#3e2a00"/><circle cx="50" cy="73" r="5" fill="#3e2a00"/>
+</symbol>
+</defs>
+<rect width="1180" height="640" fill="#ffffff"/>
+<text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">MACs for long messages: three shortcuts that fail, and two constructions that work</text>
+<rect x="18.0" y="60.0" width="1144.0" height="214.0" rx="12" fill="#fdeeee" fill-opacity="1" stroke="#c0392b" stroke-width="2"/>
+<text x="36.0" y="88.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-weight="bold" text-anchor="start">Tag each block on its own: t_i = F_k(m_i)</text>
+<rect x="60.0" y="112.0" width="110" height="36" rx="6" fill="#fff8e1" stroke="#d9a400" stroke-width="1.6" filter="url(#f-drop)"/><text x="115.0" y="134.9" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">m1</text>
+<path d="M115.0 150.0 L115.0 172.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/>
+<rect x="75.0" y="174.0" width="80" height="34" rx="6" fill="url(#g-box)" stroke="#4a6fa5" stroke-width="1.6" filter="url(#f-drop)"/><text x="115.0" y="195.9" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">F_k</text>
+<path d="M115.0 210.0 L115.0 226.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/>
+<text x="115.0" y="244.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">t1</text>
+<rect x="210.0" y="112.0" width="110" height="36" rx="6" fill="#fff8e1" stroke="#d9a400" stroke-width="1.6" filter="url(#f-drop)"/><text x="265.0" y="134.9" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">m2</text>
+<path d="M265.0 150.0 L265.0 172.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/>
+<rect x="225.0" y="174.0" width="80" height="34" rx="6" fill="url(#g-box)" stroke="#4a6fa5" stroke-width="1.6" filter="url(#f-drop)"/><text x="265.0" y="195.9" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">F_k</text>
+<path d="M265.0 210.0 L265.0 226.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/>
+<text x="265.0" y="244.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">t2</text>
+<rect x="360.0" y="112.0" width="110" height="36" rx="6" fill="#fff8e1" stroke="#d9a400" stroke-width="1.6" filter="url(#f-drop)"/><text x="415.0" y="134.9" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">m3</text>
+<path d="M415.0 150.0 L415.0 172.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/>
+<rect x="375.0" y="174.0" width="80" height="34" rx="6" fill="url(#g-box)" stroke="#4a6fa5" stroke-width="1.6" filter="url(#f-drop)"/><text x="415.0" y="195.9" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">F_k</text>
+<path d="M415.0 210.0 L415.0 226.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/>
+<text x="415.0" y="244.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">t3</text>
+<g class="st s1"><use href="#i-warning" x="563.0" y="135.0" width="30" height="30"/></g>
+<g class="st s1"><text x="600.0" y="146.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="start">Reorder</text></g>
+<g class="st s1"><text x="600.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">swap two blocks with</text></g>
+<g class="st s1"><text x="600.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">their tags</text></g>
+<g class="st s2"><use href="#i-warning" x="759.0" y="135.0" width="30" height="30"/></g>
+<g class="st s2"><text x="796.0" y="146.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="start">Truncate</text></g>
+<g class="st s2"><text x="796.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">drop the last blocks</text></g>
+<g class="st s2"><text x="796.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">and their tags</text></g>
+<g class="st s3"><use href="#i-warning" x="955.0" y="135.0" width="30" height="30"/></g>
+<g class="st s3"><text x="992.0" y="146.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="start">Mix and match</text></g>
+<g class="st s3"><text x="992.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">splice blocks and tags</text></g>
+<g class="st s3"><text x="992.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">from two messages</text></g>
+<text x="850.0" y="240.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">Every forged message carries only valid tags</text>
+<g class="st s4"><rect x="18.0" y="290.0" width="1144.0" height="150.0" rx="12" fill="#e8f5e9" fill-opacity="1" stroke="#2e7d32" stroke-width="2"/></g>
+<g class="st s4"><text x="36.0" y="318.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e7d32" font-weight="bold" text-anchor="start">Bind every block to its message: t_i = F_k(r || i || length || m_i)</text></g>
+<g class="st s4"><rect x="60.0" y="340.0" width="160" height="36" rx="6" fill="#fff8e1" stroke="#d9a400" stroke-width="1.6" filter="url(#f-drop)"/><text x="140.0" y="362.4" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="bold" text-anchor="middle">r || 1 || length || m1</text></g>
+<g class="st s4"><path d="M140.0 378.0 L140.0 392.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s4"><rect x="100.0" y="394.0" width="80" height="30" rx="6" fill="url(#g-box)" stroke="#4a6fa5" stroke-width="1.6" filter="url(#f-drop)"/><text x="140.0" y="413.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">F_k</text></g>
+<g class="st s4"><rect x="250.0" y="340.0" width="160" height="36" rx="6" fill="#fff8e1" stroke="#d9a400" stroke-width="1.6" filter="url(#f-drop)"/><text x="330.0" y="362.4" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="bold" text-anchor="middle">r || 2 || length || m2</text></g>
+<g class="st s4"><path d="M330.0 378.0 L330.0 392.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s4"><rect x="290.0" y="394.0" width="80" height="30" rx="6" fill="url(#g-box)" stroke="#4a6fa5" stroke-width="1.6" filter="url(#f-drop)"/><text x="330.0" y="413.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">F_k</text></g>
+<g class="st s4"><rect x="440.0" y="340.0" width="160" height="36" rx="6" fill="#fff8e1" stroke="#d9a400" stroke-width="1.6" filter="url(#f-drop)"/><text x="520.0" y="362.4" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="bold" text-anchor="middle">r || 3 || length || m3</text></g>
+<g class="st s4"><path d="M520.0 378.0 L520.0 392.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s4"><rect x="480.0" y="394.0" width="80" height="30" rx="6" fill="url(#g-box)" stroke="#4a6fa5" stroke-width="1.6" filter="url(#f-drop)"/><text x="520.0" y="413.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">F_k</text></g>
+<g class="st s4"><text x="640.0" y="352.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">fresh random r per message stops mix and match</text></g>
+<g class="st s4"><text x="640.0" y="374.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">the index i stops reordering</text></g>
+<g class="st s4"><text x="640.0" y="396.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">the total length stops truncation</text></g>
+<g class="st s4"><text x="640.0" y="418.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">secure if F is a PRF, but one PRF call per short block</text></g>
+<g class="st s5"><rect x="18.0" y="456.0" width="560.0" height="170.0" rx="12" fill="#eef5fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s5"><text x="36.0" y="484.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="start">CBC-MAC: one chain, last block is the tag</text></g>
+<g class="st s5"><rect x="50.0" y="494.0" width="70" height="30" rx="6" fill="#fff8e1" stroke="#d9a400" stroke-width="1.6" filter="url(#f-drop)"/><text x="85.0" y="513.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">m1</text></g>
+<g class="st s5"><rect x="55.0" y="562.0" width="60" height="28" rx="6" fill="url(#g-box)" stroke="#4a6fa5" stroke-width="1.6" filter="url(#f-drop)"/><text x="85.0" y="580.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">F_k</text></g>
+<g class="st s5"><path d="M85.0 526.0 L85.0 558.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s5"><path d="M116.0 576.0 L200.0 576.0 L200.0 545.0 L243.0 545.0" fill="none" stroke="#1f4e9c" stroke-width="2.2" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s5"><rect x="220.0" y="494.0" width="70" height="30" rx="6" fill="#fff8e1" stroke="#d9a400" stroke-width="1.6" filter="url(#f-drop)"/><text x="255.0" y="513.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">m2</text></g>
+<g class="st s5"><rect x="225.0" y="562.0" width="60" height="28" rx="6" fill="url(#g-box)" stroke="#4a6fa5" stroke-width="1.6" filter="url(#f-drop)"/><text x="255.0" y="580.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">F_k</text></g>
+<g class="st s5"><path d="M255.0 526.0 L255.0 532.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s5"><circle cx="255" cy="545" r="11" fill="#ffffff" stroke="#1f4e9c" stroke-width="2"/><line x1="244" y1="545" x2="266" y2="545" stroke="#1f4e9c" stroke-width="2"/><line x1="255" y1="534" x2="255" y2="556" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s5"><path d="M255.0 556.0 L255.0 558.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s5"><path d="M286.0 576.0 L370.0 576.0 L370.0 545.0 L413.0 545.0" fill="none" stroke="#1f4e9c" stroke-width="2.2" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s5"><rect x="390.0" y="494.0" width="70" height="30" rx="6" fill="#fff8e1" stroke="#d9a400" stroke-width="1.6" filter="url(#f-drop)"/><text x="425.0" y="513.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">m3</text></g>
+<g class="st s5"><rect x="395.0" y="562.0" width="60" height="28" rx="6" fill="url(#g-box)" stroke="#4a6fa5" stroke-width="1.6" filter="url(#f-drop)"/><text x="425.0" y="580.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">F_k</text></g>
+<g class="st s5"><path d="M425.0 526.0 L425.0 532.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s5"><circle cx="425" cy="545" r="11" fill="#ffffff" stroke="#1f4e9c" stroke-width="2"/><line x1="414" y1="545" x2="436" y2="545" stroke="#1f4e9c" stroke-width="2"/><line x1="425" y1="534" x2="425" y2="556" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s5"><path d="M425.0 556.0 L425.0 558.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s5"><path d="M457.0 576.0 L490.0 576.0" fill="none" stroke="#1f4e9c" stroke-width="2.2" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s5"><text x="498.0" y="581.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">tag</text></g>
+<g class="st s5"><text x="298.0" y="614.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">secure only for one fixed length (Section 2.8 forges the rest)</text></g>
+<g class="st s6"><rect x="594.0" y="456.0" width="568.0" height="170.0" rx="12" fill="#f3eefa" fill-opacity="1" stroke="#6a3d9a" stroke-width="2"/></g>
+<g class="st s6"><text x="612.0" y="484.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#6a3d9a" font-weight="bold" text-anchor="start">Hash-and-MAC: t = MAC_k(H(m))</text></g>
+<g class="st s6"><rect x="616.0" y="520.0" width="90" height="40" rx="6" fill="#fff8e1" stroke="#d9a400" stroke-width="1.6" filter="url(#f-drop)"/><text x="661.0" y="544.4" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="bold" text-anchor="middle">m, any length</text></g>
+<g class="st s6"><path d="M710.0 540.0 L744.0 540.0" fill="none" stroke="#6a3d9a" stroke-width="2.2" marker-end="url(#a-6a3d9a)" stroke-linejoin="round"/></g>
+<g class="st s6"><rect x="748.0" y="520.0" width="70" height="40" rx="6" fill="url(#g-box)" stroke="#4a6fa5" stroke-width="1.6" filter="url(#f-drop)"/><text x="783.0" y="545.2" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">H</text></g>
+<g class="st s6"><path d="M822.0 540.0 L856.0 540.0" fill="none" stroke="#6a3d9a" stroke-width="2.2" marker-end="url(#a-6a3d9a)" stroke-linejoin="round"/></g>
+<g class="st s6"><rect x="860.0" y="520.0" width="80" height="40" rx="6" fill="#fff8e1" stroke="#d9a400" stroke-width="1.6" filter="url(#f-drop)"/><text x="900.0" y="544.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">H(m)</text></g>
+<g class="st s6"><path d="M944.0 540.0 L978.0 540.0" fill="none" stroke="#6a3d9a" stroke-width="2.2" marker-end="url(#a-6a3d9a)" stroke-linejoin="round"/></g>
+<g class="st s6"><rect x="982.0" y="520.0" width="76" height="40" rx="6" fill="url(#g-box)" stroke="#4a6fa5" stroke-width="1.6" filter="url(#f-drop)"/><text x="1020.0" y="544.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">MAC_k</text></g>
+<g class="st s6"><path d="M1062.0 540.0 L1096.0 540.0" fill="none" stroke="#6a3d9a" stroke-width="2.2" marker-end="url(#a-6a3d9a)" stroke-linejoin="round"/></g>
+<g class="st s6"><text x="1116.0" y="545.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">t</text></g>
+<g class="st s6"><text x="878.0" y="590.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">secure if H is collision-resistant and the MAC is secure</text></g>
+<g class="st s6"><text x="878.0" y="610.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">one collision in H is one forgery; HMAC follows this pattern</text></g>
+<g class="st s1"><circle cx="728" cy="112" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="728.0" y="116.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="924" cy="112" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="924.0" y="116.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="1120" cy="112" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="1120.0" y="116.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="1144" cy="308" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="1144.0" y="312.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="560" cy="474" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="560.0" y="478.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="1144" cy="474" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="1144.0" y="478.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+</svg>

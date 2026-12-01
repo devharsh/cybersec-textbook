@@ -13,7 +13,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Introduction | 2,047 | 0 | 4.1 |
 | Preface | 486 | 0 | 1.0 |
 | Chapter 1: Introduction to Cybersecurity | 21,112 | 1,021 | 42.2 |
-| Chapter 2: Cryptography | 54,276 | 5,284 | 108.6 |
+| Chapter 2: Cryptography | 56,221 | 6,218 | 112.4 |
 | Chapter 3: Networking and Network Attacks | 17,819 | 374 | 35.6 |
 | Chapter 4: Social Engineering and the Human Element | 12,503 | 1,000 | 25.0 |
 | Chapter 5: Risk Management | 20,371 | 989 | 40.7 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **517,806** | **31,812** | **1036** |
+| **TOTAL** | **519,751** | **32,746** | **1040** |
 
 ## Detailed Word Count by Section
 
@@ -125,12 +125,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 2: Cryptography
 
-*54,276 markdown words (108.6 pages); 5,284 code words.*
+*56,221 markdown words (112.4 pages); 6,218 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 223 |
-| Key Terms | 1,216 |
+| Learning Objectives | 259 |
+| Key Terms | 1,296 |
 | 2.1 What Cryptography Is and What It Promises | 387 |
 |     Encoding versus Encryption versus Hashing | 900 |
 |     Codes, Ciphers, Cryptology, and the Words Around Them | 310 |
@@ -157,14 +157,16 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     The Complete Catalog: NIST-Approved Modes and the Modes Outside the List | 1,614 |
 | 2.7 Cryptographic Hash Functions | 803 |
 |     The Length Extension Attack, and Why MAC Construction Is Not Obvious | 466 |
-|     The Merkle-Damgard Construction | 215 |
+|     The Merkle-Damgard Construction | 214 |
+|     Hash Security Notions, Generic Attacks, and the Davies-Meyer Compression Function | 903 |
 |     Hashing in Code, and Why a CRC (Cyclic Redundancy Check) Is Not a Hash | 213 |
 |     Error Detection versus Error Correction: CRC and Hamming Codes | 205 |
 | 2.8 Message Authentication Codes and Authenticated Encryption | 596 |
 |     Hash, MAC, and Digital Signature Compared | 729 |
 |     Wrong-Key Behavior: Garbage Output versus Null Rejection | 603 |
 |     The Three-Behavior Hierarchy of Incorrect Decryption | 3,457 |
-|     Computing an HMAC in Code | 98 |
+|     Computing an HMAC in Code | 97 |
+|     From a Fixed-Length MAC to Long Messages: Domain Extension and Hash-and-MAC | 635 |
 |     HMAC and CMAC Are Not the Only MACs | 1,431 |
 |     Authenticated Encryption in Practice: Encrypt-then-MAC | 190 |
 | 2.9 Key Derivation and Password Storage | 696 |
@@ -216,10 +218,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 206 |
 | Why This Matters | 161 |
 | News in Focus: Heartbleed (2014) | 202 |
-| Review Questions (MCQ) | 1,220 |
-|     Answer Key | 68 |
+| Review Questions (MCQ) | 1,349 |
+|     Answer Key | 74 |
 | Lab Assignment | 622 |
-| References | 3,927 |
+| References | 4,085 |
 
 ### Chapter 3: Networking and Network Attacks
 
