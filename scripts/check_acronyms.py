@@ -556,6 +556,8 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q124"): "question label",
     ("17_emerging", "Q125"): "question label",
     ("17_emerging", "Q126"): "question label",
+    ("14_incident_response", "BMJ"): "journal name",
+    ("14_incident_response", "SAGE"): "publisher name",
     ("17_emerging", "VU"): "CERT vulnerability note prefix",
     ("17_emerging", "VMX"): "name of the VMware per-VM process",
     ("17_emerging", "ESX"): "VMware product name", ("17_emerging", "PromQL"): "query language name", ("01_intro", "LogoFAIL"): "vulnerability name", ("01_intro", "PKfail"): "vulnerability name", ("01_intro", "VU"): "CERT vulnerability note prefix", ("17_emerging", "Q115"): "question label", ("17_emerging", "Q116"): "question label",

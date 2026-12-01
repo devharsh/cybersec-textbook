@@ -25,7 +25,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 11: Network Defense and Hardening | 26,748 | 529 | 53.5 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 14,599 | 1,500 | 29.2 |
 | Chapter 13: Digital Forensics | 11,704 | 875 | 23.4 |
-| Chapter 14: Incident Response | 11,840 | 828 | 23.7 |
+| Chapter 14: Incident Response | 12,834 | 1,076 | 25.7 |
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 13,752 | 818 | 27.5 |
 | Chapter 17: Emerging Threats and Future Challenges | 115,590 | 11,575 | 231.2 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **510,502** | **30,171** | **1021** |
+| **TOTAL** | **511,496** | **30,419** | **1023** |
 
 ## Detailed Word Count by Section
 
@@ -876,12 +876,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 14: Incident Response
 
-*11,840 markdown words (23.7 pages); 828 code words.*
+*12,834 markdown words (25.7 pages); 1,076 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 115 |
-| Key Terms | 209 |
+| Learning Objectives | 142 |
+| Key Terms | 268 |
 | 14.1 Incidents Versus Events | 63 |
 |     Incident Severity Classification | 147 |
 | 14.2 The NIST SP 800-61 Lifecycle | 13 |
@@ -900,7 +900,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 14.6 Case Study: The Locky Ransomware Incident | 323 |
 | 14.7 The CSIRT, Roles, and Communication | 195 |
 | 14.8 Triage, Severity, Containment, and Recovery in Depth | 289 |
-| 14.9 Postmortem, Metrics, and Exercises | 199 |
+| 14.9 Postmortem, Metrics, and Exercises | 200 |
+|     Five Whys and Fishbone Diagrams: Finding Causes, Not Culprits | 691 |
 | 14.10 Playbooks, Ransomware Negotiation, and Executive Communication | 229 |
 | 14.11 A Ransomware Incident, Hour by Hour | 461 |
 | 14.12 Writing and Running Playbooks | 58 |
@@ -938,9 +939,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 133 |
 | Why This Matters | 75 |
 | News in Focus: Attacker Dwell Time in Major Ransomware Incidents | 88 |
-| Review Questions (MCQ) | 361 |
+| Review Questions (MCQ) | 486 |
 | Lab Assignment | 254 |
-| References | 367 |
+| References | 458 |
 
 ### Chapter 15: Malware Analysis
 
