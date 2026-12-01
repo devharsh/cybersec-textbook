@@ -22,7 +22,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 8: Scanning and Enumeration | 8,885 | 1,071 | 17.8 |
 | Chapter 9: Exploitation and Post-Exploitation | 27,915 | 1,134 | 55.8 |
 | Chapter 10: Web Application Security | 15,197 | 1,422 | 30.4 |
-| Chapter 11: Network Defense and Hardening | 26,748 | 529 | 53.5 |
+| Chapter 11: Network Defense and Hardening | 29,219 | 1,150 | 58.4 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 14,599 | 1,500 | 29.2 |
 | Chapter 13: Digital Forensics | 11,704 | 875 | 23.4 |
 | Chapter 14: Incident Response | 12,834 | 1,076 | 25.7 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **526,892** | **34,478** | **1054** |
+| **TOTAL** | **529,363** | **35,099** | **1059** |
 
 ## Detailed Word Count by Section
 
@@ -634,12 +634,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 11: Network Defense and Hardening
 
-*26,748 markdown words (53.5 pages); 529 code words.*
+*29,219 markdown words (58.4 pages); 1,150 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 204 |
-| Key Terms | 532 |
+| Learning Objectives | 252 |
+| Key Terms | 678 |
 | 11.1 Firewalls | 161 |
 |     Firewall Types and Evolution | 188 |
 |     Writing Firewall Rules | 151 |
@@ -656,6 +656,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     DNS over HTTPS and DNS over TLS | 53 |
 |     DNS Sinkholing | 57 |
 |     NXDOMAIN and the DNS_PROBE_FINISHED_NXDOMAIN Error | 252 |
+|     Inside DNSSEC: Forged Answers, Signed Records, and Proofs That a Name Does Not Exist | 1,716 |
 | 11.6 VPNs and Remote Access | 140 |
 |     IPsec and WireGuard | 57 |
 |     Split Tunneling and Its Risks | 111 |
@@ -730,9 +731,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 222 |
 | Why This Matters | 72 |
 | News in Focus: Flat Networks and Nation-State Lateral Movement | 64 |
-| Review Questions (MCQ) | 512 |
+| Review Questions (MCQ) | 742 |
 | Lab Assignment | 192 |
-| References | 1,794 |
+| References | 2,125 |
 
 ### Chapter 12: Intrusion Detection and Prevention Systems
 
