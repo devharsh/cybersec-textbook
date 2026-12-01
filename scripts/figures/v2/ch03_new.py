@@ -177,7 +177,7 @@ k.arrow([(272, 270), (360, 270)], None, INK, step=2, width=2.2)
 links = [("Coaxial cable (DOCSIS)", "shared with the neighborhood node;\n3.1: up to ~10 Gbps down, 1-2 up", "nodes", "#8e44ad"),
          ("Fiber (PON)", "GPON ~2.5 Gbps down;\nXGS-PON 10 Gbps symmetric", "switch", "#1f8a4c"),
          ("5G fixed wireless", "radio link to a cell tower", "tower", "#2f6fae"),
-         ("Low-earth-orbit satellite", "for remote areas", "satellite", "#b9770e")]
+         ("Low-earth-orbit satellite", "a dish links to satellites overhead", "satellite", "#b9770e")]
 for i, (name, sub, ic, col) in enumerate(links):
     y = 100 + i * 110; st = 3 + i
     k.arrow([(440, 270), (560, y)], None, col, step=st, width=2.6)

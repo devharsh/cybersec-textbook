@@ -45,7 +45,7 @@ def draw(name="ch01_bios_uefi"):
         ("chip", "Power-on self-test", "checks CPU, memory,", "and video"),
         ("gear", "UEFI firmware", "32 or 64 bit, loads", "drivers, setup UI"),
         ("checklist", "Boot manager", "reads BootOrder and", "Boot#### variables"),
-        ("shield", "Load an .efi file", "from the EFI System", "Partition; Secure Boot"),
+        ("shield", "EFI boot loader", "an .efi file on the", "EFI System Partition"),
         ("desktop", "Operating system", "loader checked against", "db and dbx first")], 2, "")
     # 3 comparison
     zy = 350

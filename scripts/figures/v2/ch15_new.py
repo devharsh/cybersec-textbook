@@ -63,7 +63,7 @@ a = Fig(1100, 560, "An end-to-end malware analysis, from hash to report",
 nodes = [("search", "Triage", "hash, file type,\nthreat intel", 90, 140), ("document", "Static", "strings, imports,\nsections, entropy", 300, 140),
          ("warning", "Packed?", "high entropy,\nfew imports", 510, 140), ("gear", "Unpack", "run to OEP, dump", 510, 370),
          ("code", "Disassemble", "Ghidra", 730, 140), ("desktop", "Dynamic", "sandbox: API, files,\nregistry, network", 940, 140),
-         ("checklist", "IOCs + YARA", "and network\nsignatures", 830, 360), ("logbook", "Report", "capabilities, IOCs,\nseverity", 1010, 360)]
+         ("checklist", "Signatures", "IOCs, YARA, and\nnetwork rules", 830, 360), ("logbook", "Report", "capabilities, IOCs,\nseverity", 1010, 360)]
 for i, (ic, name, sub, x, y) in enumerate(nodes):
     a.circle(x, y, 50, "#ffffff", BLUE if i != 2 else ORANGE, 3, step=i + 1); a.icon(ic, x, y - 2, 56, step=i + 1)
     a.text(x, y + 74, name, 15, BLUE if i != 2 else ORANGE, "bold", step=i + 1); a.text(x, y + 92, sub, 12, INK, step=i + 1)

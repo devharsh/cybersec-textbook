@@ -22,11 +22,11 @@ def chain(y, title, col, steps, s0):
 chain(100, "PHP2Shell (CVE-2026-109618 and CVE-2026-109619)", ORANGE,
       [("envelope", "Request 1", "multipart body passes\nthe size check, then\nexhausts memory"), ("memory", "Out of memory", "PHP aborts mid-operation;\nstate half built"),
        ("warning", "Stale state", "worker keeps pointers\ninto freed memory"), ("envelope", "Request 2", "same worker reuses\nthe stale state"),
-       ("bug", "Code execution", "before any application\ncode runs (mod_php)")], 1)
+       ("bug", "Code execution", "attacker code runs before\nany application code\n(mod_php)")], 1)
 chain(360, "GitLab org-mode rendering (CVE-2026-110264)", BLUE,
       [("document", "Org-mode file", "declares its own task\nkeyword with #+TODO:"), ("code", "org-ruby", "escapes it for one\npattern, pastes it raw\ninto another"),
        ("gear", "Regex compiler", "attacker text becomes\npattern syntax"), ("chip", "Onigmo engine", "too many repeats overflow\nan internal ID counter"),
-       ("bug", "Code execution", "on the GitLab server,\nno login (CVSS 10.0)")], 6)
+       ("bug", "Code execution", "attacker code runs on the\nGitLab server, no login\n(CVSS 10.0)")], 6)
 c.text(550, 570, "Both: untrusted input reaches a native component below a memory-safe or interpreted layer.", 14, MUTED, italic=True, step=10)
 c.save(OUT + "ch10_oct2026_chains_v2")
 
@@ -157,7 +157,7 @@ w = Fig(1100, 480, "A web application firewall: a useful filter, not a fix",
         "SQL injection, and can virtually patch a flaw while a fix is built. Encoded, smuggled, or fragmented payloads can slip past "
         "its rules and reach vulnerable code, so the WAF is a compensating control, not a substitute for secure code.")
 w.icon("attacker", 90, 180, 80, "Client")
-w.icon("firewall", 430, 180, 100, "WAF", "rules and signatures"); w.icon("shield", 470, 140, 34)
+w.icon("firewall", 430, 180, 100, "WAF", "rules and signatures")
 w.icon("server", 860, 180, 90, "Web application", "still vulnerable")
 w.arrow([(132, 140), (372, 140)], "' OR '1'='1", RED, step=1, size=13, width=2.6); w.icon("cross", 400, 140, 26, step=1); w.text(400, 108, "blocked", 13, RED, "bold", step=1)
 w.badge(1, 140, 120, step=1, color=RED)
@@ -167,10 +167,10 @@ ev = ["encoding: double URL, Unicode", "HTTP request smuggling", "case variation
 w.text(40, 300, "Common bypasses", 15, ORANGE, "bold", "start", step=3); w.badge(3, 24, 294, step=3, color=ORANGE)
 for i, t in enumerate(ev): w.text(60, 326 + i * 22, "- " + t, 13, INK, anchor="start", step=3)
 w.rect(560, 290, 510, 150, "#e8f5e9", GREEN, 1.6, rx=8, step=4); w.badge(4, 560, 290, step=4, color=GREEN)
-w.text(580, 318, "Use a WAF for", 15, GREEN, "bold", "start", step=4)
-w.text(580, 344, "+ known signatures and automated scanners", 13, INK, anchor="start", step=4)
-w.text(580, 368, "+ virtual patching until the code is fixed", 13, INK, anchor="start", step=4)
-w.text(580, 400, "but fix the code: parameterized queries, encoding,", 13, GREEN, "bold", "start", step=4)
-w.text(580, 420, "authorization checks", 13, GREEN, "bold", "start", step=4)
+w.text(580, 318, "What a WAF is good for", 15, GREEN, "bold", "start", step=4)
+w.text(600, 344, "- known signatures and automated scanners", 13, INK, anchor="start", step=4)
+w.text(600, 366, "- virtual patching until the code is fixed", 13, INK, anchor="start", step=4)
+w.text(580, 398, "Still fix the code", 15, GREEN, "bold", "start", step=4)
+w.text(600, 422, "- parameterized queries, encoding, authorization checks", 13, INK, anchor="start", step=4)
 w.save(OUT + "ch10_waf")
 print("ok")

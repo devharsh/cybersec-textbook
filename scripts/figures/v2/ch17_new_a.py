@@ -91,9 +91,9 @@ for i, (ic, name, sub, y) in enumerate(ap):
     p.text(336, y - 4, name, 15, BLUE, "bold", "start", step=2 + i); p.text(336, y + 16, sub, 12, INK, anchor="start", step=2 + i)
     p.arrow([(130, 220), (256, y)], None, BLUE, step=2 + i, width=1.8); p.arrow([(602, y), (706, 220)], None, BLUE, step=2 + i, width=1.8)
     p.badge(2 + i, 260, y - 40, step=2 + i)
-p.icon("warning", 750, 220, 60, "Alert or", "classification", step=5); p.icon("user", 950, 220, 70, "Analyst triage", step=6)
+p.icon("warning", 750, 220, 60, "Output", "alert or classification", step=5); p.icon("user", 950, 220, 70, "Analyst triage", step=6)
 p.arrow([(784, 220), (908, 220)], None, ORANGE, step=6, width=2.6); p.badge(5, 720, 160, step=5, color=ORANGE); p.badge(6, 990, 160, step=6, color=ORANGE)
-p.arrow([(950, 270), (950, 420), (430, 420), (430, 372)], "feedback: retrain models, update rules", GREEN, step=7, dash=True, width=2.4, label_at=.36)
+p.arrow([(950, 288), (950, 420), (430, 420), (430, 372)], "feedback: retrain models, update rules", GREEN, step=7, dash=True, width=2.4, label_at=.36)
 p.badge(7, 690, 420, step=7, color=GREEN)
 p.save(OUT + "ch17_detection_pipeline")
 

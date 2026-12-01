@@ -51,9 +51,11 @@ class Fig:
         s = f'<use href="#i-{name}" x="{x - size/2:.1f}" y="{y - size/2:.1f}" width="{size}" height="{size}"/>'
         ty = y + size/2 + 15
         if label:
-            s += self._text(x, ty, label, label_size, label_color, "bold")
-            self.elems.append(("text", x, ty, label_size, "middle", label, "bold", label_color))
-            ty += label_size + 2
+            # a label may wrap over lines with \n; every line stays bold, so one phrase keeps one style
+            for line in str(label).split("\n"):
+                s += self._text(x, ty, line, label_size, label_color, "bold")
+                self.elems.append(("text", x, ty, label_size, "middle", line, "bold", label_color))
+                ty += label_size + 2
         if sub:
             for line in sub.split("\n"):
                 s += self._text(x, ty, line, 12, MUTED); self.elems.append(("text", x, ty, 12, "middle", line, "normal", MUTED)); ty += 14

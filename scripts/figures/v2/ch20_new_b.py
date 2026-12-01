@@ -49,7 +49,7 @@ for n_, (x, y) in enumerate([(50, 360), (110, 210), (410, 210), (720, 130), (920
 c.rect(700, 390, 380, 110, "#fdecea", RED, 1.6, rx=8, step=6); c.badge(6, 700, 390, step=6, color=RED)
 c.text(716, 416, "Compromised HMI:", 14, RED, "bold", "start", step=6)
 c.text(716, 440, "shows: speed normal", 13, GREEN, "bold", "start", step=6); c.text(716, 462, "reality: spinning at damaging speeds", 13, RED, "bold", "start", step=6)
-c.text(716, 484, "as Stuxnet did with centrifuges", 12, INK, anchor="start", step=6, italic=True)
+c.text(716, 484, "Stuxnet did this to centrifuges.", 12, INK, anchor="start", step=6, italic=True)
 c.save(OUT + "ch20_ics_components")
 
 # Stuxnet
@@ -57,7 +57,7 @@ s = Fig(1100, 460, "Stuxnet: sabotage that reported normal operation",
         "Delivered across an air gap by insider or supply-chain means rather than over the internet, Stuxnet reached the Siemens "
         "S7-315 PLCs controlling uranium enrichment centrifuges. It commanded the centrifuges to spin at damaging speeds while the "
         "SCADA system was shown normal readings. It was the first publicly documented cyberweapon designed to cause physical damage.")
-s.icon("usb", 100, 170, 70, "Insider or", "supply-chain delivery", step=1); s.icon("bug", 130, 130, 26, step=1)
+s.icon("usb", 100, 170, 70, "Delivery", "insider or supply chain", step=1); s.icon("bug", 130, 130, 26, step=1)
 s.raw('<line x1="220" y1="70" x2="220" y2="300" stroke="#52606d" stroke-width="3" stroke-dasharray="10 6"/>', step=1); s.text(220, 320, "air gap", 13, MUTED, "bold", step=1)
 s.icon("desktop", 340, 170, 70, "Plant network", "air-gapped", step=2); s.arrow([(140, 170), (300, 170)], "crosses it", RED, step=2, size=12, width=2.4)
 s.icon("plc", 560, 170, 80, "Siemens S7-315", "PLC", step=3); s.arrow([(380, 170), (514, 170)], None, RED, step=3, width=2.4)

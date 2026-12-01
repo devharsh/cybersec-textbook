@@ -59,15 +59,17 @@ l = Fig(1100, 520, "The Locky case: one opened attachment, four steps during, fo
         "attack the team examined logs, switched the affected server's file system to read-only to stop further encryption, found the "
         "infected system and cut it off the network, and prepared to recover. Afterward they documented, restored from backups, "
         "educated users, and communicated.")
-l.icon("envelope", 90, 150, 60, "attachment", step=1); l.icon("user-laptop", 220, 150, 80, "one user", "with permissions", step=1)
+l.icon("envelope", 90, 150, 60, step=1); l.icon("user-laptop", 220, 150, 80, step=1)
+for x_, t_, d_, s_ in [(90, "Attachment", "malicious file", 1), (220, "User", "write access", 1), (400, "File server", "files encrypted", 2)]:
+    l.text(x_, 206, t_, 15, INK, "bold", step=s_); l.text(x_, 224, d_, 12, INK, step=s_)
 l.arrow([(122, 150), (172, 150)], None, RED, step=1, width=2.4); l.badge(1, 50, 100, step=1, color=RED)
-l.icon("server", 400, 150, 80, "File server", step=2); l.icon("lock", 440, 110, 30, step=2); l.icon("bug", 360, 110, 28, step=2)
+l.icon("server", 400, 150, 80, step=2); l.icon("lock", 440, 110, 30, step=2); l.icon("bug", 360, 110, 28, step=2)
 l.arrow([(268, 150), (356, 150)], "Locky encrypts", RED, step=2, size=12, width=2.6, label_dy=-15); l.badge(2, 360, 70, step=2, color=RED)
-dur = [("search", "Examine logs", "network, server, access"), ("document", "Read-only", "stop more encryption"), ("firewall", "Isolate", "cut the host off the network"), ("gear", "Prepare", "to recover")]
-aft = [("logbook", "Document", ""), ("database", "Restore", "from backups"), ("group", "Educate", "spot the next lure"), ("envelope", "Communicate", "")]
+dur = [("search", "Examine logs", "network, server, access"), ("document", "Read-only", "stop more encryption"), ("firewall", "Isolate", "cut it off the network"), ("gear", "Prepare", "ready the recovery")]
+aft = [("logbook", "Document", "record what happened"), ("database", "Restore", "backups made beforehand"), ("group", "Educate", "spot the next lure"), ("envelope", "Communicate", "tell those affected")]
 l.text(560, 80, "During the attack", 16, ORANGE, "bold", "start", step=3)
 for i, (ic, a, b) in enumerate(dur):
-    xx = 560 + i * 130; l.icon(ic, xx + 30, 140, 46, step=3 + i); l.text(xx + 30, 186, a, 13, ORANGE, "bold", step=3 + i); l.text(xx + 30, 202, b, 11, INK, step=3 + i)
+    xx = 560 + i * 140; l.icon(ic, xx + 30, 140, 46, step=3 + i); l.text(xx + 30, 186, a, 13, ORANGE, "bold", step=3 + i); l.text(xx + 30, 204, b, 12, INK, step=3 + i)
     l.badge(3 + i, xx + 4, 112, step=3 + i, color=ORANGE)
 l.raw('<line x1="30" y1="240" x2="1070" y2="240" stroke="#d0d6dd" stroke-width="2" stroke-dasharray="6 6"/>')
 l.text(40, 280, "After the attack", 16, GREEN, "bold", "start", step=7)
@@ -134,18 +136,17 @@ b = Fig(1100, 560, "Business email compromise: no malware, just a mailbox and a 
         "known vendor from a lookalike domain, the attacker sends an invoice with new bank details, and the clerk wires a large sum. "
         "Response: revoke sessions, reset the password with MFA, remove the rule, and call the bank and law enforcement at once, "
         "which recovered part of the funds. Fixes: MFA, block external auto-forwarding, and verify payment changes by phone.")
-b.icon("browser", 90, 140, 70, "lookalike login", step=1); b.icon("user-laptop", 260, 140, 80, "AP clerk", step=1)
+b.icon("browser", 90, 140, 70, "Lookalike login", step=1); b.icon("user-laptop", 260, 140, 80, "AP clerk", step=1)
 b.arrow([(212, 140), (128, 140)], "credentials", RED, step=1, size=12, width=2.4); b.badge(1, 50, 90, step=1, color=RED)
 b.icon("attacker", 450, 140, 76, "Attacker", "no MFA: logs in", step=2); b.arrow([(130, 160), (400, 160)], None, RED, step=2, width=2, dash=True); b.badge(2, 410, 90, step=2, color=RED)
 b.icon("envelope", 640, 140, 64, "Mailbox", "read for days", step=3); b.arrow([(492, 140), (604, 140)], None, RED, step=3, width=2.4)
-b.rect(720, 100, 340, 80, "#1f2933", "#1f2933", 1, rx=8, step=3)
-b.text(736, 124, "Inbox rule: if subject or body has", 12, "#8fd16a", "bold", "start", step=3)
-b.text(736, 146, "'invoice' or 'payment': forward, then delete", 12, "#e4e7eb", anchor="start", step=3); b.text(736, 166, "the tell to check first", 11, "#f5b041", anchor="start", step=3)
+b.rect(720, 96, 340, 96, "#1f2933", "#1f2933", 1, rx=8, step=3)
+b.text(736, 118, "Inbox rule", 12, "#8fd16a", "bold", "start", step=3)
+b.text(736, 138, "if subject or body has 'invoice' or 'payment',", 12, "#e4e7eb", anchor="start", step=3); b.text(736, 156, "forward the message, then delete it", 12, "#e4e7eb", anchor="start", step=3); b.text(736, 178, "the tell to check first", 12, "#f5b041", anchor="start", step=3)
 b.badge(3, 720, 100, step=3, color=RED)
-b.icon("document", 300, 290, 60, "invoice, new bank details", step=4, label_size=12); b.icon("devil", 330, 260, 26, step=4)
-b.text(300, 352, "from a lookalike vendor domain", 12, RED, step=4); b.badge(4, 250, 250, step=4, color=RED)
-b.icon("money", 600, 290, 70, "large wire sent", step=5); b.arrow([(340, 290), (560, 290)], None, RED, step=5, width=2.6); b.badge(5, 560, 240, step=5, color=RED)
-b.icon("bank", 860, 290, 70, "bank + FBI IC3", "partial recovery", step=6); b.arrow([(640, 290), (816, 290)], "recall the wire, fast", GREEN, step=6, size=12, width=2.4)
+b.icon("document", 300, 290, 60, "Fake invoice", "new bank details, lookalike domain", step=4); b.icon("devil", 330, 260, 26, step=4); b.badge(4, 250, 250, step=4, color=RED)
+b.icon("money", 600, 290, 70, "Wire sent", "a large payment", step=5); b.arrow([(340, 290), (560, 290)], None, RED, step=5, width=2.6); b.badge(5, 560, 240, step=5, color=RED)
+b.icon("bank", 860, 290, 70, "Bank and FBI IC3", "partial recovery", step=6); b.arrow([(640, 290), (816, 290)], "recall the wire, fast", GREEN, step=6, size=12, width=2.4)
 b.badge(6, 820, 240, step=6, color=GREEN)
 b.rect(30, 400, 1040, 140, "#e8f5e9", GREEN, 1.6, rx=8, step=7); b.badge(7, 30, 400, step=7, color=GREEN); b.icon("shield", 70, 440, 40, step=7)
 b.text(100, 432, "Contain: revoke sessions and tokens, reset the password with MFA enrollment, remove the inbox rule.", 13, GREEN, "bold", "start", step=7)

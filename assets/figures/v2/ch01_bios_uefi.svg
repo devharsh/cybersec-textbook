@@ -148,9 +148,9 @@
 <g class="st s2"><path d="M694.0 279.0 L710.0 279.0" fill="none" stroke="#1f4e9c" stroke-width="2" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s2"><rect x="712.0" y="238.0" width="206.0" height="82.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.4"/></g>
 <g class="st s2"><use href="#i-shield" x="721.0" y="253.0" width="34" height="34"/></g>
-<g class="st s2"><text x="762.0" y="260.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Load an .efi file</text></g>
-<g class="st s2"><text x="762.0" y="280.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#52606d" font-weight="normal" text-anchor="start">from the EFI System</text></g>
-<g class="st s2"><text x="762.0" y="296.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#52606d" font-weight="normal" text-anchor="start">Partition; Secure Boot</text></g>
+<g class="st s2"><text x="762.0" y="260.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">EFI boot loader</text></g>
+<g class="st s2"><text x="762.0" y="280.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#52606d" font-weight="normal" text-anchor="start">an .efi file on the</text></g>
+<g class="st s2"><text x="762.0" y="296.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#52606d" font-weight="normal" text-anchor="start">EFI System Partition</text></g>
 <g class="st s2"><path d="M920.0 279.0 L936.0 279.0" fill="none" stroke="#1f4e9c" stroke-width="2" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s2"><rect x="938.0" y="238.0" width="206.0" height="82.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.4"/></g>
 <g class="st s2"><use href="#i-desktop" x="947.0" y="253.0" width="34" height="34"/></g>

@@ -17,7 +17,7 @@ for k, (ic, y) in enumerate(bots):
     d.arrow([(400, y - 6), (630, 290)], None, RED, step=2, width=2.6)
 d.badge(1, 160, 200, step=1); d.badge(2, 520, 200, step=2)
 d.text(520, 176, "flood", 14, RED, "bold", step=2)
-d.icon("firewall", 690, 290, 100, "Scrubbing and", "rate limiting", step=4)
+d.icon("firewall", 690, 290, 100, "Scrubbing service", "filters and rate-limits", step=4)
 d.badge(4, 690, 222, step=4)
 d.arrow([(744, 290), (900, 290)], "clean traffic", GREEN, step=4, label_dy=-10)
 d.icon("rack", 960, 290, 110, "Victim server", step=2)
