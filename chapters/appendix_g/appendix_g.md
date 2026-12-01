@@ -13,7 +13,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Introduction | 2,047 | 0 | 4.1 |
 | Preface | 486 | 0 | 1.0 |
 | Chapter 1: Introduction to Cybersecurity | 21,112 | 1,021 | 42.2 |
-| Chapter 2: Cryptography | 74,102 | 13,166 | 148.2 |
+| Chapter 2: Cryptography | 75,625 | 14,014 | 151.2 |
 | Chapter 3: Networking and Network Attacks | 20,123 | 960 | 40.2 |
 | Chapter 4: Social Engineering and the Human Element | 12,503 | 1,000 | 25.0 |
 | Chapter 5: Risk Management | 20,371 | 989 | 40.7 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **546,054** | **42,104** | **1092** |
+| **TOTAL** | **547,577** | **42,952** | **1095** |
 
 ## Detailed Word Count by Section
 
@@ -125,12 +125,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 2: Cryptography
 
-*74,102 markdown words (148.2 pages); 13,166 code words.*
+*75,625 markdown words (151.2 pages); 14,014 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 685 |
-| Key Terms | 2,304 |
+| Learning Objectives | 712 |
+| Key Terms | 2,399 |
 | 2.1 What Cryptography Is and What It Promises | 387 |
 |     Encoding versus Encryption versus Hashing | 900 |
 |     Codes, Ciphers, Cryptology, and the Words Around Them | 310 |
@@ -198,7 +198,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Quantum Cryptography: What Quantum Mechanics Offers the Defender | 277 |
 |     Lattice-Based Cryptography: The Hard Problems Behind Post-Quantum Schemes | 356 |
 |     The Mathematics of Lattices | 315 |
-|     Three Families by Underlying Structure: Abelian, Non-Abelian, and Lattice | 298 |
+|     Three Families by Underlying Structure: Abelian, Non-Abelian, and Lattice | 299 |
+|     Inside CKKS: Encode, Encrypt, Multiply, Relinearize, Rescale, and Bootstrap | 996 |
 | 2.15a Privacy-Preserving Cryptography and the Wider Toolbox | 116 |
 |     Anonymous Credentials and Selective Disclosure | 1,469 |
 |     The Signature Zoo: Variants Beyond Sign-and-Verify | 694 |
@@ -227,10 +228,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 206 |
 | Why This Matters | 161 |
 | News in Focus: Heartbleed (2014) | 202 |
-| Review Questions (MCQ) | 3,466 |
-|     Answer Key | 160 |
+| Review Questions (MCQ) | 3,739 |
+|     Answer Key | 170 |
 | Lab Assignment | 622 |
-| References | 5,845 |
+| References | 5,966 |
 
 ### Chapter 3: Networking and Network Attacks
 
