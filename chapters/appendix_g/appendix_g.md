@@ -13,7 +13,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Introduction | 2,047 | 0 | 4.1 |
 | Preface | 486 | 0 | 1.0 |
 | Chapter 1: Introduction to Cybersecurity | 21,112 | 1,021 | 42.2 |
-| Chapter 2: Cryptography | 75,625 | 14,014 | 151.2 |
+| Chapter 2: Cryptography | 77,485 | 15,237 | 155.0 |
 | Chapter 3: Networking and Network Attacks | 20,123 | 960 | 40.2 |
 | Chapter 4: Social Engineering and the Human Element | 12,503 | 1,000 | 25.0 |
 | Chapter 5: Risk Management | 20,371 | 989 | 40.7 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **547,577** | **42,952** | **1095** |
+| **TOTAL** | **549,437** | **44,175** | **1099** |
 
 ## Detailed Word Count by Section
 
@@ -125,12 +125,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 2: Cryptography
 
-*75,625 markdown words (151.2 pages); 14,014 code words.*
+*77,485 markdown words (155.0 pages); 15,237 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 712 |
-| Key Terms | 2,399 |
+| Learning Objectives | 742 |
+| Key Terms | 2,542 |
 | 2.1 What Cryptography Is and What It Promises | 387 |
 |     Encoding versus Encryption versus Hashing | 900 |
 |     Codes, Ciphers, Cryptology, and the Words Around Them | 310 |
@@ -164,6 +164,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     The Merkle-Damgard Construction | 214 |
 |     Hash Security Notions, Generic Attacks, and the Davies-Meyer Compression Function | 903 |
 |     Inside MD5 and SHA-256: Rounds, a Real Collision, and Length Extension | 1,209 |
+|     Inside SHA-3: The Sponge, Keccak-f[1600], and Why Length Extension Fails | 1,274 |
 |     Hashing in Code, and Why a CRC (Cyclic Redundancy Check) Is Not a Hash | 213 |
 |     Error Detection versus Error Correction: CRC and Hamming Codes | 205 |
 |     Hash Functions as Building Blocks: Commitments, Forward-Secure Key Rotation, and Deduplication | 1,683 |
@@ -228,10 +229,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 206 |
 | Why This Matters | 161 |
 | News in Focus: Heartbleed (2014) | 202 |
-| Review Questions (MCQ) | 3,739 |
-|     Answer Key | 170 |
+| Review Questions (MCQ) | 3,937 |
+|     Answer Key | 180 |
 | Lab Assignment | 622 |
-| References | 5,966 |
+| References | 6,171 |
 
 ### Chapter 3: Networking and Network Attacks
 
