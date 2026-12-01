@@ -48,23 +48,24 @@ p.badge(4, 580, 290, step=4, color=GREEN)
 p.text(550, 462, "PCI DSS v4.0.1 (June 2024): six control objectives, twelve requirements, over 300 sub-requirements.", 13, MUTED, italic=True, step=5)
 p.save(OUT + "ch18_pci_scope")
 
-# Katz REP test (mermaid companion)
-k = Fig(1100, 460, "The Katz test: two questions decide whether there was a Fourth Amendment search",
-        "First: did the person have an actual, subjective expectation of privacy? If not, there was no search. Second: is that "
-        "expectation one society recognizes as reasonable? If not, there was no search. If both are yes, the government action is a "
-        "search, and a warrant supported by probable cause is generally required.")
-k.icon("user", 90, 200, 80, "A person", "and their data")
-def dia(x, y, t1, t2, st):
-    k.poly([(x, y - 80), (x + 140, y), (x, y + 80), (x - 140, y)], "#f4f6f8", "#52606d", 2, step=st)
-    k.text(x, y - 10, t1, 14, INK, "bold", step=st); k.text(x, y + 10, t2, 12, INK, step=st)
-dia(330, 200, "1. Actual expectation", "of privacy?", 1); dia(660, 200, "2. Reasonable to", "society?", 2)
-k.arrow([(132, 200), (188, 200)], None, INK, step=1, width=2.4); k.arrow([(472, 200), (518, 200)], "yes", GREEN, step=2, size=13, width=2.4)
-k.card(860, 130, 220, 140, "bank", "A search", "warrant generally required", GREEN, step=3, icon_size=50, title_size=16)
-k.arrow([(802, 200), (856, 200)], "yes", GREEN, step=3, size=13, width=2.4)
-k.card(420, 340, 260, 100, None, "No REP: no search", "no warrant requirement", RED, step=4, title_size=16)
-k.arrow([(330, 282), (330, 390), (416, 390)], "no", RED, step=4, size=13, width=2.2, label_at=.2, label_anchor="start", label_dy=4)
-k.arrow([(660, 282), (660, 336)], "no", RED, step=4, size=13, width=2.2, label_anchor="start", label_dy=4)
-for n_, x in [(1, 240), (2, 570), (3, 870), (4, 430)]: k.badge(n_, x, 130 if n_ < 4 else 350, step=n_, color=RED if n_ == 4 else BLUE)
+# Katz REP test: every decision is one bold question, every outcome a bold title over one regular detail line
+k = Fig(1100, 470, "The Katz test: two questions decide whether there was a Fourth Amendment search",
+        "Government action, such as a wiretap, tracking, or a data request, reaches question 1: did the person show an actual, "
+        "subjective expectation of privacy? If no, it is not a search. If yes, question 2: would society accept that expectation as "
+        "reasonable? If no, it is not a search and no warrant is required. If yes, it is a search, and a warrant supported by "
+        "probable cause is generally required.")
+k.icon("bank", 90, 200, 70, step=1); k.text(90, 258, "Government action", 14, INK, "bold", step=1); k.text(90, 278, "wiretap, tracking, data request", 12.5, INK, step=1)
+k.decision(330, 200, 280, 170, "Did the person show an\nactual expectation\nof privacy?", step=1)
+k.decision(660, 200, 280, 170, "Would society accept\nthat expectation\nas reasonable?", step=2)
+k.arrow([(132, 200), (188, 200)], None, INK, step=1, width=2.4)
+k.arrow([(472, 200), (518, 200)], "yes", GREEN, step=2, size=13, width=2.4, label_dy=-10)
+k.card(848, 140, 234, 120, "document", "A search", "a warrant is generally required", GREEN, step=3, icon_size=40, title_size=16)
+k.arrow([(802, 200), (844, 200)], "yes", GREEN, step=3, size=13, width=2.4, label_dy=-10)
+k.card(420, 330, 260, 120, "eye", "Not a search", "no warrant is required", RED, step=4, icon_size=40, title_size=16)
+k.arrow([(330, 287), (330, 390), (416, 390)], "no", RED, step=4, size=13, width=2.2, label_at=.25, label_anchor="start", label_dx=8, label_dy=4)
+k.arrow([(660, 287), (660, 326)], "no", RED, step=4, size=13, width=2.2, label_at=.5, label_anchor="start", label_dx=8, label_dy=4)
+for n_, x, y, col in [(1, 210, 118, BLUE), (2, 540, 118, BLUE), (3, 848, 140, GREEN), (4, 420, 330, RED)]:
+    k.badge(n_, x, y, step=n_, color=col)
 k.save(OUT + "ch18_katz")
 
 # Lawful access versus end-to-end encryption

@@ -63,23 +63,27 @@ t.text(880, 440, "audits both lines", 13, PURPLE, "bold", step=6)
 for n_, (x, y) in enumerate([(390, 60), (160, 220), (40, 370), (420, 370), (770, 270), (790, 420)], 1): t.badge(n_, x, y, step=n_)
 t.save(OUT + "ch19_three_lines")
 
-# Exception workflow
-e = Fig(1100, 460, "An exception is a time-limited risk decision, not a permanent waiver",
-        "A request names the requirement, scope, and business reason. A compensating control is proposed, the residual risk is rated, "
-        "and the exception is approved at the level the rating requires. It carries an expiry date and a remediation plan. At expiry, "
-        "a remediated exception is closed; one not remediated goes back to be re-rated.")
-st = [("document", "Request", "requirement, scope,\nbusiness reason"), ("shield", "Compensating\ncontrol", "proposed"), ("warning", "Residual risk", "rated"),
-      ("idcard", "Approved", "at the level the\nrating requires"), ("clock", "Expiry date", "and remediation plan")]
-for i, (ic, name, sub) in enumerate(st):
-    x = 90 + i * 195
+# Exception workflow: each step is a bold one-line title over one regular detail line; the decision is one bold question
+e = Fig(1100, 450, "An exception is a time-limited risk decision, not a permanent waiver",
+        "Step 1, a request names the requirement, scope, and business reason. Step 2, a compensating control limits the risk in the "
+        "meantime. Step 3, the residual risk, what is left, is rated. Step 4, approval comes from a level that rises with the rating. "
+        "Step 5, the exception gets an expiry date and a remediation plan. Step 6, at expiry the question is whether it was "
+        "remediated. Step 7, if yes, the exception is closed. Step 8, if no, it goes back to be re-rated.")
+st = [("document", "Request", "requirement, scope, reason"), ("shield", "Compensating control", "limits the risk meanwhile"),
+      ("warning", "Residual risk", "what is left, rated"), ("idcard", "Approval", "higher risk, higher approver"),
+      ("clock", "Expiry date", "plus a remediation plan")]
+for i, (ic, title, detail) in enumerate(st):
+    x = 85 + i * 180
     e.circle(x, 150, 52, "#ffffff", BLUE, 3, step=i + 1); e.icon(ic, x, 146, 58, step=i + 1)
-    e.text(x, 230, name, 14, BLUE, "bold", step=i + 1); e.text(x, 268 if "\n" in name else 250, sub, 12, INK, step=i + 1); e.badge(i + 1, x - 42, 108, step=i + 1)
-    if i < 4: e.arrow([(x + 54, 150), (x + 141, 150)], None, BLUE, step=i + 2, width=2.6)
-e.poly([(1010, 100), (1060, 150), (1010, 200), (960, 150)], "#f4f6f8", "#52606d", 2, step=6); e.text(1010, 156, "Expired?", 13, INK, "bold", step=6)
-e.arrow([(924, 150), (958, 150)], None, BLUE, step=6, width=2.4); e.badge(6, 1010, 88, step=6)
-e.icon("check", 1010, 330, 40, "Closed", step=7, label_size=13); e.arrow([(1010, 202), (1010, 304)], "remediated", GREEN, step=7, size=12, label_anchor="end", label_dy=4, width=2.4)
-e.arrow([(985, 186), (940, 310), (480, 310), (480, 280)], "not remediated: re-rate", RED, step=8, size=12, width=2.4, label_at=.55, dash=True)
-e.badge(7, 1050, 310, step=7, color=GREEN); e.badge(8, 520, 310, step=8, color=RED)
+    e.text(x, 228, title, 14, BLUE, "bold", step=i + 1); e.text(x, 248, detail, 12.5, INK, step=i + 1)
+    e.badge(i + 1, x - 42, 108, step=i + 1)
+    if i < 4: e.arrow([(x + 54, 150), (x + 124, 150)], None, BLUE, step=i + 2, width=2.6)
+e.decision(1000, 150, 160, 150, "Remediated\nby expiry?", step=6); e.badge(6, 945, 88, step=6)
+e.arrow([(859, 150), (918, 150)], None, BLUE, step=6, width=2.4)
+e.icon("check", 1000, 330, 40, step=7); e.text(1000, 372, "Closed", 14, GREEN, "bold", step=7); e.text(1000, 392, "the exception ends", 12.5, INK, step=7)
+e.arrow([(1000, 227), (1000, 304)], "yes", GREEN, step=7, size=13, width=2.4, label_anchor="start", label_dx=8, label_dy=4)
+e.arrow([(958, 187), (958, 300), (445, 300), (445, 266)], "no: re-rate", RED, step=8, size=13, width=2.4, label_at=.45, label_dy=-8, dash=True)
+e.badge(7, 1040, 300, step=7, color=GREEN); e.badge(8, 700, 300, step=8, color=RED)
 e.text(550, 410, "No compensating control? Then it is a risk acceptance and should be routed as one.", 13, MUTED, italic=True, step=8)
 e.save(OUT + "ch19_exception_flow")
 

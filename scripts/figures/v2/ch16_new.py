@@ -3,28 +3,29 @@ import sys, math; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fig import *
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out", "") + ""
 
-# Redraw: classify encoding, encryption, hashing
-c = Fig(1100, 520, "Same look, different promises: two questions sort every scrambled string",
-        "A scrambled string goes to question 1: is it meant to be undone without a secret? If yes, it is encoding: Base64 and ROT13. "
-        "If no, question 2: can the right key undo it? If yes, it is encryption: one-byte XOR with 256 keys, tried at once, and "
-        "AES-128 with 2 to the 128 keys, no way to try them all. If no, never, it is hashing: SHA-256, always 256 bits, check it, "
-        "never undo it.")
-c.icon("document", 90, 250, 80, "A scrambled string"); c.text(90, 318, "looks the same either way", 11, MUTED, italic=True)
-def diamond(x, y, w, h, t1, t2, st):
-    c.poly([(x, y - h / 2), (x + w / 2, y), (x, y + h / 2), (x - w / 2, y)], "#f4f6f8", "#52606d", 2, step=st)
-    c.text(x, y - 6, t1, 14, INK, "bold", step=st); c.text(x, y + 14, t2, 12, INK, step=st)
-diamond(340, 250, 230, 150, "Question 1", "undone without a secret?", 1); c.badge(1, 260, 190, step=1)
-c.arrow([(132, 250), (224, 250)], None, INK, step=1, width=2.4)
-diamond(560, 400, 230, 150, "Question 2", "can the right key undo it?", 3); c.badge(3, 480, 340, step=3)
-c.arrow([(340, 326), (340, 400), (444, 400)], "no", INK, step=3, size=13, label_at=.3, label_anchor="start", label_dy=4)
-fams = [("ENCODING: the bottle", "code", ["1  Base64: one click back, no key", "2  ROT13: called a cipher, but no key"], BLUE, 60, 2, (455, 250), "yes"),
-        ("ENCRYPTION: the napkin", "key", ["3  XOR, one-byte key: 256 keys, tried at once", "4  AES-128: 2^128 keys, no way to try them all"], ORANGE, 220, 4, (676, 380), "yes"),
-        ("HASHING: milk into curd", "fingerprint", ["5  SHA-256: always 256 bits,", "    check it, never undo it"], PURPLE, 380, 5, (676, 420), "no, never")]
-for name, ic, lines, col, y, st, src, lab in fams:
+# Redraw: classify encoding, encryption, hashing. Decisions are one bold question; each card is a bold title over regular items.
+c = Fig(1100, 540, "Same look, different promises: two questions sort every scrambled string",
+        "The five Part 1 challenges, sorted by two questions. Question 1: can anyone undo it without a secret? If yes, it is "
+        "encoding, the bottle: challenge 1, Base64, undoes with no key, and challenge 2, ROT13, is called a cipher but has no key. "
+        "If no, question 2: can the right key undo it? If yes, it is encryption, the napkin: challenge 3, one-byte XOR, has 256 keys, "
+        "and challenge 4, AES-128, has 2 to the 128 keys. If no, never, it is hashing, milk into curd: challenge 5, SHA-256, is "
+        "checked but never undone, and every input gives a 256-bit digest.")
+c.icon("document", 90, 250, 76, step=1); c.text(90, 312, "A scrambled string", 14, INK, "bold", step=1); c.text(90, 332, "looks the same either way", 12.5, INK, step=1)
+c.decision(330, 250, 250, 170, "Can anyone undo it\nwithout a secret?", step=1); c.badge(1, 225, 175, step=1)
+c.arrow([(132, 250), (203, 250)], None, INK, step=1, width=2.4)
+c.decision(540, 380, 230, 160, "Can the right key\nundo it?", step=3); c.badge(3, 445, 312, step=3)
+c.arrow([(330, 337), (330, 380), (423, 380)], "no", INK, step=3, size=13, width=2.2, label_at=.13, label_anchor="start", label_dx=8, label_dy=4)
+fams = [("Encoding: the bottle", "code", ["Challenge 1, Base64: undo with no key", "Challenge 2, ROT13: a cipher, but no key"], BLUE, 70, 2,
+         [(457, 250), (716, 135)], "yes", dict(label_dy=-10)),
+        ("Encryption: the napkin", "key", ["Challenge 3, one-byte XOR: 256 keys", "Challenge 4, AES-128: 2^128 keys"], ORANGE, 230, 4,
+         [(657, 380), (686, 380), (686, 295), (716, 295)], "yes", dict(label_at=.5, label_anchor="end", label_dx=-8, label_dy=4)),
+        ("Hashing: milk into curd", "fingerprint", ["Challenge 5, SHA-256: check, never undo", "Every input gives a 256-bit digest"], PURPLE, 390, 5,
+         [(540, 462), (540, 490), (716, 490)], "no, never", dict(label_at=.55, label_dy=-8))]
+for fam, ic, lines, col, y, st, pts, lab, kw in fams:
     c.rect(720, y, 360, 130, "#ffffff", col, 2.4, rx=10, step=st); c.rect(720, y, 360, 8, col, col, 1, rx=4, step=st)
-    c.icon(ic, 770, y + 70, 60, step=st); c.text(950, y + 34, name, 15, col, "bold", step=st)
-    for k, l in enumerate(lines): c.text(812, y + 64 + k * 26, l, 12, INK, anchor="start", step=st)
-    c.arrow([src, (716, y + 65)], lab, col, step=st, size=13, width=2.4, label_at=.5, label_dy=-8)
+    c.icon(ic, 772, y + 72, 58, step=st); c.text(950, y + 36, fam, 15, col, "bold", step=st)
+    for k_, l in enumerate(lines): c.text(816, y + 70 + k_ * 26, l, 13, INK, anchor="start", step=st)
+    c.arrow(pts, lab, col, step=st, size=13, width=2.4, **kw)
     c.badge(st, 1062, y + 22, step=st, color=col)
 c.save(OUT + "ch16_classify_v2")
 

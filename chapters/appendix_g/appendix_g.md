@@ -27,10 +27,10 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 13: Digital Forensics | 11,704 | 875 | 23.4 |
 | Chapter 14: Incident Response | 11,840 | 828 | 23.7 |
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
-| Chapter 16: Capture the Flag and Competitive Security | 13,725 | 818 | 27.4 |
+| Chapter 16: Capture the Flag and Competitive Security | 13,752 | 818 | 27.5 |
 | Chapter 17: Emerging Threats and Future Challenges | 112,644 | 11,153 | 225.3 |
-| Chapter 18: Privacy, Law, and Information Governance | 12,620 | 501 | 25.2 |
-| Chapter 19: Security Governance, Policy, and Culture | 17,348 | 482 | 34.7 |
+| Chapter 18: Privacy, Law, and Information Governance | 12,629 | 501 | 25.3 |
+| Chapter 19: Security Governance, Policy, and Culture | 17,354 | 482 | 34.7 |
 | Chapter 20: Industrial Control Systems and OT Security | 14,749 | 442 | 29.5 |
 | Appendix A: Security Command Reference | 2,022 | 0 | 4.0 |
 | Appendix B: Glossary | 7,132 | 0 | 14.3 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **507,514** | **29,749** | **1015** |
+| **TOTAL** | **507,556** | **29,749** | **1015** |
 
 ## Detailed Word Count by Section
 
@@ -1106,7 +1106,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 16: Capture the Flag and Competitive Security
 
-*13,725 markdown words (27.4 pages); 818 code words.*
+*13,752 markdown words (27.5 pages); 818 code words.*
 
 | Section | Words |
 |---|---:|
@@ -1145,7 +1145,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Answer Key | 373 |
 | 16.13 The Teaching and Research Toolkit: Cost and License | 562 |
 | 16.14 A Two-Part Workshop: From CyberChef Challenges to a Case Briefing | 360 |
-|     Telling the Three Families Apart | 315 |
+|     Telling the Three Families Apart | 342 |
 |     Part 1: Five Challenges | 861 |
 |     Part 2: Crack the Case | 994 |
 |     Running the Workshop | 397 |
@@ -1286,7 +1286,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 18: Privacy, Law, and Information Governance
 
-*12,620 markdown words (25.2 pages); 501 code words.*
+*12,629 markdown words (25.3 pages); 501 code words.*
 
 | Section | Words |
 |---|---:|
@@ -1312,7 +1312,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     The Seven Foundational Principles | 60 |
 |     Data Protection Impact Assessments | 480 |
 | 18.6 The Fourth Amendment and the Reasonable Expectation of Privacy | 54 |
-|     The Katz Reasonable-Expectation-of-Privacy Test | 197 |
+|     The Katz Reasonable-Expectation-of-Privacy Test | 206 |
 |     The Third-Party Doctrine and Its Erosion | 147 |
 |     Current Issue: Geofence Warrants and Chatrie v. United States | 375 |
 |     What the Chatrie Oral Argument Signaled, and How the Court Ruled | 661 |
@@ -1338,7 +1338,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 19: Security Governance, Policy, and Culture
 
-*17,348 markdown words (34.7 pages); 482 code words.*
+*17,354 markdown words (34.7 pages); 482 code words.*
 
 | Section | Words |
 |---|---:|
@@ -1392,7 +1392,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Where it breaks, and what its critics say | 186 |
 | 19.15 One Control at Four Levels, and the Metadata That Makes It Auditable | 258 |
 |     The verb decides everything, and the header block proves it | 179 |
-| 19.16 Exceptions and Risk Acceptance, Where Governance Usually Fails | 222 |
+| 19.16 Exceptions and Risk Acceptance, Where Governance Usually Fails | 228 |
 |     The arithmetic that decides whether the register survives | 187 |
 | 19.17 Metrics That Survive an Executive Audience | 62 |
 |     Why the mean misleads, worked | 192 |
