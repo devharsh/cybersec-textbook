@@ -648,6 +648,8 @@ CHAPTER_LITERAL = {
     ("11_network_defense", "DNSKEY"): "DNSSEC record type mnemonic",
     ("11_network_defense", "RRset"): "DNS term for a resource record set, defined in the text",
     ("11_network_defense", "LeET"): "part of a paper title written in mixed case",
+    ("03_networking", "CISPA"): "institution name, the CISPA Helmholtz Center for Information Security",
+    ("03_networking", "CNN"): "the news network, named as a site that Dyn's outage disrupted",
     ("02_cryptography", "EAV"): "the security notion EAV-secure, defined in place as security against an eavesdropper",
     ("02_cryptography", "CESG"): "the UK agency name in a 1973 report citation",
     ("appendix_i", "WEP"): "a protocol reference; the table row below each section intro gives the full name",

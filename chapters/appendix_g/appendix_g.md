@@ -14,7 +14,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Preface | 486 | 0 | 1.0 |
 | Chapter 1: Introduction to Cybersecurity | 21,112 | 1,021 | 42.2 |
 | Chapter 2: Cryptography | 63,362 | 7,950 | 126.7 |
-| Chapter 3: Networking and Network Attacks | 17,819 | 374 | 35.6 |
+| Chapter 3: Networking and Network Attacks | 20,123 | 960 | 40.2 |
 | Chapter 4: Social Engineering and the Human Element | 12,503 | 1,000 | 25.0 |
 | Chapter 5: Risk Management | 20,371 | 989 | 40.7 |
 | Chapter 6: Penetration Testing Methodology | 10,187 | 265 | 20.4 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **529,363** | **35,099** | **1059** |
+| **TOTAL** | **531,667** | **35,685** | **1063** |
 
 ## Detailed Word Count by Section
 
@@ -228,12 +228,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 3: Networking and Network Attacks
 
-*17,819 markdown words (35.6 pages); 374 code words.*
+*20,123 markdown words (40.2 pages); 960 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 152 |
-| Key Terms | 518 |
+| Learning Objectives | 185 |
+| Key Terms | 687 |
 | 3.1 Why Networking Is the Battleground | 359 |
 | 3.2 The OSI Model | 540 |
 |     Mapping the OSI and TCP/IP Models | 276 |
@@ -261,6 +261,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Packet Capture, On-Path Attacks, and SSL Stripping | 315 |
 |     Hands-On: Capturing a Plaintext Password, Then Encrypting It | 501 |
 | 3.10 Denial-of-Service and Distributed Denial-of-Service Attacks | 1,236 |
+|     How the Classic Attacks Work: SYN Cookies, Fragment Checks, Echo Loops, and the Dyn Floods | 1,433 |
 |     Access Control Lists, NACLs, and Security Groups | 515 |
 | 3.11 Securing the Network: A Preview | 173 |
 |     Secure Network Protocols | 203 |
@@ -275,11 +276,11 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Answer Key | 176 |
 | Chapter Summary | 215 |
 | Why This Matters | 153 |
-| News in Focus: The Mirai Botnet and the Dyn Attack (2016) | 186 |
-| Review Questions (MCQ) | 424 |
-|     Answer Key | 30 |
+| News in Focus: The Mirai Botnet and the Dyn Attack (2016) | 332 |
+| Review Questions (MCQ) | 734 |
+|     Answer Key | 40 |
 | Lab Assignment | 440 |
-| References | 384 |
+| References | 587 |
 
 ### Chapter 4: Social Engineering and the Human Element
 
