@@ -85,24 +85,24 @@ def draw_ch02(name="ch02_prg_prf"):
 
 def draw_bk(name="bk_seed_vs_secret"):
     p = Fig(1180, 520, "Two jobs for randomness in a Bedrock application: a seed you can log, and a secret no one can guess",
-            "Three lanes. The first shows a Nova Canvas seed, which sets the starting noise and can be stored with "
-            "the prompt. The second shows a cryptographically secure generator supplying session IDs, tokens, "
+            "Three lanes. The first shows the seed of a Stability AI image model, which sets the starting noise and "
+            "can be stored with the prompt. The second shows a cryptographically secure generator supplying session IDs, tokens, "
             "nonces, and data keys. The third warns against general-purpose generators for secrets.")
     # 1. seed
     p.rect(18, 60, 1144, 146, "#eef5fc", BLUE, 2, rx=12, step=1)
     p.badge(1, 1144, 78, step=1, color=BLUE)
     p.text(36, 88, "Reproducible: a seed you may log", 15, BLUE, "bold", anchor="start", step=1)
     p.icon("laptop", 86, 140, 46, label="Your app", step=1, label_size=13)
-    p.box(156, 110, 290, 60, "seed = 12\nthe default; any value 0 to 2,147,483,646", step=1, kind="plain", size=13)
+    p.box(156, 110, 330, 60, "seed = 731\nyour choice from 1 to 4,294,967,294; 0 means random", step=1, kind="plain", size=13)
     p.arrow([(114, 140), (152, 140)], None, BLUE, step=1)
-    p.arrow([(450, 140), (532, 140)], None, BLUE, step=1)
-    p.icon("robot", 566, 136, 46, label="Nova Canvas", step=1, label_size=13)
+    p.arrow([(490, 140), (532, 140)], None, BLUE, step=1)
+    p.icon("robot", 566, 136, 46, label="SD 3.5 Large", step=1, label_size=13)
     p.text(566, 190, "starting noise comes from the seed", 12, INK, step=1)
     p.arrow([(600, 140), (690, 140)], None, BLUE, step=1)
     p.icon("document", 724, 136, 46, label="Image file", step=1, label_size=13)
     p.text(800, 122, "Not a secret", 13.5, INK, "bold", anchor="start", step=1)
     p.text(800, 142, "store it with the prompt so you can rerun the request;", 12.5, INK, anchor="start", step=1)
-    p.text(800, 160, "change only the seed and you get a new image", 12.5, INK, anchor="start", step=1)
+    p.text(800, 160, "a different seed starts from different noise", 12.5, INK, anchor="start", step=1)
     # 2. secret
     p.rect(18, 220, 1144, 150, "#e8f5e9", GREEN, 2, rx=12, step=2)
     p.badge(2, 1144, 238, step=2, color=GREEN)

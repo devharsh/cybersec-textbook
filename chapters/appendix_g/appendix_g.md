@@ -21,7 +21,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 7,950 | 464 | 15.9 |
 | Chapter 8: Scanning and Enumeration | 8,885 | 1,071 | 17.8 |
 | Chapter 9: Exploitation and Post-Exploitation | 27,915 | 1,134 | 55.8 |
-| Chapter 10: Web Application Security | 13,864 | 1,152 | 27.7 |
+| Chapter 10: Web Application Security | 15,197 | 1,422 | 30.4 |
 | Chapter 11: Network Defense and Hardening | 26,748 | 529 | 53.5 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 14,599 | 1,500 | 29.2 |
 | Chapter 13: Digital Forensics | 11,704 | 875 | 23.4 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **515,017** | **31,174** | **1030** |
+| **TOTAL** | **516,350** | **31,444** | **1033** |
 
 ## Detailed Word Count by Section
 
@@ -575,12 +575,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 10: Web Application Security
 
-*13,864 markdown words (27.7 pages); 1,152 code words.*
+*15,197 markdown words (30.4 pages); 1,422 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 169 |
-| Key Terms | 473 |
+| Learning Objectives | 197 |
+| Key Terms | 541 |
 | 10.1 How the Web Works: HTTP, Sessions, and the Same-Origin Policy | 287 |
 |     Status Codes Through a Security Lens: 200, 401, 403, and 404 | 1,045 |
 | 10.2 The OWASP Top 10 | 62 |
@@ -603,6 +603,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Security Headers | 109 |
 | 10.9 The Web-Application Testing Toolkit | 355 |
 | 10.10 Application Security Testing: Static, Dynamic, Interactive, and DevSecOps | 433 |
+|     Linters: The First and Cheapest Static Check | 990 |
 | 10.11 Web Application Firewalls and Their Limits | 40 |
 |     WAF Bypass Techniques | 97 |
 | 10.12 The OWASP API Security Top 10 | 332 |
@@ -622,9 +623,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 162 |
 | Why This Matters | 79 |
 | News in Focus: SQL Injection Breaches That Persist | 78 |
-| Review Questions (MCQ) | 744 |
+| Review Questions (MCQ) | 838 |
 | Lab Assignment | 187 |
-| References | 560 |
+| References | 713 |
 
 ### Chapter 11: Network Defense and Hardening
 
