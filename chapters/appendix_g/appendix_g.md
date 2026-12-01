@@ -13,7 +13,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Introduction | 2,047 | 0 | 4.1 |
 | Preface | 486 | 0 | 1.0 |
 | Chapter 1: Introduction to Cybersecurity | 21,112 | 1,021 | 42.2 |
-| Chapter 2: Cryptography | 67,049 | 10,173 | 134.1 |
+| Chapter 2: Cryptography | 68,768 | 11,061 | 137.5 |
 | Chapter 3: Networking and Network Attacks | 20,123 | 960 | 40.2 |
 | Chapter 4: Social Engineering and the Human Element | 12,503 | 1,000 | 25.0 |
 | Chapter 5: Risk Management | 20,371 | 989 | 40.7 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **539,001** | **39,111** | **1078** |
+| **TOTAL** | **540,720** | **39,999** | **1081** |
 
 ## Detailed Word Count by Section
 
@@ -125,12 +125,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 2: Cryptography
 
-*67,049 markdown words (134.1 pages); 10,173 code words.*
+*68,768 markdown words (137.5 pages); 11,061 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 518 |
-| Key Terms | 1,924 |
+| Learning Objectives | 560 |
+| Key Terms | 2,019 |
 | 2.1 What Cryptography Is and What It Promises | 387 |
 |     Encoding versus Encryption versus Hashing | 900 |
 |     Codes, Ciphers, Cryptology, and the Words Around Them | 310 |
@@ -152,7 +152,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 2.5 Symmetric Encryption: Stream and Block Ciphers | 1,007 |
 |     The Feistel Network: A Blueprint for Block Ciphers | 224 |
 |     Legacy Symmetric Ciphers: DES, Triple DES, IDEA, RC4, and Skipjack | 414 |
-|     Inside AES and DES: Rounds, S-Boxes, and Key Schedules | 1,254 |
+|     Inside AES and DES: Rounds, S-Boxes, and Key Schedules | 1,255 |
+|     Inside Triple DES: EDE, Keying Options, and Meet-in-the-Middle | 1,114 |
 | 2.6 Block Cipher Modes of Operation | 708 |
 |     AES Modes in Code: ECB versus CTR | 328 |
 |     AES-CTR versus AES-GCM, and Which Modes Need Padding | 917 |
@@ -223,10 +224,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 206 |
 | Why This Matters | 161 |
 | News in Focus: Heartbleed (2014) | 202 |
-| Review Questions (MCQ) | 2,420 |
-|     Answer Key | 120 |
+| Review Questions (MCQ) | 2,694 |
+|     Answer Key | 130 |
 | Lab Assignment | 622 |
-| References | 5,190 |
+| References | 5,373 |
 
 ### Chapter 3: Networking and Network Attacks
 
