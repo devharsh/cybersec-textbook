@@ -28,7 +28,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 14: Incident Response | 12,834 | 1,076 | 25.7 |
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 13,752 | 818 | 27.5 |
-| Chapter 17: Emerging Threats and Future Challenges | 116,842 | 11,774 | 233.7 |
+| Chapter 17: Emerging Threats and Future Challenges | 118,298 | 12,142 | 236.6 |
 | Chapter 18: Privacy, Law, and Information Governance | 12,629 | 501 | 25.3 |
 | Chapter 19: Security Governance, Policy, and Culture | 17,354 | 482 | 34.7 |
 | Chapter 20: Industrial Control Systems and OT Security | 14,749 | 442 | 29.5 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **516,350** | **31,444** | **1033** |
+| **TOTAL** | **517,806** | **31,812** | **1036** |
 
 ## Detailed Word Count by Section
 
@@ -1162,12 +1162,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*116,842 markdown words (233.7 pages); 11,774 code words.*
+*118,298 markdown words (236.6 pages); 12,142 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 503 |
-| Key Terms | 5,922 |
+| Learning Objectives | 539 |
+| Key Terms | 5,987 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 213 |
@@ -1217,6 +1217,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Cloud Storage Models: Object, Block, and File | 862 |
 |     Storage Media: Solid-State versus Hard Disk Drives | 658 |
 |     Cryptographic Erase: Destroy the Key, Not the Data | 1,166 |
+|     Tag Naming Conventions, and Why a Tag Is a Security Decision | 1,070 |
 |     Load Balancers, Hypervisors, and Content Delivery | 274 |
 |     Type 1 and Type 2 Hypervisors: Where the Line Blurs and Where Escapes Happen | 1,106 |
 |     Cloud Security Services and the Cost of DDoS | 230 |
@@ -1285,9 +1286,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 72 |
-| Review Questions (MCQ) | 7,051 |
+| Review Questions (MCQ) | 7,155 |
 | Lab Assignment | 360 |
-| References | 11,172 |
+| References | 11,353 |
 
 ### Chapter 18: Privacy, Law, and Information Governance
 
