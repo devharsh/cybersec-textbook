@@ -13,7 +13,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Introduction | 2,047 | 0 | 4.1 |
 | Preface | 486 | 0 | 1.0 |
 | Chapter 1: Introduction to Cybersecurity | 21,112 | 1,021 | 42.2 |
-| Chapter 2: Cryptography | 70,716 | 11,787 | 141.4 |
+| Chapter 2: Cryptography | 72,294 | 12,220 | 144.6 |
 | Chapter 3: Networking and Network Attacks | 20,123 | 960 | 40.2 |
 | Chapter 4: Social Engineering and the Human Element | 12,503 | 1,000 | 25.0 |
 | Chapter 5: Risk Management | 20,371 | 989 | 40.7 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **542,668** | **40,725** | **1085** |
+| **TOTAL** | **544,246** | **41,158** | **1088** |
 
 ## Detailed Word Count by Section
 
@@ -125,12 +125,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 2: Cryptography
 
-*70,716 markdown words (141.4 pages); 11,787 code words.*
+*72,294 markdown words (144.6 pages); 12,220 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 610 |
-| Key Terms | 2,137 |
+| Learning Objectives | 652 |
+| Key Terms | 2,229 |
 | 2.1 What Cryptography Is and What It Promises | 387 |
 |     Encoding versus Encryption versus Hashing | 900 |
 |     Codes, Ciphers, Cryptology, and the Words Around Them | 310 |
@@ -205,7 +205,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 2.16 Key Management | 714 |
 |     Key Management Services and Key Escrow | 348 |
 |     The Clipper Chip and Skipjack: Key Escrow Built into Hardware | 300 |
-|     Key Words That Trip People Up: Private Key, Symmetric Key, and Pre-Shared Key | 431 |
+|     Key Words That Trip People Up: Private Key, Symmetric Key, and Pre-Shared Key | 432 |
+|     Security Strength in Bits: Why Key Length Is Not Security | 1,030 |
 | 2.17 A Taxonomy of Cryptographic Attacks | 348 |
 | 2.18 Applied Cryptographic Systems | 400 |
 |     Operating-System Cryptography APIs: CryptoAPI and CNG | 203 |
@@ -225,10 +226,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 206 |
 | Why This Matters | 161 |
 | News in Focus: Heartbleed (2014) | 202 |
-| Review Questions (MCQ) | 2,968 |
-|     Answer Key | 140 |
+| Review Questions (MCQ) | 3,225 |
+|     Answer Key | 150 |
 | Lab Assignment | 622 |
-| References | 5,459 |
+| References | 5,605 |
 
 ### Chapter 3: Networking and Network Attacks
 
