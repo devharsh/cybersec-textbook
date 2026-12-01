@@ -28,7 +28,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 14: Incident Response | 12,834 | 1,076 | 25.7 |
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 13,752 | 818 | 27.5 |
-| Chapter 17: Emerging Threats and Future Challenges | 115,590 | 11,575 | 231.2 |
+| Chapter 17: Emerging Threats and Future Challenges | 116,842 | 11,774 | 233.7 |
 | Chapter 18: Privacy, Law, and Information Governance | 12,629 | 501 | 25.3 |
 | Chapter 19: Security Governance, Policy, and Culture | 17,354 | 482 | 34.7 |
 | Chapter 20: Industrial Control Systems and OT Security | 14,749 | 442 | 29.5 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **511,496** | **30,419** | **1023** |
+| **TOTAL** | **512,748** | **30,618** | **1025** |
 
 ## Detailed Word Count by Section
 
@@ -1160,12 +1160,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*115,590 markdown words (231.2 pages); 11,575 code words.*
+*116,842 markdown words (233.7 pages); 11,774 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 466 |
-| Key Terms | 5,853 |
+| Learning Objectives | 503 |
+| Key Terms | 5,922 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 213 |
@@ -1260,7 +1260,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Separation of Duties for AI Agents: Who Initiates and Who Approves | 1,307 |
 |     Identity Security Posture Management: Watching Every Identity at Once | 2,030 |
 |     Designing Agents to Contain Prompt Injection | 857 |
-|     MCP Tool Poisoning: When Tool Metadata Is the Attack | 1,208 |
+|     MCP Tool Poisoning: When Tool Metadata Is the Attack | 1,215 |
 |     Threat Modeling AI Systems, from STRIDE to MAESTRO | 1,264 |
 |     One System, Five Lenses: STRIDE, PASTA, MAESTRO, and the Two OWASP Lists | 1,409 |
 |     Building and Running AI Platforms Securely | 2,850 |
@@ -1269,7 +1269,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Monitoring and Responding to AI Incidents | 3,162 |
 |     Protecting AI Telemetry: Redact Before the SIEM | 908 |
 |     Sampling Temperature and Decoding: A Security View | 784 |
-|     Adversarial Robustness and Jailbreaks: Attacks, Defenses, and Guardrail Models | 1,376 |
+|     Adversarial Robustness and Jailbreaks: Attacks, Defenses, and Guardrail Models | 1,377 |
+|     Evasion Across Three Layers: Packets, Programs, and Models | 847 |
 |     Testing AI Systems and Reporting Findings | 1,307 |
 | 17.14 Big Data Security and Access Control | 441 |
 | 17.15 Sandbox and Virtual-Machine Escape, and What "AI Escaped the Sandbox" Really Means | 1,170 |
@@ -1282,9 +1283,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 72 |
-| Review Questions (MCQ) | 6,932 |
+| Review Questions (MCQ) | 7,051 |
 | Lab Assignment | 360 |
-| References | 11,000 |
+| References | 11,172 |
 
 ### Chapter 18: Privacy, Law, and Information Governance
 
