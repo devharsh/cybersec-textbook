@@ -21,7 +21,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 7,950 | 464 | 15.9 |
 | Chapter 8: Scanning and Enumeration | 8,885 | 1,071 | 17.8 |
 | Chapter 9: Exploitation and Post-Exploitation | 27,915 | 1,134 | 55.8 |
-| Chapter 10: Web Application Security | 15,197 | 1,422 | 30.4 |
+| Chapter 10: Web Application Security | 17,261 | 2,159 | 34.5 |
 | Chapter 11: Network Defense and Hardening | 29,219 | 1,150 | 58.4 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 14,599 | 1,500 | 29.2 |
 | Chapter 13: Digital Forensics | 11,704 | 875 | 23.4 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **531,667** | **35,685** | **1063** |
+| **TOTAL** | **533,731** | **36,422** | **1067** |
 
 ## Detailed Word Count by Section
 
@@ -581,12 +581,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 10: Web Application Security
 
-*15,197 markdown words (30.4 pages); 1,422 code words.*
+*17,261 markdown words (34.5 pages); 2,159 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 197 |
-| Key Terms | 541 |
+| Learning Objectives | 223 |
+| Key Terms | 680 |
 | 10.1 How the Web Works: HTTP, Sessions, and the Same-Origin Policy | 287 |
 |     Status Codes Through a Security Lens: 200, 401, 403, and 404 | 1,045 |
 | 10.2 The OWASP Top 10 | 62 |
@@ -622,16 +622,17 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Replication: Synchronous versus Asynchronous | 159 |
 |     Read (Only) Replicas | 100 |
 |     Cloud Database Instance Classes | 561 |
-|     Attacks and Defenses | 263 |
+|     Attacks and Defenses | 264 |
+|     Checks That Hold: Complete Mediation, TOCTOU, Two-Phase Updates, and Inference | 1,431 |
 | 10.14 Two Server-Side Bugs from One Week in October 2026: PHP2Shell and a GitLab Regex | 156 |
 |     PHP2Shell | 440 |
 |     A GitLab Bug Reachable Since 2014 | 347 |
 | Chapter Summary | 162 |
 | Why This Matters | 79 |
 | News in Focus: SQL Injection Breaches That Persist | 78 |
-| Review Questions (MCQ) | 838 |
+| Review Questions (MCQ) | 1,153 |
 | Lab Assignment | 187 |
-| References | 713 |
+| References | 865 |
 
 ### Chapter 11: Network Defense and Hardening
 
