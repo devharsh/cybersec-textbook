@@ -22,7 +22,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 8: Scanning and Enumeration | 8,885 | 1,071 | 17.8 |
 | Chapter 9: Exploitation and Post-Exploitation | 27,915 | 1,134 | 55.8 |
 | Chapter 10: Web Application Security | 17,261 | 2,159 | 34.5 |
-| Chapter 11: Network Defense and Hardening | 29,219 | 1,150 | 58.4 |
+| Chapter 11: Network Defense and Hardening | 30,802 | 1,616 | 61.6 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 14,599 | 1,500 | 29.2 |
 | Chapter 13: Digital Forensics | 11,704 | 875 | 23.4 |
 | Chapter 14: Incident Response | 12,834 | 1,076 | 25.7 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **533,731** | **36,422** | **1067** |
+| **TOTAL** | **535,314** | **36,888** | **1071** |
 
 ## Detailed Word Count by Section
 
@@ -636,12 +636,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 11: Network Defense and Hardening
 
-*29,219 markdown words (58.4 pages); 1,150 code words.*
+*30,802 markdown words (61.6 pages); 1,616 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 252 |
-| Key Terms | 678 |
+| Learning Objectives | 283 |
+| Key Terms | 785 |
 | 11.1 Firewalls | 161 |
 |     Firewall Types and Evolution | 188 |
 |     Writing Firewall Rules | 151 |
@@ -671,6 +671,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 11.10 Authentication, Identity, and Access | 355 |
 |     Biometrics and the Reality of False Positives and Negatives | 439 |
 |     Identity Providers, Identity Management, and Who Does What | 1,295 |
+|     What a Login Proves: Identification, the Trusted Path, One-Time Codes, and 1:n Matching | 1,131 |
 | 11.11 Network Monitoring and Visibility | 365 |
 | 11.12 Deception: Honeypots, Honeynets, and Honeytokens | 221 |
 | 11.13 Network Forensics in Defense | 159 |
@@ -733,9 +734,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 222 |
 | Why This Matters | 72 |
 | News in Focus: Flat Networks and Nation-State Lateral Movement | 64 |
-| Review Questions (MCQ) | 742 |
+| Review Questions (MCQ) | 985 |
 | Lab Assignment | 192 |
-| References | 2,125 |
+| References | 2,196 |
 
 ### Chapter 12: Intrusion Detection and Prevention Systems
 
