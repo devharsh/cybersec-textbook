@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 840" width="1180" height="840" role="img" aria-labelledby="t d"><title id="t">PEFT and QLoRA: train a few weights beside a frozen, 4-bit base model</title><desc id="d">Four panels. Top left, the PEFT family and where each method trains in a transformer block. Top right, LoRA trains two thin matrices beside a frozen weight that QLoRA stores in 4-bit NF4. Bottom left, the NF4 levels or the memory each fine-tuning approach needs. Bottom right, the memory needed, or the fine-tuning paths that lead to Amazon Bedrock.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter><marker id="a-1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2933"/></marker>
+
+<linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5361"/><stop offset=".5" stop-color="#2b313a"/><stop offset="1" stop-color="#1c2027"/></linearGradient>
+<linearGradient id="g-steel-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#4a5361"/></linearGradient>
+<linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#b9c0c9"/></linearGradient>
+<linearGradient id="g-silver-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8dde3"/><stop offset="1" stop-color="#9aa3ae"/></linearGradient>
+<linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc3ff"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient>
+<linearGradient id="g-router" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6e8"/><stop offset="1" stop-color="#1f5f99"/></linearGradient>
+<linearGradient id="g-router-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4fc"/><stop offset="1" stop-color="#a9cdea"/></linearGradient>
+<linearGradient id="g-db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e99a6"/><stop offset=".45" stop-color="#e3e7eb"/><stop offset="1" stop-color="#7b8693"/></linearGradient>
+<linearGradient id="g-brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2774f"/><stop offset="1" stop-color="#b2472a"/></linearGradient>
+<linearGradient id="g-cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b8dcf5"/></linearGradient>
+<linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#e2b394"/></linearGradient>
+<linearGradient id="g-suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#1f2733"/></linearGradient>
+<linearGradient id="g-suit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5ea7"/><stop offset="1" stop-color="#46336b"/></linearGradient>
+<linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient>
+<linearGradient id="g-robot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef5"/><stop offset="1" stop-color="#9fb0c3"/></linearGradient>
+<linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d49a1f"/></linearGradient>
+<linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9ef"/></linearGradient>
+<linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd38b"/><stop offset="1" stop-color="#2e8b45"/></linearGradient>
+<linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+<radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-suit3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e86c1"/><stop offset="1" stop-color="#1b4f72"/></linearGradient>
+</defs>
+<rect width="1180" height="840" fill="#ffffff"/>
+<text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">PEFT and QLoRA: train a few weights beside a frozen, 4-bit base model</text>
+<rect x="18.0" y="52.0" width="572.0" height="380.0" rx="12" fill="#f7f9fb" fill-opacity="1" stroke="#52606d" stroke-width="2"/>
+<text x="36.0" y="80.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">PEFT: train a few weights, freeze the rest</text>
+<g class="st s1"><rect x="40.0" y="104.0" width="210.0" height="44.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#9aa5b1" stroke-width="1.6"/></g>
+<g class="st s1"><text x="145.0" y="131.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">soft prompt + input tokens</text></g>
+<g class="st s1"><rect x="40.0" y="170.0" width="210.0" height="44.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#9aa5b1" stroke-width="1.6"/></g>
+<g class="st s1"><text x="145.0" y="197.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">attention: Wq, Wk, Wv, Wo</text></g>
+<g class="st s1"><rect x="40.0" y="236.0" width="210.0" height="44.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#9aa5b1" stroke-width="1.6"/></g>
+<g class="st s1"><text x="145.0" y="263.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">MLP: gate, up, down</text></g>
+<g class="st s1"><rect x="40.0" y="302.0" width="210.0" height="44.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#9aa5b1" stroke-width="1.6"/></g>
+<g class="st s1"><text x="145.0" y="329.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">next layer</text></g>
+<g class="st s1"><path d="M145.0 148.0 L145.0 170.0" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M145.0 214.0 L145.0 236.0" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M145.0 280.0 L145.0 302.0" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s1"><circle cx="256" cy="126" r="6" fill="#6a3d9a" fill-opacity="1" stroke="#6a3d9a" stroke-width="1"/></g>
+<g class="st s1"><polyline points="262,126 276,126 276,112 284,112" fill="none" stroke="#6a3d9a" stroke-width="1.6"/></g>
+<g class="st s1"><text x="290.0" y="116.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#6a3d9a" font-weight="bold" text-anchor="start">prompt tuning</text></g>
+<g class="st s1"><text x="290.0" y="133.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">learned vectors before the input</text></g>
+<g class="st s1"><circle cx="256" cy="182" r="6" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
+<g class="st s1"><polyline points="262,182 276,182 276,162 284,162" fill="none" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="290.0" y="166.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f4e9c" font-weight="bold" text-anchor="start">prefix tuning</text></g>
+<g class="st s1"><text x="290.0" y="183.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">learned keys and values in every layer</text></g>
+<g class="st s1"><circle cx="256" cy="204" r="6" fill="#2e7d32" fill-opacity="1" stroke="#2e7d32" stroke-width="1"/></g>
+<g class="st s1"><polyline points="262,204 276,204 276,212 284,212" fill="none" stroke="#2e7d32" stroke-width="1.6"/></g>
+<g class="st s1"><text x="290.0" y="216.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#2e7d32" font-weight="bold" text-anchor="start">LoRA, QLoRA</text></g>
+<g class="st s1"><text x="290.0" y="233.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">low-rank matrices beside the weights</text></g>
+<g class="st s1"><circle cx="256" cy="258" r="6" fill="#d9822b" fill-opacity="1" stroke="#d9822b" stroke-width="1"/></g>
+<g class="st s1"><polyline points="262,258 276,258 276,262 284,262" fill="none" stroke="#d9822b" stroke-width="1.6"/></g>
+<g class="st s1"><text x="290.0" y="266.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#d9822b" font-weight="bold" text-anchor="start">adapters</text></g>
+<g class="st s1"><text x="290.0" y="283.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">small bottleneck layers after sublayers</text></g>
+<g class="st s1"><circle cx="256" cy="280" r="6" fill="#c0392b" fill-opacity="1" stroke="#c0392b" stroke-width="1"/></g>
+<g class="st s1"><polyline points="262,280 276,280 276,312 284,312" fill="none" stroke="#c0392b" stroke-width="1.6"/></g>
+<g class="st s1"><text x="290.0" y="316.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#c0392b" font-weight="bold" text-anchor="start">IA3</text></g>
+<g class="st s1"><text x="290.0" y="333.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">learned vectors that rescale activations</text></g>
+<g class="st s1"><text x="40.0" y="380.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">Hugging Face&#x27;s peft library implements LoRA, prompt and prefix</text></g>
+<g class="st s1"><text x="40.0" y="398.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">tuning, and IA3. In every method the base weights stay frozen.</text></g>
+<rect x="608.0" y="52.0" width="554.0" height="380.0" rx="12" fill="#ffffff" fill-opacity="1" stroke="#1f2933" stroke-width="2"/>
+<text x="626.0" y="80.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">QLoRA: LoRA on a 4-bit frozen base</text>
+<g class="st s2"><rect x="640.0" y="112.0" width="150" height="150" rx="6" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.6" filter="url(#f-drop)"/><text x="715.0" y="168.1" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="bold" text-anchor="middle">W0, frozen</text><text x="715.0" y="183.6" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">stored as NF4</text><text x="715.0" y="199.1" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">blocks of 64</text><text x="715.0" y="214.6" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">scales in 8 bits</text></g>
+<g class="st s2"><rect x="830.0" y="112.0" width="40" height="150" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.6" filter="url(#f-drop)"/><text x="850.0" y="191.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">B</text></g>
+<g class="st s2"><rect x="880.0" y="112.0" width="150" height="40" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.6" filter="url(#f-drop)"/><text x="955.0" y="136.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">A</text></g>
+<g class="st s2"><text x="955.0" y="182.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2e7d32" font-weight="bold" text-anchor="middle">B is d x r, A is r x k</text></g>
+<g class="st s2"><text x="955.0" y="200.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">rank r such as 16 or 64</text></g>
+<g class="st s2"><text x="955.0" y="236.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">trained in 16 bits</text></g>
+<g class="st s2"><text x="810.0" y="192.0" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1f2933" font-weight="bold" text-anchor="middle">+</text></g>
+<g class="st s2"><text x="640.0" y="296.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">Output = W0 x + B A x. The 4-bit W0 is turned back into</text></g>
+<g class="st s2"><text x="640.0" y="314.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">16 bits on the fly; gradients reach only A and B.</text></g>
+<g class="st s2"><text x="640.0" y="344.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">Paged optimizers move optimizer state to CPU memory</text></g>
+<g class="st s2"><text x="640.0" y="362.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">when the GPU runs short.</text></g>
+<g class="st s2"><text x="640.0" y="398.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#52606d" font-weight="normal" text-anchor="start">Dettmers and colleagues fine-tuned a 65B model on one 48 GB GPU.</text></g>
+<rect x="18.0" y="448.0" width="572.0" height="374.0" rx="12" fill="#ffffff" fill-opacity="1" stroke="#1f2933" stroke-width="2"/>
+<text x="36.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">NF4 places its 16 levels where weights fall</text>
+<g class="st s3"><polyline points="70.0,624.8 72.1,624.2 74.2,623.6 76.3,623.0 78.4,622.4 80.5,621.7 82.5,621.1 84.6,620.4 86.7,619.7 88.8,619.0 90.9,618.2 93.0,617.5 95.1,616.7 97.2,615.9 99.3,615.1 101.4,614.3 103.5,613.5 105.5,612.6 107.6,611.7 109.7,610.8 111.8,609.9 113.9,609.0 116.0,608.0 118.1,607.0 120.2,606.1 122.3,605.1 124.4,604.0 126.5,603.0 128.5,601.9 130.6,600.9 132.7,599.8 134.8,598.7 136.9,597.5 139.0,596.4 141.1,595.2 143.2,594.1 145.3,592.9 147.4,591.7 149.5,590.5 151.5,589.3 153.6,588.0 155.7,586.8 157.8,585.5 159.9,584.2 162.0,583.0 164.1,581.7 166.2,580.4 168.3,579.1 170.4,577.8 172.5,576.4 174.5,575.1 176.6,573.8 178.7,572.4 180.8,571.1 182.9,569.8 185.0,568.4 187.1,567.1 189.2,565.7 191.3,564.4 193.4,563.0 195.5,561.7 197.5,560.4 199.6,559.0 201.7,557.7 203.8,556.4 205.9,555.1 208.0,553.8 210.1,552.5 212.2,551.2 214.3,549.9 216.4,548.7 218.5,547.4 220.5,546.2 222.6,545.0 224.7,543.8 226.8,542.6 228.9,541.5 231.0,540.4 233.1,539.3 235.2,538.2 237.3,537.1 239.4,536.1 241.5,535.0 243.5,534.0 245.6,533.1 247.7,532.1 249.8,531.2 251.9,530.4 254.0,529.5 256.1,528.7 258.2,527.9 260.3,527.2 262.4,526.5 264.5,525.8 266.5,525.1 268.6,524.5 270.7,523.9 272.8,523.4 274.9,522.9 277.0,522.5 279.1,522.0 281.2,521.6 283.3,521.3 285.4,521.0 287.5,520.7 289.5,520.5 291.6,520.3 293.7,520.2 295.8,520.1 297.9,520.0 300.0,520.0 302.1,520.0 304.2,520.1 306.3,520.2 308.4,520.3 310.5,520.5 312.5,520.7 314.6,521.0 316.7,521.3 318.8,521.6 320.9,522.0 323.0,522.5 325.1,522.9 327.2,523.4 329.3,523.9 331.4,524.5 333.5,525.1 335.5,525.8 337.6,526.5 339.7,527.2 341.8,527.9 343.9,528.7 346.0,529.5 348.1,530.4 350.2,531.2 352.3,532.1 354.4,533.1 356.5,534.0 358.5,535.0 360.6,536.1 362.7,537.1 364.8,538.2 366.9,539.3 369.0,540.4 371.1,541.5 373.2,542.6 375.3,543.8 377.4,545.0 379.5,546.2 381.5,547.4 383.6,548.7 385.7,549.9 387.8,551.2 389.9,552.5 392.0,553.8 394.1,555.1 396.2,556.4 398.3,557.7 400.4,559.0 402.5,560.4 404.5,561.7 406.6,563.0 408.7,564.4 410.8,565.7 412.9,567.1 415.0,568.4 417.1,569.8 419.2,571.1 421.3,572.4 423.4,573.8 425.5,575.1 427.5,576.4 429.6,577.8 431.7,579.1 433.8,580.4 435.9,581.7 438.0,583.0 440.1,584.2 442.2,585.5 444.3,586.8 446.4,588.0 448.5,589.3 450.5,590.5 452.6,591.7 454.7,592.9 456.8,594.1 458.9,595.2 461.0,596.4 463.1,597.5 465.2,598.7 467.3,599.8 469.4,600.9 471.5,601.9 473.5,603.0 475.6,604.0 477.7,605.1 479.8,606.1 481.9,607.0 484.0,608.0 486.1,609.0 488.2,609.9 490.3,610.8 492.4,611.7 494.5,612.6 496.5,613.5 498.6,614.3 500.7,615.1 502.8,615.9 504.9,616.7 507.0,617.5 509.1,618.2 511.2,619.0 513.3,619.7 515.4,620.4 517.5,621.1 519.5,621.7 521.6,622.4 523.7,623.0 525.8,623.6 527.9,624.2 530.0,624.8" fill="#eef3fb" stroke="#1f4e9c" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="70" y1="640" x2="530" y2="640" stroke="#52606d" stroke-width="1.6"/></g>
+<g class="st s3"><line x1="90.9" y1="626" x2="90.9" y2="640" stroke="#2e7d32" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="154.5" y1="626" x2="154.5" y2="640" stroke="#2e7d32" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="190.2" y1="626" x2="190.2" y2="640" stroke="#2e7d32" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="217.4" y1="626" x2="217.4" y2="640" stroke="#2e7d32" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="240.6" y1="626" x2="240.6" y2="640" stroke="#2e7d32" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="261.3" y1="626" x2="261.3" y2="640" stroke="#2e7d32" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="281.0" y1="626" x2="281.0" y2="640" stroke="#2e7d32" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="300.0" y1="626" x2="300.0" y2="640" stroke="#2e7d32" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="316.7" y1="626" x2="316.7" y2="640" stroke="#2e7d32" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="333.7" y1="626" x2="333.7" y2="640" stroke="#2e7d32" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="351.4" y1="626" x2="351.4" y2="640" stroke="#2e7d32" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="370.7" y1="626" x2="370.7" y2="640" stroke="#2e7d32" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="392.2" y1="626" x2="392.2" y2="640" stroke="#2e7d32" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="417.7" y1="626" x2="417.7" y2="640" stroke="#2e7d32" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="451.2" y1="626" x2="451.2" y2="640" stroke="#2e7d32" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="509.1" y1="626" x2="509.1" y2="640" stroke="#2e7d32" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="90.9" y1="644" x2="90.9" y2="658" stroke="#d9822b" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="120.8" y1="644" x2="120.8" y2="658" stroke="#d9822b" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="150.6" y1="644" x2="150.6" y2="658" stroke="#d9822b" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="180.5" y1="644" x2="180.5" y2="658" stroke="#d9822b" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="210.4" y1="644" x2="210.4" y2="658" stroke="#d9822b" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="240.3" y1="644" x2="240.3" y2="658" stroke="#d9822b" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="270.1" y1="644" x2="270.1" y2="658" stroke="#d9822b" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="300.0" y1="644" x2="300.0" y2="658" stroke="#d9822b" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="329.9" y1="644" x2="329.9" y2="658" stroke="#d9822b" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="359.7" y1="644" x2="359.7" y2="658" stroke="#d9822b" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="389.6" y1="644" x2="389.6" y2="658" stroke="#d9822b" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="419.5" y1="644" x2="419.5" y2="658" stroke="#d9822b" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="449.4" y1="644" x2="449.4" y2="658" stroke="#d9822b" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="479.2" y1="644" x2="479.2" y2="658" stroke="#d9822b" stroke-width="2.4"/></g>
+<g class="st s3"><line x1="509.1" y1="644" x2="509.1" y2="658" stroke="#d9822b" stroke-width="2.4"/></g>
+<g class="st s3"><text x="90.9" y="676.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">-1</text></g>
+<g class="st s3"><text x="300.0" y="676.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">0</text></g>
+<g class="st s3"><text x="509.1" y="676.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">1</text></g>
+<g class="st s3"><text x="40.0" y="690.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#2e7d32" font-weight="bold" text-anchor="start">NF4 levels (green, above the axis), error 0.092</text></g>
+<g class="st s3"><text x="40.0" y="710.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#d9822b" font-weight="bold" text-anchor="start">plain 4-bit grid (orange, below), error 0.108</text></g>
+<g class="st s3"><text x="40.0" y="744.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">Double quantization stores the block scales in 8 bits:</text></g>
+<g class="st s3"><text x="40.0" y="762.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">0.5 bits a weight becomes 0.127, about 3 GB less on a 65B</text></g>
+<g class="st s3"><text x="40.0" y="780.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">model.</text></g>
+<rect x="608.0" y="448.0" width="554.0" height="374.0" rx="12" fill="#f4f6f8" fill-opacity="1" stroke="#52606d" stroke-width="2"/>
+<text x="626.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Memory to fine-tune LLaMA 65B, before activations</text>
+<g class="st s4"><text x="630.0" y="531.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="bold" text-anchor="start">full fine-tuning, 16-bit</text></g>
+<g class="st s4"><rect x="826.0" y="518.0" width="244.8" height="24.0" rx="3" fill="#c0392b" fill-opacity="1" stroke="#c0392b" stroke-width="1"/></g>
+<g class="st s4"><text x="1078.8" y="535.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="bold" text-anchor="start">783 GB</text></g>
+<g class="st s4"><text x="630.0" y="577.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="bold" text-anchor="start">LoRA, 16-bit frozen base</text></g>
+<g class="st s4"><rect x="826.0" y="564.0" width="43.8" height="24.0" rx="3" fill="#d9822b" fill-opacity="1" stroke="#d9822b" stroke-width="1"/></g>
+<g class="st s4"><text x="877.8" y="581.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="bold" text-anchor="start">140 GB</text></g>
+<g class="st s4"><text x="630.0" y="623.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="bold" text-anchor="start">QLoRA, NF4 base</text></g>
+<g class="st s4"><rect x="826.0" y="610.0" width="13.5" height="24.0" rx="3" fill="#2e7d32" fill-opacity="1" stroke="#2e7d32" stroke-width="1"/></g>
+<g class="st s4"><text x="847.5" y="627.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="bold" text-anchor="start">43 GB</text></g>
+<g class="st s4"><line x1="841.0" y1="508" x2="841.0" y2="648" stroke="#1f4e9c" stroke-width="2" stroke-dasharray="5 4"/></g>
+<g class="st s4"><text x="845.0" y="664.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f4e9c" font-weight="bold" text-anchor="middle">one 48 GB GPU</text></g>
+<g class="st s4"><text x="630.0" y="712.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">Mixture of experts: memory follows total parameters,</text></g>
+<g class="st s4"><text x="630.0" y="730.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">compute follows active ones. Ergo-1.0 needs about</text></g>
+<g class="st s4"><text x="630.0" y="748.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">570 GB at NF4 but about 110 GFLOPs a token, like a</text></g>
+<g class="st s4"><text x="630.0" y="766.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">dense 55B model.</text></g>
+<g class="st s1"><circle cx="562" cy="80" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="562.0" y="84.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="1132" cy="80" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="1132.0" y="84.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="562" cy="476" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="562.0" y="480.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="1132" cy="476" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="1132.0" y="480.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+</svg>
