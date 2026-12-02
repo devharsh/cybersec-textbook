@@ -28,7 +28,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 14: Incident Response | 14,175 | 1,837 | 28.4 |
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 13,752 | 818 | 27.5 |
-| Chapter 17: Emerging Threats and Future Challenges | 121,961 | 13,417 | 243.9 |
+| Chapter 17: Emerging Threats and Future Challenges | 123,591 | 14,013 | 247.2 |
 | Chapter 18: Privacy, Law, and Information Governance | 12,629 | 501 | 25.3 |
 | Chapter 19: Security Governance, Policy, and Culture | 17,354 | 482 | 34.7 |
 | Chapter 20: Industrial Control Systems and OT Security | 14,749 | 442 | 29.5 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **568,395** | **52,032** | **1137** |
+| **TOTAL** | **570,025** | **52,628** | **1140** |
 
 ## Detailed Word Count by Section
 
@@ -1187,12 +1187,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*121,961 markdown words (243.9 pages); 13,417 code words.*
+*123,591 markdown words (247.2 pages); 14,013 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 635 |
-| Key Terms | 6,209 |
+| Learning Objectives | 676 |
+| Key Terms | 6,272 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 213 |
@@ -1274,7 +1274,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Concentration Risk: Many Processes, One Model | 1,184 |
 |     Human Oversight Models: In the Loop, On the Loop, and In Command | 1,856 |
 |     Protecting AI Data: Anonymization, Synthetic Data, and Unlearning | 2,564 |
-|     Lab: Checking k-Anonymity Before a Release | 112 |
+|     Lab: Checking k-Anonymity Before a Release | 113 |
+|     Attacks on k-Anonymous Releases: Homogeneity, Background Knowledge, Similarity, and Composition | 1,151 |
 |     Differential Privacy for AI Training: Composition, Local DP, and DP-SGD | 731 |
 |     Attacks on Models: Inversion, Extraction, Membership Inference, and Poisoning | 1,622 |
 |     Model Extraction Versus Model Inversion: Stealing the Model or Its Data | 2,249 |
@@ -1312,9 +1313,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 72 |
-| Review Questions (MCQ) | 7,751 |
+| Review Questions (MCQ) | 8,039 |
 | Lab Assignment | 360 |
-| References | 11,747 |
+| References | 11,833 |
 
 ### Chapter 18: Privacy, Law, and Information Governance
 
