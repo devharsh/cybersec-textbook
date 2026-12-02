@@ -769,6 +769,8 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q158"): "question number",
     ("17_emerging", "Q159"): "question number",
     ("17_emerging", "Q160"): "question number",
+    ("05_risk", "BBC"): "name of the British broadcaster in a case study",
+    ("05_risk", "CL0P"): "ransomware group name in an advisory title in a reference",
     ("17_emerging", "NF4"): "data type name; the chapter expands it as 4-bit NormalFloat at first use",
     ("17_emerging", "IA3"): "method name; the chapter gives its expansion, Infused Adapter by Inhibiting and Amplifying Inner Activations",
     ("11_network_defense", "SAD"): "attack name SAD DNS (Side-channel AttackeD DNS), used as a proper name",
