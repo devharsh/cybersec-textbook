@@ -756,6 +756,8 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q150"): "question label",
     ("17_emerging", "BM25"): "name of a ranking function",
     ("17_emerging", "SIGIR"): "conference name in a reference",
+    ("09_exploitation", "OSS"): "part of the project name OSS-Fuzz",
+    ("09_exploitation", "OOB"): "word in an advisory title in a reference",
     ("11_network_defense", "SAD"): "attack name SAD DNS (Side-channel AttackeD DNS), used as a proper name",
     ("11_network_defense", "DNSKEY"): "DNSSEC record type mnemonic",
     ("11_network_defense", "RRset"): "DNS term for a resource record set, defined in the text",

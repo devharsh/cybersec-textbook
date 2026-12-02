@@ -20,7 +20,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 6: Penetration Testing Methodology | 10,187 | 265 | 20.4 |
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 7,950 | 464 | 15.9 |
 | Chapter 8: Scanning and Enumeration | 11,137 | 2,057 | 22.3 |
-| Chapter 9: Exploitation and Post-Exploitation | 27,915 | 1,134 | 55.8 |
+| Chapter 9: Exploitation and Post-Exploitation | 29,791 | 2,292 | 59.6 |
 | Chapter 10: Web Application Security | 19,237 | 2,859 | 38.5 |
 | Chapter 11: Network Defense and Hardening | 34,782 | 3,174 | 69.6 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 14,599 | 1,500 | 29.2 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **571,681** | **53,788** | **1143** |
+| **TOTAL** | **573,557** | **54,946** | **1147** |
 
 ## Detailed Word Count by Section
 
@@ -483,12 +483,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 9: Exploitation and Post-Exploitation
 
-*27,915 markdown words (55.8 pages); 1,134 code words.*
+*29,791 markdown words (59.6 pages); 2,292 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 118 |
-| Key Terms | 326 |
+| Learning Objectives | 147 |
+| Key Terms | 503 |
 | 9.1 What Exploitation Is (and Is Not) | 48 |
 |     In a Penetration Test | 53 |
 |     Ethical Boundaries | 64 |
@@ -531,7 +531,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 9.20 Command-and-Control and Post-Exploitation Frameworks | 233 |
 |     Exercises | 129 |
 |     Answer Key | 132 |
-| 9.21 Finding Vulnerabilities: Fuzzing in Depth | 214 |
+| 9.21 Finding Vulnerabilities: Fuzzing in Depth | 260 |
+|     Four Kinds of Testing: Regression, Fuzzing, Spike, and Soak | 1,172 |
 | 9.22 From Crash to Exploit: Reliability and Weaponization | 208 |
 |     Exercises | 121 |
 |     Answer Key | 164 |
@@ -587,9 +588,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 181 |
 | Why This Matters | 62 |
 | News in Focus: The Ransomware Post-Exploitation Playbook | 78 |
-| Review Questions (MCQ) | 476 |
+| Review Questions (MCQ) | 783 |
 | Lab Assignment | 226 |
-| References | 648 |
+| References | 793 |
 
 ### Chapter 10: Web Application Security
 
