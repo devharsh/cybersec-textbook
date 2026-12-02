@@ -734,6 +734,7 @@ CHAPTER_LITERAL = {
     ("02_cryptography", "Q104"): "question label",
     ("02_cryptography", "Q105"): "question label",
     ("02_cryptography", "CloudHSM"): "AWS product name",
+    ("10_web_security", "WWW"): "part of the WWW-Authenticate header name",
     ("11_network_defense", "SAD"): "attack name SAD DNS (Side-channel AttackeD DNS), used as a proper name",
     ("11_network_defense", "DNSKEY"): "DNSSEC record type mnemonic",
     ("11_network_defense", "RRset"): "DNS term for a resource record set, defined in the text",
