@@ -22,7 +22,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 8: Scanning and Enumeration | 11,137 | 2,057 | 22.3 |
 | Chapter 9: Exploitation and Post-Exploitation | 27,915 | 1,134 | 55.8 |
 | Chapter 10: Web Application Security | 19,237 | 2,859 | 38.5 |
-| Chapter 11: Network Defense and Hardening | 32,769 | 2,300 | 65.5 |
+| Chapter 11: Network Defense and Hardening | 34,782 | 3,174 | 69.6 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 14,599 | 1,500 | 29.2 |
 | Chapter 13: Digital Forensics | 11,704 | 875 | 23.4 |
 | Chapter 14: Incident Response | 14,175 | 1,837 | 28.4 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **566,382** | **51,158** | **1133** |
+| **TOTAL** | **568,395** | **52,032** | **1137** |
 
 ## Detailed Word Count by Section
 
@@ -649,12 +649,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 11: Network Defense and Hardening
 
-*32,769 markdown words (65.5 pages); 2,300 code words.*
+*34,782 markdown words (69.6 pages); 3,174 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 327 |
-| Key Terms | 933 |
+| Learning Objectives | 371 |
+| Key Terms | 1,038 |
 | 11.1 Firewalls | 161 |
 |     Firewall Types and Evolution | 188 |
 |     Writing Firewall Rules | 151 |
@@ -665,7 +665,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     DMZ Architecture | 200 |
 |     VLAN and Micro-Segmentation | 198 |
 | 11.4 Zero-Trust Architecture | 50 |
-|     The Zero-Trust Principle | 559 |
+|     The Zero-Trust Principle | 560 |
+|     Service-to-Service Authentication: Scoped Identities, Mutual TLS, and Why Network Trust Fails | 1,363 |
 | 11.5 DNS Security | 20 |
 |     DNSSEC | 44 |
 |     DNS over HTTPS and DNS over TLS | 53 |
@@ -748,9 +749,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 222 |
 | Why This Matters | 72 |
 | News in Focus: Flat Networks and Nation-State Lateral Movement | 64 |
-| Review Questions (MCQ) | 1,247 |
+| Review Questions (MCQ) | 1,571 |
 | Lab Assignment | 192 |
-| References | 2,355 |
+| References | 2,531 |
 
 ### Chapter 12: Intrusion Detection and Prevention Systems
 

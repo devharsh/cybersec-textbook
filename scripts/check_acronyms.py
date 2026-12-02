@@ -741,6 +741,7 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q139"): "question label",
     ("17_emerging", "Q140"): "question label",
     ("17_emerging", "TreeSHAP"): "algorithm name",
+    ("11_network_defense", "SIG"): "part of the SIGv4 name in an AWS page title",
     ("11_network_defense", "SAD"): "attack name SAD DNS (Side-channel AttackeD DNS), used as a proper name",
     ("11_network_defense", "DNSKEY"): "DNSSEC record type mnemonic",
     ("11_network_defense", "RRset"): "DNS term for a resource record set, defined in the text",
