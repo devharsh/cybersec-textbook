@@ -28,7 +28,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 14: Incident Response | 14,175 | 1,837 | 28.4 |
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 13,752 | 818 | 27.5 |
-| Chapter 17: Emerging Threats and Future Challenges | 123,591 | 14,013 | 247.2 |
+| Chapter 17: Emerging Threats and Future Challenges | 125,229 | 15,173 | 250.5 |
 | Chapter 18: Privacy, Law, and Information Governance | 12,629 | 501 | 25.3 |
 | Chapter 19: Security Governance, Policy, and Culture | 17,354 | 482 | 34.7 |
 | Chapter 20: Industrial Control Systems and OT Security | 14,749 | 442 | 29.5 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **570,025** | **52,628** | **1140** |
+| **TOTAL** | **571,663** | **53,788** | **1143** |
 
 ## Detailed Word Count by Section
 
@@ -1187,12 +1187,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*123,591 markdown words (247.2 pages); 14,013 code words.*
+*125,229 markdown words (250.5 pages); 15,173 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 676 |
-| Key Terms | 6,272 |
+| Learning Objectives | 723 |
+| Key Terms | 6,357 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 213 |
@@ -1264,7 +1264,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 17.13 Securing AI in Practice: Governance, Data, Identity, and Operations | 192 |
 |     AI Building Blocks That Shape the Attack Surface | 1,145 |
 |     Evaluating Models Under Class Imbalance: Beyond Accuracy | 985 |
-|     Choosing Between RAG and Fine-Tuning: Knowledge Versus Behavior | 1,826 |
+|     Choosing Between RAG and Fine-Tuning: Knowledge Versus Behavior | 1,827 |
+|     Vector Databases: Approximate Nearest Neighbor Search, Hybrid Retrieval, and Embedding Inversion | 1,142 |
 |     Governing AI: Laws, Standards, and Roles | 2,001 |
 |     Article 50 and Article 15: Transparency Versus Accuracy, Robustness, and Cybersecurity | 1,473 |
 |     Social Scoring: Where the EU AI Act Draws the Line | 1,273 |
@@ -1313,9 +1314,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 72 |
-| Review Questions (MCQ) | 8,039 |
+| Review Questions (MCQ) | 8,292 |
 | Lab Assignment | 360 |
-| References | 11,833 |
+| References | 11,943 |
 
 ### Chapter 18: Privacy, Law, and Information Governance
 
