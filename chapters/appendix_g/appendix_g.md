@@ -28,7 +28,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 14: Incident Response | 14,175 | 1,837 | 28.4 |
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 13,752 | 818 | 27.5 |
-| Chapter 17: Emerging Threats and Future Challenges | 125,179 | 15,173 | 250.4 |
+| Chapter 17: Emerging Threats and Future Challenges | 126,711 | 15,929 | 253.4 |
 | Chapter 18: Privacy, Law, and Information Governance | 12,629 | 501 | 25.3 |
 | Chapter 19: Security Governance, Policy, and Culture | 17,354 | 482 | 34.7 |
 | Chapter 20: Industrial Control Systems and OT Security | 14,749 | 442 | 29.5 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **573,557** | **54,946** | **1147** |
+| **TOTAL** | **575,089** | **55,702** | **1150** |
 
 ## Detailed Word Count by Section
 
@@ -1188,12 +1188,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*125,179 markdown words (250.4 pages); 15,173 code words.*
+*126,711 markdown words (253.4 pages); 15,929 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 723 |
-| Key Terms | 6,357 |
+| Learning Objectives | 770 |
+| Key Terms | 6,405 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 213 |
@@ -1302,6 +1302,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Protecting AI Telemetry: Redact Before the SIEM | 908 |
 |     Sampling Temperature and Decoding: A Security View | 784 |
 |     Adversarial Robustness and Jailbreaks: Attacks, Defenses, and Guardrail Models | 1,377 |
+|     Open Weights: White-Box Access for Every Attacker | 955 |
 |     Evasion Across Three Layers: Packets, Programs, and Models | 847 |
 |     Testing AI Systems and Reporting Findings | 1,307 |
 | 17.14 Big Data Security and Access Control | 441 |
@@ -1315,9 +1316,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 72 |
-| Review Questions (MCQ) | 8,292 |
+| Review Questions (MCQ) | 8,654 |
 | Lab Assignment | 360 |
-| References | 11,893 |
+| References | 12,013 |
 
 ### Chapter 18: Privacy, Law, and Information Governance
 
