@@ -13,7 +13,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Introduction | 2,047 | 0 | 4.1 |
 | Preface | 486 | 0 | 1.0 |
 | Chapter 1: Introduction to Cybersecurity | 21,112 | 1,021 | 42.2 |
-| Chapter 2: Cryptography | 83,231 | 17,814 | 166.5 |
+| Chapter 2: Cryptography | 83,291 | 17,814 | 166.6 |
 | Chapter 3: Networking and Network Attacks | 20,137 | 960 | 40.3 |
 | Chapter 4: Social Engineering and the Human Element | 12,503 | 1,000 | 25.0 |
 | Chapter 5: Risk Management | 20,371 | 989 | 40.7 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **571,621** | **53,788** | **1143** |
+| **TOTAL** | **571,681** | **53,788** | **1143** |
 
 ## Detailed Word Count by Section
 
@@ -125,7 +125,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 2: Cryptography
 
-*83,231 markdown words (166.5 pages); 17,814 code words.*
+*83,291 markdown words (166.6 pages); 17,814 code words.*
 
 | Section | Words |
 |---|---:|
@@ -147,7 +147,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 2.4 Randomness: True, Pseudo, and Cryptographically Secure | 570 |
 |     Insecure versus Cryptographically Secure Randomness in Code | 168 |
 |     Case Study: Private Keys Made from Numbers Under 256 (eMudhra, October 2026) | 754 |
-|     Pseudorandom Generators and Pseudorandom Functions: The Definitions Behind Stream and Block Ciphers | 2,273 |
+|     Pseudorandom Generators and Pseudorandom Functions: The Definitions Behind Stream and Block Ciphers | 2,333 |
 |     The Pseudorandom Vocabulary: PRG, PRNG, CSPRNG, DRBG, TRNG, PRF, PRP, MAC, KDF, XOF, and Random Oracle | 2,032 |
 |     Keyed or Not, Invertible or Not: Hashes, PRFs, PRPs, Encryption Schemes, and Encodings | 1,409 |
 | 2.5 Symmetric Encryption: Stream and Block Ciphers | 1,007 |
