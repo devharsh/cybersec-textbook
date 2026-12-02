@@ -24,7 +24,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 10: Web Application Security | 19,237 | 2,859 | 38.5 |
 | Chapter 11: Network Defense and Hardening | 34,782 | 3,174 | 69.6 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 14,599 | 1,500 | 29.2 |
-| Chapter 13: Digital Forensics | 11,704 | 875 | 23.4 |
+| Chapter 13: Digital Forensics | 11,698 | 875 | 23.4 |
 | Chapter 14: Incident Response | 14,175 | 1,837 | 28.4 |
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 13,752 | 818 | 27.5 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **571,627** | **53,788** | **1143** |
+| **TOTAL** | **571,621** | **53,788** | **1143** |
 
 ## Detailed Word Count by Section
 
@@ -830,12 +830,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 13: Digital Forensics
 
-*11,704 markdown words (23.4 pages); 875 code words.*
+*11,698 markdown words (23.4 pages); 875 code words.*
 
 | Section | Words |
 |---|---:|
 | Learning Objectives | 99 |
-| Key Terms | 291 |
+| Key Terms | 285 |
 | 13.1 Forensic Principles | 53 |
 |     The Locard Exchange Principle | 69 |
 |     Forensic Soundness | 173 |
