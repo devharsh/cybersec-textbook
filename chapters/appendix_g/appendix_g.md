@@ -28,7 +28,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 14: Incident Response | 14,175 | 1,837 | 28.4 |
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 13,752 | 818 | 27.5 |
-| Chapter 17: Emerging Threats and Future Challenges | 132,420 | 16,766 | 264.8 |
+| Chapter 17: Emerging Threats and Future Challenges | 134,538 | 17,747 | 269.1 |
 | Chapter 18: Privacy, Law, and Information Governance | 12,629 | 501 | 25.3 |
 | Chapter 19: Security Governance, Policy, and Culture | 17,354 | 482 | 34.7 |
 | Chapter 20: Industrial Control Systems and OT Security | 14,749 | 442 | 29.5 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **582,251** | **56,993** | **1165** |
+| **TOTAL** | **584,369** | **57,974** | **1169** |
 
 ## Detailed Word Count by Section
 
@@ -1189,12 +1189,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*132,420 markdown words (264.8 pages); 16,766 code words.*
+*134,538 markdown words (269.1 pages); 17,747 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 874 |
-| Key Terms | 6,668 |
+| Learning Objectives | 913 |
+| Key Terms | 6,754 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 213 |
@@ -1212,7 +1212,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Machine Learning, Large Language Models, and the Architecture Families | 2,272 |
 |     Adversarial Machine Learning | 410 |
 | 17.4 Privacy-Preserving and Collaborative Machine Learning | 333 |
-|     Case Study: A Privacy-Preserving ML Research Program (SigML, SplitML, Fairis) | 2,512 |
+|     Case Study: A Privacy-Preserving ML Research Program (SigML, SplitML, Fairis) | 3,847 |
 |     Applied Privacy and Trust Systems | 858 |
 | 17.5 Anomaly Detection Across Domains | 271 |
 | 17.6 Modeling, Simulation, and Control for Security | 275 |
@@ -1319,9 +1319,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 72 |
-| Review Questions (MCQ) | 9,473 |
+| Review Questions (MCQ) | 9,754 |
 | Lab Assignment | 360 |
-| References | 13,128 |
+| References | 13,505 |
 
 ### Chapter 18: Privacy, Law, and Information Governance
 
