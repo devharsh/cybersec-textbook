@@ -807,6 +807,8 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q180"): "question number",
     ("17_emerging", "Q181"): "question number",
     ("17_emerging", "Q182"): "question number",
+    ("08_scanning", "HPE"): "company name, Hewlett Packard Enterprise",
+    ("08_scanning", "TYPO3"): "product name, an open-source content management system",
     ("17_emerging", "FedPer"): "method name of Arivazhagan and colleagues, federated personalization layers",
     ("17_emerging", "FedRep"): "method name of Collins and colleagues, federated representation learning",
     ("11_network_defense", "SAD"): "attack name SAD DNS (Side-channel AttackeD DNS), used as a proper name",
