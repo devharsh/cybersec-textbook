@@ -28,7 +28,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 14: Incident Response | 14,175 | 1,837 | 28.4 |
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 13,752 | 818 | 27.5 |
-| Chapter 17: Emerging Threats and Future Challenges | 138,718 | 20,155 | 277.4 |
+| Chapter 17: Emerging Threats and Future Challenges | 139,999 | 20,751 | 280.0 |
 | Chapter 18: Privacy, Law, and Information Governance | 12,629 | 501 | 25.3 |
 | Chapter 19: Security Governance, Policy, and Culture | 17,354 | 482 | 34.7 |
 | Chapter 20: Industrial Control Systems and OT Security | 14,749 | 442 | 29.5 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **590,474** | **60,915** | **1181** |
+| **TOTAL** | **591,755** | **61,511** | **1184** |
 
 ## Detailed Word Count by Section
 
@@ -1190,12 +1190,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*138,718 markdown words (277.4 pages); 20,155 code words.*
+*139,999 markdown words (280.0 pages); 20,751 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 997 |
-| Key Terms | 6,981 |
+| Learning Objectives | 1,028 |
+| Key Terms | 7,060 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 213 |
@@ -1279,7 +1279,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Testing a Hiring Model for Adverse Impact: The Four-Fifths Rule and Counterfactual Fairness | 1,352 |
 |     Global and Local Explanations: Permutation Importance, SHAP, and Counterfactuals | 1,126 |
 |     Concentration Risk: Many Processes, One Model | 1,184 |
-|     Human Oversight Models: In the Loop, On the Loop, and In Command | 1,856 |
+|     Human Oversight Models: In the Loop, On the Loop, and In Command | 2,727 |
 |     Protecting AI Data: Anonymization, Synthetic Data, and Unlearning | 2,564 |
 |     Lab: Checking k-Anonymity Before a Release | 113 |
 |     Attacks on k-Anonymous Releases: Homogeneity, Background Knowledge, Similarity, and Composition | 1,151 |
@@ -1321,9 +1321,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 72 |
-| Review Questions (MCQ) | 10,294 |
+| Review Questions (MCQ) | 10,502 |
 | Lab Assignment | 360 |
-| References | 13,948 |
+| References | 14,040 |
 
 ### Chapter 18: Privacy, Law, and Information Governance
 
