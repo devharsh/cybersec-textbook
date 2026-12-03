@@ -16,7 +16,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 2: Cryptography | 83,291 | 17,814 | 166.6 |
 | Chapter 3: Networking and Network Attacks | 20,137 | 960 | 40.3 |
 | Chapter 4: Social Engineering and the Human Element | 12,503 | 1,000 | 25.0 |
-| Chapter 5: Risk Management | 21,824 | 1,443 | 43.6 |
+| Chapter 5: Risk Management | 22,955 | 1,996 | 45.9 |
 | Chapter 6: Penetration Testing Methodology | 10,187 | 265 | 20.4 |
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 7,950 | 464 | 15.9 |
 | Chapter 8: Scanning and Enumeration | 13,062 | 2,590 | 26.1 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **591,755** | **61,511** | **1184** |
+| **TOTAL** | **592,886** | **62,064** | **1186** |
 
 ## Detailed Word Count by Section
 
@@ -327,12 +327,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 5: Risk Management
 
-*21,824 markdown words (43.6 pages); 1,443 code words.*
+*22,955 markdown words (45.9 pages); 1,996 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 252 |
-| Key Terms | 507 |
+| Learning Objectives | 295 |
+| Key Terms | 565 |
 | 5.1 Risk as the Organizing Principle of Security | 395 |
 | 5.2 The Vocabulary of Risk | 607 |
 | 5.3 The Risk-Management Lifecycle | 394 |
@@ -344,6 +344,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Random, Stochastic, Aleatoric, and Intermittent | 1,538 |
 | 5.7 Risk Treatment | 975 |
 |     A Worked Analogy: The Skateboard and the Scraped Knee | 2,911 |
+|     Five Names, One Choice: Treatment Across Frameworks, and What Insurance Cannot Take | 758 |
 | 5.8 Threat Modeling | 821 |
 |     STRIDE per Element and the Seven Stages of PASTA | 646 |
 | 5.9 Risk Frameworks and Standards | 329 |
@@ -369,10 +370,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 242 |
 | Why This Matters | 164 |
 | News in Focus: Repeat Breaches at Neiman Marcus | 573 |
-| Review Questions (MCQ) | 929 |
-|     Answer Key | 54 |
+| Review Questions (MCQ) | 1,097 |
+|     Answer Key | 62 |
 | Lab Assignment | 242 |
-| References | 786 |
+| References | 882 |
 
 ### Chapter 6: Penetration Testing Methodology
 

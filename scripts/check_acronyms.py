@@ -771,6 +771,8 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q160"): "question number",
     ("05_risk", "BBC"): "name of the British broadcaster in a case study",
     ("05_risk", "CL0P"): "ransomware group name in an advisory title in a reference",
+    ("05_risk", "Y5381"): "Lloyd's market bulletin number",
+    ("05_risk", "HM"): "His Majesty's, in the name HM Treasury in a reference",
     ("17_emerging", "NF4"): "data type name; the chapter expands it as 4-bit NormalFloat at first use",
     ("17_emerging", "IA3"): "method name; the chapter gives its expansion, Infused Adapter by Inhibiting and Amplifying Inner Activations",
     ("17_emerging", "Q161"): "question number",
