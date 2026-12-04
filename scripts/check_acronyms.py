@@ -826,6 +826,8 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q196"): "question number",
     ("17_emerging", "Q197"): "question number",
     ("17_emerging", "Q198"): "question number",
+    ("17_emerging", "Q199"): "question number",
+    ("17_emerging", "Q200"): "question number",
     ("17_emerging", "C0045"): "MITRE campaign identifier for ShadowRay",
     ("17_emerging", "H100"): "NVIDIA GPU model name, Hopper generation",
     ("17_emerging", "H200"): "NVIDIA GPU model name, Hopper generation",
