@@ -150,9 +150,9 @@ s.arrow([(432, 226), (600, 288)], None, BLUE, step=1, both=True, width=2.6)
 s.text(430, 282, "SQL queries", 13, BLUE, "bold", "start", step=1)
 s.arrow([(430, 190), (872, 190)], "charge card", BLUE, step=1, both=True, width=2.6, label_at=.6)
 s.badge(1, 52, 146, step=1); s.badge(2, 752, 76, step=2)
-for (bx, by), n in [((250, 190), "A"), ((540, 266), "B"), ((770, 190), "C")]:
+for (bx, by), n in [((250, 166), "A"), ((540, 292), "B"), ((770, 166), "C")]:   # on each boundary, beside the flow it marks
     s.circle(bx, by, 13, "#ffffff", RED, 2.4, step=3); s.text(bx, by + 5, n, 13, RED, "bold", step=3)
-s.badge(3, 250, 222, step=3)
+s.badge(3, 222, 146, step=3)
 rows = [("S", "Spoofing", "authentication, MFA"), ("T", "Tampering", "integrity checks, TLS"), ("R", "Repudiation", "logging, signatures"),
         ("I", "Information disclosure", "encryption, access control"), ("D", "Denial of service", "rate limits, redundancy"), ("E", "Elevation of privilege", "authorization, least privilege")]
 s.text(40, 420, "At each crossing (A, B, C) ask all six STRIDE questions:", 14, INK, "bold", "start", step=4); s.badge(4, 24, 414, step=4)

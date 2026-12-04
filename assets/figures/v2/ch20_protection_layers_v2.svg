@@ -70,35 +70,35 @@
 <g class="st s6"><rect x="40.0" y="60.0" width="640.0" height="460.0" rx="14" fill="#efe1d1" fill-opacity="1" stroke="#2b3138" stroke-width="1.4"/></g>
 <g class="st s6"><use href="#i-factory" x="59.0" y="73.0" width="26" height="26"/></g>
 <g class="st s6"><text x="92.0" y="92.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">Physical containment: dike, bund, flare</text></g>
-<g class="st s6"><circle cx="660" cy="78.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="660.0" y="82.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 <g class="st s5"><rect x="82.0" y="94.4" width="556.0" height="391.1" rx="14" fill="#e6ddd3" fill-opacity="1" stroke="#2b3138" stroke-width="1.4"/></g>
 <g class="st s5"><use href="#i-gear" x="101.0" y="107.4" width="26" height="26"/></g>
 <g class="st s5"><text x="134.0" y="126.4" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">Mechanical relief: rupture disc, relief valve</text></g>
-<g class="st s5"><circle cx="618" cy="112.44" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="618.0" y="117.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s4"><rect x="124.0" y="128.9" width="472.0" height="322.2" rx="14" fill="#f5d5c4" fill-opacity="1" stroke="#2b3138" stroke-width="2.4"/></g>
 <g class="st s4"><use href="#i-shield" x="143.0" y="141.9" width="26" height="26"/></g>
 <g class="st s4"><text x="176.0" y="160.9" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="start">Safety instrumented system (SIS)</text></g>
-<g class="st s4"><circle cx="576" cy="146.88" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="576.0" y="151.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s3"><rect x="166.0" y="163.3" width="388.0" height="253.4" rx="14" fill="#d6e4f0" fill-opacity="1" stroke="#2b3138" stroke-width="1.4"/></g>
 <g class="st s3"><use href="#i-hmi" x="185.0" y="176.3" width="26" height="26"/></g>
 <g class="st s3"><text x="218.0" y="195.3" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">Alarm plus operator response</text></g>
-<g class="st s3"><circle cx="534" cy="181.32" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="534.0" y="185.9" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s2"><rect x="208.0" y="197.8" width="304.0" height="184.5" rx="14" fill="#c9dff0" fill-opacity="1" stroke="#2b3138" stroke-width="1.4"/></g>
 <g class="st s2"><use href="#i-plc" x="227.0" y="210.8" width="26" height="26"/></g>
 <g class="st s2"><text x="260.0" y="229.8" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">Basic process control system loop</text></g>
-<g class="st s2"><circle cx="492" cy="215.76" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="492.0" y="220.4" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s1"><rect x="250.0" y="232.2" width="220.0" height="115.6" rx="14" fill="#b5d6ec" fill-opacity="1" stroke="#2b3138" stroke-width="1.4"/></g>
 <g class="st s1"><use href="#i-database" x="269.0" y="245.2" width="26" height="26"/></g>
 <g class="st s1"><text x="302.0" y="264.2" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">The process</text></g>
-<g class="st s1"><circle cx="450" cy="250.2" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="450.0" y="254.8" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s7"><use href="#i-attacker" x="865.0" y="195.0" width="70" height="70"/></g>
-<g class="st s7"><path d="M860.0 240.0 L600.0 200.0" fill="none" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s7"><path d="M860.0 240.0 L602.0 200.3" fill="none" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
 <g class="st s7"><text x="780.0" y="300.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="start">The SIS is the last programmable layer,</text></g>
 <g class="st s7"><text x="780.0" y="320.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="start">and the last one an attacker</text></g>
 <g class="st s7"><text x="780.0" y="340.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="start">can reach over a network.</text></g>
-<g class="st s7"><circle cx="940" cy="180" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="940.0" y="184.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
 <g class="st s7"><text x="780.0" y="400.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">The outer mechanical and physical layers</text></g>
 <g class="st s7"><text x="780.0" y="418.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">need no electricity and no logic.</text></g>
 <g class="st s8"><text x="550.0" y="548.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle" font-style="italic">Each layer is credited only if it is independent of the layers around it (IEC 61511-1 clause 11.2.4 for the control system and the SIS).</text></g>
+<g class="st s6"><circle cx="660" cy="78.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="660.0" y="82.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+<g class="st s5"><circle cx="618" cy="112.44" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="618.0" y="117.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s4"><circle cx="576" cy="146.88" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="576.0" y="151.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s3"><circle cx="534" cy="181.32" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="534.0" y="185.9" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s2"><circle cx="492.0" cy="249.8" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="492.0" y="254.4" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s1"><circle cx="450" cy="250.2" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="450.0" y="254.8" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s7"><circle cx="940" cy="180" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="940.0" y="184.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
 <g class="st s8"><circle cx="184.3" cy="543.7" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="184.3" y="548.3" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">8</text></g>
 </svg>

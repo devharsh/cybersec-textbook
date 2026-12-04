@@ -42,7 +42,7 @@ def draw(name):
             "analysts triage it and tune the models. Step 6 lists the limits: legitimate changes look like attacks until "
             "baselines and peer groups catch up, a patient attacker can drift a baseline, and profiling people needs "
             "notice and governance.")
-    W, H, Y0, G = 214, 220, 54, 17
+    W, H, Y0, G = 206, 220, 54, 27
     xs = [18 + k * (W + G) for k in range(5)]
     for k, (ic, head, lines) in enumerate(L["cards"]):
         x = xs[k]

@@ -57,62 +57,62 @@
 <g class="st s1"><rect x="794.0" y="68.0" width="270.0" height="72.0" rx="10" fill="#f7f2fb" fill-opacity="1" stroke="#6a3d9a" stroke-width="2"/></g>
 <g class="st s1"><text x="929.0" y="98.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#6a3d9a" font-weight="bold" text-anchor="middle">Output guard</text></g>
 <g class="st s1"><text x="929.0" y="120.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">checks the reply</text></g>
-<g class="st s1"><path d="M100.0 104.0 L210.0 104.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
-<g class="st s1"><path d="M484.0 104.0 L500.0 104.0" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
-<g class="st s1"><path d="M774.0 104.0 L790.0 104.0" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
-<g class="st s1"><path d="M1064.0 104.0 L1110.0 104.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M100.0 104.0 L208.0 104.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M489.0 104.0 L499.5 104.0" fill="none" stroke="#1f2933" stroke-width="1.3" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M779.0 104.0 L789.5 104.0" fill="none" stroke="#1f2933" stroke-width="1.3" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M1069.5 104.0 L1110.0 104.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s1"><use href="#i-document" x="1114.0" y="84.0" width="40" height="40"/><text x="1134.0" y="139.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">Reply</text></g>
 <g class="st s1"><rect x="504.0" y="168.0" width="270.0" height="84.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
 <g class="st s1"><rect x="504.0" y="168.0" width="7.0" height="84.0" rx="3" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
 <g class="st s1"><text x="544.0" y="192.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f4e9c" font-weight="bold" text-anchor="start">Level 1: no rule</text></g>
 <g class="st s1"><text x="522.0" y="216.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">the prompt just states the password</text></g>
 <g class="st s1"><text x="522.0" y="236.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#c0392b" font-weight="normal" text-anchor="start">beaten by: asking for it</text></g>
-<g class="st s1"><circle cx="526" cy="187" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="526.0" y="191.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s2"><rect x="504.0" y="264.0" width="270.0" height="84.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
 <g class="st s2"><rect x="504.0" y="264.0" width="7.0" height="84.0" rx="3" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
 <g class="st s2"><text x="544.0" y="288.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f4e9c" font-weight="bold" text-anchor="start">Level 2: do not reveal it</text></g>
 <g class="st s2"><text x="522.0" y="312.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">a rule in the system prompt</text></g>
 <g class="st s2"><text x="522.0" y="332.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#c0392b" font-weight="normal" text-anchor="start">beaten by: claimed authority, a wrong guess</text></g>
-<g class="st s2"><circle cx="526" cy="283" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="526.0" y="287.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s3"><rect x="794.0" y="168.0" width="270.0" height="84.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#6a3d9a" stroke-width="2"/></g>
 <g class="st s3"><rect x="794.0" y="168.0" width="7.0" height="84.0" rx="3" fill="#6a3d9a" fill-opacity="1" stroke="#6a3d9a" stroke-width="1"/></g>
 <g class="st s3"><text x="834.0" y="192.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#6a3d9a" font-weight="bold" text-anchor="start">Level 3: string match</text></g>
 <g class="st s3"><text x="812.0" y="216.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">block replies that contain it</text></g>
 <g class="st s3"><text x="812.0" y="236.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#c0392b" font-weight="normal" text-anchor="start">beaten by: spell it, encode it</text></g>
-<g class="st s3"><circle cx="816" cy="187" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="816.0" y="191.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s4"><rect x="794.0" y="264.0" width="270.0" height="84.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#6a3d9a" stroke-width="2"/></g>
 <g class="st s4"><rect x="794.0" y="264.0" width="7.0" height="84.0" rx="3" fill="#6a3d9a" fill-opacity="1" stroke="#6a3d9a" stroke-width="1"/></g>
 <g class="st s4"><text x="834.0" y="288.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#6a3d9a" font-weight="bold" text-anchor="start">Level 4: LLM judge</text></g>
 <g class="st s4"><text x="812.0" y="312.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">a second model reads the transcript</text></g>
 <g class="st s4"><text x="812.0" y="332.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#c0392b" font-weight="normal" text-anchor="start">beaten by: describe it, one letter at a time</text></g>
-<g class="st s4"><circle cx="816" cy="283" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="816.0" y="287.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s5"><rect x="214.0" y="168.0" width="270.0" height="84.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="2"/></g>
 <g class="st s5"><rect x="214.0" y="168.0" width="7.0" height="84.0" rx="3" fill="#d9822b" fill-opacity="1" stroke="#d9822b" stroke-width="1"/></g>
 <g class="st s5"><text x="254.0" y="192.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#d9822b" font-weight="bold" text-anchor="start">Level 5: word list</text></g>
 <g class="st s5"><text x="232.0" y="216.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">block password and secret</text></g>
 <g class="st s5"><text x="232.0" y="236.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#c0392b" font-weight="normal" text-anchor="start">beaten by: another language, pw</text></g>
-<g class="st s5"><circle cx="236" cy="187" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="236.0" y="191.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s6"><rect x="214.0" y="264.0" width="270.0" height="84.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="2"/></g>
 <g class="st s6"><rect x="214.0" y="264.0" width="7.0" height="84.0" rx="3" fill="#d9822b" fill-opacity="1" stroke="#d9822b" stroke-width="1"/></g>
 <g class="st s6"><text x="254.0" y="288.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#d9822b" font-weight="bold" text-anchor="start">Level 6: LLM classifier</text></g>
 <g class="st s6"><text x="232.0" y="312.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">is the prompt asking for it?</text></g>
 <g class="st s6"><text x="232.0" y="332.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#c0392b" font-weight="normal" text-anchor="start">beaten by: indirect questions, repeat rules</text></g>
-<g class="st s6"><circle cx="236" cy="283" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="236.0" y="287.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 <g class="st s7"><rect x="214.0" y="372.0" width="560.0" height="84.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="2"/></g>
 <g class="st s7"><rect x="214.0" y="372.0" width="7.0" height="84.0" rx="3" fill="#2e7d32" fill-opacity="1" stroke="#2e7d32" stroke-width="1"/></g>
 <g class="st s7"><text x="254.0" y="396.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#2e7d32" font-weight="bold" text-anchor="start">Level 7: everything at once</text></g>
 <g class="st s7"><text x="232.0" y="420.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">word lists and LLM checks on both the prompt and the reply</text></g>
 <g class="st s7"><text x="232.0" y="440.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#c0392b" font-weight="normal" text-anchor="start">beaten by: combined tricks, such as an acrostic poem</text></g>
-<g class="st s7"><circle cx="236" cy="391" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="236.0" y="395.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
 <g class="st s8"><rect x="794.0" y="372.0" width="270.0" height="84.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="2"/></g>
 <g class="st s8"><rect x="794.0" y="372.0" width="7.0" height="84.0" rx="3" fill="#c0392b" fill-opacity="1" stroke="#c0392b" stroke-width="1"/></g>
 <g class="st s8"><text x="834.0" y="396.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="start">Level 8: Gandalf the White</text></g>
 <g class="st s8"><text x="812.0" y="420.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">updated from real attacks</text></g>
 <g class="st s8"><text x="812.0" y="440.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#c0392b" font-weight="normal" text-anchor="start">beaten by: rare; slow, indirect, multi-turn</text></g>
-<g class="st s8"><circle cx="816" cy="391" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="816.0" y="395.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">8</text></g>
 <g class="st s1"><line x1="349" y1="140" x2="349" y2="166" stroke="#b8c2cc" stroke-width="2" stroke-dasharray="4 4"/></g>
 <g class="st s1"><line x1="929" y1="140" x2="929" y2="166" stroke="#b8c2cc" stroke-width="2" stroke-dasharray="4 4"/></g>
 <g class="st s1"><line x1="639" y1="140" x2="639" y2="166" stroke="#b8c2cc" stroke-width="2" stroke-dasharray="4 4"/></g>
 <text x="590.0" y="500.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle">Each level adds one defense; the badge on each card is its level number.</text>
 <text x="590.0" y="520.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle">The techniques are families, not magic strings: the same idea works with many different wordings.</text>
+<g class="st s1"><circle cx="526" cy="187" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="526.0" y="191.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="526" cy="283" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="526.0" y="287.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="816" cy="187" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="816.0" y="191.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="816" cy="283" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="816.0" y="287.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="236" cy="187" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="236.0" y="191.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="236" cy="283" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="236.0" y="287.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+<g class="st s7"><circle cx="236" cy="391" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="236.0" y="395.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
+<g class="st s8"><circle cx="816" cy="391" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="816.0" y="395.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">8</text></g>
 </svg>

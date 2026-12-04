@@ -59,22 +59,22 @@
 <g class="st s1"><use href="#i-document" x="56.0" y="117.0" width="58" height="58"/></g>
 <g class="st s1"><text x="85.0" y="228.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f4e9c" font-weight="bold" text-anchor="middle">Request</text></g>
 <g class="st s1"><text x="85.0" y="248.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">requirement, scope, reason</text></g>
-<g class="st s2"><path d="M139.0 150.0 L209.0 150.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s2"><path d="M142.5 150.0 L207.0 150.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s2"><circle cx="265" cy="150" r="52" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="3"/></g>
 <g class="st s2"><use href="#i-shield" x="236.0" y="117.0" width="58" height="58"/></g>
 <g class="st s2"><text x="265.0" y="228.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f4e9c" font-weight="bold" text-anchor="middle">Compensating control</text></g>
 <g class="st s2"><text x="265.0" y="248.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">limits the risk meanwhile</text></g>
-<g class="st s3"><path d="M319.0 150.0 L389.0 150.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s3"><path d="M322.5 150.0 L387.0 150.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s3"><circle cx="445" cy="150" r="52" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="3"/></g>
 <g class="st s3"><use href="#i-warning" x="416.0" y="117.0" width="58" height="58"/></g>
 <g class="st s3"><text x="445.0" y="228.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f4e9c" font-weight="bold" text-anchor="middle">Residual risk</text></g>
 <g class="st s3"><text x="445.0" y="248.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">what is left, rated</text></g>
-<g class="st s4"><path d="M499.0 150.0 L569.0 150.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s4"><path d="M502.5 150.0 L567.0 150.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s4"><circle cx="625" cy="150" r="52" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="3"/></g>
 <g class="st s4"><use href="#i-idcard" x="596.0" y="117.0" width="58" height="58"/></g>
 <g class="st s4"><text x="625.0" y="228.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f4e9c" font-weight="bold" text-anchor="middle">Approval</text></g>
 <g class="st s4"><text x="625.0" y="248.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">higher risk, higher approver</text></g>
-<g class="st s5"><path d="M679.0 150.0 L749.0 150.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s5"><path d="M682.5 150.0 L747.0 150.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s5"><circle cx="805" cy="150" r="52" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="3"/></g>
 <g class="st s5"><use href="#i-clock" x="776.0" y="117.0" width="58" height="58"/></g>
 <g class="st s5"><text x="805.0" y="228.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f4e9c" font-weight="bold" text-anchor="middle">Expiry date</text></g>
@@ -82,12 +82,12 @@
 <g class="st s6"><polygon points="1000.0,75.0 1080.0,150.0 1000.0,225.0 920.0,150.0" fill="#f4f6f8" stroke="#52606d" stroke-width="2" fill-opacity="1"/></g>
 <g class="st s6"><text x="1000.0" y="145.9" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">Remediated</text></g>
 <g class="st s6"><text x="1000.0" y="163.9" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">by expiry?</text></g>
-<g class="st s6"><path d="M859.0 150.0 L918.0 150.0" fill="none" stroke="#1f4e9c" stroke-width="2.4" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s6"><path d="M862.5 150.0 L914.0 150.0" fill="none" stroke="#1f4e9c" stroke-width="2.4" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s7"><use href="#i-check" x="980.0" y="310.0" width="40" height="40"/></g>
 <g class="st s7"><text x="1000.0" y="372.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#2e7d32" font-weight="bold" text-anchor="middle">Closed</text></g>
 <g class="st s7"><text x="1000.0" y="392.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">the exception ends</text></g>
-<g class="st s7"><path d="M1000.0 227.0 L1000.0 304.0" fill="none" stroke="#2e7d32" stroke-width="2.4" marker-end="url(#a-2e7d32)" stroke-linejoin="round"/><text x="1008.0" y="269.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">yes</text></g>
-<g class="st s8"><path d="M958.0 187.0 L958.0 300.0 L445.0 300.0 L445.0 266.0" fill="none" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/><text x="774.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">no: re-rate</text></g>
+<g class="st s7"><path d="M1000.0 230.5 L1000.0 304.0" fill="none" stroke="#2e7d32" stroke-width="2.4" marker-end="url(#a-2e7d32)" stroke-linejoin="round"/><text data-al="5" x="1008.0" y="269.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">yes</text></g>
+<g class="st s8"><path d="M958.0 193.5 L958.0 300.0 L445.0 300.0 L445.0 266.0" fill="none" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/><text data-al="6" x="774.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">no: re-rate</text></g>
 <g class="st s8"><text x="550.0" y="410.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle" font-style="italic">No compensating control? Then it is a risk acceptance and should be routed as one.</text></g>
 <g class="st s1"><circle cx="43" cy="108" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="43.0" y="112.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s2"><circle cx="223" cy="108" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="223.0" y="112.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
@@ -96,5 +96,5 @@
 <g class="st s5"><circle cx="763" cy="108" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="763.0" y="112.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s6"><circle cx="945" cy="88" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="945.0" y="92.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 <g class="st s7"><circle cx="1040" cy="300" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="1040.0" y="304.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
-<g class="st s8"><circle cx="700" cy="300" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="700.0" y="304.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">8</text></g>
+<g class="st s8"><circle cx="700.0" cy="326.0" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="700.0" y="330.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">8</text></g>
 </svg>

@@ -76,7 +76,6 @@
 <rect width="1100" height="500" fill="#ffffff"/>
 <text x="550.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">End-to-end encryption and the lawful-access debate</text>
 <g class="st s1"><text x="40.0" y="80.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#2e7d32" font-weight="bold" text-anchor="start">End-to-end encryption</text></g>
-<g class="st s1"><circle cx="24" cy="74" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="24.0" y="78.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s1"><use href="#i-user2-phone" x="85.0" y="125.0" width="70" height="70"/><text x="120.0" y="210.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Alice</text></g>
 <g class="st s1"><use href="#i-user-laptop" x="945.0" y="125.0" width="70" height="70"/><text x="980.0" y="210.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Bob</text></g>
 <g class="st s1"><use href="#i-server" x="515.0" y="125.0" width="70" height="70"/><text x="550.0" y="210.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Messaging service</text><text x="550.0" y="227.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">sees only ciphertext</text></g>
@@ -86,19 +85,21 @@
 <g class="st s1"><use href="#i-lock" x="756.0" y="116.0" width="28" height="28"/></g>
 <line x1="30" y1="260" x2="1070" y2="260" stroke="#d0d6dd" stroke-width="2" stroke-dasharray="6 6"/>
 <g class="st s2"><text x="40.0" y="300.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#d9822b" font-weight="bold" text-anchor="start">Exceptional access (key escrow)</text></g>
-<g class="st s2"><circle cx="24" cy="294" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="24.0" y="298.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s2"><use href="#i-user2-phone" x="85.0" y="345.0" width="70" height="70"/><text x="120.0" y="430.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Alice</text></g>
 <g class="st s2"><use href="#i-user-laptop" x="945.0" y="345.0" width="70" height="70"/><text x="980.0" y="430.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Bob</text></g>
 <g class="st s2"><use href="#i-server" x="515.0" y="345.0" width="70" height="70"/></g>
 <g class="st s2"><path d="M166.0 370.0 L506.0 370.0" fill="none" stroke="#d9822b" stroke-width="2.4" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
 <g class="st s2"><path d="M594.0 370.0 L934.0 370.0" fill="none" stroke="#d9822b" stroke-width="2.4" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
-<g class="st s3"><use href="#i-key" x="530.0" y="280.0" width="40" height="40"/><text x="550.0" y="335.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="bold" text-anchor="middle">escrowed key</text></g>
+<g class="st s3"><use href="#i-key" x="530.0" y="280.0" width="40" height="40"/></g>
+<g class="st s3"><text x="524.0" y="306.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="bold" text-anchor="end">escrowed key</text></g>
 <g class="st s3"><use href="#i-bank" x="335.0" y="435.0" width="50" height="50"/></g>
 <g class="st s3"><text x="420.0" y="466.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="bold" text-anchor="start">authorized access</text></g>
 <g class="st s3"><path d="M530.0 312.0 L380.0 430.0" fill="none" stroke="#d9822b" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
-<g class="st s3"><circle cx="500" cy="290" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="500.0" y="294.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s4"><use href="#i-attacker" x="735.0" y="435.0" width="50" height="50"/></g>
 <g class="st s4"><text x="790.0" y="466.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c0392b" font-weight="bold" text-anchor="start">also a target for attackers</text></g>
-<g class="st s4"><path d="M740.0 440.0 L575.0 316.0" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
-<g class="st s4"><circle cx="720" cy="420" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="720.0" y="424.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s4"><path d="M736.4 437.3 L575.0 316.0" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s1"><circle cx="24" cy="74" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="24.0" y="78.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="24" cy="294" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="24.0" y="298.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="590" cy="288" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="590.0" y="292.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="731.0" cy="400.9" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="731.0" y="405.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 </svg>

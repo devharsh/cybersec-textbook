@@ -83,44 +83,44 @@
 <rect width="1100" height="580" fill="#ffffff"/>
 <text x="550.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">Rules of engagement: the signed document that authorizes and bounds the test</text>
 <g class="st s1"><rect x="420" y="170" width="260" height="260" rx="10" fill="#ffffff" stroke="#1f4e9c" stroke-width="2.2" filter="url(#f-drop)"/><rect x="420" y="170" width="260" height="8" rx="4" fill="#1f4e9c"/><use href="#i-certificate" x="495.0" y="184.0" width="110.0" height="110.0"/><text x="550.0" y="314.4" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#1f4e9c" font-weight="bold" text-anchor="middle">Rules of engagement</text><text x="550.0" y="336.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">signed before any</text><text x="550.0" y="352.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">packet is sent</text></g>
-<g class="st s1"><circle cx="430" cy="180" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="430.0" y="184.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s2"><use href="#i-checklist" x="35.0" y="85.0" width="50" height="50"/></g>
 <g class="st s2"><text x="94.0" y="102.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Scope</text></g>
 <g class="st s2"><text x="94.0" y="122.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">in-scope and out-of-scope</text><text x="94.0" y="137.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">IP lists, targets, vectors</text></g>
-<g class="st s2"><path d="M280.0 110.0 L420.0 228.2" fill="none" stroke="#9aa5b1" stroke-width="1.6" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
+<g class="st s2"><path d="M280.0 110.0 L415.0 224.1" fill="none" stroke="#9aa5b1" stroke-width="1.6" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
 <g class="st s2"><use href="#i-clock" x="35.0" y="225.0" width="50" height="50"/></g>
 <g class="st s2"><text x="94.0" y="242.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Dates and times</text></g>
 <g class="st s2"><text x="94.0" y="262.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">exact windows and locations</text></g>
-<g class="st s2"><path d="M280.0 250.0 L420.0 277.2" fill="none" stroke="#9aa5b1" stroke-width="1.6" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
+<g class="st s2"><path d="M280.0 250.0 L414.6 276.2" fill="none" stroke="#9aa5b1" stroke-width="1.6" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
 <g class="st s3"><use href="#i-laptop" x="35.0" y="365.0" width="50" height="50"/></g>
 <g class="st s3"><text x="94.0" y="382.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Tester source IPs</text></g>
 <g class="st s3"><text x="94.0" y="402.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">so defenders can tell test</text><text x="94.0" y="417.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">traffic from real attacks</text></g>
-<g class="st s3"><path d="M280.0 390.0 L420.0 326.2" fill="none" stroke="#9aa5b1" stroke-width="1.6" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
+<g class="st s3"><path d="M280.0 390.0 L414.5 328.7" fill="none" stroke="#9aa5b1" stroke-width="1.6" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
 <g class="st s3"><use href="#i-headset" x="35.0" y="495.0" width="50" height="50"/></g>
 <g class="st s3"><text x="94.0" y="512.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">One client monitor</text></g>
 <g class="st s3"><text x="94.0" y="532.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">single contact who can</text><text x="94.0" y="547.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">halt the test</text></g>
-<g class="st s3"><path d="M280.0 520.0 L420.0 371.8" fill="none" stroke="#9aa5b1" stroke-width="1.6" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
+<g class="st s3"><path d="M280.0 520.0 L415.2 376.8" fill="none" stroke="#9aa5b1" stroke-width="1.6" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
 <g class="st s4"><use href="#i-warning" x="805.0" y="85.0" width="50" height="50"/></g>
 <g class="st s4"><text x="864.0" y="102.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Allowed techniques?</text></g>
 <g class="st s4"><text x="864.0" y="122.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">DoS, MITM, reboots, physical</text><text x="864.0" y="137.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">entry, social engineering</text></g>
-<g class="st s4"><path d="M780.0 110.0 L680.0 228.2" fill="none" stroke="#9aa5b1" stroke-width="1.6" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
+<g class="st s4"><path d="M780.0 110.0 L684.8 222.5" fill="none" stroke="#9aa5b1" stroke-width="1.6" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
 <g class="st s4"><use href="#i-bug" x="805.0" y="225.0" width="50" height="50"/></g>
 <g class="st s4"><text x="864.0" y="242.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Critical findings</text></g>
 <g class="st s4"><text x="864.0" y="262.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">reported immediately,</text><text x="864.0" y="277.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">not at the end</text></g>
-<g class="st s4"><path d="M780.0 250.0 L680.0 277.2" fill="none" stroke="#9aa5b1" stroke-width="1.6" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
+<g class="st s4"><path d="M780.0 250.0 L685.3 275.8" fill="none" stroke="#9aa5b1" stroke-width="1.6" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
 <g class="st s5"><use href="#i-lock" x="805.0" y="365.0" width="50" height="50"/></g>
 <g class="st s5"><text x="864.0" y="382.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Data handling</text></g>
 <g class="st s5"><text x="864.0" y="402.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">how client data is kept</text><text x="864.0" y="417.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">and destroyed</text></g>
-<g class="st s5"><path d="M780.0 390.0 L680.0 326.2" fill="none" stroke="#9aa5b1" stroke-width="1.6" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
+<g class="st s5"><path d="M780.0 390.0 L685.1 329.5" fill="none" stroke="#9aa5b1" stroke-width="1.6" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
 <g class="st s5"><use href="#i-gear" x="805.0" y="495.0" width="50" height="50"/></g>
 <g class="st s5"><text x="864.0" y="512.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Restoration</text></g>
 <g class="st s5"><text x="864.0" y="532.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">remove artifacts, help</text><text x="864.0" y="547.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">restore systems</text></g>
-<g class="st s5"><path d="M780.0 520.0 L680.0 371.8" fill="none" stroke="#9aa5b1" stroke-width="1.6" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
+<g class="st s5"><path d="M776.4 514.6 L684.8 378.8" fill="none" stroke="#9aa5b1" stroke-width="1.6" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
+<g class="st s6"><use href="#i-cross" x="535.0" y="475.0" width="30" height="30"/></g>
+<g class="st s6"><text x="550.0" y="530.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="middle">Scope creep, testing beyond what was signed, is unauthorized access.</text></g>
+<g class="st s1"><circle cx="430" cy="180" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="430.0" y="184.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s2"><circle cx="20" cy="80" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="20.0" y="84.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s3"><circle cx="20" cy="360" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="20.0" y="364.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s4"><circle cx="800" cy="80" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="800.0" y="84.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s5"><circle cx="800" cy="360" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="800.0" y="364.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s6"><circle cx="520" cy="490" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="520.0" y="494.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
-<g class="st s6"><use href="#i-cross" x="535.0" y="475.0" width="30" height="30"/></g>
-<g class="st s6"><text x="550.0" y="530.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="middle">Scope creep, testing beyond what was signed, is unauthorized access.</text></g>
 </svg>

@@ -16,10 +16,10 @@ x.arrow([(160, 190), (410, 190)], "EAP only", BLUE, step=1, size=13, width=2.6);
 x.icon("lock", 470, 140, 30, step=1); x.text(470, 118, "port blocked for all else", 12, RED, "bold", step=1)
 x.arrow([(530, 190), (812, 190)], "credentials relayed (RADIUS)", BLUE, step=2, size=13, width=2.6, both=True); x.badge(2, 540, 170, step=2)
 x.icon("check", 860, 120, 30, step=3); x.text(860, 100, "accept + health check passed", 12, GREEN, "bold", step=3); x.badge(3, 900, 120, step=3, color=GREEN)
-x.zone(280, 330, 300, 160, "User VLAN", GREEN, "#eef8ef", step=4); x.icon("server", 360, 420, 56, step=4); x.icon("database", 460, 420, 56, step=4)
-x.arrow([(440, 300), (420, 338)], None, GREEN, step=4, width=2.4); x.text(424, 322, "compliant", 12, GREEN, "bold", "end", step=4); x.badge(4, 560, 346, step=4, color=GREEN)
-x.zone(640, 330, 320, 160, "Remediation VLAN", ORANGE, "#fef5e7", step=5); x.icon("gear", 800, 420, 56, "update servers only", step=5, label_size=12)
-x.arrow([(500, 300), (730, 334)], None, ORANGE, step=5, width=2.4); x.text(600, 312, "non-compliant", 12, ORANGE, "bold", "start", step=5); x.badge(5, 942, 346, step=5, color=ORANGE)
+x.zone(280, 350, 300, 150, "User VLAN", GREEN, "#eef8ef", step=4); x.icon("server", 360, 438, 56, step=4); x.icon("database", 460, 438, 56, step=4)
+x.arrow([(440, 300), (410, 346)], None, GREEN, step=4, width=2.4); x.text(410, 330, "compliant", 12, GREEN, "bold", "end", step=4); x.badge(4, 560, 366, step=4, color=GREEN)
+x.zone(640, 350, 320, 150, "Remediation VLAN", ORANGE, "#fef5e7", step=5); x.icon("gear", 800, 432, 56, "update servers only", step=5, label_size=12)
+x.arrow([(500, 300), (700, 346)], None, ORANGE, step=5, width=2.4); x.text(590, 304, "non-compliant", 12, ORANGE, "bold", "start", step=5); x.badge(5, 942, 366, step=5, color=ORANGE)
 x.save(OUT + "ch11_8021x")
 
 # Deception
@@ -80,7 +80,7 @@ n.text(396, 124, "192.168.1.20:52200 -> 203.0.113.5:40002", 13, "#e4e7eb", ancho
 n.arrow([(940, 240), (470, 240)], "reply matches a mapping: forwarded", GREEN, step=4, size=12, width=2.6, label_at=.72, label_dy=20); n.badge(4, 900, 260, step=4, color=GREEN)
 n.badge(2, 460, 180, step=2)
 n.icon("attacker", 980, 380, 64, "unsolicited", step=5, label_size=12)
-n.arrow([(944, 372), (490, 296)], None, RED, step=5, width=2.2, dash=True); n.icon("cross", 516, 300, 26, step=5)
+n.arrow([(944, 372), (532, 303)], None, RED, step=5, width=2.2, dash=True); n.icon("cross", 516, 300, 26, step=5)   # stops at the cross: dropped
 n.text(700, 372, "no mapping: dropped (filtering state)", 13, RED, "bold", step=5); n.badge(5, 940, 330, step=5, color=RED)
 n.rect(40, 430, 1020, 86, "#fff8e1", "#d9a400", 1.6, rx=8, step=6); n.icon("warning", 76, 472, 36, step=6); n.badge(6, 40, 430, step=6, color=ORANGE)
 n.text(108, 464, "RFC 4864: translation alone is not security. A static NAT of all ports to one host leaves it fully exposed;", 13, INK, "bold", "start", step=6)
@@ -99,7 +99,7 @@ v.text(62, 83, "Switch spoofing (DTP)", 14, RED, "bold", "start", step=1)
 v.icon("attacker", 100, 260, 76, "Attacker", step=1); v.icon("switch", 330, 260, 100, "Switch", "port: dynamic desirable", step=1)
 v.arrow([(140, 245), (280, 245)], "DTP: let's trunk", RED, step=2, size=12, width=2.4); v.badge(2, 150, 222, step=2, color=RED)
 for k, (vl, col) in enumerate([("VLAN 100", "#2471a3"), ("VLAN 110", "#16a085"), ("VLAN 140", "#8e44ad")]):
-    v.arrow([(280, 285 + k * 18), (140, 285 + k * 18)], None, col, step=3, width=2.4); v.text(210, 282 + k * 18, vl, 11, col, "bold", step=3)
+    v.arrow([(280, 282 + k * 26), (140, 282 + k * 26)], vl, col, step=3, width=2.4, size=11, label_dy=-6)
 v.text(210, 370, "every allowed VLAN arrives, tagged", 13, RED, "bold", step=3); v.badge(3, 380, 360, step=3, color=RED)
 v.zone(540, 60, 540, 340, "", RED, "#fdf2f1", step=4)
 v.text(582, 83, "Double tagging (one-way)", 14, RED, "bold", "start", step=4)

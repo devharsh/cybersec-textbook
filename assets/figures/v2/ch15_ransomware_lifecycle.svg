@@ -69,47 +69,47 @@
 <g class="st s1"><use href="#i-envelope" x="50.0" y="116.0" width="60" height="60"/></g>
 <g class="st s1"><text x="80.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#d9822b" font-weight="bold" text-anchor="middle">Initial access</text></g>
 <g class="st s1"><text x="80.0" y="250.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">phishing, exposed</text><text x="80.0" y="265.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">service</text></g>
-<g class="st s1"><circle cx="36" cy="106" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="36.0" y="110.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
-<g class="st s2"><path d="M136.0 150.0 L179.0 150.0" fill="none" stroke="#d9822b" stroke-width="2.6" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
+<g class="st s2"><path d="M139.5 150.0 L177.0 150.0" fill="none" stroke="#d9822b" stroke-width="2.6" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
 <g class="st s2"><circle cx="237" cy="150" r="54" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="3.2"/></g>
 <g class="st s2"><use href="#i-gear" x="207.0" y="116.0" width="60" height="60"/></g>
 <g class="st s2"><text x="237.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#d9822b" font-weight="bold" text-anchor="middle">Execute,</text><text x="237.0" y="247.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#d9822b" font-weight="bold" text-anchor="middle">persist</text></g>
 <g class="st s2"><text x="237.0" y="268.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle"></text></g>
-<g class="st s2"><circle cx="193" cy="106" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="193.0" y="110.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
-<g class="st s3"><path d="M293.0 150.0 L336.0 150.0" fill="none" stroke="#d9822b" stroke-width="2.6" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
+<g class="st s3"><path d="M296.5 150.0 L334.0 150.0" fill="none" stroke="#d9822b" stroke-width="2.6" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
 <g class="st s3"><circle cx="394" cy="150" r="54" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="3.2"/></g>
 <g class="st s3"><use href="#i-nodes" x="364.0" y="116.0" width="60" height="60"/></g>
 <g class="st s3"><text x="394.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#d9822b" font-weight="bold" text-anchor="middle">Escalate,</text><text x="394.0" y="247.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#d9822b" font-weight="bold" text-anchor="middle">spread</text></g>
 <g class="st s3"><text x="394.0" y="268.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle"></text></g>
-<g class="st s3"><circle cx="350" cy="106" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="350.0" y="110.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
-<g class="st s4"><path d="M450.0 150.0 L493.0 150.0" fill="none" stroke="#d9822b" stroke-width="2.6" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
+<g class="st s4"><path d="M453.5 150.0 L491.0 150.0" fill="none" stroke="#d9822b" stroke-width="2.6" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
 <g class="st s4"><circle cx="551" cy="150" r="54" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="3.2"/></g>
 <g class="st s4"><use href="#i-cloud" x="521.0" y="116.0" width="60" height="60"/></g>
 <g class="st s4"><text x="551.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="middle">Exfiltrate</text></g>
 <g class="st s4"><text x="551.0" y="250.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">data stolen first</text></g>
-<g class="st s4"><circle cx="507" cy="106" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="507.0" y="110.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
-<g class="st s5"><path d="M607.0 150.0 L650.0 150.0" fill="none" stroke="#c0392b" stroke-width="2.6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s5"><path d="M610.5 150.0 L648.0 150.0" fill="none" stroke="#c0392b" stroke-width="2.6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
 <g class="st s5"><circle cx="708" cy="150" r="54" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="3.2"/></g>
 <g class="st s5"><use href="#i-database" x="678.0" y="116.0" width="60" height="60"/></g>
 <g class="st s5"><text x="708.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="middle">Disable backups</text><text x="708.0" y="247.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="middle">and tools</text></g>
 <g class="st s5"><text x="708.0" y="268.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle"></text></g>
-<g class="st s5"><circle cx="664" cy="106" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="664.0" y="110.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
-<g class="st s6"><path d="M764.0 150.0 L807.0 150.0" fill="none" stroke="#c0392b" stroke-width="2.6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s6"><path d="M767.5 150.0 L805.0 150.0" fill="none" stroke="#c0392b" stroke-width="2.6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
 <g class="st s6"><circle cx="865" cy="150" r="54" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="3.2"/></g>
 <g class="st s6"><use href="#i-lock" x="835.0" y="116.0" width="60" height="60"/></g>
 <g class="st s6"><text x="865.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="middle">Encrypt</text></g>
 <g class="st s6"><text x="865.0" y="250.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">everything</text></g>
-<g class="st s6"><circle cx="821" cy="106" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="821.0" y="110.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
-<g class="st s7"><path d="M921.0 150.0 L964.0 150.0" fill="none" stroke="#c0392b" stroke-width="2.6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s7"><path d="M924.5 150.0 L962.0 150.0" fill="none" stroke="#c0392b" stroke-width="2.6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
 <g class="st s7"><circle cx="1022" cy="150" r="54" fill="#ffffff" fill-opacity="1" stroke="#922b21" stroke-width="3.2"/></g>
 <g class="st s7"><use href="#i-money" x="992.0" y="116.0" width="60" height="60"/></g>
 <g class="st s7"><text x="1022.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#922b21" font-weight="bold" text-anchor="middle">Ransom +</text><text x="1022.0" y="247.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#922b21" font-weight="bold" text-anchor="middle">leak threat</text></g>
 <g class="st s7"><text x="1022.0" y="268.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">double extortion</text></g>
-<g class="st s7"><circle cx="978" cy="106" r="12" fill="#922b21" stroke="#fff" stroke-width="2"/><text x="978.0" y="110.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
 <g class="st s8"><rect x="30.0" y="310.0" width="1040.0" height="100.0" rx="8" fill="#e8f5e9" fill-opacity="1" stroke="#2e7d32" stroke-width="1.6"/></g>
 <g class="st s8"><use href="#i-shield" x="48.0" y="338.0" width="44" height="44"/></g>
-<g class="st s8"><circle cx="30" cy="310" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="30.0" y="314.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">8</text></g>
 <g class="st s8"><text x="104.0" y="344.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="start">Defenses by stage: phishing-resistant MFA and training; patching and least privilege; EDR to catch staging;</text></g>
 <g class="st s8"><text x="104.0" y="366.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="start">and, decisively, tested offline or immutable backups. Paying funds the ecosystem, may be legally restricted,</text></g>
 <g class="st s8"><text x="104.0" y="388.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="start">and does not guarantee recovery.</text></g>
+<g class="st s1"><circle cx="36" cy="106" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="36.0" y="110.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="193" cy="106" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="193.0" y="110.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="350" cy="106" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="350.0" y="110.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="507" cy="106" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="507.0" y="110.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="664" cy="106" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="664.0" y="110.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="821" cy="106" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="821.0" y="110.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+<g class="st s7"><circle cx="978" cy="106" r="12" fill="#922b21" stroke="#fff" stroke-width="2"/><text x="978.0" y="110.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
+<g class="st s8"><circle cx="30" cy="310" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="30.0" y="314.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">8</text></g>
 </svg>

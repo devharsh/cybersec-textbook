@@ -93,7 +93,7 @@ for i, (ic, name, sub, y) in enumerate(ap):
     p.badge(2 + i, 260, y - 40, step=2 + i)
 p.icon("warning", 750, 220, 60, "Output", "alert or classification", step=5); p.icon("user", 950, 220, 70, "Analyst triage", step=6)
 p.arrow([(784, 220), (908, 220)], None, ORANGE, step=6, width=2.6); p.badge(5, 720, 160, step=5, color=ORANGE); p.badge(6, 990, 160, step=6, color=ORANGE)
-p.arrow([(950, 288), (950, 420), (430, 420), (430, 372)], "feedback: retrain models, update rules", GREEN, step=7, dash=True, width=2.4, label_at=.36)
+p.arrow([(950, 288), (950, 420), (430, 420), (430, 372)], "feedback: retrain models, update rules", GREEN, step=7, dash=True, width=2.4, label_at=.5)
 p.badge(7, 690, 420, step=7, color=GREEN)
 p.save(OUT + "ch17_detection_pipeline")
 
@@ -129,9 +129,9 @@ f = Fig(1100, 520, "Training without pooling the data: federated learning and sp
 f.zone(20, 60, 520, 400, "Federated learning", BLUE, "#eef5fc", step=1)
 for k, (lab, y) in enumerate([("Client A", 150), ("Client B", 330)]):
     f.icon("database", 90, y, 56, lab + " data", step=1, label_size=12); f.icon("chip", 210, y, 50, "local update", step=2, label_size=12)
-    f.arrow([(120, y), (184, y)], None, BLUE, step=2, width=2); f.arrow([(238, y), (368, 222 + (y - 240) * 0.1)], None, BLUE, step=3, width=2.2)
+    f.arrow([(120, y), (184, y)], None, BLUE, step=2, width=2); f.arrow([(238, y), (370, 220 + (y - 240) * 0.09)], None, BLUE, step=3, width=2.2)
 f.text(150, 248, "updates only,", 12, BLUE, "bold", step=3); f.text(150, 264, "no raw data", 12, BLUE, "bold", step=3)
-f.icon("lock", 400, 220, 56, "Secure aggregation", step=3); f.icon("nodes", 400, 350, 56, "Global model", step=4)
+f.icon("lock", 400, 220, 56, step=3); f.text(420, 263, "Secure aggregation", 13, INK, "bold", step=3); f.icon("nodes", 400, 350, 56, "Global model", step=4)
 f.arrow([(400, 268), (400, 318)], None, BLUE, step=4, width=2.4)
 f.badge(1, 522, 76, step=1); f.badge(2, 180, 100, step=2); f.badge(3, 350, 180, step=3); f.badge(4, 450, 330, step=4)
 f.text(270, 444, "updates can still leak: add DP or HE", 12, RED, "bold", step=4)

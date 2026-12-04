@@ -56,21 +56,16 @@
 <text x="1050.0" y="216.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="bold" text-anchor="end">time</text>
 <g class="st s1"><use href="#i-database" x="220.0" y="110.0" width="60" height="60"/></g>
 <g class="st s1"><text x="250.0" y="218.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f4e9c" font-weight="bold" text-anchor="middle">last good backup</text></g>
-<g class="st s1"><circle cx="210" cy="104" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="210.0" y="108.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s2"><use href="#i-warning" x="472.0" y="110.0" width="56" height="56"/></g>
 <g class="st s2"><text x="500.0" y="218.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="middle">disaster strikes</text></g>
-<g class="st s2"><circle cx="460" cy="104" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="460.0" y="108.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s4"><use href="#i-server" x="790.0" y="110.0" width="60" height="60"/></g>
 <g class="st s4"><text x="820.0" y="218.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#2e7d32" font-weight="bold" text-anchor="middle">service restored</text></g>
 <g class="st s3"><rect x="250.0" y="234.0" width="250.0" height="34.0" rx="6" fill="#fdecea" fill-opacity="1" stroke="#c0392b" stroke-width="1.6"/></g>
 <g class="st s3"><text x="375.0" y="256.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="middle">RPO: data lost (backup gap)</text></g>
-<g class="st s3"><circle cx="236" cy="251" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="236.0" y="255.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s4"><rect x="500.0" y="234.0" width="320.0" height="34.0" rx="6" fill="#fff3e0" fill-opacity="1" stroke="#d9822b" stroke-width="1.6"/></g>
 <g class="st s4"><text x="660.0" y="256.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#d9822b" font-weight="bold" text-anchor="middle">RTO: downtime until restored</text></g>
-<g class="st s4"><circle cx="836" cy="251" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="836.0" y="255.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s5"><rect x="500.0" y="276.0" width="480.0" height="30.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#8e44ad" stroke-width="1.6" stroke-dasharray="6 4"/></g>
 <g class="st s5"><text x="740.0" y="296.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8e44ad" font-weight="bold" text-anchor="middle">MTD: the most total outage the function can survive</text></g>
-<g class="st s5"><circle cx="980" cy="276" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="980.0" y="280.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s3"><text x="375.0" y="324.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle" font-style="italic">shorter RPO = more frequent backups</text></g>
 <g class="st s4"><text x="660.0" y="324.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle" font-style="italic">shorter RTO = faster, costlier recovery</text></g>
 <g class="st s6"><rect x="60.0" y="360.0" width="310.0" height="170.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#2f6fae" stroke-width="2.2"/></g>
@@ -78,14 +73,12 @@
 <g class="st s6"><text x="215.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#2f6fae" font-weight="bold" text-anchor="middle">Cold site</text></g>
 <g class="st s6"><text x="215.0" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">space and power only</text></g>
 <g class="st s6"><text x="215.0" y="516.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle" font-style="italic">cheapest, slowest to bring up</text></g>
-<g class="st s6"><circle cx="352" cy="360" r="12" fill="#2f6fae" stroke="#fff" stroke-width="2"/><text x="352.0" y="364.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 <g class="st s7"><rect x="400.0" y="360.0" width="310.0" height="170.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="2.2"/></g>
 <g class="st s7"><use href="#i-factory" x="422.0" y="392.0" width="56" height="56"/></g>
 <g class="st s7"><use href="#i-server" x="482.0" y="392.0" width="56" height="56"/></g>
 <g class="st s7"><text x="555.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#d9822b" font-weight="bold" text-anchor="middle">Warm site</text></g>
 <g class="st s7"><text x="555.0" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">some hardware ready</text></g>
 <g class="st s7"><text x="555.0" y="516.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle" font-style="italic">moderate cost and speed</text></g>
-<g class="st s7"><circle cx="692" cy="360" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="692.0" y="364.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
 <g class="st s8"><rect x="740.0" y="360.0" width="310.0" height="170.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="2.2"/></g>
 <g class="st s8"><use href="#i-factory" x="762.0" y="392.0" width="56" height="56"/></g>
 <g class="st s8"><use href="#i-server" x="822.0" y="392.0" width="56" height="56"/></g>
@@ -93,5 +86,12 @@
 <g class="st s8"><text x="895.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#c0392b" font-weight="bold" text-anchor="middle">Hot site</text></g>
 <g class="st s8"><text x="895.0" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">fully equipped, data mirrored</text></g>
 <g class="st s8"><text x="895.0" y="516.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle" font-style="italic">fast, nearly instant; costly</text></g>
+<g class="st s1"><circle cx="210" cy="104" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="210.0" y="108.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="460" cy="104" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="460.0" y="108.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="236" cy="251" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="236.0" y="255.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="836" cy="251" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="836.0" y="255.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="980" cy="276" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="980.0" y="280.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="352" cy="360" r="12" fill="#2f6fae" stroke="#fff" stroke-width="2"/><text x="352.0" y="364.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+<g class="st s7"><circle cx="692" cy="360" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="692.0" y="364.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
 <g class="st s8"><circle cx="1032" cy="360" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="1032.0" y="364.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">8</text></g>
 </svg>

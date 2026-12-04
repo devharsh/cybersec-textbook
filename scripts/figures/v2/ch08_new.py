@@ -138,7 +138,7 @@ c = Fig(1100, 560, "Continuous threat exposure management: scanning becomes a lo
         "what matters, discovery of assets and exposures, prioritization by real-world exploitability and business impact, "
         "validation that an exposure is reachable and dangerous, and mobilization of remediation.")
 cx, cy, R = 720, 300, 180
-c.circle(cx, cy, R, "none", "#c5ccd3", 3)
+c.circle(cx, cy, R, "none", "#c5ccd3", 3, bg=True)
 c.icon("shield", cx, cy - 6, 80, "CTEM")
 st = [("Scoping", "what matters most", "checklist", BLUE), ("Discovery", "assets and exposures", "search", "#16a085"),
       ("Prioritization", "exploitability, impact", "warning", ORANGE), ("Validation", "really reachable?", "check", RED), ("Mobilization", "fix and verify", "gear", PURPLE)]

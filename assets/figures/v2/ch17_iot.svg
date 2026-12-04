@@ -103,7 +103,6 @@
 <g class="st s1"><use href="#i-gear" x="322.0" y="92.0" width="56" height="56"/><text x="350.0" y="163.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="bold" text-anchor="middle">Thermostat</text></g>
 <g class="st s1"><use href="#i-hmi" x="452.0" y="92.0" width="56" height="56"/><text x="480.0" y="163.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="bold" text-anchor="middle">Medical device</text></g>
 <g class="st s1"><use href="#i-plc" x="582.0" y="92.0" width="56" height="56"/><text x="610.0" y="163.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="bold" text-anchor="middle">Industrial sensor</text></g>
-<g class="st s1"><circle cx="30" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="30.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s2"><use href="#i-warning" x="69.0" y="199.0" width="22" height="22"/></g>
 <g class="st s2"><text x="96.0" y="215.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#d9822b" font-weight="bold" text-anchor="start">no patch mechanism</text></g>
 <g class="st s2"><use href="#i-warning" x="239.0" y="199.0" width="22" height="22"/></g>
@@ -112,10 +111,8 @@
 <g class="st s2"><text x="436.0" y="215.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#d9822b" font-weight="bold" text-anchor="start">no screen or keyboard</text></g>
 <g class="st s2"><use href="#i-warning" x="579.0" y="199.0" width="22" height="22"/></g>
 <g class="st s2"><text x="606.0" y="215.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#d9822b" font-weight="bold" text-anchor="start">in service 10 to 20 years</text></g>
-<g class="st s2"><circle cx="30" cy="200" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="30.0" y="204.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s3"><use href="#i-attacker" x="55.0" y="325.0" width="70" height="70"/><text x="90.0" y="410.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Mirai, 2016</text></g>
 <g class="st s3"><text x="90.0" y="430.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c0392b" font-weight="bold" text-anchor="middle">logs in with admin / admin</text></g>
-<g class="st s3"><circle cx="40" cy="310" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="40.0" y="314.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s3"><use href="#i-camera" x="238.0" y="298.0" width="44" height="44"/></g>
 <g class="st s3"><use href="#i-bug" x="268.0" y="298.0" width="16" height="16"/></g>
 <g class="st s3"><use href="#i-camera" x="308.0" y="298.0" width="44" height="44"/></g>
@@ -134,11 +131,14 @@
 <g class="st s4"><path d="M450.0 320.0 L672.0 350.0" fill="none" stroke="#c0392b" stroke-width="2.4" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
 <g class="st s4"><path d="M450.0 350.0 L672.0 350.0" fill="none" stroke="#c0392b" stroke-width="2.4" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
 <g class="st s4"><path d="M450.0 380.0 L672.0 350.0" fill="none" stroke="#c0392b" stroke-width="2.4" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
-<g class="st s4"><circle cx="680" cy="290" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="680.0" y="294.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s5"><use href="#i-browser" x="900.0" y="300.0" width="60" height="60"/><text x="930.0" y="375.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">major sites</text><text x="930.0" y="392.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">unreachable</text></g>
 <g class="st s5"><use href="#i-cross" x="949.0" y="289.0" width="22" height="22"/></g>
 <g class="st s5"><path d="M762.0 350.0 L896.0 340.0" fill="none" stroke="#52606d" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#a-52606d)" stroke-linejoin="round"/></g>
-<g class="st s5"><circle cx="900" cy="280" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="900.0" y="284.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s6"><text x="550.0" y="500.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle" font-style="italic">Consequences range from nuisance to physical harm: altered drug doses, building and HVAC control.</text></g>
+<g class="st s1"><circle cx="30" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="30.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="30" cy="200" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="30.0" y="204.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="40" cy="310" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="40.0" y="314.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="680" cy="290" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="680.0" y="294.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="900" cy="280" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="900.0" y="284.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s6"><circle cx="241.5" cy="495.3" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="241.5" y="499.9" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 </svg>

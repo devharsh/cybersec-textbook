@@ -38,7 +38,7 @@ c = Fig(1000, 600, "The incident response lifecycle: six phases and a feedback l
         "Preparation, identification, containment, eradication, recovery, and lessons learned, in a cycle. Lessons learned feeds back "
         "into preparation, so each incident makes the next response faster.")
 cx, cy, R = 500, 320, 200
-c.circle(cx, cy, R, "none", "#c5ccd3", 3); c.icon("shield", cx, cy - 8, 90, "Incident response")
+c.circle(cx, cy, R, "none", "#c5ccd3", 3, bg=True); c.icon("shield", cx, cy - 8, 90, "Incident response")
 ph = [("Preparation", "team, playbooks, tools", "checklist", BLUE), ("Identification", "is it real? how big?", "search", "#16a085"),
       ("Containment", "stop the spread", "firewall", ORANGE), ("Eradication", "remove the cause", "trash", RED),
       ("Recovery", "restore, monitor", "gear", GREEN), ("Lessons learned", "fix the gaps", "logbook", PURPLE)]
@@ -77,7 +77,7 @@ for i, (ic, a, b) in enumerate(aft):
     xx = 80 + i * 250; l.icon(ic, xx, 340, 56, step=7 + i); l.text(xx + 44, 336, a, 15, GREEN, "bold", "start", step=7 + i); l.text(xx + 44, 356, b, 12, INK, anchor="start", step=7 + i)
     l.badge(7 + i, xx - 40, 310, step=7 + i, color=GREEN)
     if i < 3: l.arrow([(xx + 160, 340), (xx + 210, 340)], None, GREEN, step=8 + i, width=2.2)
-l.rect(40, 420, 1020, 70, "#fff8e1", "#d9a400", 1.6, rx=8, step=11); l.icon("warning", 76, 455, 32, step=11)
+l.rect(40, 420, 1020, 70, "#fff8e1", "#d9a400", 1.6, rx=8, step=11); l.icon("warning", 76, 455, 32, step=11); l.badge(11, 40, 420, step=11, color=ORANGE)
 l.text(106, 450, "The responders say they were partly lucky and skipped steps they later formalized:", 13, INK, "bold", "start", step=11)
 l.text(106, 470, "breaches start with people, process beats panic, and recovery depends on backups made long before.", 13, INK, "bold", "start", step=11)
 l.save(OUT + "ch14_locky")

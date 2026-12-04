@@ -58,39 +58,39 @@
 <g class="st s1"><use href="#i-chip" x="68.0" y="69.0" width="44" height="44"/></g>
 <g class="st s1"><text x="126.0" y="88.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#c0392b" font-weight="bold" text-anchor="start">1. CPU registers and cache</text></g>
 <g class="st s1"><text x="126.0" y="108.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">gone in nanoseconds</text></g>
-<g class="st s1"><circle cx="1042" cy="76" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="1042.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s2"><rect x="100.0" y="132.0" width="960.0" height="62.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d35400" stroke-width="2.4"/></g>
 <g class="st s2"><rect x="100.0" y="132.0" width="10.0" height="62.0" rx="4" fill="#d35400" fill-opacity="1" stroke="#d35400" stroke-width="1"/></g>
 <g class="st s2"><use href="#i-memory" x="128.0" y="141.0" width="44" height="44"/></g>
 <g class="st s2"><text x="186.0" y="160.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#d35400" font-weight="bold" text-anchor="start">2. RAM: processes, connections, keys</text></g>
 <g class="st s2"><text x="186.0" y="180.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">gone at power-off</text></g>
-<g class="st s2"><circle cx="1042" cy="148" r="12" fill="#d35400" stroke="#fff" stroke-width="2"/><text x="1042.0" y="152.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s3"><rect x="160.0" y="204.0" width="900.0" height="62.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#e67e22" stroke-width="2.4"/></g>
 <g class="st s3"><rect x="160.0" y="204.0" width="10.0" height="62.0" rx="4" fill="#e67e22" fill-opacity="1" stroke="#e67e22" stroke-width="1"/></g>
 <g class="st s3"><use href="#i-database" x="188.0" y="213.0" width="44" height="44"/></g>
 <g class="st s3"><text x="246.0" y="232.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#e67e22" font-weight="bold" text-anchor="start">3. Disk, swap, hibernation file</text></g>
 <g class="st s3"><text x="246.0" y="252.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">survives reboot, can be overwritten</text></g>
-<g class="st s3"><circle cx="1042" cy="220" r="12" fill="#e67e22" stroke="#fff" stroke-width="2"/><text x="1042.0" y="224.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s4"><rect x="220.0" y="276.0" width="840.0" height="62.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d4ac0d" stroke-width="2.4"/></g>
 <g class="st s4"><rect x="220.0" y="276.0" width="10.0" height="62.0" rx="4" fill="#d4ac0d" fill-opacity="1" stroke="#d4ac0d" stroke-width="1"/></g>
 <g class="st s4"><use href="#i-logbook" x="248.0" y="285.0" width="44" height="44"/></g>
 <g class="st s4"><text x="306.0" y="304.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#d4ac0d" font-weight="bold" text-anchor="start">4. Remote logs and monitoring data</text></g>
 <g class="st s4"><text x="306.0" y="324.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">rotates on a schedule</text></g>
-<g class="st s4"><circle cx="1042" cy="292" r="12" fill="#d4ac0d" stroke="#fff" stroke-width="2"/><text x="1042.0" y="296.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s5"><rect x="280.0" y="348.0" width="780.0" height="62.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#28b463" stroke-width="2.4"/></g>
 <g class="st s5"><rect x="280.0" y="348.0" width="10.0" height="62.0" rx="4" fill="#28b463" fill-opacity="1" stroke="#28b463" stroke-width="1"/></g>
 <g class="st s5"><use href="#i-nodes" x="308.0" y="357.0" width="44" height="44"/></g>
 <g class="st s5"><text x="366.0" y="376.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#28b463" font-weight="bold" text-anchor="start">5. Physical configuration and topology</text></g>
 <g class="st s5"><text x="366.0" y="396.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">changes slowly</text></g>
-<g class="st s5"><circle cx="1042" cy="364" r="12" fill="#28b463" stroke="#fff" stroke-width="2"/><text x="1042.0" y="368.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s6"><rect x="340.0" y="420.0" width="720.0" height="62.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#1e8449" stroke-width="2.4"/></g>
 <g class="st s6"><rect x="340.0" y="420.0" width="10.0" height="62.0" rx="4" fill="#1e8449" fill-opacity="1" stroke="#1e8449" stroke-width="1"/></g>
 <g class="st s6"><use href="#i-document" x="368.0" y="429.0" width="44" height="44"/></g>
 <g class="st s6"><text x="426.0" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1e8449" font-weight="bold" text-anchor="start">6. Archival media and backups</text></g>
 <g class="st s6"><text x="426.0" y="468.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">most durable</text></g>
-<g class="st s6"><circle cx="1042" cy="436" r="12" fill="#1e8449" stroke="#fff" stroke-width="2"/><text x="1042.0" y="440.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
-<g class="st s7"><path d="M1070.0 70.0 L1070.0 480.0" fill="none" stroke="#52606d" stroke-width="2.4" marker-end="url(#a-52606d)" stroke-linejoin="round"/></g>
+<g class="st s7"><path d="M1070.0 70.0 L1070.0 480.0" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#a-52606d)" stroke-linejoin="round"/></g>
 <g class="st s7"><text x="1060.0" y="500.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="bold" text-anchor="end">less volatile</text></g>
 <g class="st s7"><text x="40.0" y="506.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="start">Collect from the top: a reboot destroys levels 1 and 2 at once.</text></g>
-<g class="st s7"><circle cx="975.2" cy="495.7" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="975.2" y="500.3" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
+<g class="st s1"><circle cx="1042" cy="76" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="1042.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="1042" cy="148" r="12" fill="#d35400" stroke="#fff" stroke-width="2"/><text x="1042.0" y="152.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="1042" cy="220" r="12" fill="#e67e22" stroke="#fff" stroke-width="2"/><text x="1042.0" y="224.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="1042" cy="292" r="12" fill="#d4ac0d" stroke="#fff" stroke-width="2"/><text x="1042.0" y="296.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="1042" cy="364" r="12" fill="#28b463" stroke="#fff" stroke-width="2"/><text x="1042.0" y="368.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="1042" cy="436" r="12" fill="#1e8449" stroke="#fff" stroke-width="2"/><text x="1042.0" y="440.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+<g class="st s7"><circle cx="1021.6" cy="463.7" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1021.6" y="468.3" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
 </svg>

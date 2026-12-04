@@ -108,7 +108,7 @@ g = Fig(1000, 600, "The intelligence cycle turns raw collection into a usable fo
         "and exposed hosts, often in a link-analysis tool; dissemination records a structured footprint that drives scanning and "
         "the report, and raises new questions.")
 cx, cy, R = 500, 320, 190
-g.circle(cx, cy, R, "none", "#c5ccd3", 3)
+g.circle(cx, cy, R, "none", "#c5ccd3", 3, bg=True)
 g.icon("logbook", cx, cy - 10, 80, "Living target profile")
 st = [("Planning and direction", "questions from the scope", "checklist", BLUE), ("Collection", "OSINT, registries, DNS, cloud", "search", "#16a085"),
       ("Processing", "deduplicate, resolve, organize", "gear", ORANGE), ("Analysis", "correlate people, tech, hosts", "nodes", RED),

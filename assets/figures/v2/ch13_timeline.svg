@@ -85,18 +85,16 @@
 <rect width="1100" height="520" fill="#ffffff"/>
 <text x="550.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">Timeline analysis: many artifacts, one normalized sequence</text>
 <g class="st s1"><use href="#i-database" x="66.0" y="66.0" width="48" height="48"/><text x="90.0" y="129.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="bold" text-anchor="middle">MACB times</text></g>
-<g class="st s1"><path d="M90.0 140.0 L430.0 206.0" fill="none" stroke="#9aa5b1" stroke-width="1.4" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M90.0 140.0 L393.2 198.9" fill="none" stroke="#9aa5b1" stroke-width="1.4" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
 <g class="st s1"><use href="#i-logbook" x="206.0" y="66.0" width="48" height="48"/><text x="230.0" y="129.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="bold" text-anchor="middle">Event logs</text></g>
-<g class="st s1"><path d="M230.0 140.0 L430.0 206.0" fill="none" stroke="#9aa5b1" stroke-width="1.4" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M230.0 140.0 L412.0 200.0" fill="none" stroke="#9aa5b1" stroke-width="1.4" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
 <g class="st s1"><use href="#i-gear" x="346.0" y="66.0" width="48" height="48"/><text x="370.0" y="129.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="bold" text-anchor="middle">Registry</text></g>
-<g class="st s1"><path d="M370.0 140.0 L430.0 206.0" fill="none" stroke="#9aa5b1" stroke-width="1.4" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M370.0 140.0 L425.6 201.2" fill="none" stroke="#9aa5b1" stroke-width="1.4" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
 <g class="st s1"><use href="#i-browser" x="486.0" y="66.0" width="48" height="48"/><text x="510.0" y="129.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="bold" text-anchor="middle">Browser history</text></g>
-<g class="st s1"><path d="M510.0 140.0 L430.0 206.0" fill="none" stroke="#9aa5b1" stroke-width="1.4" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M510.0 140.0 L435.8 201.2" fill="none" stroke="#9aa5b1" stroke-width="1.4" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
 <g class="st s1"><use href="#i-document" x="626.0" y="66.0" width="48" height="48"/><text x="650.0" y="129.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="bold" text-anchor="middle">Prefetch</text></g>
-<g class="st s1"><path d="M650.0 140.0 L430.0 206.0" fill="none" stroke="#9aa5b1" stroke-width="1.4" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
-<g class="st s1"><circle cx="30" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="30.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s1"><path d="M650.0 140.0 L450.6 199.8" fill="none" stroke="#9aa5b1" stroke-width="1.4" marker-end="url(#a-9aa5b1)" stroke-linejoin="round"/></g>
 <g class="st s2"><rect x="330" y="206" width="220" height="90" rx="10" fill="#ffffff" stroke="#1f4e9c" stroke-width="2.2" filter="url(#f-drop)"/><rect x="330" y="206" width="220" height="8" rx="4" fill="#1f4e9c"/><use href="#i-clock" x="422.0" y="220.0" width="36.0" height="36.0"/><text x="440.0" y="272.4" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f4e9c" font-weight="bold" text-anchor="middle">plaso super-timeline</text></g>
-<g class="st s2"><circle cx="340" cy="216" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="340.0" y="220.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s2"><text x="700.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f4e9c" font-weight="bold" text-anchor="middle">log2timeline.py  then  psort.py</text></g>
 <g class="st s2"><text x="700.0" y="252.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f4e9c" font-weight="bold" text-anchor="middle">or fls -m  then  mactime</text></g>
 <g class="st s2"><text x="700.0" y="274.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">all times normalized to UTC</text></g>
@@ -105,29 +103,31 @@
 <g class="st s3"><use href="#i-envelope" x="118.0" y="318.0" width="44" height="44"/></g>
 <g class="st s3"><text x="140.0" y="408.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">attachment opened</text></g>
 <g class="st s3"><text x="140.0" y="426.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c0392b" font-weight="bold" text-anchor="middle">initial access</text></g>
-<g class="st s3"><circle cx="106" cy="320" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="106.0" y="324.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s4"><line x1="350" y1="372" x2="350" y2="388" stroke="#52606d" stroke-width="3"/></g>
 <g class="st s4"><use href="#i-key" x="328.0" y="318.0" width="44" height="44"/></g>
 <g class="st s4"><text x="350.0" y="408.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">credentials dumped</text></g>
 <g class="st s4"><text x="350.0" y="426.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#d9822b" font-weight="bold" text-anchor="middle">credential theft</text></g>
-<g class="st s4"><circle cx="316" cy="320" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="316.0" y="324.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s5"><line x1="560" y1="372" x2="560" y2="388" stroke="#52606d" stroke-width="3"/></g>
 <g class="st s5"><use href="#i-nodes" x="538.0" y="318.0" width="44" height="44"/></g>
 <g class="st s5"><text x="560.0" y="408.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">logon to a second host</text></g>
 <g class="st s5"><text x="560.0" y="426.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#d9822b" font-weight="bold" text-anchor="middle">lateral movement</text></g>
-<g class="st s5"><circle cx="526" cy="320" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="526.0" y="324.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s6"><line x1="770" y1="372" x2="770" y2="388" stroke="#52606d" stroke-width="3"/></g>
 <g class="st s6"><use href="#i-document" x="748.0" y="318.0" width="44" height="44"/></g>
 <g class="st s6"><text x="770.0" y="408.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">archive created</text></g>
 <g class="st s6"><text x="770.0" y="426.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#d9822b" font-weight="bold" text-anchor="middle">staging</text></g>
-<g class="st s6"><circle cx="736" cy="320" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="736.0" y="324.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 <g class="st s7"><line x1="980" y1="372" x2="980" y2="388" stroke="#52606d" stroke-width="3"/></g>
 <g class="st s7"><use href="#i-cloud" x="958.0" y="318.0" width="44" height="44"/></g>
 <g class="st s7"><text x="980.0" y="408.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">large upload</text></g>
 <g class="st s7"><text x="980.0" y="426.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#d9822b" font-weight="bold" text-anchor="middle">exfiltration</text></g>
-<g class="st s7"><circle cx="946" cy="320" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="946.0" y="324.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
 <g class="st s3"><text x="140.0" y="454.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c0392b" font-weight="normal" text-anchor="middle" font-style="italic">start here, then read outward</text></g>
 <g class="st s8"><use href="#i-warning" x="687.0" y="459.0" width="26" height="26"/></g>
-<g class="st s8"><circle cx="672" cy="460" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="672.0" y="464.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">8</text></g>
 <g class="st s8"><text x="720.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="start">timestomping, clock drift, mixed time zones</text></g>
+<g class="st s1"><circle cx="30" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="30.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="340" cy="216" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="340.0" y="220.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="106" cy="320" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="106.0" y="324.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="316" cy="320" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="316.0" y="324.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="526" cy="320" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="526.0" y="324.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="736" cy="320" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="736.0" y="324.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+<g class="st s7"><circle cx="946" cy="320" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="946.0" y="324.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
+<g class="st s8"><circle cx="672" cy="460" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="672.0" y="464.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">8</text></g>
 </svg>

@@ -56,37 +56,37 @@
 </defs>
 <rect width="1000" height="600" fill="#ffffff"/>
 <text x="500.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">The intelligence cycle turns raw collection into a usable footprint</text>
-<circle cx="500" cy="320" r="190" fill="none" fill-opacity="1" stroke="#c5ccd3" stroke-width="3"/>
+<circle cx="500" cy="320" r="190" fill="none" fill-opacity="1" stroke="#c5ccd3" stroke-width="3" data-bg="1"/>
 <use href="#i-logbook" x="460.0" y="270.0" width="80" height="80"/><text x="500.0" y="365.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Living target profile</text>
 <g class="st s1"><circle cx="500.0" cy="130.0" r="46" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="3"/></g>
 <g class="st s1"><use href="#i-checklist" x="472.0" y="100.0" width="56" height="56"/></g>
-<g class="st s1"><circle cx="464.0" cy="94.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="464.0" y="98.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s1"><text x="562.0" y="90.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1f4e9c" font-weight="bold" text-anchor="start">Planning and direction</text></g>
 <g class="st s1"><text x="562.0" y="108.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">questions from the scope</text></g>
 <g class="st s2"><path d="M555.6 138.3 L655.6 211.0" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s2"><circle cx="680.7007380960791" cy="261.28677106876" r="46" fill="#ffffff" fill-opacity="1" stroke="#16a085" stroke-width="3"/></g>
 <g class="st s2"><use href="#i-search" x="652.7" y="231.3" width="56" height="56"/></g>
-<g class="st s2"><circle cx="644.7007380960791" cy="225.28677106876" r="12" fill="#16a085" stroke="#fff" stroke-width="2"/><text x="644.7" y="229.9" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s2"><text x="738.7" y="257.3" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#16a085" font-weight="bold" text-anchor="start">Collection</text></g>
 <g class="st s2"><text x="738.7" y="275.3" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">OSINT, registries, DNS, cloud</text></g>
 <g class="st s3"><path d="M690.0 316.7 L651.7 434.3" fill="none" stroke="#16a085" stroke-width="3" marker-end="url(#a-16a085)" stroke-linejoin="round"/></g>
 <g class="st s3"><circle cx="611.6791979355698" cy="473.71322893124" r="46" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="3"/></g>
 <g class="st s3"><use href="#i-gear" x="583.7" y="443.7" width="56" height="56"/></g>
-<g class="st s3"><circle cx="575.6791979355698" cy="437.71322893124" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="575.7" y="442.3" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s3"><text x="669.7" y="469.7" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#d9822b" font-weight="bold" text-anchor="start">Processing</text></g>
 <g class="st s3"><text x="669.7" y="487.7" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">deduplicate, resolve, organize</text></g>
 <g class="st s4"><path d="M561.9 499.6 L438.1 499.6" fill="none" stroke="#d9822b" stroke-width="3" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
 <g class="st s4"><circle cx="388.32080206443015" cy="473.71322893124" r="46" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="3"/></g>
 <g class="st s4"><use href="#i-nodes" x="360.3" y="443.7" width="56" height="56"/></g>
-<g class="st s4"><circle cx="352.32080206443015" cy="437.71322893124" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="352.3" y="442.3" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s4"><text x="330.3" y="469.7" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#c0392b" font-weight="bold" text-anchor="end">Analysis</text></g>
 <g class="st s4"><text x="330.3" y="487.7" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="end">correlate people, tech, hosts</text></g>
 <g class="st s5"><path d="M348.3 434.3 L310.0 316.7" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
 <g class="st s5"><circle cx="319.2992619039208" cy="261.28677106876" r="46" fill="#ffffff" fill-opacity="1" stroke="#6a3d9a" stroke-width="3"/></g>
 <g class="st s5"><use href="#i-document" x="291.3" y="231.3" width="56" height="56"/></g>
-<g class="st s5"><circle cx="283.2992619039208" cy="225.28677106876" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="283.3" y="229.9" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s5"><text x="261.3" y="257.3" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#6a3d9a" font-weight="bold" text-anchor="end">Dissemination</text></g>
 <g class="st s5"><text x="261.3" y="275.3" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="end">footprint for scanning and report</text></g>
 <g class="st s6"><path d="M344.4 211.0 L444.4 138.3" fill="none" stroke="#6a3d9a" stroke-width="3" marker-end="url(#a-6a3d9a)" stroke-linejoin="round"/></g>
-<g class="st s6"><circle cx="394.4" cy="174.7" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="394.4" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+<g class="st s1"><circle cx="464.0" cy="94.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="464.0" y="98.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="622.7" cy="225.3" r="12" fill="#16a085" stroke="#fff" stroke-width="2"/><text x="622.7" y="229.9" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="575.6791979355698" cy="437.71322893124" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="575.7" y="442.3" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="322.3" cy="437.7" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="322.3" y="442.3" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="283.2992619039208" cy="225.28677106876" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="283.3" y="229.9" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="360.6" cy="158.5" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="360.6" y="163.1" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 </svg>

@@ -50,8 +50,11 @@ def draw(name):
         p.text(32, y + 31, field, 13, MUTED, "bold", anchor="start", step=1)
         p.text(128, y + 31, before, 13, INK, anchor="start", step=1)
         col = TECH_COLOR[tech]
-        p.arrow([(422, y + rh / 2), (756, y + rh / 2)], color=col, step=st, width=2.0)
         w = 150 if tech != "pseudonymization" else 160
+        # a plain line into the method pill, then an arrow out of it, so neither runs under the pill
+        p.raw(f'<line x1="422" y1="{y + rh / 2:.1f}" x2="{589 - w / 2 - 5:.1f}" y2="{y + rh / 2:.1f}" '
+              f'stroke="{col}" stroke-width="2"/>', step=st)
+        p.arrow([(589 + w / 2 + 5, y + rh / 2), (756, y + rh / 2)], color=col, step=st, width=2.0)
         p.rect(589 - w / 2, y + 9, w, 32, "#ffffff", col, 2, rx=16, step=st)
         p.text(589, y + 30, tech, 12.5, col, "bold", step=st)
         p.rect(760, y, 402, rh, "#ffffff", "#bfdcc2", 1.4, rx=8, step=st)

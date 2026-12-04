@@ -73,10 +73,8 @@
 <use href="#i-bug" x="156.0" y="126.0" width="28" height="28"/>
 <g class="st s1"><use href="#i-memory" x="118.0" y="278.0" width="44" height="44"/></g>
 <g class="st s1"><text x="190.0" y="306.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c0392b" font-weight="bold" text-anchor="start">capture memory first</text></g>
-<g class="st s1"><circle cx="90" cy="284" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="90.0" y="288.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s2"><use href="#i-database" x="325.0" y="145.0" width="70" height="70"/><text x="360.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">disk snapshot</text></g>
 <g class="st s2"><path d="M186.0 180.0 L320.0 180.0" fill="none" stroke="#1f4e9c" stroke-width="2.4" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
-<g class="st s2"><circle cx="310" cy="120" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="310.0" y="124.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s3"><rect x="560" y="60" width="510" height="300" rx="14" fill="#eef8ef" stroke="#2e7d32" stroke-width="2"/><text x="574.0" y="82.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#2e7d32" font-weight="bold" text-anchor="start">Forensic account (isolated)</text></g>
 <g class="st s3"><use href="#i-lock" x="585.0" y="91.0" width="30" height="30"/></g>
 <g class="st s3"><text x="620.0" y="112.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2e7d32" font-weight="bold" text-anchor="start">restricted access</text></g>
@@ -84,18 +82,20 @@
 <g class="st s4"><use href="#i-desktop" x="915.0" y="145.0" width="70" height="70"/><text x="950.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">analysis host</text></g>
 <g class="st s3"><path d="M400.0 180.0 L740.0 180.0" fill="none" stroke="#2e7d32" stroke-width="2.6" marker-end="url(#a-2e7d32)" stroke-linejoin="round"/></g>
 <g class="st s3"><text x="650.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2e7d32" font-weight="bold" text-anchor="middle">copy and hash</text></g>
-<g class="st s3"><circle cx="860" cy="110" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="860.0" y="114.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s4"><path d="M820.0 180.0 L910.0 180.0" fill="none" stroke="#2e7d32" stroke-width="2.4" marker-end="url(#a-2e7d32)" stroke-linejoin="round"/></g>
-<g class="st s4"><circle cx="990" cy="110" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="990.0" y="114.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s5"><rect x="30.0" y="380.0" width="520.0" height="120.0" rx="8" fill="#1f2933" fill-opacity="1" stroke="#1f2933" stroke-width="1"/></g>
-<g class="st s5"><circle cx="30" cy="380" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="30.0" y="384.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s5"><text x="46.0" y="406.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8fd16a" font-weight="bold" text-anchor="start">Audit logs: who called which API, when, from where</text></g>
 <g class="st s5"><text x="46.0" y="432.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#e4e7eb" font-weight="normal" text-anchor="start">AWS: CloudTrail</text></g>
 <g class="st s5"><text x="46.0" y="454.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#e4e7eb" font-weight="normal" text-anchor="start">Azure: Activity Logs, Entra sign-in logs</text></g>
 <g class="st s5"><text x="46.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#e4e7eb" font-weight="normal" text-anchor="start">Google Cloud: Cloud Audit Logs</text></g>
 <g class="st s6"><text x="580.0" y="400.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d9822b" font-weight="bold" text-anchor="start">Challenges</text></g>
-<g class="st s6"><circle cx="564" cy="394" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="564.0" y="398.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 <g class="st s6"><text x="590.0" y="426.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">- shared responsibility: some layers are the provider&#x27;s</text></g>
 <g class="st s6"><text x="590.0" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">- multi-tenancy and data residency</text></g>
 <g class="st s6"><text x="590.0" y="470.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">- short-lived resources: configure logging before an incident</text></g>
+<g class="st s1"><circle cx="90" cy="284" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="90.0" y="288.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="310" cy="120" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="310.0" y="124.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="860" cy="110" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="860.0" y="114.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="990" cy="110" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="990.0" y="114.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="30" cy="380" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="30.0" y="384.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="564" cy="394" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="564.0" y="398.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 </svg>

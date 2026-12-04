@@ -59,17 +59,14 @@
 <g class="st s1"><use href="#i-laptop" x="47.0" y="107.0" width="86" height="86"/><text x="90.0" y="208.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Client</text></g>
 <g class="st s1"><use href="#i-server" x="967.0" y="107.0" width="86" height="86"/><text x="1010.0" y="208.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Server</text></g>
 <g class="st s1"><rect x="380.0" y="70.0" width="340" height="50" rx="6" fill="url(#g-box)" stroke="#4a6fa5" stroke-width="1.6" filter="url(#f-drop)"/><text x="550.0" y="99.9" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">X25519 (classical ECDH)</text></g>
-<g class="st s1"><circle cx="380" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="380.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s2"><rect x="380.0" y="150.0" width="340" height="50" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.6" filter="url(#f-drop)"/><text x="550.0" y="179.9" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">ML-KEM (post-quantum, FIPS 203)</text></g>
-<g class="st s2"><circle cx="380" cy="150" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="380.0" y="154.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s1"><path d="M140.0 150.0 L374.0 95.0" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s1"><path d="M726.0 95.0 L960.0 150.0" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s2"><path d="M140.0 150.0 L374.0 175.0" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s2"><path d="M726.0 175.0 L960.0 150.0" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
-<g class="st s3"><path d="M550.0 122.0 L550.0 146.0" fill="none" stroke="#52606d" stroke-width="2.2" marker-end="url(#a-52606d)" stroke-linejoin="round"/></g>
-<g class="st s3"><path d="M550.0 202.0 L550.0 236.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s3"><path d="M550.0 125.5 L550.0 144.0" fill="none" stroke="#52606d" stroke-width="2.2" marker-end="url(#a-52606d)" stroke-linejoin="round"/></g>
+<g class="st s3"><path d="M550.0 205.5 L550.0 234.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s3"><rect x="420.0" y="240.0" width="260" height="50" rx="6" fill="#fff8e1" stroke="#d9a400" stroke-width="1.6" filter="url(#f-drop)"/><text x="550.0" y="269.9" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">KDF(secret1 || secret2)</text></g>
-<g class="st s3"><circle cx="420" cy="240" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="420.0" y="244.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s3"><use href="#i-key" x="700.0" y="245.0" width="40" height="40"/></g>
 <g class="st s3"><text x="748.0" y="270.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="start">session key: safe if either holds</text></g>
 <g class="st s4"><line x1="80" y1="380" x2="1040" y2="380" stroke="#52606d" stroke-width="3"/></g>
@@ -87,6 +84,9 @@
 <g class="st s5"><text x="640.0" y="428.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#d9822b" font-weight="bold" text-anchor="middle">RSA and ECC deprecated</text></g>
 <g class="st s5"><use href="#i-cross" x="945.0" y="331.0" width="30" height="30"/></g>
 <g class="st s5"><text x="960.0" y="428.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c0392b" font-weight="bold" text-anchor="middle">RSA and ECC disallowed</text></g>
-<g class="st s4"><circle cx="80" cy="380" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="80.0" y="384.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s1"><circle cx="380" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="380.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="380" cy="150" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="380.0" y="154.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="420" cy="240" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="420.0" y="244.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="80.0" cy="402.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="80.0" y="406.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s5"><circle cx="1040" cy="380" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1040.0" y="384.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 </svg>

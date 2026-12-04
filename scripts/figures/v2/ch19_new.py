@@ -58,7 +58,8 @@ t.card(760, 260, 310, 140, "search", "Third line: internal audit", "independent 
 t.arrow([(450, 162), (330, 206)], None, INK, step=2, width=2.2); t.arrow([(250, 312), (190, 356)], None, INK, step=3, width=2.2); t.arrow([(390, 312), (530, 356)], None, INK, step=4, width=2.2)
 t.arrow([(334, 440), (404, 440)], "challenges", ORANGE, step=4, size=11, both=True, width=2, label_dy=-10)
 t.arrow([(910, 256), (680, 120)], None, PURPLE, step=5, width=2.4); t.text(812, 170, "reports directly", 12, PURPLE, "bold", "start", step=5)
-t.arrow([(756, 330), (620, 356)], None, PURPLE, step=6, dash=True, width=1.8); t.arrow([(756, 345), (280, 356)], None, PURPLE, step=6, dash=True, width=1.6)
+t.arrow([(756, 380), (714, 380)], None, PURPLE, step=6, dash=True, width=1.8)   # into the second line's side
+t.arrow([(756, 338), (300, 338), (300, 358)], None, PURPLE, step=6, dash=True, width=1.6)   # over it, down into the first line
 t.text(880, 440, "audits both lines", 13, PURPLE, "bold", step=6)
 for n_, (x, y) in enumerate([(390, 60), (160, 220), (40, 370), (420, 370), (770, 270), (790, 420)], 1): t.badge(n_, x, y, step=n_)
 t.save(OUT + "ch19_three_lines")

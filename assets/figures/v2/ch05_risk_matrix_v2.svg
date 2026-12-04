@@ -103,21 +103,21 @@
 <g class="st s2"><use href="#i-check" x="828.0" y="101.0" width="34" height="34"/></g>
 <g class="st s2"><text x="867.0" y="112.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">1 to 4</text></g>
 <g class="st s2"><text x="867.0" y="130.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">low, accept</text></g>
-<g class="st s2"><circle cx="815" cy="84" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="815.0" y="88.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s3"><rect x="815.0" y="174.0" width="172.0" height="70.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#f1c40f" stroke-width="2.4"/></g>
 <g class="st s3"><use href="#i-eye" x="828.0" y="191.0" width="34" height="34"/></g>
 <g class="st s3"><text x="867.0" y="202.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">5 to 9</text></g>
 <g class="st s3"><text x="867.0" y="220.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">medium, monitor</text></g>
-<g class="st s3"><circle cx="815" cy="174" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="815.0" y="178.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s4"><rect x="815.0" y="264.0" width="172.0" height="70.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#e67e22" stroke-width="2.4"/></g>
 <g class="st s4"><use href="#i-warning" x="828.0" y="281.0" width="34" height="34"/></g>
 <g class="st s4"><text x="867.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">10 to 14</text></g>
 <g class="st s4"><text x="867.0" y="310.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">high, treat soon</text></g>
-<g class="st s4"><circle cx="815" cy="264" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="815.0" y="268.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s5"><rect x="815.0" y="354.0" width="172.0" height="70.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#e74c3c" stroke-width="2.4"/></g>
 <g class="st s5"><use href="#i-warning" x="828.0" y="371.0" width="34" height="34"/></g>
 <g class="st s5"><text x="867.0" y="382.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">15 to 25</text></g>
 <g class="st s5"><text x="867.0" y="400.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">urgent</text></g>
+<g class="st s2"><circle cx="815" cy="84" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="815.0" y="88.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="815" cy="174" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="815.0" y="178.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="815" cy="264" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="815.0" y="268.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s5"><circle cx="815" cy="354" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="815.0" y="358.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s1"><circle cx="200" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="200.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 </svg>

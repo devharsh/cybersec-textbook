@@ -10,7 +10,7 @@ f = Fig(1000, 600, "The social-engineering attack lifecycle: research, hook, pla
         "get a password, a wire transfer, physical access, or malware run. Exit: the attacker withdraws without arousing suspicion. "
         "Sophisticated campaigns repeat the cycle for deeper access.")
 cx, cy, R = 500, 315, 180
-f.circle(cx, cy, R, "none", "#c5ccd3", 3)
+f.circle(cx, cy, R, "none", "#c5ccd3", 3, bg=True)
 f.icon("attacker", cx, cy - 10, 100, "Social engineer")
 phases = [("Research", "OSINT: website, social media,\njob posts, dumpster diving", "search", -90, BLUE),
           ("Hook", "make contact, use a pretext,\nbuild rapport and trust", "fishhook", 0, ORANGE),
@@ -78,7 +78,7 @@ p.text(70, 354, "hover: http://login.micros0ft-support.co/verify?u=", 13, "#8a6d
 p.icon("document", 90, 410, 50); p.text(124, 416, "Invoice_2026.pdf.exe", 14, INK, "bold", "start")
 p.text(60, 480, "Thank you, IT Support Team", 15, INK, anchor="start")
 tells = [(1, 410, 125, "Look-alike sender domain:\nmicros0ft with a zero"), (2, 464, 151, "Urgency and fear:\ndeleted in 1 hour"),
-         (3, 218, 266, "Sloppy wording:\nyou're for your"), (4, 326, 304, "Asks for credentials, which\nreal IT never does by email"),
+         (3, 218, 270, "Sloppy wording:\nyou're for your"), (4, 326, 304, "Asks for credentials, which\nreal IT never does by email"),
          (5, 540, 349, "Link text and real\ndestination differ"), (6, 264, 411, "Unexpected attachment with\na double extension")]
 pos = [(760, 110), (760, 180), (760, 250), (760, 330), (760, 400), (760, 470)]
 for (n, ax, ay, lab), (bx, by) in zip(tells, pos):

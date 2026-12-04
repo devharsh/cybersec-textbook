@@ -63,31 +63,31 @@
 <rect width="1100" height="480" fill="#ffffff"/>
 <text x="550.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">Tailgating, and the mantrap that stops it</text>
 <g class="st s1"><rect x="20" y="50" width="520" height="390" rx="14" fill="#fdf2f1" stroke="#c0392b" stroke-width="2"/><text x="34.0" y="72.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="start">Tailgating</text></g>
-<g class="st s1"><circle cx="522" cy="66" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="522.0" y="70.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s1"><use href="#i-door" x="305.0" y="145.0" width="150" height="150"/></g>
 <g class="st s2"><use href="#i-user" x="175.0" y="155.0" width="90" height="90"/><text x="220.0" y="260.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Employee</text><text x="220.0" y="277.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">badges in</text></g>
 <g class="st s2"><use href="#i-idcard" x="280.0" y="150.0" width="40" height="40"/></g>
-<g class="st s2"><path d="M268.0 215.0 L318.0 215.0" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
-<g class="st s2"><circle cx="170" cy="150" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="170.0" y="154.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s2"><path d="M268.0 215.0 L316.5 215.0" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s3"><use href="#i-attacker" x="70.0" y="290.0" width="80" height="80"/><text x="110.0" y="385.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Outsider</text><text x="110.0" y="402.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">follows closely</text></g>
-<g class="st s3"><path d="M156.0 320.0 L322.0 270.0" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s3"><path d="M156.0 320.0 L316.7 271.6" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
 <g class="st s3"><text x="300.0" y="330.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="middle">slips in before</text><text x="300.0" y="347.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="middle">the door closes</text></g>
-<g class="st s3"><circle cx="62" cy="286" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="62.0" y="290.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s4"><rect x="560" y="50" width="520" height="390" rx="14" fill="#eef8ef" stroke="#2e7d32" stroke-width="2"/><text x="574.0" y="72.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#2e7d32" font-weight="bold" text-anchor="start">Mantrap (access-control vestibule)</text></g>
-<g class="st s4"><circle cx="1062" cy="66" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1062.0" y="70.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s4"><use href="#i-door" x="595.0" y="155.0" width="130" height="130"/><text x="660.0" y="300.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">Outer door</text></g>
 <g class="st s4"><use href="#i-door" x="915.0" y="155.0" width="130" height="130"/><text x="980.0" y="300.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">Inner door</text></g>
 <g class="st s4"><rect x="730.0" y="140.0" width="180.0" height="170.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="2"/></g>
 <g class="st s5"><use href="#i-user" x="780.0" y="190.0" width="80" height="80"/></g>
 <g class="st s5"><use href="#i-idcard" x="853.0" y="183.0" width="34" height="34"/></g>
 <g class="st s5"><text x="820.0" y="300.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="middle">one person verified</text></g>
-<g class="st s5"><circle cx="744" cy="154" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="744.0" y="158.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s5"><use href="#i-lock" x="645.0" y="115.0" width="30" height="30"/></g>
 <g class="st s5"><text x="660.0" y="115.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">closed and locked</text></g>
-<g class="st s6"><path d="M910.0 230.0 L930.0 230.0" fill="none" stroke="#2e7d32" stroke-width="3" marker-end="url(#a-2e7d32)" stroke-linejoin="round"/></g>
+<g class="st s6"><path d="M915.0 230.0 L925.5 230.0" fill="none" stroke="#2e7d32" stroke-width="1.3" marker-end="url(#a-2e7d32)" stroke-linejoin="round"/></g>
 <g class="st s6"><use href="#i-check" x="965.0" y="105.0" width="30" height="30"/></g>
 <g class="st s6"><text x="980.0" y="104.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2e7d32" font-weight="bold" text-anchor="middle">opens only now</text></g>
-<g class="st s6"><circle cx="1010" cy="120" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1010.0" y="124.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 <g class="st s6"><text x="820.0" y="400.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">Interlocked doors let only one person through at a time.</text></g>
 <text x="550.0" y="466.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle" font-style="italic">Also: guards, badges worn visibly, CCTV, and a culture where staff challenge unknown visitors.</text>
+<g class="st s1"><circle cx="522" cy="66" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="522.0" y="70.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="170" cy="150" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="170.0" y="154.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="62" cy="286" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="62.0" y="290.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="1062" cy="66" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1062.0" y="70.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="744" cy="154" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="744.0" y="158.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="1029.1" cy="131.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1029.1" y="135.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 </svg>

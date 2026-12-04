@@ -129,7 +129,7 @@
 <g class="st s2"><use href="#i-server" x="360.0" y="110.0" width="80" height="80"/></g>
 <g class="st s2"><use href="#i-lock" x="425.0" y="95.0" width="30" height="30"/></g>
 <g class="st s2"><use href="#i-bug" x="346.0" y="96.0" width="28" height="28"/></g>
-<g class="st s2"><path d="M268.0 150.0 L356.0 150.0" fill="none" stroke="#c0392b" stroke-width="2.6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/><text x="312.0" y="135.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c0392b" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Locky encrypts</text></g>
+<g class="st s2"><path d="M268.0 150.0 L356.0 150.0" fill="none" stroke="#c0392b" stroke-width="2.6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/><text data-al="1" x="312.0" y="134.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c0392b" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Locky encrypts</text></g>
 <g class="st s3"><text x="560.0" y="80.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#d9822b" font-weight="bold" text-anchor="start">During the attack</text></g>
 <g class="st s3"><use href="#i-search" x="567.0" y="117.0" width="46" height="46"/></g>
 <g class="st s3"><text x="590.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#d9822b" font-weight="bold" text-anchor="middle">Examine logs</text></g>
@@ -174,5 +174,5 @@
 <g class="st s8"><circle cx="290" cy="310" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="290.0" y="314.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">8</text></g>
 <g class="st s9"><circle cx="540" cy="310" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="540.0" y="314.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">9</text></g>
 <g class="st s10"><circle cx="790" cy="310" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="790.0" y="314.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">10</text></g>
-<g class="st s11"><circle cx="48.2" cy="445.3" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="48.2" y="449.9" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">11</text></g>
+<g class="st s11"><circle cx="40" cy="420" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="40.0" y="424.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">11</text></g>
 </svg>

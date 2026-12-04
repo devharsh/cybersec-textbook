@@ -75,55 +75,55 @@
 <g class="st s1"><text x="270.0" y="104.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d9822b" font-weight="bold" text-anchor="middle">May 27</text></g>
 <g class="st s1"><text x="270.0" y="130.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">master key committed to a public</text></g>
 <g class="st s1"><text x="270.0" y="150.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">repository; force-pushed over, never revoked</text></g>
-<g class="st s1"><circle cx="30" cy="70" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="30.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s2"><rect x="30.0" y="220.0" width="420.0" height="110.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="2.2"/></g>
 <g class="st s2"><use href="#i-idcard" x="53.0" y="250.0" width="50" height="50"/></g>
 <g class="st s2"><text x="270.0" y="254.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d9822b" font-weight="bold" text-anchor="middle">Oct 10, 21:27 UTC</text></g>
 <g class="st s2"><text x="270.0" y="280.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">the key returns an organization</text></g>
 <g class="st s2"><text x="270.0" y="300.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">owner&#x27;s GitHub token, not scoped down</text></g>
-<g class="st s2"><circle cx="30" cy="220" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="30.0" y="224.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
-<g class="st s2"><path d="M240.0 182.0 L240.0 218.0" fill="none" stroke="#d9822b" stroke-width="2.4" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
+<g class="st s2"><path d="M240.0 185.5 L240.0 214.0" fill="none" stroke="#d9822b" stroke-width="2.4" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
 <g class="st s3"><rect x="30.0" y="370.0" width="420.0" height="110.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="2.2"/></g>
 <g class="st s3"><use href="#i-gear" x="53.0" y="400.0" width="50" height="50"/></g>
 <g class="st s3"><text x="270.0" y="404.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d9822b" font-weight="bold" text-anchor="middle">Oct 10, 22:11 UTC</text></g>
 <g class="st s3"><text x="270.0" y="430.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">workflow runs send more</text></g>
 <g class="st s3"><text x="270.0" y="450.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">maintainer tokens to an outside endpoint</text></g>
-<g class="st s3"><circle cx="30" cy="370" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="30.0" y="374.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
-<g class="st s3"><path d="M240.0 332.0 L240.0 368.0" fill="none" stroke="#d9822b" stroke-width="2.4" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
+<g class="st s3"><path d="M240.0 335.5 L240.0 364.0" fill="none" stroke="#d9822b" stroke-width="2.4" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
 <g class="st s4"><rect x="560.0" y="60.0" width="510.0" height="88.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="2.2"/></g>
 <g class="st s4"><use href="#i-code" x="582.0" y="82.0" width="44" height="44"/></g>
 <g class="st s4"><text x="840.0" y="88.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f4e9c" font-weight="bold" text-anchor="middle">Oct 21, 10:08 to 11:40</text></g>
 <g class="st s4"><text x="840.0" y="110.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">branch protection overridden; release</text></g>
 <g class="st s4"><text x="840.0" y="128.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">built from the fork Berri-AI/litellm</text></g>
-<g class="st s4"><circle cx="560" cy="60" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="560.0" y="64.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s5"><rect x="560.0" y="168.0" width="510.0" height="88.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="2.2"/></g>
 <g class="st s5"><use href="#i-bug" x="582.0" y="190.0" width="44" height="44"/></g>
 <g class="st s5"><text x="840.0" y="196.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="middle">11:39 to 11:47</text></g>
 <g class="st s5"><text x="840.0" y="218.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">signed wheels on PyPI; images on</text></g>
 <g class="st s5"><text x="840.0" y="236.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">Docker Hub and GHCR, including latest</text></g>
-<g class="st s5"><circle cx="560" cy="168" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="560.0" y="172.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
-<g class="st s5"><path d="M815.0 150.0 L815.0 166.0" fill="none" stroke="#c0392b" stroke-width="2.2" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s5"><path d="M815.0 153.0 L815.0 163.5" fill="none" stroke="#c0392b" stroke-width="1.3" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
 <g class="st s6"><rect x="560.0" y="276.0" width="510.0" height="88.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="2.2"/></g>
 <g class="st s6"><use href="#i-eye" x="582.0" y="298.0" width="44" height="44"/></g>
 <g class="st s6"><text x="840.0" y="304.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f4e9c" font-weight="bold" text-anchor="middle">about 11:47</text></g>
 <g class="st s6"><text x="840.0" y="326.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">Socket flags the wheels,</text></g>
 <g class="st s6"><text x="840.0" y="344.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">about seven minutes after publication</text></g>
-<g class="st s6"><circle cx="560" cy="276" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="560.0" y="280.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
-<g class="st s6"><path d="M815.0 258.0 L815.0 274.0" fill="none" stroke="#1f4e9c" stroke-width="2.2" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s6"><path d="M815.0 261.0 L815.0 271.5" fill="none" stroke="#1f4e9c" stroke-width="1.3" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s7"><rect x="560.0" y="384.0" width="510.0" height="88.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="2.2"/></g>
 <g class="st s7"><use href="#i-lock" x="582.0" y="406.0" width="44" height="44"/></g>
 <g class="st s7"><text x="840.0" y="412.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f4e9c" font-weight="bold" text-anchor="middle">13:23 to 14:20</text></g>
 <g class="st s7"><text x="840.0" y="434.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">PyPI frozen, tags pulled:</text></g>
 <g class="st s7"><text x="840.0" y="452.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">live about two hours</text></g>
-<g class="st s7"><circle cx="560" cy="384" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="560.0" y="388.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
-<g class="st s7"><path d="M815.0 366.0 L815.0 382.0" fill="none" stroke="#1f4e9c" stroke-width="2.2" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s7"><path d="M815.0 369.0 L815.0 379.5" fill="none" stroke="#1f4e9c" stroke-width="1.3" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s8"><rect x="560.0" y="492.0" width="510.0" height="88.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="2.2"/></g>
 <g class="st s8"><use href="#i-cloud" x="582.0" y="514.0" width="44" height="44"/></g>
 <g class="st s8"><text x="840.0" y="520.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="middle">16:20 to 17:01</text></g>
 <g class="st s8"><text x="840.0" y="542.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">stolen AWS credentials tested,</text></g>
 <g class="st s8"><text x="840.0" y="560.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">consistent with LLMjacking (Wiz)</text></g>
-<g class="st s8"><circle cx="560" cy="492" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="560.0" y="496.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">8</text></g>
-<g class="st s8"><path d="M815.0 474.0 L815.0 490.0" fill="none" stroke="#c0392b" stroke-width="2.2" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
-<g class="st s4"><path d="M452.0 400.0 L556.0 104.0" fill="none" stroke="#52606d" stroke-width="2.4" marker-end="url(#a-52606d)" stroke-linejoin="round"/></g>
+<g class="st s8"><path d="M815.0 477.0 L815.0 487.5" fill="none" stroke="#c0392b" stroke-width="1.3" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s4"><path d="M455.6 389.6 L553.0 112.5" fill="none" stroke="#52606d" stroke-width="2.4" marker-end="url(#a-52606d)" stroke-linejoin="round"/></g>
 <g class="st s4"><text x="492" y="250" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#52606d" text-anchor="middle" transform="rotate(-70 492 250)">11 days</text></g>
+<g class="st s1"><circle cx="30" cy="70" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="30.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="30" cy="220" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="30.0" y="224.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="30" cy="370" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="30.0" y="374.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="560" cy="60" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="560.0" y="64.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="560" cy="168" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="560.0" y="172.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="560" cy="276" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="560.0" y="280.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+<g class="st s7"><circle cx="560" cy="384" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="560.0" y="388.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
+<g class="st s8"><circle cx="560" cy="492" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="560.0" y="496.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">8</text></g>
 </svg>

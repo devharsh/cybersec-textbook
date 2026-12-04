@@ -48,10 +48,10 @@ def draw(name):
     # B: why the middle step decrypts
     p.rect(608, 52, 554, 352, "#ffffff", INK, 2, rx=12)
     p.text(626, 80, "Why the middle step decrypts", 15, INK, "bold", anchor="start")
-    bx = [630, 736, 856, 948]
+    bx = [630, 738, 856, 948]
     blab = ["E with K", "D with K", "E with K", "C = E with K of P"]
     bkind = ["plain", "plain", "process", "ok"]
-    bw = [92, 92, 92, 196]
+    bw = [80, 84, 92, 196]
     for i in range(3):
         p.box(bx[i], 104, bw[i], 40, blab[i], step=3, kind=bkind[i], size=12.5, style="bold")
     for i in range(2):

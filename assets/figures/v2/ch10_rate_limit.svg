@@ -69,7 +69,7 @@
 <g class="st s1"><text x="133.0" y="196.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="middle">Client, API key A</text></g>
 <g class="st s1"><text x="133.0" y="220.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle">GET /api/orders</text></g>
 <g class="st s1"><text x="133.0" y="240.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#52606d" font-weight="normal" text-anchor="middle">many times a minute</text></g>
-<g class="st s2"><path d="M250.0 159.0 L282.0 159.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s2"><path d="M253.5 159.0 L278.0 159.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s2"><rect x="284.0" y="54.0" width="330.0" height="210.0" rx="14" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="2"/></g>
 <g class="st s2"><text x="449.0" y="84.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="middle">Rate limiter at the gateway</text></g>
 <g class="st s2"><text x="449.0" y="104.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#52606d" font-weight="normal" text-anchor="middle">one token bucket per API key</text></g>
@@ -86,8 +86,8 @@
 <g class="st s2"><text x="470.0" y="194.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">each request takes 1</text></g>
 <g class="st s2"><text x="470.0" y="218.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#c0392b" font-weight="bold" text-anchor="start">empty bucket: refuse</text></g>
 <g class="st s3"><rect x="648.0" y="54.0" width="514.0" height="210.0" rx="14" fill="#f7f9fb" fill-opacity="1" stroke="#6a3d9a" stroke-width="2"/></g>
-<g class="st s3"><path d="M616.0 134.0 L648.0 112.0" fill="none" stroke="#2e7d32" stroke-width="2.2" marker-end="url(#a-2e7d32)" stroke-linejoin="round"/></g>
-<g class="st s3"><path d="M616.0 184.0 L648.0 206.0" fill="none" stroke="#c0392b" stroke-width="2.2" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s3"><path d="M619.7 131.5 L642.6 115.7" fill="none" stroke="#2e7d32" stroke-width="2.2" marker-end="url(#a-2e7d32)" stroke-linejoin="round"/></g>
+<g class="st s3"><path d="M619.7 186.5 L642.6 202.3" fill="none" stroke="#c0392b" stroke-width="2.2" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
 <g class="st s3"><use href="#i-server" x="672.0" y="90.0" width="44" height="44"/></g>
 <g class="st s3"><text x="724.0" y="100.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#2e7d32" font-weight="bold" text-anchor="start">Token left: 200 OK</text></g>
 <g class="st s3"><text x="724.0" y="122.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#52606d" font-weight="normal" text-anchor="start">RateLimit: default;a=6;w=24</text></g>

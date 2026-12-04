@@ -88,7 +88,6 @@
 <g class="st s1"><use href="#i-server" x="195.0" y="125.0" width="70" height="70"/></g>
 <g class="st s1"><use href="#i-database" x="195.0" y="235.0" width="70" height="70"/></g>
 <g class="st s1"><use href="#i-check" x="286.0" y="76.0" width="28" height="28"/></g>
-<g class="st s1"><circle cx="312" cy="76" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="312.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s2"><rect x="380" y="60" width="690" height="330" rx="14" fill="#fdf2f1" stroke="#c0392b" stroke-width="2"/><text x="394.0" y="82.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="start">Outside the perimeter: cloud, SaaS, and code hosting</text></g>
 <g class="st s2"><use href="#i-database" x="460.0" y="140.0" width="60" height="60"/><text x="490.0" y="215.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">Public storage bucket</text><text x="490.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">readable by anyone</text></g>
 <g class="st s2"><use href="#i-warning" x="510.0" y="130.0" width="24" height="24"/></g>
@@ -100,16 +99,17 @@
 <g class="st s3"><use href="#i-warning" x="620.0" y="260.0" width="24" height="24"/></g>
 <g class="st s3"><use href="#i-nodes" x="810.0" y="270.0" width="60" height="60"/><text x="840.0" y="345.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">SaaS integration</text><text x="840.0" y="360.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">third-party access</text></g>
 <g class="st s3"><use href="#i-warning" x="860.0" y="260.0" width="24" height="24"/></g>
-<g class="st s2"><circle cx="1052" cy="76" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="1052.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
-<g class="st s3"><circle cx="520" cy="280" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="520.0" y="284.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s4"><use href="#i-attacker" x="965.0" y="415.0" width="70" height="70"/><text x="1000.0" y="500.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Attacker</text></g>
 <g class="st s4"><text x="940.0" y="410.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="end">bucket-name guessing</text></g>
 <g class="st s4"><text x="940.0" y="440.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="end">search engines</text></g>
 <g class="st s4"><text x="940.0" y="470.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="end">CT logs</text></g>
 <g class="st s4"><path d="M960.0 410.0 L900.0 370.0" fill="none" stroke="#c0392b" stroke-width="2.2" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
-<g class="st s4"><circle cx="960" cy="500" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="960.0" y="504.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s5"><text x="180.0" y="440.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">Hardening your own perimeter does not</text></g>
 <g class="st s5"><text x="180.0" y="460.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">cover data exposed somewhere else.</text></g>
 <g class="st s5"><text x="180.0" y="486.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="middle">Continuously inventory every external asset.</text></g>
+<g class="st s1"><circle cx="312" cy="76" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="312.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="1052" cy="76" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="1052.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="520" cy="280" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="520.0" y="284.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="938.0" cy="500.0" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="938.0" y="504.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s5"><circle cx="30" cy="432" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="30.0" y="436.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 </svg>

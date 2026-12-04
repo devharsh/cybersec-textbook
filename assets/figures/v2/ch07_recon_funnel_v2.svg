@@ -66,30 +66,30 @@
 <g class="st s1"><use href="#i-cloud" x="333.0" y="75.0" width="54" height="54"/></g>
 <g class="st s1"><line x1="670" y1="102" x2="720" y2="102" stroke="#9aa5b1" stroke-width="1.4" stroke-dasharray="4 4"/></g>
 <g class="st s1"><text x="735.0" y="108.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1f2933" font-weight="bold" text-anchor="start">Public internet (everything)</text></g>
-<g class="st s1"><circle cx="708" cy="102" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="708.0" y="106.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s2"><polygon points="97.5,148.0 622.5,148.0 565.0,232.0 155.0,232.0" fill="#aed6f1" stroke="#ffffff" stroke-width="2" fill-opacity="1"/></g>
 <g class="st s2"><use href="#i-search" x="333.0" y="163.0" width="54" height="54"/></g>
 <g class="st s2"><line x1="612" y1="190" x2="720" y2="190" stroke="#9aa5b1" stroke-width="1.4" stroke-dasharray="4 4"/></g>
 <g class="st s2"><text x="735.0" y="196.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1f2933" font-weight="bold" text-anchor="start">OSINT: domains, people, tech, docs</text></g>
-<g class="st s2"><circle cx="708" cy="190" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="708.0" y="194.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s3"><polygon points="155.0,236.0 565.0,236.0 507.5,320.0 212.5,320.0" fill="#7fb3d5" stroke="#ffffff" stroke-width="2" fill-opacity="1"/></g>
 <g class="st s3"><use href="#i-database" x="333.0" y="251.0" width="54" height="54"/></g>
 <g class="st s3"><line x1="555" y1="278" x2="720" y2="278" stroke="#9aa5b1" stroke-width="1.4" stroke-dasharray="4 4"/></g>
 <g class="st s3"><text x="735.0" y="284.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1f2933" font-weight="bold" text-anchor="start">WHOIS and RIR: owned IP ranges</text></g>
-<g class="st s3"><circle cx="708" cy="278" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="708.0" y="282.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s4"><polygon points="212.5,324.0 507.5,324.0 450.0,408.0 270.0,408.0" fill="#5499c7" stroke="#ffffff" stroke-width="2" fill-opacity="1"/></g>
 <g class="st s4"><use href="#i-server" x="333.0" y="339.0" width="54" height="54"/></g>
 <g class="st s4"><line x1="498" y1="366" x2="720" y2="366" stroke="#9aa5b1" stroke-width="1.4" stroke-dasharray="4 4"/></g>
 <g class="st s4"><text x="735.0" y="372.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1f2933" font-weight="bold" text-anchor="start">DNS: hosts, mail, subdomains</text></g>
-<g class="st s4"><circle cx="708" cy="366" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="708.0" y="370.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s5"><polygon points="270.0,412.0 450.0,412.0 392.5,496.0 327.5,496.0" fill="#2e86c1" stroke="#ffffff" stroke-width="2" fill-opacity="1"/></g>
 <g class="st s5"><use href="#i-checklist" x="336.0" y="430.0" width="48" height="48"/></g>
 <g class="st s5"><line x1="440" y1="454" x2="720" y2="454" stroke="#9aa5b1" stroke-width="1.4" stroke-dasharray="4 4"/></g>
 <g class="st s5"><text x="735.0" y="460.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1f2933" font-weight="bold" text-anchor="start">Validated target list</text></g>
-<g class="st s5"><circle cx="708" cy="454" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="708.0" y="458.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <text x="735.0" y="482.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="start" font-style="italic">passive at the top, active toward the bottom</text>
-<g class="st s6"><path d="M380.0 494.0 L520.0 550.0" fill="none" stroke="#2e7d32" stroke-width="3" marker-end="url(#a-2e7d32)" stroke-linejoin="round"/></g>
+<g class="st s6"><path d="M396.7 500.7 L520.0 550.0" fill="none" stroke="#2e7d32" stroke-width="3" marker-end="url(#a-2e7d32)" stroke-linejoin="round"/></g>
 <g class="st s6"><text x="595.0" y="556.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e7d32" font-weight="bold" text-anchor="start">to scanning (Chapter 8)</text></g>
 <g class="st s6"><use href="#i-nodes" x="535.0" y="525.0" width="50" height="50"/></g>
-<g class="st s6"><circle cx="470" cy="540" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="470.0" y="544.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+<g class="st s1"><circle cx="708" cy="102" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="708.0" y="106.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="708" cy="190" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="708.0" y="194.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="708" cy="278" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="708.0" y="282.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="708" cy="366" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="708.0" y="370.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="708" cy="454" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="708.0" y="458.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="470.0" cy="562.0" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="470.0" y="566.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 </svg>

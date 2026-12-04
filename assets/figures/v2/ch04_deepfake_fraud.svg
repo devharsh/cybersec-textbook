@@ -63,36 +63,36 @@
 <g class="st s1"><circle cx="110" cy="160" r="62" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="3"/></g>
 <g class="st s1"><use href="#i-search" x="70.0" y="116.0" width="80" height="80"/></g>
 <g class="st s1"><text x="110.0" y="250.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">Harvest public video</text><text x="110.0" y="267.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">and audio of executives</text></g>
-<g class="st s1"><circle cx="58" cy="108" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="58.0" y="112.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
-<g class="st s2"><path d="M176.0 160.0 L262.0 160.0" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s2"><path d="M177.5 160.0 L261.5 160.0" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s2"><circle cx="330" cy="160" r="62" fill="#ffffff" fill-opacity="1" stroke="#6a3d9a" stroke-width="3"/></g>
 <g class="st s2"><use href="#i-robot" x="290.0" y="116.0" width="80" height="80"/></g>
 <g class="st s2"><text x="330.0" y="250.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">Clone faces and</text><text x="330.0" y="267.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">voices with AI</text></g>
-<g class="st s2"><circle cx="278" cy="108" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="278.0" y="112.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
-<g class="st s3"><path d="M396.0 160.0 L482.0 160.0" fill="none" stroke="#6a3d9a" stroke-width="3" marker-end="url(#a-6a3d9a)" stroke-linejoin="round"/></g>
+<g class="st s3"><path d="M397.5 160.0 L481.5 160.0" fill="none" stroke="#6a3d9a" stroke-width="3" marker-end="url(#a-6a3d9a)" stroke-linejoin="round"/></g>
 <g class="st s3"><circle cx="550" cy="160" r="62" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="3"/></g>
 <g class="st s3"><use href="#i-envelope" x="510.0" y="116.0" width="80" height="80"/></g>
 <g class="st s3"><text x="550.0" y="250.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">Message: a confidential</text><text x="550.0" y="267.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">transaction is needed</text></g>
-<g class="st s3"><circle cx="498" cy="108" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="498.0" y="112.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
-<g class="st s4"><path d="M616.0 160.0 L702.0 160.0" fill="none" stroke="#d9822b" stroke-width="3" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
+<g class="st s4"><path d="M617.5 160.0 L701.5 160.0" fill="none" stroke="#d9822b" stroke-width="3" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
 <g class="st s4"><circle cx="770" cy="160" r="62" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="3"/></g>
 <g class="st s4"><use href="#i-videocall" x="730.0" y="116.0" width="80" height="80"/></g>
 <g class="st s4"><text x="770.0" y="250.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">Video call: the CFO and</text><text x="770.0" y="267.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">colleagues are deepfakes</text></g>
-<g class="st s4"><circle cx="718" cy="108" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="718.0" y="112.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
-<g class="st s5"><path d="M836.0 160.0 L922.0 160.0" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s5"><path d="M837.5 160.0 L921.5 160.0" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
 <g class="st s5"><circle cx="990" cy="160" r="62" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="3"/></g>
 <g class="st s5"><use href="#i-money" x="950.0" y="116.0" width="80" height="80"/></g>
 <g class="st s5"><text x="990.0" y="250.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">Employee wires roughly</text><text x="990.0" y="267.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">US$25 million</text></g>
-<g class="st s5"><circle cx="938" cy="108" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="938.0" y="112.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s3"><path d="M60 290 v10 h500 v-10" fill="none" stroke="#5b6570" stroke-width="2"/></g>
 <g class="st s3"><text x="310.0" y="324.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#52606d" font-weight="bold" text-anchor="middle">attackers prepare</text></g>
 <g class="st s5"><path d="M720 290 v10 h320 v-10" fill="none" stroke="#c0392b" stroke-width="2"/></g>
 <g class="st s5"><text x="880.0" y="324.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="middle">the employee acts</text></g>
 <g class="st s6"><rect x="40" y="440" width="1020" height="64" rx="8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.6"/></g>
 <g class="st s6"><use href="#i-shield" x="60.0" y="452.0" width="40" height="40"/></g>
-<g class="st s6"><circle cx="40" cy="440" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="40.0" y="444.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 <g class="st s6"><text x="110.0" y="466.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#2e7d32" font-weight="bold" text-anchor="start">Verify the request, not the face: call back on a known number, use pre-agreed code words,</text></g>
 <g class="st s6"><text x="110.0" y="488.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#2e7d32" font-weight="bold" text-anchor="start">require two people to approve large transfers, and confirm out of band on a different channel.</text></g>
 <g class="st s4"><text x="550.0" y="380.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="middle" font-style="italic">The familiar face and voice are now forgeable,</text></g>
 <g class="st s4"><text x="550.0" y="400.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="middle" font-style="italic">so they no longer prove who is asking.</text></g>
+<g class="st s1"><circle cx="58" cy="108" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="58.0" y="112.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="278" cy="108" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="278.0" y="112.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="498" cy="108" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="498.0" y="112.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="718" cy="108" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="718.0" y="112.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="938" cy="108" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="938.0" y="112.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="40" cy="440" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="40.0" y="444.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 </svg>

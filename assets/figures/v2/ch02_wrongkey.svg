@@ -52,27 +52,27 @@
 <g class="st s1"><text x="150.0" y="128.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="middle">wrong key</text></g>
 <g class="st s1"><path d="M126.0 214.0 L300.0 120.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s1"><rect x="306.0" y="90.0" width="250" height="60" rx="6" fill="url(#g-box)" stroke="#4a6fa5" stroke-width="1.6" filter="url(#f-drop)"/><text x="431.0" y="124.9" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">Stream / CTR / CFB / OFB</text></g>
-<g class="st s1"><path d="M560.0 120.0 L640.0 120.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M561.5 120.0 L640.0 120.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s1"><rect x="646" y="90" width="300" height="60" rx="8" fill="#fff4d6" stroke="#d9822b" stroke-width="1.8"/></g>
 <g class="st s1"><use href="#i-warning" x="660.0" y="100.0" width="40" height="40"/></g>
 <g class="st s1"><text x="710.0" y="116.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Garbage output</text></g>
 <g class="st s1"><text x="710.0" y="136.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="start">no error at all</text></g>
-<g class="st s1"><circle cx="306" cy="90" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="306.0" y="94.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s2"><path d="M126.0 214.0 L300.0 238.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s2"><rect x="306.0" y="208.0" width="250" height="60" rx="6" fill="url(#g-box)" stroke="#4a6fa5" stroke-width="1.6" filter="url(#f-drop)"/><text x="431.0" y="242.9" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">CBC / ECB + padding</text></g>
-<g class="st s2"><path d="M560.0 238.0 L640.0 238.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s2"><path d="M561.5 238.0 L640.0 238.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s2"><rect x="646" y="208" width="300" height="60" rx="8" fill="#ffe8cc" stroke="#d9822b" stroke-width="1.8"/></g>
 <g class="st s2"><use href="#i-warning" x="660.0" y="218.0" width="40" height="40"/></g>
 <g class="st s2"><text x="710.0" y="234.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Padding error ~255/256</text></g>
 <g class="st s2"><text x="710.0" y="254.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="start">garbage ~1/256</text></g>
-<g class="st s2"><circle cx="306" cy="208" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="306.0" y="212.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s3"><path d="M126.0 214.0 L300.0 356.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s3"><rect x="306.0" y="326.0" width="250" height="60" rx="6" fill="url(#g-box)" stroke="#4a6fa5" stroke-width="1.6" filter="url(#f-drop)"/><text x="431.0" y="352.4" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">AEAD: AES-GCM,</text><text x="431.0" y="369.4" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="middle">ChaCha20-Poly1305</text></g>
-<g class="st s3"><path d="M560.0 356.0 L640.0 356.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s3"><path d="M561.5 356.0 L640.0 356.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s3"><rect x="646" y="326" width="300" height="60" rx="8" fill="#e6f4ea" stroke="#2e7d32" stroke-width="1.8"/></g>
 <g class="st s3"><use href="#i-shield" x="660.0" y="336.0" width="40" height="40"/></g>
 <g class="st s3"><text x="710.0" y="352.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Clean rejection</text></g>
 <g class="st s3"><text x="710.0" y="372.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="start">authentication fails</text></g>
-<g class="st s3"><circle cx="306" cy="326" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="306.0" y="330.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <text x="500.0" y="428.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle" font-style="italic">Only authenticated encryption tells you the key or ciphertext is wrong; the other modes fail silently or leak.</text>
+<g class="st s1"><circle cx="306" cy="90" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="306.0" y="94.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="306" cy="208" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="306.0" y="212.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="306" cy="326" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="306.0" y="330.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 </svg>

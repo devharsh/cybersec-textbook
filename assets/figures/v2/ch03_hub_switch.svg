@@ -78,37 +78,37 @@
 <g class="st s1"><use href="#i-laptop" x="48.0" y="98.0" width="64" height="64"/><text x="80.0" y="177.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">A</text></g>
 <g class="st s1"><use href="#i-desktop" x="268.0" y="98.0" width="64" height="64"/><text x="300.0" y="177.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">B</text></g>
 <g class="st s1"><use href="#i-attacker" x="158.0" y="328.0" width="64" height="64"/><text x="190.0" y="407.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">Attacker</text></g>
-<g class="st s1"><path d="M106.0 160.0 L150.0 208.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
-<g class="st s1"><path d="M230.0 208.0 L274.0 160.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
-<g class="st s1"><path d="M190.0 262.0 L190.0 318.0" fill="none" stroke="#c0392b" stroke-width="2.6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M109.7 164.1 L150.0 208.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M230.0 208.0 L270.3 164.1" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M190.0 283.0 L190.0 328.5" fill="none" stroke="#c0392b" stroke-width="2.6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
 <g class="st s1"><use href="#i-eye" x="227.0" y="285.0" width="30" height="30"/></g>
-<g class="st s1"><circle cx="342" cy="66" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="342.0" y="70.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s2"><rect x="380" y="50" width="340" height="380" rx="14" fill="#eef5fc" stroke="#1f4e9c" stroke-width="2"/><text x="394.0" y="72.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f4e9c" font-weight="bold" text-anchor="start">Switch: forwards only to B</text></g>
 <g class="st s2"><use href="#i-switch" x="502.0" y="182.0" width="96" height="96"/></g>
 <g class="st s2"><use href="#i-laptop" x="408.0" y="98.0" width="64" height="64"/><text x="440.0" y="177.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">A</text></g>
 <g class="st s2"><use href="#i-desktop" x="628.0" y="98.0" width="64" height="64"/><text x="660.0" y="177.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">B</text></g>
 <g class="st s2"><use href="#i-attacker" x="518.0" y="328.0" width="64" height="64"/><text x="550.0" y="407.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">Attacker</text></g>
-<g class="st s2"><path d="M466.0 160.0 L510.0 208.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
-<g class="st s2"><path d="M590.0 208.0 L634.0 160.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s2"><path d="M469.7 164.1 L510.0 208.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s2"><path d="M590.0 208.0 L630.3 164.1" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s2"><line x1="550" y1="262" x2="550" y2="318" stroke="#c5ccd3" stroke-width="2" stroke-dasharray="4 4"/></g>
 <g class="st s2"><use href="#i-cross" x="577.0" y="283.0" width="26" height="26"/></g>
-<g class="st s2"><circle cx="702" cy="66" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="702.0" y="70.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s3"><rect x="740" y="50" width="340" height="380" rx="14" fill="#fdf2f1" stroke="#c0392b" stroke-width="2"/><text x="754.0" y="72.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="start">MAC flooding: switch fails open</text></g>
 <g class="st s3"><use href="#i-switch" x="862.0" y="182.0" width="96" height="96"/></g>
 <g class="st s3"><use href="#i-laptop" x="768.0" y="98.0" width="64" height="64"/><text x="800.0" y="177.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">A</text></g>
 <g class="st s3"><use href="#i-desktop" x="988.0" y="98.0" width="64" height="64"/><text x="1020.0" y="177.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">B</text></g>
 <g class="st s3"><use href="#i-attacker" x="878.0" y="328.0" width="64" height="64"/><text x="910.0" y="407.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">Attacker</text></g>
-<g class="st s3"><path d="M826.0 160.0 L870.0 208.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
-<g class="st s3"><path d="M950.0 208.0 L994.0 160.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
-<g class="st s3"><path d="M888.0 326.0 L888.0 268.0" fill="none" stroke="#c0392b" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/><text x="888.0" y="301.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c0392b" font-weight="bold" text-anchor="end">fake MACs</text></g>
-<g class="st s4"><path d="M932.0 262.0 L932.0 318.0" fill="none" stroke="#c0392b" stroke-width="2.6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s3"><path d="M829.7 164.1 L870.0 208.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s3"><path d="M950.0 208.0 L990.3 164.1" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s3"><path d="M888.0 329.0 L888.0 283.5" fill="none" stroke="#c0392b" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/><text data-al="7" x="884.0" y="310.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c0392b" font-weight="bold" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">fake MACs</text></g>
+<g class="st s4"><path d="M932.0 283.0 L932.0 328.5" fill="none" stroke="#c0392b" stroke-width="2.6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
 <g class="st s4"><use href="#i-eye" x="957.0" y="285.0" width="30" height="30"/></g>
-<g class="st s4"><circle cx="1002" cy="300" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1002.0" y="304.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
-<g class="st s3"><circle cx="1062" cy="66" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1062.0" y="70.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s3"><rect x="752.0" y="330.0" width="112.0" height="74.0" rx="4" fill="#fff8e1" fill-opacity="1" stroke="#d9a400" stroke-width="1.4"/></g>
 <g class="st s3"><text x="808.0" y="348.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c0392b" font-weight="bold" text-anchor="middle">CAM table: FULL</text></g>
 <g class="st s3"><text x="808.0" y="366.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1f2933" font-weight="normal" text-anchor="middle">00:1a:.. port 7</text></g>
 <g class="st s3"><text x="808.0" y="381.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1f2933" font-weight="normal" text-anchor="middle">7e:03:.. port 7</text></g>
 <g class="st s3"><text x="808.0" y="396.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1f2933" font-weight="normal" text-anchor="middle">... thousands</text></g>
 <text x="600.0" y="450.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle" font-style="italic">Hub: passive sniffing works.  Switch: the attacker needs SPAN access, ARP poisoning, or MAC flooding (macof).</text>
+<g class="st s1"><circle cx="342" cy="66" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="342.0" y="70.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="702" cy="66" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="702.0" y="70.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s4"><circle cx="1002" cy="300" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1002.0" y="304.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s3"><circle cx="1062" cy="66" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1062.0" y="70.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 </svg>

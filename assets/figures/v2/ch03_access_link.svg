@@ -113,7 +113,7 @@
 <g class="st s2"><use href="#i-modem" x="353.0" y="228.0" width="84" height="84"/><text x="395.0" y="327.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">Gateway</text><text x="395.0" y="342.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">modem or ONT</text></g>
 <g class="st s2"><line x1="350" y1="70" x2="350" y2="510" stroke="#c0392b" stroke-width="3" stroke-dasharray="9 6"/></g>
 <g class="st s2"><text x="350.0" y="536.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="middle">demarcation point</text></g>
-<g class="st s2"><path d="M272.0 270.0 L360.0 270.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s2"><path d="M272.0 270.0 L344.0 270.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s3"><path d="M440.0 270.0 L560.0 100.0" fill="none" stroke="#8e44ad" stroke-width="2.6" marker-end="url(#a-8e44ad)" stroke-linejoin="round"/></g>
 <g class="st s3"><use href="#i-nodes" x="570.0" y="70.0" width="60" height="60"/></g>
 <g class="st s3"><text x="640.0" y="90.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#8e44ad" font-weight="bold" text-anchor="start">Coaxial cable (DOCSIS)</text></g>
@@ -143,6 +143,6 @@
 <g class="st s3"><circle cx="560" cy="62" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="560.0" y="66.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s4"><circle cx="560" cy="172" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="560.0" y="176.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s5"><circle cx="560" cy="282" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="560.0" y="286.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
-<g class="st s6"><circle cx="560" cy="392" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="560.0" y="396.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+<g class="st s6"><circle cx="549.0" cy="372.9" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="549.0" y="377.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 <g class="st s7"><circle cx="1060" cy="220" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1060.0" y="224.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
 </svg>

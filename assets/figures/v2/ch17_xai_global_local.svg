@@ -101,7 +101,7 @@
 <rect x="608.0" y="448.0" width="554.0" height="374.0" rx="12" fill="#f4f6f8" fill-opacity="1" stroke="#52606d" stroke-width="2"/>
 <text x="626.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Counterfactual: the smallest change that flips it</text>
 <g class="st s4"><rect x="630.0" y="498.0" width="510" height="36" rx="6" fill="#fdecea" stroke="#c0392b" stroke-width="1.6" filter="url(#f-drop)"/><text x="885.0" y="520.4" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="bold" text-anchor="middle">A legitimate URL is flagged: score 0.517</text></g>
-<g class="st s4"><path d="M885.0 536.0 L885.0 556.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s4"><path d="M885.0 539.0 L885.0 552.5" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s4"><rect x="630.0" y="558.0" width="510" height="36" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.6" filter="url(#f-drop)"/><text x="885.0" y="580.4" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="bold" text-anchor="middle">Shorten url_length from 89 to 84: score 0.466</text></g>
 <g class="st s4"><text x="630.0" y="624.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">For the site owner, that is advice they can act on.</text></g>
 <g class="st s5"><use href="#i-attacker" x="632.0" y="670.0" width="40" height="40"/></g>

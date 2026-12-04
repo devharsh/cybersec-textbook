@@ -120,17 +120,17 @@
 <g class="st s4"><path d="M548.0 210.0 L666.0 202.0" fill="none" stroke="#c0392b" stroke-width="2.4" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
 <g class="st s4"><path d="M548.0 210.0 L666.0 288.0" fill="none" stroke="#c0392b" stroke-width="2.4" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
 <g class="st s4"><text x="820.0" y="370.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-weight="bold" text-anchor="middle">thousands of trusting customers</text></g>
-<g class="st s1"><circle cx="552" cy="80" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="552.0" y="84.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
-<g class="st s2"><circle cx="456" cy="236" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="456.0" y="240.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
-<g class="st s3"><circle cx="340" cy="340" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="340.0" y="344.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
-<g class="st s4"><circle cx="640" cy="80" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="640.0" y="84.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s5"><rect x="30.0" y="400.0" width="1040.0" height="100.0" rx="8" fill="#e8f5e9" fill-opacity="1" stroke="#2e7d32" stroke-width="1.6"/></g>
 <g class="st s5"><use href="#i-shield" x="44.0" y="428.0" width="44" height="44"/></g>
-<g class="st s5"><circle cx="30" cy="400" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="30.0" y="404.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s5"><text x="100.0" y="436.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="start">vendor assessment: SOC 2, ISO/IEC 27001</text></g>
 <g class="st s5"><text x="430.0" y="436.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="start">contract: security terms, right to audit</text></g>
 <g class="st s5"><text x="760.0" y="436.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="start">SBOM: know every component</text></g>
 <g class="st s5"><text x="100.0" y="470.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="start">verify update integrity and provenance</text></g>
 <g class="st s5"><text x="430.0" y="470.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="start">harden and monitor the build pipeline</text></g>
 <g class="st s5"><text x="760.0" y="470.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="start">monitor vendors over time</text></g>
+<g class="st s1"><circle cx="552" cy="80" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="552.0" y="84.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="443.0" cy="258.5" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="443.0" y="263.1" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="340" cy="340" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="340.0" y="344.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="640" cy="80" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="640.0" y="84.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="30" cy="400" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="30.0" y="404.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 </svg>

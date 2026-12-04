@@ -112,7 +112,6 @@
 <g class="st s6"><use href="#i-desktop" x="635.0" y="73.0" width="50" height="50"/></g>
 <g class="st s6"><use href="#i-envelope" x="705.0" y="73.0" width="50" height="50"/></g>
 <g class="st s6"><use href="#i-cloud" x="775.0" y="73.0" width="50" height="50"/></g>
-<g class="st s6"><circle cx="846" cy="76" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="846.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 <g class="st s5"><rect x="40.0" y="146.0" width="820.0" height="76.0" rx="8" fill="#fcf3cf" fill-opacity="1" stroke="#5b6570" stroke-width="1.6"/></g>
 <g class="st s5"><circle cx="84" cy="184" r="26" fill="#2b3138" fill-opacity="1" stroke="#2b3138" stroke-width="1"/></g>
 <g class="st s5"><text x="84.0" y="190.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" font-weight="bold" text-anchor="middle">3.5</text></g>
@@ -120,7 +119,6 @@
 <g class="st s5"><text x="126.0" y="200.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">data diodes, jump servers, protocol converters</text></g>
 <g class="st s5"><use href="#i-firewall" x="635.0" y="159.0" width="50" height="50"/></g>
 <g class="st s5"><use href="#i-server" x="705.0" y="159.0" width="50" height="50"/></g>
-<g class="st s5"><circle cx="846" cy="162" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="846.0" y="166.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s4"><rect x="40.0" y="232.0" width="820.0" height="76.0" rx="8" fill="#e8f5e9" fill-opacity="1" stroke="#5b6570" stroke-width="1.6"/></g>
 <g class="st s4"><circle cx="84" cy="270" r="26" fill="#2b3138" fill-opacity="1" stroke="#2b3138" stroke-width="1"/></g>
 <g class="st s4"><text x="84.0" y="276.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">3</text></g>
@@ -128,7 +126,6 @@
 <g class="st s4"><text x="126.0" y="286.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">historian, MES, engineering workstations</text></g>
 <g class="st s4"><use href="#i-database" x="635.0" y="245.0" width="50" height="50"/></g>
 <g class="st s4"><use href="#i-desktop" x="705.0" y="245.0" width="50" height="50"/></g>
-<g class="st s4"><circle cx="846" cy="248" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="846.0" y="252.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s3"><rect x="40.0" y="318.0" width="820.0" height="76.0" rx="8" fill="#e8f5e9" fill-opacity="1" stroke="#5b6570" stroke-width="1.6"/></g>
 <g class="st s3"><circle cx="84" cy="356" r="26" fill="#2b3138" fill-opacity="1" stroke="#2b3138" stroke-width="1"/></g>
 <g class="st s3"><text x="84.0" y="362.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">2</text></g>
@@ -136,7 +133,6 @@
 <g class="st s3"><text x="126.0" y="372.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">SCADA servers, DCS, HMIs</text></g>
 <g class="st s3"><use href="#i-server" x="635.0" y="331.0" width="50" height="50"/></g>
 <g class="st s3"><use href="#i-hmi" x="705.0" y="331.0" width="50" height="50"/></g>
-<g class="st s3"><circle cx="846" cy="334" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="846.0" y="338.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s2"><rect x="40.0" y="404.0" width="820.0" height="76.0" rx="8" fill="#fae5d3" fill-opacity="1" stroke="#5b6570" stroke-width="1.6"/></g>
 <g class="st s2"><circle cx="84" cy="442" r="26" fill="#2b3138" fill-opacity="1" stroke="#2b3138" stroke-width="1"/></g>
 <g class="st s2"><text x="84.0" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">1</text></g>
@@ -144,7 +140,6 @@
 <g class="st s2"><text x="126.0" y="458.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">PLCs, RTUs, safety systems</text></g>
 <g class="st s2"><use href="#i-plc" x="635.0" y="417.0" width="50" height="50"/></g>
 <g class="st s2"><use href="#i-shield" x="705.0" y="417.0" width="50" height="50"/></g>
-<g class="st s2"><circle cx="846" cy="420" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="846.0" y="424.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s1"><rect x="40.0" y="490.0" width="820.0" height="76.0" rx="8" fill="#f5d5c4" fill-opacity="1" stroke="#5b6570" stroke-width="1.6"/></g>
 <g class="st s1"><circle cx="84" cy="528" r="26" fill="#2b3138" fill-opacity="1" stroke="#2b3138" stroke-width="1"/></g>
 <g class="st s1"><text x="84.0" y="534.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">0</text></g>
@@ -152,7 +147,6 @@
 <g class="st s1"><text x="126.0" y="544.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">sensors, actuators, motors, valves</text></g>
 <g class="st s1"><use href="#i-gear" x="635.0" y="503.0" width="50" height="50"/></g>
 <g class="st s1"><use href="#i-factory" x="705.0" y="503.0" width="50" height="50"/></g>
-<g class="st s1"><circle cx="846" cy="506" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="846.0" y="510.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s6"><line x1="30" y1="228" x2="870" y2="228" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="9 5"/></g>
 <g class="st s6"><text x="866.0" y="222.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c0392b" font-weight="bold" text-anchor="end">IT/OT boundary</text></g>
 <g class="st s7"><path d="M900.0 560.0 L900.0 80.0" fill="none" stroke="#52606d" stroke-width="2.4" marker-end="url(#a-52606d)" stroke-linejoin="round"/></g>
@@ -162,10 +156,16 @@
 <g class="st s7"><text x="920.0" y="536.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c0392b" font-weight="bold" text-anchor="start">injure people</text></g>
 <g class="st s8"><use href="#i-tower" x="965.0" y="305.0" width="50" height="50"/></g>
 <g class="st s8"><path d="M990.0 302.0 L868.0 98.0" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
-<g class="st s8"><path d="M990.0 358.0 L868.0 470.0" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
-<g class="st s8"><text x="1000.0" y="390.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#c0392b" font-weight="bold" text-anchor="middle">cellular modem or</text></g>
-<g class="st s8"><text x="1000.0" y="404.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#c0392b" font-weight="bold" text-anchor="middle">vendor access:</text></g>
-<g class="st s8"><text x="1000.0" y="418.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#c0392b" font-weight="bold" text-anchor="middle">skips every level</text></g>
+<g class="st s8"><path d="M987.4 360.4 L868.0 470.0" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s8"><text x="1044.0" y="390.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#c0392b" font-weight="bold" text-anchor="middle">cellular modem or</text></g>
+<g class="st s8"><text x="1044.0" y="404.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#c0392b" font-weight="bold" text-anchor="middle">vendor access:</text></g>
+<g class="st s8"><text x="1044.0" y="418.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#c0392b" font-weight="bold" text-anchor="middle">skips every level</text></g>
+<g class="st s6"><circle cx="846" cy="76" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="846.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+<g class="st s5"><circle cx="846" cy="162" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="846.0" y="166.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s4"><circle cx="846" cy="248" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="846.0" y="252.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s3"><circle cx="846" cy="334" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="846.0" y="338.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s2"><circle cx="846" cy="420" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="846.0" y="424.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s1"><circle cx="846" cy="506" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="846.0" y="510.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s8"><circle cx="1040" cy="300" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="1040.0" y="304.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">8</text></g>
-<g class="st s7"><circle cx="903" cy="105.7" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="903.0" y="110.3" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
+<g class="st s7"><circle cx="986.4" cy="84" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="986.4" y="88.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
 </svg>

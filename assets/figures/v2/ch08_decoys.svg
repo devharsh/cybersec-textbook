@@ -93,15 +93,11 @@
 <g class="st s2"><text x="90.0" y="445.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="bold" text-anchor="middle">decoys: spoofed sources</text></g>
 <g class="st s1"><use href="#i-firewall" x="525.0" y="215.0" width="70" height="70"/></g>
 <g class="st s1"><use href="#i-server" x="645.0" y="215.0" width="70" height="70"/><text x="680.0" y="300.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Target</text></g>
-<g class="st s1"><circle cx="40" cy="210" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="40.0" y="214.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
-<g class="st s2"><circle cx="40" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="40.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s3"><use href="#i-eye" x="597.0" y="337.0" width="46" height="46"/><text x="620.0" y="398.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">IDS</text></g>
 <g class="st s3"><rect x="540.0" y="410.0" width="200.0" height="80.0" rx="6" fill="#fff8e1" fill-opacity="1" stroke="#d9a400" stroke-width="1.4"/></g>
 <g class="st s3"><text x="640.0" y="432.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="bold" text-anchor="middle">scan from 5 sources:</text></g>
 <g class="st s3"><text x="640.0" y="452.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="middle">which one is real?</text></g>
-<g class="st s3"><circle cx="540" cy="410" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="540.0" y="414.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s4"><text x="790.0" y="80.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Other tricks, and the defense</text></g>
-<g class="st s4"><circle cx="774" cy="74" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="774.0" y="78.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s4"><rect x="780.0" y="102.0" width="290.0" height="62.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#9aa5b1" stroke-width="1.4"/></g>
 <g class="st s4"><text x="794.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="start">Fragmentation -f</text></g>
 <g class="st s4"><use href="#i-shield" x="791.0" y="139.0" width="18" height="18"/></g>
@@ -118,4 +114,8 @@
 <g class="st s4"><text x="794.0" y="364.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="start">IPv6 -6</text></g>
 <g class="st s4"><use href="#i-shield" x="791.0" y="379.0" width="18" height="18"/></g>
 <g class="st s4"><text x="814.0" y="392.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2e7d32" font-weight="bold" text-anchor="start">apply the same rules to IPv6</text></g>
+<g class="st s1"><circle cx="40" cy="210" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="40.0" y="214.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="40" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="40.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="540" cy="410" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="540.0" y="414.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="774" cy="74" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="774.0" y="78.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 </svg>

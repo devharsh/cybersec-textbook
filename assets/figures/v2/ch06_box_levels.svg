@@ -59,7 +59,6 @@
 <g class="st s1"><text x="190.0" y="76.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">Black box</text></g>
 <g class="st s1"><text x="190.0" y="320.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">no prior knowledge</text></g>
 <g class="st s1"><text x="190.0" y="342.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle">most realistic outside view;</text><text x="190.0" y="358.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle">most time on discovery</text></g>
-<g class="st s1"><circle cx="80" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="80.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s1"><use href="#i-user-laptop" x="42.0" y="222.0" width="56" height="56"/></g>
 <g class="st s2"><path d="M450 140 l40 -30 h180 l-40 30 Z" fill="#7f8c8d" opacity=".75" stroke="#2b3138" stroke-width="1.4"/><path d="M630 140 l40 -30 v150 l-40 30 Z" fill="#7f8c8d" opacity=".9" stroke="#2b3138" stroke-width="1.4"/><rect x="450" y="140" width="180" height="150" fill="#7f8c8d" stroke="#2b3138" stroke-width="1.4"/></g>
 <g class="st s2"><use href="#i-idcard" x="480.0" y="190.0" width="50" height="50"/></g>
@@ -67,7 +66,6 @@
 <g class="st s2"><text x="540.0" y="76.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">Gray box</text></g>
 <g class="st s2"><text x="540.0" y="320.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">partial knowledge</text></g>
 <g class="st s2"><text x="540.0" y="342.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle">user credentials, network diagram;</text><text x="540.0" y="358.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle">simulates a foothold or insider</text></g>
-<g class="st s2"><circle cx="430" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="430.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s2"><use href="#i-user-laptop" x="392.0" y="222.0" width="56" height="56"/></g>
 <g class="st s3"><path d="M800 140 l40 -30 h180 l-40 30 Z" fill="#d5dbe1" opacity=".75" stroke="#2b3138" stroke-width="1.4"/><path d="M980 140 l40 -30 v150 l-40 30 Z" fill="#d5dbe1" opacity=".9" stroke="#2b3138" stroke-width="1.4"/><rect x="800" y="140" width="180" height="150" fill="#d5dbe1" stroke="#2b3138" stroke-width="1.4"/></g>
 <g class="st s3"><use href="#i-code" x="815.0" y="190.0" width="50" height="50"/></g>
@@ -76,7 +74,6 @@
 <g class="st s3"><text x="890.0" y="76.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">White (crystal) box</text></g>
 <g class="st s3"><text x="890.0" y="320.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">full knowledge</text></g>
 <g class="st s3"><text x="890.0" y="342.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle">source code, architecture, scans;</text><text x="890.0" y="358.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle">widest coverage, least realistic</text></g>
-<g class="st s3"><circle cx="780" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="780.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s3"><use href="#i-user-laptop" x="742.0" y="222.0" width="56" height="56"/></g>
 <g class="st s4"><text x="30.0" y="416.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Realism (outside attacker)</text></g>
 <g class="st s4"><rect x="250.0" y="402.0" width="28.0" height="16.0" rx="3" fill="#1f4e9c" fill-opacity="1" stroke="#ffffff" stroke-width="1"/></g>
@@ -118,6 +115,9 @@
 <g class="st s4"><rect x="950.0" y="504.0" width="28.0" height="16.0" rx="3" fill="#1f4e9c" fill-opacity="1" stroke="#ffffff" stroke-width="1"/></g>
 <g class="st s4"><rect x="984.0" y="504.0" width="28.0" height="16.0" rx="3" fill="#e4e7eb" fill-opacity="1" stroke="#ffffff" stroke-width="1"/></g>
 <g class="st s4"><rect x="1018.0" y="504.0" width="28.0" height="16.0" rx="3" fill="#e4e7eb" fill-opacity="1" stroke="#ffffff" stroke-width="1"/></g>
-<g class="st s4"><circle cx="30" cy="384" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="30.0" y="388.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s4"><text x="60.0" y="390.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#52606d" font-weight="bold" text-anchor="start">Trade-offs (more bars = more)</text></g>
+<g class="st s1"><circle cx="80" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="80.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="430" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="430.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="780" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="780.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="30" cy="384" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="30.0" y="388.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 </svg>

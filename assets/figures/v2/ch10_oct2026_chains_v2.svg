@@ -69,25 +69,25 @@
 <g class="st s1"><use href="#i-envelope" x="104.0" y="121.0" width="62" height="62"/></g>
 <g class="st s1"><text x="135.0" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d9822b" font-weight="bold" text-anchor="middle">Request 1</text></g>
 <g class="st s1"><text x="135.0" y="226.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">multipart body passes</text><text x="135.0" y="241.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">the size check, then</text><text x="135.0" y="256.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">exhausts memory</text></g>
-<g class="st s2"><path d="M232.0 185.0 L250.0 185.0" fill="none" stroke="#d9822b" stroke-width="2.6" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
+<g class="st s2"><path d="M235.0 185.0 L246.5 185.0" fill="none" stroke="#d9822b" stroke-width="1.5" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
 <g class="st s2"><rect x="252.0" y="100.0" width="190.0" height="170.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="2.2"/></g>
 <g class="st s2"><rect x="252.0" y="100.0" width="190.0" height="8.0" rx="4" fill="#d9822b" fill-opacity="1" stroke="#d9822b" stroke-width="1"/></g>
 <g class="st s2"><use href="#i-memory" x="316.0" y="121.0" width="62" height="62"/></g>
 <g class="st s2"><text x="347.0" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d9822b" font-weight="bold" text-anchor="middle">Out of memory</text></g>
 <g class="st s2"><text x="347.0" y="226.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">PHP aborts mid-operation;</text><text x="347.0" y="241.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">state half built</text></g>
-<g class="st s3"><path d="M444.0 185.0 L462.0 185.0" fill="none" stroke="#d9822b" stroke-width="2.6" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
+<g class="st s3"><path d="M447.0 185.0 L458.5 185.0" fill="none" stroke="#d9822b" stroke-width="1.5" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
 <g class="st s3"><rect x="464.0" y="100.0" width="190.0" height="170.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="2.2"/></g>
 <g class="st s3"><rect x="464.0" y="100.0" width="190.0" height="8.0" rx="4" fill="#d9822b" fill-opacity="1" stroke="#d9822b" stroke-width="1"/></g>
 <g class="st s3"><use href="#i-warning" x="528.0" y="121.0" width="62" height="62"/></g>
 <g class="st s3"><text x="559.0" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d9822b" font-weight="bold" text-anchor="middle">Stale state</text></g>
 <g class="st s3"><text x="559.0" y="226.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">worker keeps pointers</text><text x="559.0" y="241.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">into freed memory</text></g>
-<g class="st s4"><path d="M656.0 185.0 L674.0 185.0" fill="none" stroke="#d9822b" stroke-width="2.6" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
+<g class="st s4"><path d="M659.0 185.0 L670.5 185.0" fill="none" stroke="#d9822b" stroke-width="1.5" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
 <g class="st s4"><rect x="676.0" y="100.0" width="190.0" height="170.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="2.2"/></g>
 <g class="st s4"><rect x="676.0" y="100.0" width="190.0" height="8.0" rx="4" fill="#d9822b" fill-opacity="1" stroke="#d9822b" stroke-width="1"/></g>
 <g class="st s4"><use href="#i-envelope" x="740.0" y="121.0" width="62" height="62"/></g>
 <g class="st s4"><text x="771.0" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d9822b" font-weight="bold" text-anchor="middle">Request 2</text></g>
 <g class="st s4"><text x="771.0" y="226.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">same worker reuses</text><text x="771.0" y="241.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">the stale state</text></g>
-<g class="st s5"><path d="M868.0 185.0 L886.0 185.0" fill="none" stroke="#d9822b" stroke-width="2.6" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
+<g class="st s5"><path d="M871.0 185.0 L882.5 185.0" fill="none" stroke="#d9822b" stroke-width="1.5" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
 <g class="st s5"><rect x="888.0" y="100.0" width="190.0" height="170.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="2.2"/></g>
 <g class="st s5"><rect x="888.0" y="100.0" width="190.0" height="8.0" rx="4" fill="#c0392b" fill-opacity="1" stroke="#c0392b" stroke-width="1"/></g>
 <g class="st s5"><use href="#i-bug" x="952.0" y="121.0" width="62" height="62"/></g>
@@ -99,25 +99,25 @@
 <g class="st s6"><use href="#i-document" x="104.0" y="381.0" width="62" height="62"/></g>
 <g class="st s6"><text x="135.0" y="466.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="middle">Org-mode file</text></g>
 <g class="st s6"><text x="135.0" y="486.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">declares its own task</text><text x="135.0" y="501.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">keyword with #+TODO:</text></g>
-<g class="st s7"><path d="M232.0 445.0 L250.0 445.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s7"><path d="M235.0 445.0 L246.5 445.0" fill="none" stroke="#1f4e9c" stroke-width="1.5" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s7"><rect x="252.0" y="360.0" width="190.0" height="170.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="2.2"/></g>
 <g class="st s7"><rect x="252.0" y="360.0" width="190.0" height="8.0" rx="4" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
 <g class="st s7"><use href="#i-code" x="316.0" y="381.0" width="62" height="62"/></g>
 <g class="st s7"><text x="347.0" y="466.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="middle">org-ruby</text></g>
 <g class="st s7"><text x="347.0" y="486.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">escapes it for one</text><text x="347.0" y="501.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">pattern, pastes it raw</text><text x="347.0" y="516.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">into another</text></g>
-<g class="st s8"><path d="M444.0 445.0 L462.0 445.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s8"><path d="M447.0 445.0 L458.5 445.0" fill="none" stroke="#1f4e9c" stroke-width="1.5" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s8"><rect x="464.0" y="360.0" width="190.0" height="170.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="2.2"/></g>
 <g class="st s8"><rect x="464.0" y="360.0" width="190.0" height="8.0" rx="4" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
 <g class="st s8"><use href="#i-gear" x="528.0" y="381.0" width="62" height="62"/></g>
 <g class="st s8"><text x="559.0" y="466.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="middle">Regex compiler</text></g>
 <g class="st s8"><text x="559.0" y="486.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">attacker text becomes</text><text x="559.0" y="501.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">pattern syntax</text></g>
-<g class="st s9"><path d="M656.0 445.0 L674.0 445.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s9"><path d="M659.0 445.0 L670.5 445.0" fill="none" stroke="#1f4e9c" stroke-width="1.5" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s9"><rect x="676.0" y="360.0" width="190.0" height="170.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="2.2"/></g>
 <g class="st s9"><rect x="676.0" y="360.0" width="190.0" height="8.0" rx="4" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
 <g class="st s9"><use href="#i-chip" x="740.0" y="381.0" width="62" height="62"/></g>
 <g class="st s9"><text x="771.0" y="466.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="middle">Onigmo engine</text></g>
 <g class="st s9"><text x="771.0" y="486.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">too many repeats overflow</text><text x="771.0" y="501.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">an internal ID counter</text></g>
-<g class="st s10"><path d="M868.0 445.0 L886.0 445.0" fill="none" stroke="#1f4e9c" stroke-width="2.6" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s10"><path d="M871.0 445.0 L882.5 445.0" fill="none" stroke="#1f4e9c" stroke-width="1.5" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s10"><rect x="888.0" y="360.0" width="190.0" height="170.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="2.2"/></g>
 <g class="st s10"><rect x="888.0" y="360.0" width="190.0" height="8.0" rx="4" fill="#c0392b" fill-opacity="1" stroke="#c0392b" stroke-width="1"/></g>
 <g class="st s10"><use href="#i-bug" x="952.0" y="381.0" width="62" height="62"/></g>

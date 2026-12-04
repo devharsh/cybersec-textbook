@@ -120,10 +120,10 @@ for p, (dev, title, st) in enumerate(panels):
     reach_b = True; reach_att = (p != 1)
     h.arrow([(cx + 40, 208), (cx + 84, 160)], None, BLUE, step=st, width=2.6)
     if p == 2:
-        h.arrow([(cx - 22, 326), (cx - 22, 268)], "fake MACs", RED, step=3, dash=True, width=2.2, label_anchor="end", label_dy=4, size=12)
-        h.arrow([(cx + 22, 262), (cx + 22, 318)], None, RED, step=4, width=2.6); h.icon("eye", cx + 62, 300, 30, step=4); h.badge(4, cx + 92, 300, step=4)
+        h.arrow([(cx - 22, 330), (cx - 22, 282)], "fake MACs", RED, step=3, dash=True, width=2.2, label_anchor="end", label_dy=4, size=12)
+        h.arrow([(cx + 22, 282), (cx + 22, 330)], None, RED, step=4, width=2.6); h.icon("eye", cx + 62, 300, 30, step=4); h.badge(4, cx + 92, 300, step=4)
     elif reach_att:
-        h.arrow([(cx, 262), (cx, 318)], None, RED, step=st, width=2.6); h.icon("eye", cx + 52, 300, 30, step=st)
+        h.arrow([(cx, 282), (cx, 330)], None, RED, step=st, width=2.6); h.icon("eye", cx + 52, 300, 30, step=st)
     else:
         h.raw(f'<line x1="{cx}" y1="262" x2="{cx}" y2="318" stroke="#c5ccd3" stroke-width="2" stroke-dasharray="4 4"/>', step=st)
         h.icon("cross", cx + 40, 296, 26, step=st)

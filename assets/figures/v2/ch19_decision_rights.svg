@@ -114,38 +114,38 @@
 <g class="st s1"><use href="#i-gear" x="51.0" y="313.0" width="46" height="46"/></g>
 <g class="st s1"><text x="110.0" y="328.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">Technical bodies, e.g. CAB</text></g>
 <g class="st s1"><text x="110.0" y="348.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">apply the standards</text></g>
-<g class="st s1"><circle cx="30" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="30.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s2"><use href="#i-server" x="565.0" y="85.0" width="70" height="70"/><text x="600.0" y="170.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Internet-facing system</text><text x="600.0" y="187.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">cannot be patched before a freeze</text></g>
 <g class="st s2"><use href="#i-warning" x="622.0" y="78.0" width="24" height="24"/></g>
-<g class="st s2"><circle cx="550" cy="70" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="550.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s3"><circle cx="470" cy="252" r="20" fill="#c0392b" fill-opacity="1" stroke="#c0392b" stroke-width="1"/></g>
 <g class="st s3"><text x="470.0" y="259.0" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#ffffff" font-weight="bold" text-anchor="middle">A</text></g>
 <g class="st s3"><use href="#i-user2" x="502.0" y="234.0" width="36" height="36"/></g>
 <g class="st s3"><text x="550.0" y="246.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-weight="bold" text-anchor="start">Accountable</text></g>
 <g class="st s3"><text x="550.0" y="266.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">system owner (one name)</text></g>
-<g class="st s3"><circle cx="440" cy="230" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="440.0" y="234.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s4"><circle cx="470" cy="318" r="20" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
 <g class="st s4"><text x="470.0" y="325.0" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#ffffff" font-weight="bold" text-anchor="middle">R</text></g>
 <g class="st s4"><use href="#i-user-laptop" x="502.0" y="300.0" width="36" height="36"/></g>
 <g class="st s4"><text x="550.0" y="312.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="start">Responsible</text></g>
 <g class="st s4"><text x="550.0" y="332.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">platform team: compensating controls</text></g>
-<g class="st s4"><circle cx="440" cy="296" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="440.0" y="300.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s5"><circle cx="470" cy="384" r="20" fill="#d9822b" fill-opacity="1" stroke="#d9822b" stroke-width="1"/></g>
 <g class="st s5"><text x="470.0" y="391.0" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#ffffff" font-weight="bold" text-anchor="middle">C</text></g>
 <g class="st s5"><use href="#i-shield" x="502.0" y="366.0" width="36" height="36"/></g>
 <g class="st s5"><text x="550.0" y="378.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d9822b" font-weight="bold" text-anchor="start">Consulted</text></g>
 <g class="st s5"><text x="550.0" y="398.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">security (rates residual risk), legal</text></g>
-<g class="st s5"><circle cx="440" cy="362" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="440.0" y="366.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s6"><circle cx="470" cy="450" r="20" fill="#2e7d32" fill-opacity="1" stroke="#2e7d32" stroke-width="1"/></g>
 <g class="st s6"><text x="470.0" y="457.0" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#ffffff" font-weight="bold" text-anchor="middle">I</text></g>
 <g class="st s6"><use href="#i-logbook" x="502.0" y="432.0" width="36" height="36"/></g>
 <g class="st s6"><text x="550.0" y="444.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e7d32" font-weight="bold" text-anchor="start">Informed</text></g>
 <g class="st s6"><text x="550.0" y="464.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">steering committee via the exception register</text></g>
-<g class="st s6"><circle cx="440" cy="428" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="440.0" y="432.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 <g class="st s7"><rect x="30.0" y="400.0" width="380.0" height="100.0" rx="8" fill="#fff8e1" fill-opacity="1" stroke="#d9a400" stroke-width="1.6"/></g>
 <g class="st s7"><use href="#i-clock" x="52.0" y="432.0" width="36" height="36"/></g>
-<g class="st s7"><circle cx="30" cy="400" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="30.0" y="404.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
 <g class="st s7"><text x="100.0" y="436.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">The test: ask three people to name</text></g>
 <g class="st s7"><text x="100.0" y="456.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">the accountable person. More than a</text></g>
 <g class="st s7"><text x="100.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">minute, or more than one name: decorative.</text></g>
+<g class="st s1"><circle cx="30" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="30.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="550" cy="70" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="550.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="440" cy="230" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="440.0" y="234.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="440" cy="296" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="440.0" y="300.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="440" cy="362" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="440.0" y="366.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="440" cy="428" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="440.0" y="432.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+<g class="st s7"><circle cx="30" cy="400" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="30.0" y="404.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
 </svg>

@@ -67,43 +67,43 @@
 </defs>
 <rect width="1000" height="600" fill="#ffffff"/>
 <text x="500.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">The incident response lifecycle: six phases and a feedback loop</text>
-<circle cx="500" cy="320" r="200" fill="none" fill-opacity="1" stroke="#c5ccd3" stroke-width="3"/>
+<circle cx="500" cy="320" r="200" fill="none" fill-opacity="1" stroke="#c5ccd3" stroke-width="3" data-bg="1"/>
 <use href="#i-shield" x="455.0" y="267.0" width="90" height="90"/><text x="500.0" y="372.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Incident response</text>
 <g class="st s1"><circle cx="500.0" cy="120.0" r="46" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="3"/></g>
 <g class="st s1"><use href="#i-checklist" x="473.0" y="91.0" width="54" height="54"/></g>
-<g class="st s1"><circle cx="464.0" cy="84.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="464.0" y="88.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s1"><text x="558.0" y="86.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1f4e9c" font-weight="bold" text-anchor="start">Preparation</text></g>
 <g class="st s1"><text x="558.0" y="104.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">team, playbooks, tools</text></g>
-<g class="st s2"><path d="M548.4 125.9 L643.9 181.1" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s2"><path d="M551.4 127.7 L640.8 179.3" fill="none" stroke="#1f4e9c" stroke-width="3" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s2"><circle cx="673.2050807568878" cy="220.0" r="46" fill="#ffffff" fill-opacity="1" stroke="#16a085" stroke-width="3"/></g>
 <g class="st s2"><use href="#i-search" x="646.2" y="191.0" width="54" height="54"/></g>
-<g class="st s2"><circle cx="637.2050807568878" cy="184.0" r="12" fill="#16a085" stroke="#fff" stroke-width="2"/><text x="637.2" y="188.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s2"><text x="729.2" y="216.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#16a085" font-weight="bold" text-anchor="start">Identification</text></g>
 <g class="st s2"><text x="729.2" y="234.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">is it real? how big?</text></g>
-<g class="st s3"><path d="M692.3 264.9 L692.3 375.1" fill="none" stroke="#16a085" stroke-width="3" marker-end="url(#a-16a085)" stroke-linejoin="round"/></g>
+<g class="st s3"><path d="M692.3 268.4 L692.3 371.6" fill="none" stroke="#16a085" stroke-width="3" marker-end="url(#a-16a085)" stroke-linejoin="round"/></g>
 <g class="st s3"><circle cx="673.2050807568878" cy="420.0" r="46" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="3"/></g>
 <g class="st s3"><use href="#i-firewall" x="646.2" y="391.0" width="54" height="54"/></g>
-<g class="st s3"><circle cx="637.2050807568878" cy="384.0" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="637.2" y="388.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s3"><text x="729.2" y="416.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#d9822b" font-weight="bold" text-anchor="start">Containment</text></g>
 <g class="st s3"><text x="729.2" y="434.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">stop the spread</text></g>
-<g class="st s4"><path d="M643.9 458.9 L548.4 514.1" fill="none" stroke="#d9822b" stroke-width="3" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
+<g class="st s4"><path d="M640.8 460.7 L551.4 512.3" fill="none" stroke="#d9822b" stroke-width="3" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
 <g class="st s4"><circle cx="500.0" cy="520.0" r="46" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="3"/></g>
 <g class="st s4"><use href="#i-trash" x="473.0" y="491.0" width="54" height="54"/></g>
-<g class="st s4"><circle cx="464.0" cy="484.0" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="464.0" y="488.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 <g class="st s4"><text x="558.0" y="546.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#c0392b" font-weight="bold" text-anchor="start">Eradication</text></g>
 <g class="st s4"><text x="558.0" y="564.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">remove the cause</text></g>
-<g class="st s5"><path d="M451.6 514.1 L356.1 458.9" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s5"><path d="M448.6 512.3 L359.2 460.7" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
 <g class="st s5"><circle cx="326.79491924311225" cy="420.0" r="46" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="3"/></g>
 <g class="st s5"><use href="#i-gear" x="299.8" y="391.0" width="54" height="54"/></g>
-<g class="st s5"><circle cx="290.79491924311225" cy="384.0" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="290.8" y="388.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s5"><text x="270.8" y="416.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#2e7d32" font-weight="bold" text-anchor="end">Recovery</text></g>
 <g class="st s5"><text x="270.8" y="434.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="end">restore, monitor</text></g>
-<g class="st s6"><path d="M307.7 375.1 L307.7 264.9" fill="none" stroke="#2e7d32" stroke-width="3" marker-end="url(#a-2e7d32)" stroke-linejoin="round"/></g>
+<g class="st s6"><path d="M307.7 371.6 L307.7 268.4" fill="none" stroke="#2e7d32" stroke-width="3" marker-end="url(#a-2e7d32)" stroke-linejoin="round"/></g>
 <g class="st s6"><circle cx="326.7949192431123" cy="219.99999999999997" r="46" fill="#ffffff" fill-opacity="1" stroke="#6a3d9a" stroke-width="3"/></g>
 <g class="st s6"><use href="#i-logbook" x="299.8" y="191.0" width="54" height="54"/></g>
-<g class="st s6"><circle cx="290.7949192431123" cy="183.99999999999997" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="290.8" y="188.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 <g class="st s6"><text x="270.8" y="216.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#6a3d9a" font-weight="bold" text-anchor="end">Lessons learned</text></g>
 <g class="st s6"><text x="270.8" y="234.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="end">fix the gaps</text></g>
-<g class="st s7"><path d="M356.1 181.1 L451.6 125.9" fill="none" stroke="#6a3d9a" stroke-width="3" marker-end="url(#a-6a3d9a)" stroke-linejoin="round"/></g>
-<g class="st s7"><circle cx="403.9" cy="153.5" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="403.9" y="158.1" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
+<g class="st s7"><path d="M359.2 179.3 L448.6 127.7" fill="none" stroke="#6a3d9a" stroke-width="3" marker-end="url(#a-6a3d9a)" stroke-linejoin="round"/></g>
+<g class="st s1"><circle cx="464.0" cy="84.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="464.0" y="88.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="614.7" cy="197.0" r="12" fill="#16a085" stroke="#fff" stroke-width="2"/><text x="614.7" y="201.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="637.2050807568878" cy="384.0" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="637.2" y="388.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="464.0" cy="484.0" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="464.0" y="488.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="268.8" cy="384.0" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="268.8" y="388.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="290.7949192431123" cy="183.99999999999997" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="290.8" y="188.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+<g class="st s7"><circle cx="371.9" cy="136.2" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="371.9" y="140.8" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text></g>
 </svg>

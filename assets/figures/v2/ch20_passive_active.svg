@@ -58,7 +58,6 @@
 <rect width="1100" height="520" fill="#ffffff"/>
 <text x="550.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">Active scanning can stop a plant; passive monitoring listens instead</text>
 <g class="st s1"><rect x="20" y="60" width="520" height="380" rx="14" fill="#fdf2f1" stroke="#c0392b" stroke-width="2"/><text x="34.0" y="82.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="start">Active scanning</text></g>
-<g class="st s1"><circle cx="522" cy="76" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="522.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s1"><use href="#i-laptop" x="55.0" y="165.0" width="70" height="70"/><text x="90.0" y="250.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Scanner</text></g>
 <g class="st s1"><use href="#i-plc" x="372.0" y="102.0" width="56" height="56"/></g>
 <g class="st s1"><path d="M130.0 200.0 L366.0 130.0" fill="none" stroke="#c0392b" stroke-width="1.8" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
@@ -70,22 +69,23 @@
 <g class="st s2"><use href="#i-cross" x="428.0" y="118.0" width="24" height="24"/></g>
 <g class="st s2"><text x="270.0" y="398.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c0392b" font-weight="bold" text-anchor="middle">stack faults, loop overruns, or a probe</text></g>
 <g class="st s2"><text x="270.0" y="414.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c0392b" font-weight="bold" text-anchor="middle">is a real command the device obeys</text></g>
-<g class="st s2"><circle cx="470" cy="200" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="470.0" y="204.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s3"><rect x="560" y="60" width="520" height="380" rx="14" fill="#eef8ef" stroke="#2e7d32" stroke-width="2"/><text x="574.0" y="82.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#2e7d32" font-weight="bold" text-anchor="start">Passive monitoring</text></g>
-<g class="st s3"><circle cx="1062" cy="76" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="1062.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 <g class="st s3"><use href="#i-hmi" x="612.0" y="122.0" width="56" height="56"/></g>
 <g class="st s3"><use href="#i-plc" x="872.0" y="122.0" width="56" height="56"/></g>
 <g class="st s3"><path d="M672.0 150.0 L868.0 150.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-start="url(#a-1f2933)" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s3"><rect x="760.0" y="138.0" width="26.0" height="24.0" rx="3" fill="#f5b041" fill-opacity="1" stroke="#8a6d1a" stroke-width="1.2"/></g>
 <g class="st s3"><text x="773.0" y="128.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#d9822b" font-weight="bold" text-anchor="middle">tap</text></g>
 <g class="st s4"><use href="#i-eye" x="745.0" y="242.0" width="56" height="56"/><text x="773.0" y="313.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Passive sensor</text><text x="773.0" y="330.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">adds nothing to the wire</text></g>
-<g class="st s4"><path d="M773.0 164.0 L773.0 236.0" fill="none" stroke="#d9822b" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
-<g class="st s4"><circle cx="720" cy="250" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="720.0" y="254.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s4"><path d="M773.0 167.5 L773.0 236.0" fill="none" stroke="#d9822b" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
 <g class="st s5"><text x="600.0" y="380.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2e7d32" font-weight="bold" text-anchor="start">+ inventory from payloads: model, firmware</text></g>
 <g class="st s5"><text x="600.0" y="398.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2e7d32" font-weight="bold" text-anchor="start">+ alerts: a write from a read-only host, a new device</text></g>
 <g class="st s5"><text x="600.0" y="416.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#d9822b" font-weight="bold" text-anchor="start">- cannot see silent devices or encrypted traffic</text></g>
-<g class="st s5"><circle cx="580" cy="360" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="580.0" y="364.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s6"><text x="550.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle" font-style="italic">NIST SP 800-82r3 records a ping sweep that swung a standby robotic arm 180 degrees, and one that destroyed</text></g>
 <g class="st s6"><text x="550.0" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle" font-style="italic">fifty thousand dollars of wafers. Prefer a tap to a mirror port, which drops frames under load.</text></g>
+<g class="st s1"><circle cx="522" cy="76" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="522.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="470" cy="200" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="470.0" y="204.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="1062" cy="76" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="1062.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="720" cy="250" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="720.0" y="254.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="580" cy="360" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="580.0" y="364.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
 <g class="st s6"><circle cx="211.8" cy="471.3" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="211.8" y="475.9" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 </svg>

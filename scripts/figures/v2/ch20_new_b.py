@@ -28,7 +28,7 @@ p.arrow([(900, 560), (900, 80)], None, MUTED, step=7, width=2.4)
 p.text(920, 110, "failure is", 12, MUTED, "bold", "start", step=7); p.text(920, 126, "expensive", 12, MUTED, "bold", "start", step=7)
 p.text(920, 520, "failure can", 12, RED, "bold", "start", step=7); p.text(920, 536, "injure people", 12, RED, "bold", "start", step=7)
 p.icon("tower", 990, 330, 50, step=8); p.arrow([(990, 302), (868, 98)], None, RED, step=8, dash=True, width=2); p.arrow([(990, 358), (868, 470)], None, RED, step=8, dash=True, width=2)
-p.text(1000, 390, "cellular modem or", 11, RED, "bold", step=8); p.text(1000, 404, "vendor access:", 11, RED, "bold", step=8); p.text(1000, 418, "skips every level", 11, RED, "bold", step=8)
+p.text(1044, 390, "cellular modem or", 11, RED, "bold", step=8); p.text(1044, 404, "vendor access:", 11, RED, "bold", step=8); p.text(1044, 418, "skips every level", 11, RED, "bold", step=8)
 p.badge(8, 1040, 300, step=8, color=RED)
 p.save(OUT + "ch20_purdue")
 

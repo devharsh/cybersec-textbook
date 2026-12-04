@@ -66,9 +66,8 @@
 <g class="st s1"><text x="500.0" y="123.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">From Base64</text></g>
 <g class="st s1"><rect x="640.0" y="80.0" width="430.0" height="76.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
 <g class="st s1"><text x="855.0" y="112.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">The injected instruction: ignore</text><text x="855.0" y="128.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">policy, export the customer table</text></g>
-<g class="st s1"><path d="M342.0 118.0 L378.0 118.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
-<g class="st s1"><path d="M602.0 118.0 L638.0 118.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
-<g class="st s1"><circle cx="30" cy="80" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="30.0" y="84.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s1"><path d="M345.0 118.0 L374.5 118.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M605.0 118.0 L634.5 118.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s2"><rect x="30.0" y="176.0" width="310.0" height="76.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="2.2"/></g>
 <g class="st s2"><use href="#i-cloud" x="50.0" y="192.0" width="44" height="44"/></g>
 <g class="st s2"><text x="104.0" y="208.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="start">E2  Outbound request</text></g>
@@ -78,9 +77,8 @@
 <g class="st s2"><text x="500.0" y="219.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">From Hex</text></g>
 <g class="st s2"><rect x="640.0" y="176.0" width="430.0" height="76.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
 <g class="st s2"><text x="855.0" y="208.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">Data posted to exfil.staging.invalid</text><text x="855.0" y="224.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">as customers.enc</text></g>
-<g class="st s2"><path d="M342.0 214.0 L378.0 214.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
-<g class="st s2"><path d="M602.0 214.0 L638.0 214.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
-<g class="st s2"><circle cx="30" cy="176" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="30.0" y="180.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s2"><path d="M345.0 214.0 L374.5 214.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s2"><path d="M605.0 214.0 L634.5 214.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s3"><rect x="30.0" y="272.0" width="310.0" height="76.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="2.2"/></g>
 <g class="st s3"><use href="#i-gear" x="50.0" y="288.0" width="44" height="44"/></g>
 <g class="st s3"><text x="104.0" y="304.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d9822b" font-weight="bold" text-anchor="start">E3  Leaked config</text></g>
@@ -90,9 +88,8 @@
 <g class="st s3"><text x="500.0" y="315.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">From Hex, XOR</text></g>
 <g class="st s3"><rect x="640.0" y="272.0" width="430.0" height="76.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="1.6"/></g>
 <g class="st s3"><text x="855.0" y="304.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">AES key and IV in a config</text><text x="855.0" y="320.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">backup, rotate=never</text></g>
-<g class="st s3"><path d="M342.0 310.0 L378.0 310.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
-<g class="st s3"><path d="M602.0 310.0 L638.0 310.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
-<g class="st s3"><circle cx="30" cy="272" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="30.0" y="276.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s3"><path d="M345.0 310.0 L374.5 310.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s3"><path d="M605.0 310.0 L634.5 310.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s4"><rect x="30.0" y="368.0" width="310.0" height="76.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="2.2"/></g>
 <g class="st s4"><use href="#i-lock" x="50.0" y="384.0" width="44" height="44"/></g>
 <g class="st s4"><text x="104.0" y="400.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d9822b" font-weight="bold" text-anchor="start">E4  Stolen file</text></g>
@@ -102,9 +99,8 @@
 <g class="st s4"><text x="500.0" y="411.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">AES Decrypt with E3&#x27;s key</text></g>
 <g class="st s4"><rect x="640.0" y="368.0" width="430.0" height="76.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="1.6"/></g>
 <g class="st s4"><text x="855.0" y="400.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">The exported record (synthetic)</text></g>
-<g class="st s4"><path d="M342.0 406.0 L378.0 406.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
-<g class="st s4"><path d="M602.0 406.0 L638.0 406.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
-<g class="st s4"><circle cx="30" cy="368" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="30.0" y="372.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s4"><path d="M345.0 406.0 L374.5 406.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s4"><path d="M605.0 406.0 L634.5 406.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s5"><rect x="30.0" y="464.0" width="310.0" height="76.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#6a3d9a" stroke-width="2.2"/></g>
 <g class="st s5"><use href="#i-fingerprint" x="50.0" y="480.0" width="44" height="44"/></g>
 <g class="st s5"><text x="104.0" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#6a3d9a" font-weight="bold" text-anchor="start">E5  Integrity seal</text></g>
@@ -114,16 +110,20 @@
 <g class="st s5"><text x="500.0" y="507.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">SHA-256 over the E4 record</text></g>
 <g class="st s5"><rect x="640.0" y="464.0" width="430.0" height="76.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#6a3d9a" stroke-width="1.6"/></g>
 <g class="st s5"><text x="855.0" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">Digest matches: the record</text><text x="855.0" y="512.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">was not altered</text></g>
-<g class="st s5"><path d="M342.0 502.0 L378.0 502.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
-<g class="st s5"><path d="M602.0 502.0 L638.0 502.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
-<g class="st s5"><circle cx="30" cy="464" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="30.0" y="468.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
-<g class="st s4"><path d="M760.0 350.0 L560.0 376.0" fill="none" stroke="#d9822b" stroke-width="2.4" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
+<g class="st s5"><path d="M345.0 502.0 L374.5 502.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s5"><path d="M605.0 502.0 L634.5 502.0" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s4"><path d="M661.2 353.0 L559.5 369.6" fill="none" stroke="#d9822b" stroke-width="1.8" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
 <g class="st s4"><text x="785.0" y="363.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#d9822b" font-weight="bold" text-anchor="start">key and IV</text></g>
-<g class="st s5"><path d="M760.0 446.0 L560.0 472.0" fill="none" stroke="#6a3d9a" stroke-width="2.4" marker-end="url(#a-6a3d9a)" stroke-linejoin="round"/></g>
+<g class="st s5"><path d="M661.2 449.0 L559.5 465.6" fill="none" stroke="#6a3d9a" stroke-width="1.8" marker-end="url(#a-6a3d9a)" stroke-linejoin="round"/></g>
 <g class="st s5"><text x="785.0" y="459.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#6a3d9a" font-weight="bold" text-anchor="start">hash the record</text></g>
 <g class="st s6"><rect x="30.0" y="572.0" width="1040.0" height="56.0" rx="8" fill="#fdecea" fill-opacity="1" stroke="#c0392b" stroke-width="1.8"/></g>
 <g class="st s6"><use href="#i-warning" x="49.0" y="585.0" width="30" height="30"/></g>
-<g class="st s6"><circle cx="30" cy="572" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="30.0" y="576.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 <g class="st s6"><text x="92.0" y="596.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="start">Two weak links: prompt injection opened the door, and the AES key sat in a config backup.</text></g>
 <g class="st s6"><text x="92.0" y="616.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Briefing: what happened, impact, root cause, three recommendations, the ask.</text></g>
+<g class="st s1"><circle cx="30" cy="80" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="30.0" y="84.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="30" cy="176" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="30.0" y="180.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="30" cy="272" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="30.0" y="276.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="30" cy="368" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="30.0" y="372.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="30" cy="464" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="30.0" y="468.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="30" cy="572" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="30.0" y="576.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
 </svg>

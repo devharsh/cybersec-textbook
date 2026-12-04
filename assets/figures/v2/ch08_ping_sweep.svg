@@ -95,7 +95,7 @@
 <g class="st s1"><text x="608.0" y="341.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">192.168.1.13</text></g>
 <g class="st s2"><use href="#i-cross" x="837.0" y="323.0" width="26" height="26"/></g>
 <g class="st s2"><text x="874.0" y="341.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="bold" text-anchor="start">no reply: nothing there</text></g>
-<g class="st s1"><path d="M140.0 250.0 L516.0 418.0" fill="none" stroke="#1f4e9c" stroke-width="1.8" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M140.0 250.0 L491.8 407.2" fill="none" stroke="#1f4e9c" stroke-width="1.8" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
 <g class="st s1"><use href="#i-desktop" x="530.0" y="388.0" width="60" height="60"/></g>
 <g class="st s1"><text x="608.0" y="423.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">192.168.1.14</text></g>
 <g class="st s3"><use href="#i-firewall" x="493.0" y="375.0" width="34" height="34"/></g>
@@ -103,11 +103,11 @@
 <g class="st s3"><text x="874.0" y="414.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#d9822b" font-weight="bold" text-anchor="start">no reply, yet alive:</text></g>
 <g class="st s3"><text x="874.0" y="432.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#d9822b" font-weight="bold" text-anchor="start">ICMP blocked</text></g>
 <g class="st s1"><text x="330.0" y="70.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f4e9c" font-weight="bold" text-anchor="middle">ICMP Echo Request (type 8)</text></g>
+<g class="st s4"><rect x="40.0" y="480.0" width="1020.0" height="66.0" rx="8" fill="#eef5fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s4"><text x="60.0" y="506.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Nmap as root, same subnet: ARP request.   Different subnet: ICMP echo + TCP SYN to 443 + TCP ACK to 80 + ICMP timestamp.</text></g>
+<g class="st s4"><text x="60.0" y="530.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Unprivileged: full TCP connect to 80 and 443.   -Pn skips discovery when a host blocks pings but is known to be up.</text></g>
 <g class="st s1"><circle cx="230" cy="160" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="230.0" y="164.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
 <g class="st s2"><circle cx="820" cy="60" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="820.0" y="64.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s3"><circle cx="820" cy="400" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="820.0" y="404.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
-<g class="st s4"><rect x="40.0" y="480.0" width="1020.0" height="66.0" rx="8" fill="#eef5fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
 <g class="st s4"><circle cx="40" cy="480" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="40.0" y="484.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
-<g class="st s4"><text x="60.0" y="506.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Nmap as root, same subnet: ARP request.   Different subnet: ICMP echo + TCP SYN to 443 + TCP ACK to 80 + ICMP timestamp.</text></g>
-<g class="st s4"><text x="60.0" y="530.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Unprivileged: full TCP connect to 80 and 443.   -Pn skips discovery when a host blocks pings but is known to be up.</text></g>
 </svg>

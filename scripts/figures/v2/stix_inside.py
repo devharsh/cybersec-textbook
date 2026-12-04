@@ -42,7 +42,7 @@ def draw(name):
     p.box(390, 300, 176, 46, "identity\nCSIRT, the author", step=4, kind="plain", size=12.5, style="title")
     p.text(40, 380, "Every object carries created_by_ref to the identity and the", 12.5, INK, anchor="start", step=4)
     p.text(40, 398, "TLP:GREEN marking; observables name concrete values.", 12.5, INK, anchor="start", step=4)
-    p.badge(1, 362, 108, step=1, color=BLUE)
+    p.badge(1, 26, 104, step=1, color=BLUE)
     p.badge(2, 560, 184, step=2, color=BLUE)
     p.badge(3, 26, 206, step=3, color=GREEN)
     p.badge(4, 26, 296, step=4, color=BLUE)
