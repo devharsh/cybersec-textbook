@@ -2,7 +2,7 @@
 
 This page reports the size of each chapter and of each section within it, measured in markdown words (the prose; code and figures are additional and reported separately per chapter). It is generated automatically from the book source. Approximate pages assume about 500 words per page.
 
-Last generated: 2026-12-03.
+Last generated: 2026-12-04.
 
 ## Summary by Chapter
 
@@ -13,13 +13,13 @@ The table lists every part of the book with its prose word count, the words in i
 | Introduction | 2,047 | 0 | 4.1 |
 | Preface | 486 | 0 | 1.0 |
 | Chapter 1: Introduction to Cybersecurity | 21,112 | 1,021 | 42.2 |
-| Chapter 2: Cryptography | 83,291 | 17,814 | 166.6 |
+| Chapter 2: Cryptography | 83,357 | 17,814 | 166.7 |
 | Chapter 3: Networking and Network Attacks | 20,137 | 960 | 40.3 |
 | Chapter 4: Social Engineering and the Human Element | 12,503 | 1,000 | 25.0 |
 | Chapter 5: Risk Management | 22,955 | 1,996 | 45.9 |
 | Chapter 6: Penetration Testing Methodology | 10,187 | 265 | 20.4 |
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 7,950 | 464 | 15.9 |
-| Chapter 8: Scanning and Enumeration | 13,062 | 2,590 | 26.1 |
+| Chapter 8: Scanning and Enumeration | 13,097 | 2,590 | 26.2 |
 | Chapter 9: Exploitation and Post-Exploitation | 29,791 | 2,292 | 59.6 |
 | Chapter 10: Web Application Security | 19,237 | 2,859 | 38.5 |
 | Chapter 11: Network Defense and Hardening | 34,782 | 3,174 | 69.6 |
@@ -28,7 +28,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 14: Incident Response | 14,175 | 1,837 | 28.4 |
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 13,752 | 818 | 27.5 |
-| Chapter 17: Emerging Threats and Future Challenges | 139,999 | 20,751 | 280.0 |
+| Chapter 17: Emerging Threats and Future Challenges | 141,711 | 21,237 | 283.4 |
 | Chapter 18: Privacy, Law, and Information Governance | 12,629 | 501 | 25.3 |
 | Chapter 19: Security Governance, Policy, and Culture | 17,354 | 482 | 34.7 |
 | Chapter 20: Industrial Control Systems and OT Security | 14,749 | 442 | 29.5 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **592,886** | **62,064** | **1186** |
+| **TOTAL** | **594,699** | **62,550** | **1189** |
 
 ## Detailed Word Count by Section
 
@@ -125,7 +125,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 2: Cryptography
 
-*83,291 markdown words (166.6 pages); 17,814 code words.*
+*83,357 markdown words (166.7 pages); 17,814 code words.*
 
 | Section | Words |
 |---|---:|
@@ -217,7 +217,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 2.18 Applied Cryptographic Systems | 400 |
 |     Operating-System Cryptography APIs: CryptoAPI and CNG | 203 |
 | 2.19 Practical Guidance: Choosing and Using Cryptography | 383 |
-| 2.19a Protecting Data in All Three States | 289 |
+| 2.19a Protecting Data in All Three States | 355 |
 | 2.19b Tamper-Evident and Tamper-Proof Mechanisms | 207 |
 | 2.20 Formal Security Analysis and Provable Security | 206 |
 |     The Anatomy of a Security Definition | 331 |
@@ -443,7 +443,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 8: Scanning and Enumeration
 
-*13,062 markdown words (26.1 pages); 2,590 code words.*
+*13,097 markdown words (26.2 pages); 2,590 code words.*
 
 | Section | Words |
 |---|---:|
@@ -475,7 +475,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 8.15 Attack Surface Management and Continuous Exposure Management | 230 |
 |     Vulnerability Register versus Exposure Register | 938 |
 |     Inside the Numbers: CVE Records, CVSS 3.1, EPSS, KEV, LEV, and BOD 26-04 | 1,490 |
-|     Four Signals, Four Questions: Combining CVSS, EPSS, KEV, and SSVC | 1,369 |
+|     Four Signals, Four Questions: Combining CVSS, EPSS, KEV, and SSVC | 1,404 |
 | Chapter Summary | 119 |
 | Why This Matters | 125 |
 | News in Focus: Internet-Scale Scanning as an Early-Warning Signal | 253 |
@@ -1191,12 +1191,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*139,999 markdown words (280.0 pages); 20,751 code words.*
+*141,711 markdown words (283.4 pages); 21,237 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 1,028 |
-| Key Terms | 7,060 |
+| Learning Objectives | 1,058 |
+| Key Terms | 7,140 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 213 |
@@ -1284,7 +1284,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Protecting AI Data: Anonymization, Synthetic Data, and Unlearning | 2,564 |
 |     Lab: Checking k-Anonymity Before a Release | 113 |
 |     Attacks on k-Anonymous Releases: Homogeneity, Background Knowledge, Similarity, and Composition | 1,151 |
-|     Differential Privacy for AI Training: Composition, Local DP, and DP-SGD | 731 |
+|     Differential Privacy for AI Training: Composition, Local DP, and DP-SGD | 732 |
+|     Protecting Models in Use: CPU TEEs and GPU Confidential Computing | 1,211 |
 |     Attacks on Models: Inversion, Extraction, Membership Inference, and Poisoning | 1,622 |
 |     Model Extraction Versus Model Inversion: Stealing the Model or Its Data | 2,249 |
 |     Model Integrity and Provenance: Signing, AI Bills of Materials, and Watermarks | 1,435 |
@@ -1322,9 +1323,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 72 |
-| Review Questions (MCQ) | 10,502 |
+| Review Questions (MCQ) | 10,707 |
 | Lab Assignment | 360 |
-| References | 14,040 |
+| References | 14,225 |
 
 ### Chapter 18: Privacy, Law, and Information Governance
 
