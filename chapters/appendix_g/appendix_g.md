@@ -26,7 +26,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 12: Intrusion Detection and Prevention Systems | 14,599 | 1,500 | 29.2 |
 | Chapter 13: Digital Forensics | 11,698 | 875 | 23.4 |
 | Chapter 14: Incident Response | 14,175 | 1,837 | 28.4 |
-| Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
+| Chapter 15: Malware Analysis | 46,917 | 653 | 93.8 |
 | Chapter 16: Capture the Flag and Competitive Security | 13,752 | 818 | 27.5 |
 | Chapter 17: Emerging Threats and Future Challenges | 147,419 | 23,279 | 294.8 |
 | Chapter 18: Privacy, Law, and Information Governance | 12,629 | 501 | 25.3 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **601,760** | **65,010** | **1204** |
+| **TOTAL** | **602,941** | **65,240** | **1206** |
 
 ## Detailed Word Count by Section
 
@@ -977,12 +977,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 15: Malware Analysis
 
-*45,736 markdown words (91.5 pages); 423 code words.*
+*46,917 markdown words (93.8 pages); 653 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 127 |
-| Key Terms | 347 |
+| Learning Objectives | 153 |
+| Key Terms | 414 |
 | 15.1 Malware Taxonomy | 52 |
 |     Viruses and Worms | 81 |
 |     Trojans and RATs | 53 |
@@ -1076,8 +1076,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Exercises | 97 |
 |     Answer Key | 156 |
 | 15.32 Recognizing C++ in Disassembly | 500 |
-|     Exercises | 113 |
-|     Answer Key | 187 |
+|     Demangling Names with c++filt | 819 |
+|     Exercises | 148 |
+|     Answer Key | 231 |
 | 15.33 Covert and Stealthy Launching | 402 |
 |     Exercises | 84 |
 |     Answer Key | 189 |
@@ -1133,9 +1134,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Why This Matters | 61 |
 | News in Focus: WannaCry and the Worm That Used a Leaked Exploit (2017) | 286 |
 | News in Focus: Fileless and Living-off-the-Land Attacks | 68 |
-| Review Questions (MCQ) | 377 |
+| Review Questions (MCQ) | 496 |
 | Lab Assignment | 218 |
-| References | 1,576 |
+| References | 1,647 |
 
 ### Chapter 16: Capture the Flag and Competitive Security
 
