@@ -28,7 +28,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 14: Incident Response | 14,175 | 1,837 | 28.4 |
 | Chapter 15: Malware Analysis | 45,736 | 423 | 91.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 13,752 | 818 | 27.5 |
-| Chapter 17: Emerging Threats and Future Challenges | 143,163 | 21,846 | 286.3 |
+| Chapter 17: Emerging Threats and Future Challenges | 144,447 | 22,341 | 288.9 |
 | Chapter 18: Privacy, Law, and Information Governance | 12,629 | 501 | 25.3 |
 | Chapter 19: Security Governance, Policy, and Culture | 17,354 | 482 | 34.7 |
 | Chapter 20: Industrial Control Systems and OT Security | 14,749 | 442 | 29.5 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **596,151** | **63,159** | **1192** |
+| **TOTAL** | **597,435** | **63,654** | **1195** |
 
 ## Detailed Word Count by Section
 
@@ -1191,12 +1191,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*143,163 markdown words (286.3 pages); 21,846 code words.*
+*144,447 markdown words (288.9 pages); 22,341 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 1,095 |
-| Key Terms | 7,201 |
+| Learning Objectives | 1,123 |
+| Key Terms | 7,241 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 213 |
@@ -1307,7 +1307,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     NIST SP 800-218A: The SSDF Profile for Generative AI | 636 |
 |     The Output Channel as an Exfiltration Path | 1,811 |
 |     Monitoring and Responding to AI Incidents | 3,162 |
-|     Protecting AI Telemetry: Redact Before the SIEM | 908 |
+|     Protecting AI Telemetry: Redact Before the SIEM | 909 |
+|     Hijacked AI Compute: ShadowRay, LLMjacking, and Signals That Disagree | 910 |
 |     Sampling Temperature and Decoding: A Security View | 784 |
 |     Adversarial Robustness and Jailbreaks: Attacks, Defenses, and Guardrail Models | 1,377 |
 |     Open Weights: White-Box Access for Every Attacker | 955 |
@@ -1324,9 +1325,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 72 |
-| Review Questions (MCQ) | 10,919 |
+| Review Questions (MCQ) | 11,114 |
 | Lab Assignment | 360 |
-| References | 14,346 |
+| References | 14,456 |
 
 ### Chapter 18: Privacy, Law, and Information Governance
 
