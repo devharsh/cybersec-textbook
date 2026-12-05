@@ -284,7 +284,7 @@ BOOK_LITERAL = {
            "awareness message in intelligent transport systems, and connected and automated "
            "mobility in EU policy; the book's one use is ambiguous and is left alone",
     # Chapter 15: tool, distribution, company and instruction-set names.
-    "MSVC": "a compiler name", "LLVM": "a compiler project name; LLVM no longer stands for anything", "KDE": "a desktop and community name, no longer expanded", "GNOME": "a desktop project name, no longer expanded", "MATE": "a desktop name taken from the yerba mate plant", "FS1": "a host name in the Chapter 6 pivoting example", "L0": "the left half of a DES block before round 1", "R0": "the right half of a DES block before round 1", "DC1": "a host name in the Chapter 6 pivoting example", "VBScript": "a language name", "AIxCC": "a competition name",
+    "MSVC": "a compiler name", "LLVM": "a compiler project name; LLVM no longer stands for anything", "KDE": "a desktop and community name, no longer expanded", "GNOME": "a desktop project name, no longer expanded", "MATE": "a desktop name taken from the yerba mate plant", "FS1": "a host name in the Chapter 6 pivoting example", "L0": "the left half of a DES block before round 1", "R0": "the right half of a DES block before round 1", "DC1": "a host name in the Chapter 6 pivoting example", "ESX": "a VMware hypervisor product name", "VBScript": "a language name", "AIxCC": "a competition name",
     "ANAB": "an accreditation body name", "ES": "part of the product name OpenGL ES",
     "HC": "part of the cipher name HC-128", "MIPS": "an instruction-set architecture name",
     "MalAPI": "a website name", "NSO": "a company name", "OSED": "an OffSec certification code",
