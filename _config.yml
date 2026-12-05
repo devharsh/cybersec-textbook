@@ -80,7 +80,8 @@ sphinx:
   config:
     language: en
     # Figures and tables carry chapter-based numbers written into their captions by
-    # scripts/number_figures.py, so Sphinx's own book-wide numbering stays off.
+    # scripts/number_figures.py. sphinx_jupyterbook_latex turns numfig back on, so
+    # _static/figure-build.css also hides Sphinx's own caption number in HTML.
     numfig: false
     bibtex_reference_style: label
     mermaid_version: "10.9.1"

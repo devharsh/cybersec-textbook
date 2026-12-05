@@ -7,3 +7,12 @@ img.anim-fig { max-width: 100%; height: auto; }
 }
 .anim-replay:hover, .anim-replay:focus-visible { background: #eef5fc; border-color: #1f4e9c; }
 @media (prefers-reduced-motion: reduce) { .anim-replay { display: none; } }
+
+/* Figures and tables carry chapter numbers in their caption text (Figure 6.1, Table 6.1), written by
+   scripts/number_figures.py. Sphinx also adds its own book-wide prefix (Fig. 1, Table 1): the
+   sphinx_jupyterbook_latex extension that Jupyter Book loads turns numfig back on for every builder,
+   overriding numfig: false in _config.yml. Hide that second number so each caption shows one. */
+figcaption .caption-number,
+caption .caption-number {
+  display: none;
+}
