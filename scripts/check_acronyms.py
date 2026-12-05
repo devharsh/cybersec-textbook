@@ -1168,6 +1168,7 @@ EXPANSIONS.update({k: v.lower() for k, v in BOOK_EXPANSIONS.items() if k not in 
 # ---------------------------------------------------------------------------------- text handling
 
 FENCE = re.compile(r"^\s{0,3}(`{3,}|~{3,})")
+TABLE_FENCE = re.compile(r"^\s{0,3}`{3,}\{(?:table|list-table)\}\s*(.*)$")
 INLINE_CODE = re.compile(r"(`+)(?:(?!\1).)*?\1", re.S)
 HTML_COMMENT = re.compile(r"<!--.*?-->", re.S)
 HTML_TAG = re.compile(r"</?[A-Za-z][^>]*>")
@@ -1206,21 +1207,29 @@ def strip_fences(text):
     """Drop fenced code blocks, keeping line structure so nothing else shifts.
 
     MyST `:::` directives are prose containers (note, warning, admonition) and are kept; only
-    backtick and tilde fences are code.
+    backtick and tilde fences are code. The one exception is a {table} or {list-table} directive,
+    which wraps a captioned table: its caption and cells are prose, and only its option lines
+    (:name: and the like) are dropped.
     """
-    out, fence = [], None
+    out, fence, table = [], None, False
     for line in text.split("\n"):
         m = FENCE.match(line)
         if fence is None:
             if m:
                 fence = m.group(1)[0] * 3
-                out.append(" " * len(line))
+                t = TABLE_FENCE.match(line)
+                table = bool(t)
+                out.append(" " * t.start(1) + t.group(1) if t else " " * len(line))
                 continue
             out.append(line)
         else:
             if m and m.group(1)[0] * 3 == fence:
-                fence = None
-            out.append(" " * len(line))
+                fence, table = None, False
+                out.append(" " * len(line))
+            elif table and not line.startswith(":"):
+                out.append(line)
+            else:
+                out.append(" " * len(line))
     return "\n".join(out)
 
 
