@@ -2,7 +2,7 @@
 
 This page reports the size of each chapter and of each section within it, measured in markdown words (the prose; code and figures are additional and reported separately per chapter). It is generated automatically from the book source. Approximate pages assume about 500 words per page.
 
-Last generated: 2026-12-04.
+Last generated: 2026-12-05.
 
 ## Summary by Chapter
 
@@ -17,7 +17,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Chapter 3: Networking and Network Attacks | 20,137 | 960 | 40.3 |
 | Chapter 4: Social Engineering and the Human Element | 12,503 | 1,000 | 25.0 |
 | Chapter 5: Risk Management | 22,955 | 1,996 | 45.9 |
-| Chapter 6: Penetration Testing Methodology | 10,187 | 265 | 20.4 |
+| Chapter 6: Penetration Testing Methodology | 11,791 | 549 | 23.6 |
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 7,950 | 464 | 15.9 |
 | Chapter 8: Scanning and Enumeration | 14,450 | 3,008 | 28.9 |
 | Chapter 9: Exploitation and Post-Exploitation | 29,791 | 2,292 | 59.6 |
@@ -42,7 +42,7 @@ The table lists every part of the book with its prose word count, the words in i
 | Appendix I: Protocol Security Reference | 4,630 | 0 | 9.3 |
 | Appendix J: Adversary Models | 3,911 | 0 | 7.8 |
 | Appendix K: Course Materials and Sample Assignments | 2,408 | 0 | 4.8 |
-| **TOTAL** | **602,941** | **65,240** | **1206** |
+| **TOTAL** | **604,545** | **65,524** | **1209** |
 
 ## Detailed Word Count by Section
 
@@ -377,12 +377,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 6: Penetration Testing Methodology
 
-*10,187 markdown words (20.4 pages); 265 code words.*
+*11,791 markdown words (23.6 pages); 549 code words.*
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 132 |
-| Key Terms | 184 |
+| Learning Objectives | 155 |
+| Key Terms | 246 |
 | 6.1 Why Methodology Matters | 409 |
 | 6.2 What Penetration Testing Is, and Is Not | 584 |
 | 6.3 Hats and Team Colors | 319 |
@@ -395,6 +395,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 6.10 Vulnerability Disclosure | 725 |
 |     Worked Example: CVE and CVSS in Practice (the Log4Shell case) | 524 |
 | 6.11 The Test Environment and Toolkit | 494 |
+|     Kali Linux and Parrot OS | 1,060 |
+|     Verifying a Distribution Image Before You Boot It | 246 |
 | 6.12 Threat Modeling and Intelligence in the Engagement | 183 |
 | 6.13 Post-Exploitation, Pivoting, and Operational Discipline | 521 |
 | 6.14 Compliance-Driven and Standards-Based Testing | 232 |
@@ -404,10 +406,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 6.18 Limitations, Pitfalls, and Misconceptions | 307 |
 | Chapter Summary | 227 |
 | Why This Matters | 156 |
-| Review Questions (MCQ) | 429 |
-|     Answer Key | 30 |
+| Review Questions (MCQ) | 541 |
+|     Answer Key | 34 |
 | Lab Assignment | 250 |
-| References | 202 |
+| References | 299 |
 
 ### Chapter 7: Reconnaissance and Open-Source Intelligence
 
