@@ -79,6 +79,9 @@ sphinx:
     - sphinxcontrib.mermaid
   config:
     language: en
+    # Figures and tables carry chapter-based numbers written into their captions by
+    # scripts/number_figures.py, so Sphinx's own book-wide numbering stays off.
+    numfig: false
     bibtex_reference_style: label
     mermaid_version: "10.9.1"
     html_extra_path:
