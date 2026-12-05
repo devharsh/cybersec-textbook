@@ -13,7 +13,10 @@ port, are marked accordingly. Cross-references point to the chapters where each 
 context.
 
 The attack and defense columns name mechanisms that are not themselves rows in these tables. They are
-expanded once here so that every column of every table below can be read without leaving the page.
+expanded once in {ref}`Table I.1 <tbl-appi-acronyms>` so that every column of every table below can be read without leaving the page.
+
+```{table} Table I.1: Acronyms used in the attack and defense columns
+:name: tbl-appi-acronyms
 
 | Acronym | Stands for |
 |---|---|
@@ -82,13 +85,17 @@ expanded once here so that every column of every table below can be read without
 | WebRTC | Web Real-Time Communication |
 | WPS | Wi-Fi Protected Setup |
 | XMPP | Extensible Messaging and Presence Protocol |
+```
 
 A trailing version marker is not a separate protocol: ICMPv6, DHCPv6, SNMPv1, NTPv4, NFSv4 and SMBv1
 are versions of the base protocols, each of which is expanded in its own row below.
 
 ## I.1 Internet and Transport Layer
 
-This table covers the protocols that carry packets across and between networks: IP with its ICMP and IGMP companions, ARP for local address mapping, and the TCP, UDP, and SCTP transports. For each one, the columns give the full name, the defining RFC and year, the port or layer, its usage, the common attacks against it, and the key defenses.
+This table covers the protocols that carry packets across and between networks: IP with its ICMP and IGMP companions, ARP for local address mapping, and the TCP, UDP, and SCTP transports. For each one, the columns of {ref}`Table I.2 <tbl-appi-internet>` give the full name, the defining RFC and year, the port or layer, its usage, the common attacks against it, and the key defenses.
+
+```{table} Table I.2: Internet and transport layer protocols
+:name: tbl-appi-internet
 
 | Protocol (full form) | RFC / standard (year) | Port(s) | Usage | Common attacks | Key defenses |
 |------------|---------|-----|------------|------------|------------|
@@ -99,12 +106,16 @@ This table covers the protocols that carry packets across and between networks: 
 | UDP (User Datagram Protocol) | RFC 768 (1980) | n/a (transport) | Connectionless, low-overhead datagrams | Amplification/reflection DDoS, source spoofing | Source-address validation (BCP 38), response-rate limiting |
 | SCTP (Stream Control Transmission Protocol) | RFC 9260 (2022; orig 4960) | n/a (transport) | Multi-stream transport (telecom signaling, SIGTRAN) | Association hijacking, INIT flooding | INIT cookies, firewalling, segmentation |
 | IGMP (Internet Group Management Protocol) | RFC 3376 v3 (2002) | none | IPv4 multicast group membership | Spoofed membership reports, flooding | IGMP snooping, filtering at the edge |
+```
 
 Discussed mainly in Chapter 3 (networking) and Chapter 11 (network defense).
 
 ## I.2 Naming and Address Assignment
 
-Name resolution and automatic addressing are covered here, from DNS and its signed and encrypted variants to DHCP and the local fallback protocols LLMNR, mDNS, and NetBIOS. Read each row from left to right to find the standard and ports, what the protocol does, how it is attacked, and how to defend it.
+Name resolution and automatic addressing are covered here, from DNS and its signed and encrypted variants to DHCP and the local fallback protocols LLMNR, mDNS, and NetBIOS. Read each row of {ref}`Table I.3 <tbl-appi-naming>` from left to right to find the standard and ports, what the protocol does, how it is attacked, and how to defend it.
+
+```{table} Table I.3: Naming and address assignment protocols
+:name: tbl-appi-naming
 
 | Protocol (full form) | RFC / standard (year) | Port(s) | Usage | Common attacks | Key defenses |
 |------------|---------|-----|------------|------------|------------|
@@ -116,12 +127,16 @@ Name resolution and automatic addressing are covered here, from DNS and its sign
 | LLMNR (Link-Local Multicast Name Resolution) | RFC 4795 (2007) | 5355 UDP | Local name resolution fallback | Poisoning and credential theft (Responder) | Disable LLMNR, enforce SMB signing |
 | mDNS (Multicast DNS) | RFC 6762 (2013) | 5353 UDP | Zero-configuration local naming | Spoofing, information disclosure | Disable on untrusted networks, segmentation |
 | NetBIOS (NetBIOS over TCP/IP) | RFC 1001/1002 (1987) | 137/138 UDP, 139 TCP | Legacy Windows naming and sessions | NBT-NS poisoning, host enumeration | Disable NBT-NS, block ports, SMB signing |
+```
 
 Discussed mainly in Chapters 3, 7, and 11.
 
 ## I.3 Web, Transport Security, and Identity
 
-The rows below cover web traffic and the security and identity layers around it: HTTP in its three versions, QUIC, TLS and its predecessor SSL, DTLS, HTTPS, WebSocket, and the identity protocols OAuth 2.0, SAML 2.0, and OpenID Connect. The columns move from the defining standard and ports to usage, common attacks, and key defenses.
+The rows below cover web traffic and the security and identity layers around it: HTTP in its three versions, QUIC, TLS and its predecessor SSL, DTLS, HTTPS, WebSocket, and the identity protocols OAuth 2.0, SAML 2.0, and OpenID Connect. The columns of {ref}`Table I.4 <tbl-appi-web>` move from the defining standard and ports to usage, common attacks, and key defenses.
+
+```{table} Table I.4: Web, transport security, and identity protocols
+:name: tbl-appi-web
 
 | Protocol (full form) | RFC / standard (year) | Port(s) | Usage | Common attacks | Key defenses |
 |------------|---------|-----|------------|------------|------------|
@@ -137,24 +152,32 @@ The rows below cover web traffic and the security and identity layers around it:
 | OAuth 2.0 | RFC 6749 (2012) | application (443) | Delegated authorization | Token theft, redirect/CSRF, phishing | PKCE, exact redirect URIs, short-lived tokens |
 | SAML 2.0 | OASIS (2005) | application (443) | Federated single sign-on via XML assertions | Assertion forgery, XML signature wrapping | Validate signatures, audience and time restrictions |
 | OpenID Connect | OpenID Foundation (2014) | application (443) | Identity layer on top of OAuth 2.0 | Token replay, identity-provider mix-up | Nonce, validate issuer/audience, PKCE |
+```
 
 Discussed mainly in Chapters 2, 3, 10, and 17.
 
 ## I.4 Email
 
-This table covers the three email protocols: SMTP, which sends and relays messages, and POP3 and IMAP, which let clients download mail or access a mailbox on the server. Its columns give each protocol's standard, its plain and TLS-protected ports, its usage, the attacks it faces, and the defenses that counter them.
+{ref}`Table I.5 <tbl-appi-email>` covers the three email protocols: SMTP, which sends and relays messages, and POP3 and IMAP, which let clients download mail or access a mailbox on the server. Its columns give each protocol's standard, its plain and TLS-protected ports, its usage, the attacks it faces, and the defenses that counter them.
+
+```{table} Table I.5: Email protocols
+:name: tbl-appi-email
 
 | Protocol (full form) | RFC / standard (year) | Port(s) | Usage | Common attacks | Key defenses |
 |------------|---------|-----|------------|------------|------------|
 | SMTP (Simple Mail Transfer Protocol) | RFC 5321 (2008; orig 821, 1982) | 25, 587 (submission), 465 (SMTPS) | Sends and relays email | Spoofing, open relay, spam, sniffing | SPF, DKIM, DMARC, STARTTLS, MTA-STS |
 | POP3 (Post Office Protocol v3) | RFC 1939 (1996) | 110, 995 (POP3S) | Downloads mail to a client | Cleartext credentials, sniffing | TLS (995), strong authentication |
 | IMAP (Internet Message Access Protocol) | RFC 3501 rev1 (2003); RFC 9051 rev2 (2021) | 143, 993 (IMAPS) | Server-side mailbox access | Cleartext credentials, sniffing | TLS (993), OAuth-based auth |
+```
 
 Discussed mainly in Chapters 3 and 4.
 
 ## I.5 File Transfer, Remote Access, and Sharing
 
-Here the table gathers protocols for moving files, reaching remote machines, and sharing resources: FTP, FTPS, SFTP, and TFTP, the SSH and Telnet remote shells, the RDP and VNC remote desktops, and the SMB and NFS file-sharing protocols. Use the attacks and defenses columns to compare legacy cleartext protocols with their secured replacements.
+Here {ref}`Table I.6 <tbl-appi-file>` gathers protocols for moving files, reaching remote machines, and sharing resources: FTP, FTPS, SFTP, and TFTP, the SSH and Telnet remote shells, the RDP and VNC remote desktops, and the SMB and NFS file-sharing protocols. Use the attacks and defenses columns to compare legacy cleartext protocols with their secured replacements.
+
+```{table} Table I.6: File transfer, remote access, and sharing protocols
+:name: tbl-appi-file
 
 | Protocol (full form) | RFC / standard (year) | Port(s) | Usage | Common attacks | Key defenses |
 |------------|---------|-----|------------|------------|------------|
@@ -168,12 +191,16 @@ Here the table gathers protocols for moving files, reaching remote machines, and
 | VNC / RFB (Remote Framebuffer) | RFC 6143 (2011) | 5900 | Cross-platform remote desktop | Weak or cleartext auth, exposure | Tunnel over SSH/VPN, strong auth |
 | SMB (Server Message Block) | Microsoft MS-SMB2 (SMB1 = CIFS) | 445 (139 legacy) | Windows file and printer sharing | EternalBlue (MS17-010), relay, null sessions | Patch, disable SMBv1, signing, block 445 at the edge (Section 11.26) |
 | NFS (Network File System) | RFC 7530 v4 (2015); RFC 1813 v3 (1995) | 2049 | Unix/Linux file sharing | Weak host-based trust, exposure | Kerberos (NFSv4), export restrictions, firewalling |
+```
 
 Discussed mainly in Chapters 3, 9, 11, and 13.
 
 ## I.6 Management, Authentication, Time, and Logging
 
-This table collects the protocols that manage devices, authenticate users, synchronize time, and transport logs: SNMP, LDAP, Kerberos, RADIUS, TACACS+, NTP, syslog, and 802.1X with EAP. Each row pairs the protocol's standard, ports, and usage with its common attacks and key defenses.
+{ref}`Table I.7 <tbl-appi-management>` collects the protocols that manage devices, authenticate users, synchronize time, and transport logs: SNMP, LDAP, Kerberos, RADIUS, TACACS+, NTP, syslog, and 802.1X with EAP. Each row pairs the protocol's standard, ports, and usage with its common attacks and key defenses.
+
+```{table} Table I.7: Management, authentication, time, and logging protocols
+:name: tbl-appi-management
 
 | Protocol (full form) | RFC / standard (year) | Port(s) | Usage | Common attacks | Key defenses |
 |------------|---------|-----|------------|------------|------------|
@@ -185,12 +212,16 @@ This table collects the protocols that manage devices, authenticate users, synch
 | NTP (Network Time Protocol) | RFC 5905 v4 (2010) | 123 UDP | Time synchronization | Amplification DDoS (monlist), spoofing | NTPv4 hardening, NTS (RFC 8915), restrict queries |
 | syslog | RFC 5424 (2009) | 514 UDP (6514 TLS) | Event and log transport | Forged/spoofed logs, cleartext exposure | TLS (RFC 5425), source authentication, segmentation |
 | 802.1X / EAP (port access control; Extensible Authentication Protocol) | IEEE 802.1X-2020; EAP RFC 3748 (2004) | EAPOL (layer 2) | Port-based network access control | Rogue supplicant, EAP downgrade, bypass | EAP-TLS, MACsec, certificate-based auth |
+```
 
 Discussed mainly in Chapters 9, 11, and 12.
 
 ## I.7 VPN and Tunneling
 
-The VPN and tunneling protocols listed here range from IPsec, OpenVPN, and WireGuard to L2TP, GRE, and PPP, along with the legacy PPTP. The columns show each protocol's standard, its ports or IP protocol number, its usage, common attacks, and the defenses or replacements the table recommends.
+The VPN and tunneling protocols in {ref}`Table I.8 <tbl-appi-vpn>` range from IPsec, OpenVPN, and WireGuard to L2TP, GRE, and PPP, along with the legacy PPTP. The columns show each protocol's standard, its ports or IP protocol number, its usage, common attacks, and the defenses or replacements the table recommends.
+
+```{table} Table I.8: VPN and tunneling protocols
+:name: tbl-appi-vpn
 
 | Protocol (full form) | RFC / standard (year) | Port(s) | Usage | Common attacks | Key defenses |
 |------------|---------|-----|------------|------------|------------|
@@ -201,12 +232,16 @@ The VPN and tunneling protocols listed here range from IPsec, OpenVPN, and WireG
 | PPP (Point-to-Point Protocol) | RFC 1661 (1994) | n/a | Point-to-point link framing and auth | Weak legacy auth (PAP cleartext) | Use CHAP/EAP over secure transports |
 | OpenVPN | Open-source project (2001) | 1194 UDP/TCP | TLS-based VPN | Weak configs, certificate issues | Strong TLS, certificates, tls-auth/tls-crypt |
 | WireGuard | In-kernel since Linux 5.6 (2020) | 51820 UDP (configurable) | Modern, fast, minimal VPN | Endpoint exposure, key mismanagement | Key rotation, firewalling, least exposure |
+```
 
 Discussed mainly in Chapter 11.
 
 ## I.8 Routing, Switching, and Redundancy
 
-This table covers protocols that route traffic between and within networks and keep switched LANs and default gateways working: BGP, OSPF, RIP, Spanning Tree, VLAN tagging, and VRRP. For each, it lists the standard, port or layer, usage, typical attacks such as hijacking and spoofing, and the key defenses.
+{ref}`Table I.9 <tbl-appi-routing>` covers protocols that route traffic between and within networks and keep switched LANs and default gateways working: BGP, OSPF, RIP, Spanning Tree, VLAN tagging, and VRRP. For each, it lists the standard, port or layer, usage, typical attacks such as hijacking and spoofing, and the key defenses.
+
+```{table} Table I.9: Routing, switching, and redundancy protocols
+:name: tbl-appi-routing
 
 | Protocol (full form) | RFC / standard (year) | Port(s) | Usage | Common attacks | Key defenses |
 |------------|---------|-----|------------|------------|------------|
@@ -216,12 +251,16 @@ This table covers protocols that route traffic between and within networks and k
 | STP (Spanning Tree Protocol) | IEEE 802.1D | n/a (layer-2 BPDUs) | Loop prevention in switched LANs | BPDU spoofing, root-bridge takeover | BPDU guard, root guard |
 | VLAN / 802.1Q | IEEE 802.1Q | n/a (layer-2 tag) | Network segmentation | VLAN hopping (double-tagging, switch spoofing) | Disable DTP, change native VLAN, VLAN pruning |
 | VRRP (Virtual Router Redundancy Protocol) | RFC 5798 (2010) | IP proto 112 | Default-gateway redundancy | Spoofed master takeover | Authentication, control-plane filtering |
+```
 
 Discussed mainly in Chapters 3 and 11.
 
 ## I.9 Wireless
 
-The four Wi-Fi security protocols in this table run from the original WEP through WPA and WPA2 to WPA3, plus the WPS pairing feature. The port column reads n/a for all of them, and the attacks and defenses columns show why WEP and WPS should not be used.
+The four Wi-Fi security protocols in {ref}`Table I.10 <tbl-appi-wireless>` run from the original WEP through WPA and WPA2 to WPA3, plus the WPS pairing feature. The port column reads n/a for all of them, and the attacks and defenses columns show why WEP and WPS should not be used.
+
+```{table} Table I.10: Wireless security protocols
+:name: tbl-appi-wireless
 
 | Protocol (full form) | RFC / standard (year) | Port(s) | Usage | Common attacks | Key defenses |
 |------------|---------|-----|------------|------------|------------|
@@ -229,12 +268,16 @@ The four Wi-Fi security protocols in this table run from the original WEP throug
 | WPA / WPA2 (Wi-Fi Protected Access) | IEEE 802.11i (2004) | n/a | Wi-Fi link security | KRACK, PMKID/handshake cracking, weak PSK | WPA3, strong passphrase, 802.1X enterprise |
 | WPA3 | Wi-Fi Alliance (2018) | n/a | Current Wi-Fi security (SAE handshake) | Dragonblood (early implementations) | Patch, WPA3-only mode, strong configuration |
 | WPS (Wi-Fi Protected Setup) | Wi-Fi Alliance (2006) | n/a | Simplified device pairing | PIN brute force (Reaver), Pixie Dust | Disable WPS |
+```
 
 Discussed mainly in Chapters 3, 7, and 11.
 
 ## I.10 Multimedia, Messaging, IoT, and Discovery
 
-This table gathers a varied group: voice and video protocols such as SIP, RTP, and RTSP, device discovery through UPnP and SSDP, IoT and enterprise messaging through MQTT, CoAP, and AMQP, and chat and peer-to-peer protocols including XMPP, IRC, and BitTorrent. The columns give each protocol's standard, ports, usage, common attacks, and key defenses.
+{ref}`Table I.11 <tbl-appi-multimedia>` gathers a varied group: voice and video protocols such as SIP, RTP, and RTSP, device discovery through UPnP and SSDP, IoT and enterprise messaging through MQTT, CoAP, and AMQP, and chat and peer-to-peer protocols including XMPP, IRC, and BitTorrent. The columns give each protocol's standard, ports, usage, common attacks, and key defenses.
+
+```{table} Table I.11: Multimedia, messaging, IoT, and discovery protocols
+:name: tbl-appi-multimedia
 
 | Protocol (full form) | RFC / standard (year) | Port(s) | Usage | Common attacks | Key defenses |
 |------------|---------|-----|------------|------------|------------|
@@ -248,12 +291,16 @@ This table gathers a varied group: voice and video protocols such as SIP, RTP, a
 | XMPP (Extensible Messaging and Presence Protocol) | RFC 6120 (2011) | 5222, 5269 | Messaging and presence | Spoofing, sniffing | TLS, SASL |
 | IRC (Internet Relay Chat) | RFC 1459 (1993) | 6667 (6697 TLS) | Group chat (and historic botnet command and control, C2) | C2 abuse, cleartext | TLS, monitoring, egress control |
 | BitTorrent | BEP specifications (no RFC) | 6881-6889 TCP | Peer-to-peer file sharing | Malware distribution, IP exposure | Policy controls, monitoring |
+```
 
 Discussed mainly in Chapters 3, 7, 15, and 17.
 
 ## I.11 Industrial Control Systems and Operational Technology
 
-The industrial protocols in this table, Modbus, DNP3, S7comm, PROFINET, BACnet, and OPC UA, connect PLCs, SCADA systems, and building automation. Their rows list the governing specification, ports, usage, common attacks, and key defenses, and segmentation appears as a defense for most of them.
+The industrial protocols in {ref}`Table I.12 <tbl-appi-ics>`, Modbus, DNP3, S7comm, PROFINET, BACnet, and OPC UA, connect PLCs, SCADA systems, and building automation. Their rows list the governing specification, ports, usage, common attacks, and key defenses, and segmentation appears as a defense for most of them.
+
+```{table} Table I.12: Industrial control system protocols
+:name: tbl-appi-ics
 
 | Protocol (full form) | RFC / standard (year) | Port(s) | Usage | Common attacks | Key defenses |
 |------------|---------|-----|------------|------------|------------|
@@ -263,19 +310,24 @@ The industrial protocols in this table, Modbus, DNP3, S7comm, PROFINET, BACnet, 
 | PROFINET | IEC 61158 / 61784 | 34962-34964 (and layer 2) | Real-time industrial Ethernet automation | Spoofing, denial of service | Segmentation, monitoring |
 | BACnet | ASHRAE 135 / ISO 16484-5 | 47808 UDP | Building automation and control | Spoofing, exposure | Segmentation, BACnet/SC (secure connect) |
 | OPC UA (OPC Unified Architecture) | IEC 62541 | 4840 TCP | Secure, vendor-neutral industrial interop | Misconfiguration, weak certificates | Security modes, certificate management, hardening |
+```
 
 Discussed mainly in Chapter 20 (and Chapter 17 for IoT).
 
 ## I.12 Storage Interfaces
 
 These are storage access protocols rather than general-purpose IETF network protocols, but they appear in the
-book (Chapter 17) and carry their own exposure.
+book (Chapter 17) and carry their own exposure. {ref}`Table I.13 <tbl-appi-storage>` lists them in the same six columns.
+
+```{table} Table I.13: Storage interface protocols
+:name: tbl-appi-storage
 
 | Protocol (full form) | RFC / standard (year) | Port(s) | Usage | Common attacks | Key defenses |
 |------------|---------|-----|------------|------------|------------|
 | iSCSI (Internet Small Computer Systems Interface) | RFC 7143 (2014; orig 3720, 2004) | 3260 TCP | Block storage over IP networks | Cleartext data, weak CHAP, network exposure | CHAP with IPsec, isolated storage VLAN |
 | NVMe / NVMe-oF (Non-Volatile Memory Express over Fabrics) | NVM Express specification | 4420 (NVMe/TCP) | High-performance flash storage and fabrics | Fabric exposure, weak access control | Isolated fabric, DH-HMAC-CHAP, TLS |
 | SATA / SAS (Serial ATA / Serial Attached SCSI) | SATA-IO / INCITS T10 | n/a (local bus) | Local drive attachment | Physical access, no transport security | Full-disk encryption, physical security |
+```
 
 ## I.13 How to Use This Reference
 

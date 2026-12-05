@@ -205,22 +205,33 @@ out.append("This page reports the size of each chapter and of each section withi
            f"generated automatically from the book source. Approximate pages assume about {WORDS_PER_PAGE} words per "
            f"page.\n\nLast generated: {datetime.date.today().isoformat()}.\n")
 grand_md=0; grand_code=0
+# Every table is a numbered {table} directive with a label, and the prose refers to it by number, so the
+# numbers written here match what scripts/number_figures.py expects: Table G.1 is the summary and the
+# per-chapter tables follow in order from Table G.2.
 summary=["## Summary by Chapter\n",
-         "The table lists every part of the book with its prose word count, the words in its code cells, and an "
-         "approximate page count, and ends with the totals for the whole book.\n",
+         "{ref}`Table G.1 <tbl-appg-summary>` lists every part of the book with its prose word count, the words in "
+         "its code cells, and an approximate page count, and ends with the totals for the whole book.\n",
+         "```{table} Table G.1: Words and approximate pages for every part of the book",
+         ":name: tbl-appg-summary", "",
          "| Chapter | Markdown words | Code words | Approx. pages |","|---|---:|---:|---:|"]
 detail=[]
-for name, sections, tmd, tcode in rows:
+for k, (name, sections, tmd, tcode) in enumerate(rows, start=2):
     grand_md+=tmd; grand_code+=tcode
     summary.append(f"| {name} | {tmd:,} | {tcode:,} | {_pages(tmd):.1f} |")
     detail.append(f"\n### {name}\n")
-    detail.append(f"*{tmd:,} markdown words ({_pages(tmd):.1f} pages); {tcode:,} code words.*\n")
+    detail.append(f"*{tmd:,} markdown words ({_pages(tmd):.1f} pages); {tcode:,} code words.* "
+                  f"{{ref}}`Table G.{k} <tbl-appg-{k}>` breaks the prose down by section.\n")
+    detail.append(f"```{{table}} Table G.{k}: Words by section, {name}")
+    detail.append(f":name: tbl-appg-{k}")
+    detail.append("")
     detail.append("| Section | Words |")
     detail.append("|---|---:|")
     for (hd, lvl, w) in sections:
         if w==0 and hd.strip()=="(front matter)": continue
         detail.append(f"| {hd} | {w:,} |")
+    detail.append("```")
 summary.append(f"| **TOTAL** | **{grand_md:,}** | **{grand_code:,}** | **{_pages(grand_md):.0f}** |")
+summary.append("```")
 out += summary
 out.append("\n## Detailed Word Count by Section\n")
 out.append("Each chapter below has its own table that breaks the prose word count down by section, which shows "

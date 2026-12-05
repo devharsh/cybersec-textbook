@@ -9,7 +9,7 @@ they can be dropped into a syllabus and adjusted to local constraints.
 ## K.1 Source-Materials Coverage Map
 
 A typical undergraduate ethical-hacking or computer-security course is taught from a sequence of topic lectures.
-The table below maps those standard topics to the chapters of this book, so an instructor moving from an existing
+{ref}`Table K.1 <tbl-appk-coverage>` maps those standard topics to the chapters of this book, so an instructor moving from an existing
 slide deck can find the corresponding reading, worked examples, exercises, and labs. It doubles as a coverage
 check: every topic in a conventional sequence is treated somewhere in the text.
 
@@ -19,6 +19,9 @@ and access management (CIAM), identity governance and administration (IGA), mobi
 (MAM), mobile device management (MDM), the Windows Security Account Manager (SAM), Security Assertion Markup
 Language (SAML), System for Cross-domain Identity Management (SCIM), Unified Extensible Firmware Interface
 (UEFI), and voter-verified paper audit trail (VVPAT). Each is treated in the chapter its row points to.
+
+```{table} Table K.1: Lecture topics of the source materials mapped to chapters
+:name: tbl-appk-coverage
 
 | Lecture topic | Book chapter(s) |
 |---|---|
@@ -48,6 +51,7 @@ Language (SAML), System for Cross-domain Identity Management (SCIM), Unified Ext
 | Capture-the-flag competitions: platforms and tooling | 16 |
 | Formal adversary and threat models | Appendix J |
 | Companion source code (cryptography, networking, exploitation) | Appendix F, `code/` |
+```
 
 ### K.1.1 Software Reverse Engineering: A Malware-Analysis Course Map
 
@@ -55,6 +59,11 @@ A common Software Reverse Engineering course is organized around a hands-on malw
 fifteen-week laboratory sequence. The mapping below aligns that standard progression to the chapters and sections
 of this book, so an instructor using such a syllabus can assign the corresponding reading. It also serves as a
 coverage check for the reverse-engineering track (Chapters 9 and 15, with networking analysis from Chapter 3).
+
+{ref}`Table K.2 <tbl-appk-sre>` lists the weekly topics in order, each with the book sections to assign.
+
+```{table} Table K.2: A software reverse engineering course mapped to sections
+:name: tbl-appk-sre
 
 | Weekly topic (typical SRE sequence) | Book section(s) |
 |---|---|
@@ -78,6 +87,7 @@ coverage check for the reverse-engineering track (Chapters 9 and 15, with networ
 | AI-assisted reverse engineering | 15.36 |
 | Competitive practice: the CTF reverse engineering category | 16.12, 16.2 |
 | Final project: analyze real-world malware | 15.11, 15.19, 15.29, 15.31 |
+```
 
 The standard reference for such a course is Sikorski and Honig's *Practical Malware Analysis* (No Starch Press,
 2012), and a concise scholarly overview is Cipresso and Stamp's "Software Reverse Engineering" chapter in the
@@ -91,7 +101,10 @@ weekly lecture in the order a syllabus would teach it, so an instructor can assi
 sequences are institution-neutral and pair one graded midterm, one final, and one semester-long group research
 project.
 
-Introductory Computer Security:
+{ref}`Table K.3 <tbl-appk-intro-security>` gives the map for Introductory Computer Security.
+
+```{table} Table K.3: Introductory Computer Security mapped to chapters
+:name: tbl-appk-intro-security
 
 | Weekly lecture | Book chapter(s) |
 |---|---|
@@ -107,8 +120,12 @@ Introductory Computer Security:
 | Security development methodologies: the Security Development Lifecycle (SDL), the Comprehensive, Lightweight Application Security Process (CLASP), the Software Assurance Maturity Model (SAMM), and the Building Security In Maturity Model (BSIMM) | 10, 19 |
 | IT security management and risk assessment | 5, 19 |
 | Cloud security, IoT, electronic voting, and cyber warfare | 17, 20, 18 |
+```
 
-Advanced Network Security (CompTIA Security+ oriented):
+{ref}`Table K.4 <tbl-appk-network-security>` gives the map for Advanced Network Security, oriented to CompTIA Security+.
+
+```{table} Table K.4: Advanced Network Security mapped to chapters
+:name: tbl-appk-network-security
 
 | Weekly lecture | Book chapter(s) |
 |---|---|
@@ -124,8 +141,12 @@ Advanced Network Security (CompTIA Security+ oriented):
 | Web application attacks, browsers, and wireless security | 10, 3 |
 | Data defenses: redundancy, backup, and file encryption | 5, 2, 11 |
 | Assessment and audit techniques, penetration testing, and log management | 6, 8, 12 |
+```
 
-Advanced Systems Security:
+{ref}`Table K.5 <tbl-appk-systems-security>` gives the map for Advanced Systems Security.
+
+```{table} Table K.5: Advanced Systems Security mapped to chapters
+:name: tbl-appk-systems-security
 
 | Weekly lecture | Book chapter(s) |
 |---|---|
@@ -141,6 +162,7 @@ Advanced Systems Security:
 | Cloud security | 17 |
 | Data-warehouse and big-data security | 10, 17 |
 | Software-defined networks, clustering, and virtualization | 17, 11 |
+```
 
 ## K.2 Sample Lecture Modules
 

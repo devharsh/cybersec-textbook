@@ -193,10 +193,22 @@ each kind of academic content. It complements the preprint-server list in Sectio
 specifically on the manuscript or preprint deliverable. Nearly all of these platforms also mint a Digital
 Object Identifier (DOI) so the work stays permanently citable.
 
-```{image} ../../assets/figures/free_research_platforms.png
+{ref}`Figure H.1 <fig-apph-platforms>` pairs each type of output with one free platform, from top to
+bottom: arXiv for preprints, Zenodo for datasets, ResearchGate for author copies of papers, PubPub for open journals,
+Figshare for supplementary media, GitHub for research software, OSF for study protocols, Protocols.io for lab
+methods, Wikiversity for open courseware, and DSpace for theses and other institutional output.
+{ref}`Table H.1 <tbl-apph-platforms>` gives the same pairs with a link to each platform and a one-line description.
+
+```{figure} ../../assets/figures/free_research_platforms.png
+:name: fig-apph-platforms
 :alt: Free public platforms matched to each type of academic research output
 :width: 540px
+
+Figure H.1: Free platforms for public academic content, one for each type of research output
 ```
+
+```{table} Table H.1: Free platforms by type of research output
+:name: tbl-apph-platforms
 
 | Output type | Platform | What it is |
 |---|---|---|
@@ -210,6 +222,7 @@ Object Identifier (DOI) so the work stays permanently citable.
 | Lab methodologies (step-by-step) | [Protocols.io](https://www.protocols.io) | A repository for detailed, versioned, citable lab protocols |
 | Open courseware (notes, slides) | [Wikiversity](https://www.wikiversity.org) | A Wikimedia project hosting open learning materials |
 | Institutional output (theses) | [DSpace](https://dspace.org) | Open-source repository software that powers many university archives |
+```
 
 Every platform below is free to use and makes your content publicly accessible:
 

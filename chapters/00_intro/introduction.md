@@ -13,29 +13,35 @@ A live, continuously updated web version of this book is available at https://bo
 ## Course Mapping
 
 The chapters map cleanly onto standard three-credit university courses. Instructors can
-mix and match chapters to match their exact syllabus.
+mix and match chapters to match their exact syllabus. {ref}`Table I.1 <tbl-intro-courses>` maps eleven courses to
+their recommended chapters, with an approximate page count for each; chapters in parentheses are optional and not
+counted.
 
 <!-- BEGIN generated:course-pages. scripts/gen_wordcounts.py rewrites only the Approx. Pages column, from the same word counts as Appendix G. Edit course names and chapter lists here; chapters in parentheses are optional and not counted. -->
 
+```{table} Table I.1: Chapters for each standard three-credit course
+:name: tbl-intro-courses
+
 | Course | Recommended Chapters | Approx. Pages |
 |---|---|---|
-| Introduction to IT Security | 1, 2, 3, 4, 5, 19 | 355 |
-| Computer Security (survey) | 1, 4, 5, 9, 10, 11, 12, 15, 17 | 700 |
-| Ethical Hacking | 1, 6, 7, 8, 9, 10, 16 | 235 |
-| Software Reverse Engineering | 9, 15 (+ 3) | 155 |
-| Computer and Network Security | 2, 3, 5, 11, 12, 17 | 645 |
-| Advanced Network Security (Security+ aligned) | 1, 2, 3, 11, 12, 15, 19 | 475 |
-| Advanced Systems Security | 5, 6, 8, 11, 12, 17 | 490 |
-| Fundamentals of Cryptography | 2, 3, 11, 17 | 570 |
-| Incident Response and Digital Forensics | 12, 13, 14, 15 | 175 |
-| Cybersecurity and Society | 1, 4, 5, 17, 18, 19, 20 | 495 |
-| Capstone or Certification Prep | All chapters | 1143 (about 1209 with appendices) |
+| Introduction to IT Security | 1, 2, 3, 4, 5, 19 | 385 |
+| Computer Security (survey) | 1, 4, 5, 9, 10, 11, 12, 15, 17 | 745 |
+| Ethical Hacking | 1, 6, 7, 8, 9, 10, 16 | 260 |
+| Software Reverse Engineering | 9, 15 (+ 3) | 160 |
+| Computer and Network Security | 2, 3, 5, 11, 12, 17 | 695 |
+| Advanced Network Security (Security+ aligned) | 1, 2, 3, 11, 12, 15, 19 | 515 |
+| Advanced Systems Security | 5, 6, 8, 11, 12, 17 | 530 |
+| Fundamentals of Cryptography | 2, 3, 11, 17 | 615 |
+| Incident Response and Digital Forensics | 12, 13, 14, 15 | 185 |
+| Cybersecurity and Society | 1, 4, 5, 17, 18, 19, 20 | 535 |
+| Capstone or Certification Prep | All chapters | 1229 (about 1298 with appendices) |
+```
 
 <!-- END generated:course-pages -->
 
 <!-- BEGIN generated:page-basis. Written by scripts/gen_wordcounts.py; edit the wording in that script. -->
 
-The page counts are estimates at about 500 words of prose per page, the same measure Appendix G uses, and they count only the listed chapters, not the appendices. Code listings, figures, and tables are not counted, so a typeset copy will run to a different length. These figures, like Appendix G, are regenerated from the book source whenever the book is rebuilt. They are a planning aid for gauging reading load per course: on the same measure the 20 chapters come to about 1143 pages, and the whole book, with its front matter and appendices, to about 1209. Several courses now exceed a single term's reading if every listed chapter is covered in full, so the guidance under *Adapting the Reading Load* below on trimming the encyclopedic back sections of the longer chapters applies directly.
+The page counts are estimates at about 500 words of prose per page, the same measure Appendix G uses, and they count only the listed chapters, not the appendices. Code listings, figures, and tables are not counted, so a typeset copy will run to a different length. These figures, like Appendix G, are regenerated from the book source whenever the book is rebuilt. They are a planning aid for gauging reading load per course: on the same measure the 20 chapters come to about 1229 pages, and the whole book, with its front matter and appendices, to about 1298. Several courses now exceed a single term's reading if every listed chapter is covered in full, so the guidance under *Adapting the Reading Load* below on trimming the encyclopedic back sections of the longer chapters applies directly.
 
 <!-- END generated:page-basis -->
 
@@ -63,11 +69,11 @@ means a chapter can be truncated rather than dropped when a term runs short. Two
 
 <!-- BEGIN generated:outliers. Written by scripts/gen_wordcounts.py; edit the wording in that script. -->
 
-**Chapters 2 and 17 are the outliers.** At about 167 and 295 pages, they are roughly 1.8 and 3.1 times the length of the next-longest chapter, Chapter 15 (about 94 pages), and more than five times the median chapter (about 32 pages), so either one dominates any course that includes it.
+**Chapters 2 and 17 are the outliers.** At about 181 and 313 pages, they are roughly 1.9 and 3.2 times the length of the next-longest chapter, Chapter 15 (about 97 pages), and more than five times the median chapter (about 35 pages), so either one dominates any course that includes it.
 
 For Chapter 2 in a certification-oriented or introductory course, Sections 2.1 through 2.14 (through the TLS handshake) plus 2.16 through 2.19b (key management, the attack taxonomy, applied systems, practical guidance, protecting data in its three states, and tamper-evident mechanisms) carry the examinable material. Sections 2.15 and 2.15a (advanced and emerging cryptography, including homomorphic encryption and lattices, and privacy-preserving constructions such as zero-knowledge proofs) and Section 2.20 (formal security analysis and provable security) are graduate-level and can be assigned as optional reading; Section 2.21 (post-quantum standards) repays a single lecture even in an introductory course, because the migration deadlines are now concrete. Appendix J likewise belongs to the advanced track.
 
-For Chapter 15, Sections 15.1 through 15.21 (about 21 pages) carry the malware-analysis material, including the reverse-engineering overview in Section 15.10. Sections 15.22 through 15.45 (about 65 pages) go deeper, mostly into reverse engineering: disassembly, Windows internals, obfuscation, analysis tooling, and the discipline itself. The *Software Reverse Engineering* course draws on them, and other courses can assign them as optional reading.
+For Chapter 15, Sections 15.1 through 15.21 (about 23 pages) carry the malware-analysis material, including the reverse-engineering overview in Section 15.10. Sections 15.22 through 15.45 (about 67 pages) go deeper, mostly into reverse engineering: disassembly, Windows internals, obfuscation, analysis tooling, and the discipline itself. The *Software Reverse Engineering* course draws on them, and other courses can assign them as optional reading.
 
 <!-- END generated:outliers -->
 
@@ -106,6 +112,12 @@ exercises, hands-on lab assignments, in-class exercises, and references in a con
 
 This book covers how systems are attacked and defended, including AI systems. Its companion, the open textbook *Generative AI with Amazon Bedrock* by the same author, covers how generative AI systems are built: how language models work, how to prompt and evaluate them, and how retrieval, tool calling, the Model Context Protocol (MCP), and agents are implemented on Amazon Bedrock. Its web version is at [bsu-devharsh.github.io/aws-mlu-eep-generative-ai](https://bsu-devharsh.github.io/aws-mlu-eep-generative-ai/). The two books link to each other wherever a topic has a building side and a security side.
 
+{ref}`Table I.2 <tbl-intro-companion>` pairs six topics with the chapter of the companion book that builds each and
+the sections of this book that secure it.
+
+```{table} Table I.2: Topics shared with the companion book on Amazon Bedrock
+:name: tbl-intro-companion
+
 | Topic | How it is built (companion book) | How it is secured (this book) |
 |---|---|---|
 | Symbolic, pattern, and semantic AI | [Primer](https://bsu-devharsh.github.io/aws-mlu-eep-generative-ai/primer/ai-concepts-assistants-effort.html#symbolic-pattern-and-semantic-ai) | Section 17.3; Section 12.2 for signature and anomaly detection |
@@ -114,6 +126,7 @@ This book covers how systems are attacked and defended, including AI systems. It
 | Guardrails and jailbreaks | [Module 2, Chapter 4](https://bsu-devharsh.github.io/aws-mlu-eep-generative-ai/module-2/04-improving-security-and-safety.html) | Sections 17.12 and 17.13 |
 | Retrieval-augmented generation | [Module 3, Chapter 3](https://bsu-devharsh.github.io/aws-mlu-eep-generative-ai/module-3/03-retrieval-augmented-generation.html) | Section 17.13 (Choosing Between RAG and Fine-Tuning; The Output Channel as an Exfiltration Path) |
 | Tool use, MCP, and agents | [Module 3, Chapter 4](https://bsu-devharsh.github.io/aws-mlu-eep-generative-ai/module-3/04-agents.html) | Section 17.13 (Identity and Authorization; MCP Tool Poisoning) |
+```
 
 ## How to Cite This Book
 

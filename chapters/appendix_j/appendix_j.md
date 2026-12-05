@@ -21,7 +21,16 @@ in threat-model write-ups. The layers compose: a system's threat model picks one
    what computational power?
 3. **Game.** What must the adversary achieve to win, and what oracles does it get while trying?
 
+{ref}`Figure J.1 <fig-appj-layers>` assembles a complete adversary model from the three layers. Layer 1, behavior,
+ranges from semi-honest through semi-malicious, covert, and rational to malicious. Layer 2, corruption, sets whether
+corruption is static, adaptive, or mobile, how many parties may be corrupted, and their computational power. Layer 3,
+the game, pairs the adversary's goal with its capability, the pairing that the game notions of Section J.4 name. All three feed one threat model
+statement.
+
 ```{mermaid}
+:name: fig-appj-layers
+:caption: Figure J.1: The three layers of a complete adversary model
+
 flowchart TB
     T[Complete adversary model]
     T --> B[Layer 1: Behavior<br/>semi-honest, semi-malicious,<br/>covert, rational, malicious]
@@ -41,7 +50,15 @@ The behavioral models form a ladder from a party that merely watches to one that
 adversary. The two endpoints, semi-honest and malicious, are standard; the models between them exist because
 those endpoints are respectively too optimistic and too expensive.
 
+{ref}`Figure J.2 <fig-appj-behaviors>` orders the behavioral models from a party that merely watches to one fully
+controlled by the adversary: fully honest, semi-honest or passive, lazy, fail-stop or omission, honest-looking,
+semi-malicious, covert, rational, and malicious, which is active or Byzantine. Each step to the right gives the
+adversary more freedom to deviate.
+
 ```{mermaid}
+:name: fig-appj-behaviors
+:caption: Figure J.2: Behavioral models, from fully honest to malicious
+
 flowchart LR
     H[Fully honest] --> SH[Semi-honest<br/>passive]
     SH --> LZ[Lazy<br/>aborts, free-rides]
@@ -137,6 +154,12 @@ curious honest parties who might receive the adversary's leaked view. It comes i
 and FaF security does not imply mixed-adversary security (Alon, Omri, and Paskin-Cherniavsky, "MPC with
 Friends and Foes", CRYPTO 2020, pp. 677-706).
 
+{ref}`Table J.1 <tbl-appj-behaviors>` summarizes the behavioral models of this section: whether each follows the
+protocol, its distinctive power or limit, and a canonical reference.
+
+```{table} Table J.1: Behavioral adversary models at a glance
+:name: tbl-appj-behaviors
+
 | Model | Follows protocol? | Distinctive power or limit | Canonical reference |
 |---|---|---|---|
 | Semi-honest | Yes | Learns from its full view only | Goldreich, *Foundations of Cryptography*, vol. 2 |
@@ -149,6 +172,7 @@ Friends and Foes", CRYPTO 2020, pp. 677-706).
 | Malicious | No | Arbitrary deviation, aborts, fake keys | Goldreich, *Foundations*, vol. 2 |
 | Mixed | Varies per party | $t_a$ active, $t_p$ passive, $t_f$ fail-stop at once | Fitzi, Hirt, Maurer, CRYPTO 1998 |
 | Friends-and-foes | Adversary no, friends yes | Curious honest parties also constrained | Alon, Omri, Paskin-Cherniavsky, CRYPTO 2020 |
+```
 
 ## J.3 Layer 2: Corruption Modifiers
 
@@ -203,7 +227,14 @@ map of implications and separations is due to Bellare, Desai, Pointcheval, and R
 Notions of Security for Public-Key Encryption Schemes", CRYPTO 1998, LNCS 1462, which proves either an
 implication or a separation for every pair and also treats plaintext awareness in the random oracle model.
 
+{ref}`Figure J.3 <fig-appj-notions>` draws the implications among the single-key notions, with each arrow pointing
+from a notion to one it implies. IND-CCA2, the strongest, implies NM-CCA2 and IND-CCA1; NM-CCA2 implies NM-CCA1,
+which implies NM-CPA; IND-CCA1 and NM-CPA both imply IND-CPA; and IND-CPA implies OW-CPA, the weakest.
+
 ```{mermaid}
+:name: fig-appj-notions
+:caption: Figure J.3: Implications among single-key security notions
+
 flowchart TB
     INDCCA2[IND-CCA2<br/>strongest] --> NMCCA2[NM-CCA2]
     INDCCA2 --> INDCCA1[IND-CCA1]
