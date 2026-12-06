@@ -835,6 +835,12 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q205"): "question number",
     ("17_emerging", "Q206"): "question number",
     ("17_emerging", "ELMo"): "model name, Embeddings from Language Models (Peters and colleagues, 2018)",
+    ("17_emerging", "Q207"): "question number",
+    ("17_emerging", "Q208"): "question number",
+    ("17_emerging", "XI"): "Roman numeral, Annex XI of the EU AI Act",
+    ("17_emerging", "XII"): "Roman numeral, Annex XII of the EU AI Act",
+    ("17_emerging", "GPAI"): "words of a cited paper's title (reference 614)",
+    ("17_emerging", "FAccT"): "conference name in a reference, ACM Conference on Fairness, Accountability, and Transparency",
     ("17_emerging", "GSM8k"): "benchmark name, Grade School Math 8K",
     ("17_emerging", "GSM1k"): "benchmark name, Grade School Math 1000",
     ("17_emerging", "C0045"): "MITRE campaign identifier for ShadowRay",
@@ -889,6 +895,7 @@ GENERATED = {"appendix_g"}
 # the matcher able to see it: several of these are not derivable from their letters by any rule
 # (V2X, CCA1, RIPE NCC), and the rest are here so that one file states what the book means by them.
 BOOK_EXPANSIONS = {
+    "SME": "small or medium-sized enterprise",
     "UC": "universal composability",
     "CTF": "capture the flag",
     "GDB": "GNU debugger",
