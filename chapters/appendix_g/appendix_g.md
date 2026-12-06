@@ -18,7 +18,7 @@ Last generated: 2026-12-06.
 | Chapter 1: Introduction to Cybersecurity | 23,484 | 1,021 | 47.0 |
 | Chapter 2: Cryptography | 90,490 | 17,814 | 181.0 |
 | Chapter 3: Networking and Network Attacks | 22,268 | 960 | 44.5 |
-| Chapter 4: Social Engineering and the Human Element | 13,373 | 1,000 | 26.7 |
+| Chapter 4: Social Engineering and the Human Element | 15,363 | 1,347 | 30.7 |
 | Chapter 5: Risk Management | 24,984 | 1,996 | 50.0 |
 | Chapter 6: Penetration Testing Methodology | 13,128 | 549 | 26.3 |
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 8,566 | 464 | 17.1 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-06.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **655,660** | **67,040** | **1311** |
+| **TOTAL** | **657,650** | **67,387** | **1315** |
 ```
 
 ## Detailed Word Count by Section
@@ -319,15 +319,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 4: Social Engineering and the Human Element
 
-*13,373 markdown words (26.7 pages); 1,000 code words.* {ref}`Table G.7 <tbl-appg-7>` breaks the prose down by section.
+*15,363 markdown words (30.7 pages); 1,347 code words.* {ref}`Table G.7 <tbl-appg-7>` breaks the prose down by section.
 
 ```{table} Table G.7: Words by section, Chapter 4: Social Engineering and the Human Element
 :name: tbl-appg-7
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 167 |
-| Key Terms | 379 |
+| Learning Objectives | 196 |
+| Key Terms | 506 |
 | 4.1 Why People Are the Weakest Link | 565 |
 | 4.2 The Psychology of Influence | 468 |
 | 4.3 The Social-Engineering Attack Lifecycle | 572 |
@@ -335,7 +335,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 4.5 Vectors and the Role of Open-Source Intelligence | 429 |
 | 4.6 Recognizing and Analyzing Phishing | 677 |
 |     Look-Alike Text: Homoglyphs, Confusable Characters, and Unicode Spoofing | 1,718 |
-|     Case Study: The Free MyChart Medicare Kit Email | 1,631 |
+|     Case Study: The Free MyChart Medicare Kit Email | 1,632 |
+|     Case Study: An Amazon Sign-In Alert Written in Look-Alike and Invisible Characters | 1,534 |
 | 4.7 Physical Security as Social Engineering's Partner | 523 |
 |     Environmental and Availability Threats | 338 |
 | 4.8 Authentication Factors | 614 |
@@ -347,10 +348,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 297 |
 | Why This Matters | 169 |
 | News in Focus: The 2020 Twitter Account Takeover | 185 |
-| Review Questions (MCQ) | 693 |
-|     Answer Key | 42 |
+| Review Questions (MCQ) | 815 |
+|     Answer Key | 46 |
 | Lab Assignment | 275 |
-| References | 716 |
+| References | 889 |
 ```
 
 ### Chapter 5: Risk Management
