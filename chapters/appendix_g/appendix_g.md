@@ -31,7 +31,7 @@ Last generated: 2026-12-06.
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
 | Chapter 15: Malware Analysis | 48,737 | 653 | 97.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 163,297 | 24,797 | 326.6 |
+| Chapter 17: Emerging Threats and Future Challenges | 163,387 | 24,797 | 326.8 |
 | Chapter 18: Privacy, Law, and Information Governance | 13,553 | 501 | 27.1 |
 | Chapter 19: Security Governance, Policy, and Culture | 18,402 | 481 | 36.8 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -41,11 +41,11 @@ Last generated: 2026-12-06.
 | Appendix D: ABET Outcomes and Bloom's Taxonomy Mapping | 890 | 0 | 1.8 |
 | Appendix E: Selected Works by the Author | 1,839 | 0 | 3.7 |
 | Appendix F: Companion Code and Repositories | 1,361 | 0 | 2.7 |
-| Appendix H: Capstone and Group Project Ideas | 2,872 | 0 | 5.7 |
+| Appendix H: Capstone and Group Project Ideas | 3,000 | 0 | 6.0 |
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **655,442** | **67,040** | **1311** |
+| **TOTAL** | **655,660** | **67,040** | **1311** |
 ```
 
 ## Detailed Word Count by Section
@@ -1271,7 +1271,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*163,297 markdown words (326.6 pages); 24,797 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*163,387 markdown words (326.8 pages); 24,797 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
@@ -1339,7 +1339,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     AI for Security and Security for AI | 269 |
 | 17.10 Internet of Things Security | 57 |
 |     The IoT Attack Surface | 51 |
-|     Consequences | 224 |
+|     Consequences | 268 |
 |     Smart-Home Energy Data and Privacy-Preserving Forecasting | 234 |
 | 17.11 Zero-Day Markets and Disclosure | 46 |
 |     The Zero-Day Economy | 54 |
@@ -1414,7 +1414,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | News in Focus: The Post-Quantum Migration Begins | 225 |
 | Review Questions (MCQ) | 11,991 |
 | Lab Assignment | 360 |
-| References | 15,269 |
+| References | 15,315 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance
@@ -1779,7 +1779,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Appendix H: Capstone and Group Project Ideas
 
-*2,872 markdown words (5.7 pages); 0 code words.* {ref}`Table G.30 <tbl-appg-30>` breaks the prose down by section.
+*3,000 markdown words (6.0 pages); 0 code words.* {ref}`Table G.30 <tbl-appg-30>` breaks the prose down by section.
 
 ```{table} Table G.30: Words by section, Appendix H: Capstone and Group Project Ideas
 :name: tbl-appg-30
@@ -1795,7 +1795,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | H.7 Track 6: Encoding, Provenance, and Data Integrity | 816 |
 | H.8 GitHub Submission Standards | 71 |
 | H.9 Approved Preprint Servers for DOI Generation | 34 |
-| H.10 Where to Publish Each Type of Research Output (Free Platforms) | 778 |
+| H.10 Where to Publish Each Type of Research Output (Free Platforms) | 906 |
 | H.11 Example Completed Student Projects (Spring 2026) | 195 |
 ```
 

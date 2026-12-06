@@ -193,16 +193,20 @@ each kind of academic content. It complements the preprint-server list in Sectio
 specifically on the manuscript or preprint deliverable. Nearly all of these platforms also mint a Digital
 Object Identifier (DOI) so the work stays permanently citable.
 
-{ref}`Figure H.1 <fig-apph-platforms>` pairs each type of output with one free platform, from top to
-bottom: arXiv for preprints, Zenodo for datasets, ResearchGate for author copies of papers, PubPub for open journals,
-Figshare for supplementary media, GitHub for research software, OSF for study protocols, Protocols.io for lab
-methods, Wikiversity for open courseware, and DSpace for theses and other institutional output.
+{ref}`Figure H.1 <fig-apph-platforms>` pairs each type of output with one free platform in ten numbered steps,
+read down the left column and then the right. Step 1 sends preprints to arXiv, step 2 datasets to Zenodo, step 3
+author copies of papers to ResearchGate, step 4 open journals to PubPub, and step 5 supplementary media to Figshare.
+Step 6 sends research software to GitHub, step 7 study protocols to OSF, step 8 lab methods to Protocols.io, step 9
+open courseware to Wikiversity, and step 10 theses and other institutional output to DSpace. The note at the bottom
+is the reason the pairing matters: nearly all of these platforms mint a DOI, so the work stays citable.
 {ref}`Table H.1 <tbl-apph-platforms>` gives the same pairs with a link to each platform and a one-line description.
 
-```{figure} ../../assets/figures/free_research_platforms.png
+```{figure} ../../assets/figures/v2/apph_research_platforms.*
 :name: fig-apph-platforms
-:alt: Free public platforms matched to each type of academic research output
-:width: 540px
+:alt: Ten numbered rows pairing each type of research output with a free platform. Step 1, preprints to arXiv. Step 2, datasets to Zenodo. Step 3, academic papers to ResearchGate. Step 4, open journals to PubPub. Step 5, supplementary media to Figshare. Step 6, research software to GitHub. Step 7, study protocols to OSF. Step 8, lab methodologies to Protocols.io. Step 9, open courseware to Wikiversity. Step 10, institutional output to DSpace. Nearly all of these platforms mint a DOI.
+:width: 95%
+:align: center
+:class: anim-fig
 
 Figure H.1: Free platforms for public academic content, one for each type of research output
 ```

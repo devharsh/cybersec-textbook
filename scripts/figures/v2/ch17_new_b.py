@@ -51,8 +51,8 @@ v.save(OUT + "ch17_vpc")
 o = Fig(1100, 520, "IoT: devices that are hard to patch, and what happens when thousands fall at once",
         "Cameras, thermostats, medical devices, and industrial sensors often run embedded Linux or an RTOS with no patch mechanism, "
         "keep default credentials, have no screen or keyboard for security settings, and stay in service for 10 to 20 years. In 2016 "
-        "the Mirai botnet logged into such devices with default passwords and used them in a DDoS of about 600 Gbps peak against Dyn "
-        "DNS, disrupting major internet services. Consequences range from nuisance to physical harm.")
+        "the Mirai botnet logged into such devices with default passwords; in October it aimed up to 100,000 of them at Dyn's "
+        "DNS service, disrupting major internet services. Consequences range from nuisance to physical harm.")
 dev = [("camera", "IP camera"), ("wifi", "Router"), ("gear", "Thermostat"), ("hmi", "Medical device"), ("plc", "Industrial sensor")]
 for i, (ic, lab) in enumerate(dev): o.icon(ic, 90 + i * 130, 120, 56, lab, step=1, label_size=12)
 o.badge(1, 30, 70, step=1)
@@ -64,7 +64,7 @@ for k in range(6):
     x = 260 + (k % 3) * 70; y = 320 + (k // 3) * 70
     o.icon("camera", x, y, 44, step=3); o.icon("bug", x + 16, y - 14, 16, step=3)
 o.arrow([(130, 360), (232, 350)], None, RED, step=3, width=2.4)
-o.icon("server", 720, 350, 80, "Dyn DNS", step=4); o.text(720, 430, "about 600 Gbps peak", 13, RED, "bold", step=4)
+o.icon("server", 720, 350, 80, "Dyn DNS", step=4); o.text(720, 430, "up to 100,000 bots, Oct 21, 2016", 13, RED, "bold", step=4)
 for y in (320, 350, 380): o.arrow([(450, y), (672, 350)], None, RED, step=4, width=2.4)
 o.badge(4, 680, 290, step=4, color=RED)
 o.icon("browser", 930, 330, 60, "major sites", "unreachable", step=5); o.icon("cross", 960, 300, 22, step=5); o.arrow([(762, 350), (896, 340)], None, MUTED, step=5, dash=True)
