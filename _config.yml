@@ -77,11 +77,15 @@ parse:
 sphinx:
   extra_extensions:
     - sphinxcontrib.mermaid
+  # Removes Sphinx's own book-wide caption numbers from HTML; see the file header.
+  local_extensions:
+    html_no_numfig: _ext/
   config:
     language: en
     # Figures and tables carry chapter-based numbers written into their captions by
     # scripts/number_figures.py. sphinx_jupyterbook_latex turns numfig back on, so
-    # _static/figure-build.css also hides Sphinx's own caption number in HTML.
+    # _ext/html_no_numfig.py turns it off again for HTML builds, and
+    # _static/figure-build.css still hides any Sphinx caption number as a fallback.
     numfig: false
     bibtex_reference_style: label
     mermaid_version: "10.9.1"
