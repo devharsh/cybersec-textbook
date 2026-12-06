@@ -2,7 +2,7 @@
 
 This page reports the size of each chapter and of each section within it, measured in markdown words (the prose; code and figures are additional and reported separately per chapter). It is generated automatically from the book source. Approximate pages assume about 500 words per page.
 
-Last generated: 2026-12-05.
+Last generated: 2026-12-06.
 
 ## Summary by Chapter
 
@@ -31,7 +31,7 @@ Last generated: 2026-12-05.
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
 | Chapter 15: Malware Analysis | 48,737 | 653 | 97.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 156,606 | 23,324 | 313.2 |
+| Chapter 17: Emerging Threats and Future Challenges | 158,218 | 23,896 | 316.4 |
 | Chapter 18: Privacy, Law, and Information Governance | 13,553 | 501 | 27.1 |
 | Chapter 19: Security Governance, Policy, and Culture | 18,402 | 481 | 36.8 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -44,8 +44,8 @@ Last generated: 2026-12-05.
 | Appendix H: Capstone and Group Project Ideas | 2,872 | 0 | 5.7 |
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
-| Appendix K: Course Materials and Sample Assignments | 2,529 | 0 | 5.1 |
-| **TOTAL** | **648,769** | **65,567** | **1298** |
+| Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
+| **TOTAL** | **650,363** | **66,139** | **1301** |
 ```
 
 ## Detailed Word Count by Section
@@ -1271,15 +1271,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*156,606 markdown words (313.2 pages); 23,324 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*158,218 markdown words (316.4 pages); 23,896 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 1,188 |
-| Key Terms | 7,414 |
+| Learning Objectives | 1,228 |
+| Key Terms | 7,511 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 332 |
@@ -1355,7 +1355,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Evaluating Models Under Class Imbalance: Beyond Accuracy | 1,024 |
 |     Choosing Between RAG and Fine-Tuning: Knowledge Versus Behavior | 1,857 |
 |     The PEFT Family and QLoRA: Fine-Tuning on Modest Hardware | 1,397 |
-|     Vector Databases: Approximate Nearest Neighbor Search, Hybrid Retrieval, and Embedding Inversion | 1,379 |
+|     Vector Databases: Approximate Nearest Neighbor Search, Hybrid Retrieval, and Embedding Inversion | 2,589 |
 |     Governing AI: Laws, Standards, and Roles | 2,005 |
 |     Article 25: When Another Party Becomes the Provider | 996 |
 |     Article 50 and Article 15: Transparency Versus Accuracy, Robustness, and Cybersecurity | 1,687 |
@@ -1410,9 +1410,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
-| Review Questions (MCQ) | 11,523 |
+| Review Questions (MCQ) | 11,684 |
 | Lab Assignment | 360 |
-| References | 14,654 |
+| References | 14,758 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance
@@ -1856,14 +1856,14 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Appendix K: Course Materials and Sample Assignments
 
-*2,529 markdown words (5.1 pages); 0 code words.* {ref}`Table G.33 <tbl-appg-33>` breaks the prose down by section.
+*2,511 markdown words (5.0 pages); 0 code words.* {ref}`Table G.33 <tbl-appg-33>` breaks the prose down by section.
 
 ```{table} Table G.33: Words by section, Appendix K: Course Materials and Sample Assignments
 :name: tbl-appg-33
 
 | Section | Words |
 |---|---:|
-| K.1 Source-Materials Coverage Map | 644 |
+| K.1 Source-Materials Coverage Map | 626 |
 |     K.1.1 Software Reverse Engineering: A Malware-Analysis Course Map | 342 |
 |     K.1.2 Three Systems- and Network-Security Course Maps | 567 |
 | K.2 Sample Lecture Modules | 28 |
