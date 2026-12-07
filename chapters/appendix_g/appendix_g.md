@@ -31,7 +31,7 @@ Last generated: 2026-12-07.
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
 | Chapter 15: Malware Analysis | 48,737 | 653 | 97.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 164,679 | 25,102 | 329.4 |
+| Chapter 17: Emerging Threats and Future Challenges | 166,118 | 25,500 | 332.2 |
 | Chapter 18: Privacy, Law, and Information Governance | 16,697 | 1,208 | 33.4 |
 | Chapter 19: Security Governance, Policy, and Culture | 18,402 | 481 | 36.8 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-07.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **663,736** | **68,730** | **1327** |
+| **TOTAL** | **665,175** | **69,128** | **1330** |
 ```
 
 ## Detailed Word Count by Section
@@ -1273,15 +1273,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*164,679 markdown words (329.4 pages); 25,102 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*166,118 markdown words (332.2 pages); 25,500 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 1,334 |
-| Key Terms | 7,912 |
+| Learning Objectives | 1,367 |
+| Key Terms | 7,981 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 332 |
@@ -1400,7 +1400,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Runaway Agent Loops: Abnormal Consumption per Task | 931 |
 |     Sampling Temperature and Decoding: A Security View | 784 |
 |     Adversarial Robustness and Jailbreaks: Attacks, Defenses, and Guardrail Models | 1,377 |
-|     Open Weights: White-Box Access for Every Attacker | 1,171 |
+|     Open Weights: White-Box Access for Every Attacker | 1,170 |
+|     Models Shipped to Devices: Extraction Is a Matter of Effort | 1,064 |
 |     Evasion Across Three Layers: Packets, Programs, and Models | 1,088 |
 |     Testing AI Systems and Reporting Findings | 1,308 |
 |     Benchmark Contamination and Private Held-Out Sets | 994 |
@@ -1415,9 +1416,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
-| Review Questions (MCQ) | 12,146 |
+| Review Questions (MCQ) | 12,292 |
 | Lab Assignment | 360 |
-| References | 15,392 |
+| References | 15,520 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance
