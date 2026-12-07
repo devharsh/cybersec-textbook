@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 800" width="1180" height="800" role="img" aria-labelledby="t d"><title id="t">An AI claims vendor under HIPAA: payment needs no authorization, but it needs a BAA first</title><desc id="d">Six numbered panels. Step 1, the arrangement: a health plan, which is a covered entity, sends claims to an AI claims vendor, which uses a cloud provider. Step 2, the vendor creates, receives, maintains, or transmits PHI for claims processing, a function that 45 CFR 160.103 names, so it is a business associate, and so is its cloud provider as a subcontractor. Step 3, adjudicating claims is payment under 164.501, and 164.506 lets a covered entity use and disclose PHI for its own treatment, payment, and health care operations without the patient&#x27;s authorization. Step 4, what still applies: a business associate agreement before any PHI moves, the minimum necessary standard, which payment does not escape, and a risk analysis by both parties. Step 5, SOC 2, HITRUST, and ISO 27001 reports are useful evidence for due diligence, but HHS does not recognize private Security Rule certifications and they do not replace the agreement. Step 6, North Memorial Health Care paid 1.55 million dollars in 2016 after giving a payment and operations contractor PHI of about 290,000 people without a BAA and without an organization-wide risk analysis.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}.s5{animation-delay:3.60s}.s6{animation-delay:4.50s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter><marker id="a-1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1f4e9c"/></marker>
+
+<linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5361"/><stop offset=".5" stop-color="#2b313a"/><stop offset="1" stop-color="#1c2027"/></linearGradient>
+<linearGradient id="g-steel-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#4a5361"/></linearGradient>
+<linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#b9c0c9"/></linearGradient>
+<linearGradient id="g-silver-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8dde3"/><stop offset="1" stop-color="#9aa3ae"/></linearGradient>
+<linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc3ff"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient>
+<linearGradient id="g-router" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6e8"/><stop offset="1" stop-color="#1f5f99"/></linearGradient>
+<linearGradient id="g-router-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4fc"/><stop offset="1" stop-color="#a9cdea"/></linearGradient>
+<linearGradient id="g-db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e99a6"/><stop offset=".45" stop-color="#e3e7eb"/><stop offset="1" stop-color="#7b8693"/></linearGradient>
+<linearGradient id="g-brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2774f"/><stop offset="1" stop-color="#b2472a"/></linearGradient>
+<linearGradient id="g-cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b8dcf5"/></linearGradient>
+<linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#e2b394"/></linearGradient>
+<linearGradient id="g-suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#1f2733"/></linearGradient>
+<linearGradient id="g-suit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5ea7"/><stop offset="1" stop-color="#46336b"/></linearGradient>
+<linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient>
+<linearGradient id="g-robot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef5"/><stop offset="1" stop-color="#9fb0c3"/></linearGradient>
+<linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d49a1f"/></linearGradient>
+<linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9ef"/></linearGradient>
+<linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd38b"/><stop offset="1" stop-color="#2e8b45"/></linearGradient>
+<linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+<radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-suit3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e86c1"/><stop offset="1" stop-color="#1b4f72"/></linearGradient>
+<symbol id="i-bank" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M12 34 L50 12 L88 34 Z" fill="url(#g-silver)" stroke="#5b6570" stroke-width="1.2"/>
+<rect x="14" y="34" width="72" height="6" fill="#cfd5dc" stroke="#5b6570" stroke-width="1"/>
+<rect x="18" y="42" width="8" height="38" fill="url(#g-silver-side)" stroke="#5b6570" stroke-width=".8"/><rect x="32" y="42" width="8" height="38" fill="url(#g-silver-side)" stroke="#5b6570" stroke-width=".8"/><rect x="46" y="42" width="8" height="38" fill="url(#g-silver-side)" stroke="#5b6570" stroke-width=".8"/><rect x="60" y="42" width="8" height="38" fill="url(#g-silver-side)" stroke="#5b6570" stroke-width=".8"/><rect x="74" y="42" width="8" height="38" fill="url(#g-silver-side)" stroke="#5b6570" stroke-width=".8"/>
+<rect x="10" y="80" width="80" height="8" fill="#b9c0c9" stroke="#5b6570" stroke-width="1"/>
+<circle cx="50" cy="25" r="4.5" fill="url(#g-gold)" stroke="#a5760e"/>
+</symbol>
+<symbol id="i-robot" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<line x1="50" y1="8" x2="50" y2="18" stroke="#5b6b7d" stroke-width="2.5"/><circle cx="50" cy="7" r="4" fill="#ff9800" stroke="#e65100"/>
+<rect x="24" y="18" width="52" height="40" rx="11" fill="url(#g-robot)" stroke="#4d5d70" stroke-width="1.4"/>
+<rect x="31" y="27" width="38" height="20" rx="7" fill="#183247"/>
+<circle cx="42" cy="37" r="4" fill="#4dd0e1"/><circle cx="58" cy="37" r="4" fill="#4dd0e1"/>
+<rect x="18" y="32" width="6" height="12" rx="2" fill="#7d8ea2"/><rect x="76" y="32" width="6" height="12" rx="2" fill="#7d8ea2"/>
+<path d="M30 92 V70 a8 8 0 0 1 8 -8 h24 a8 8 0 0 1 8 8 V92 Z" fill="url(#g-robot)" stroke="#4d5d70" stroke-width="1.4"/>
+<rect x="40" y="70" width="20" height="10" rx="2" fill="#183247"/><circle cx="45" cy="75" r="1.8" fill="#8fd16a"/><circle cx="55" cy="75" r="1.8" fill="#ff7043"/>
+</symbol>
+<symbol id="i-cloud" viewBox="0 0 100 100">
+<path d="M22 74 C8 74 4 56 18 50 C16 34 36 26 46 36 C52 20 78 22 80 42 C96 42 98 72 80 74 Z"
+ fill="url(#g-cloud)" stroke="#5b9bd5" stroke-width="2"/>
+<path d="M26 66 C20 66 18 60 22 58" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+</symbol>
+<symbol id="i-document" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M26 8 H62 L76 22 V90 H26 Z" fill="url(#g-paper)" stroke="#6b7785" stroke-width="1.2"/>
+<path d="M62 8 V22 H76" fill="#d5dbe2" stroke="#6b7785" stroke-width="1.2"/>
+<g stroke="#9aa6b3" stroke-width="2.4" stroke-linecap="round"><line x1="34" y1="34" x2="68" y2="34"/><line x1="34" y1="44" x2="68" y2="44"/><line x1="34" y1="54" x2="60" y2="54"/><line x1="34" y1="64" x2="66" y2="64"/></g>
+</symbol>
+<symbol id="i-checklist" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="22" y="14" width="56" height="76" rx="4" fill="url(#g-paper)" stroke="#6b7785" stroke-width="1.4"/>
+<rect x="38" y="9" width="24" height="10" rx="3" fill="#7d8796"/>
+<path d="M30 32 l4 4 8 -9" fill="none" stroke="#2e7d32" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><line x1="48" y1="33" x2="70" y2="33" stroke="#9aa6b3" stroke-width="3" stroke-linecap="round"/><path d="M30 48 l4 4 8 -9" fill="none" stroke="#2e7d32" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><line x1="48" y1="49" x2="70" y2="49" stroke="#9aa6b3" stroke-width="3" stroke-linecap="round"/><path d="M30 64 l4 4 8 -9" fill="none" stroke="#2e7d32" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><line x1="48" y1="65" x2="70" y2="65" stroke="#9aa6b3" stroke-width="3" stroke-linecap="round"/>
+<line x1="30" y1="81" x2="70" y2="81" stroke="#c0392b" stroke-width="3" stroke-linecap="round"/>
+</symbol>
+<symbol id="i-check" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="url(#g-green)" stroke="#1b5e20" stroke-width="2"/>
+<path d="M32 51 L45 64 L69 38" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs>
+<rect width="1180" height="800" fill="#ffffff"/>
+<text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">An AI claims vendor under HIPAA: payment needs no authorization, but it needs a BAA first</text>
+<g class="st s1"><rect x="18.0" y="52.0" width="360.0" height="360.0" rx="12" fill="#f4f7fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s1"><text x="36.0" y="84.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#1f4e9c" font-weight="bold" text-anchor="start">The arrangement</text></g>
+<g class="st s1"><use href="#i-bank" x="54.0" y="118.0" width="44" height="44"/></g>
+<g class="st s1"><text x="112.0" y="136.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">Health plan</text></g>
+<g class="st s1"><text x="112.0" y="156.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#52606d" font-weight="normal" text-anchor="start">covered entity</text></g>
+<g class="st s1"><path d="M76.0 168.0 L76.0 204.0" fill="none" stroke="#1f4e9c" stroke-width="2.2" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s1"><use href="#i-robot" x="54.0" y="210.0" width="44" height="44"/></g>
+<g class="st s1"><text x="112.0" y="228.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">AI claims vendor</text></g>
+<g class="st s1"><text x="112.0" y="248.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#52606d" font-weight="normal" text-anchor="start">reviews each claim</text></g>
+<g class="st s1"><path d="M76.0 260.0 L76.0 296.0" fill="none" stroke="#1f4e9c" stroke-width="2.2" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s1"><use href="#i-cloud" x="54.0" y="302.0" width="44" height="44"/></g>
+<g class="st s1"><text x="112.0" y="320.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">Cloud provider</text></g>
+<g class="st s1"><text x="112.0" y="340.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#52606d" font-weight="normal" text-anchor="start">stores and runs it</text></g>
+<g class="st s1"><text x="198.0" y="390.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">Claims with PHI flow down the chain.</text></g>
+<g class="st s2"><rect x="410.0" y="52.0" width="360.0" height="360.0" rx="12" fill="#f6f2fb" fill-opacity="1" stroke="#6a3d9a" stroke-width="2"/></g>
+<g class="st s2"><text x="428.0" y="84.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#6a3d9a" font-weight="bold" text-anchor="start">A business associate?</text></g>
+<g class="st s2"><use href="#i-document" x="567.0" y="117.0" width="46" height="46"/></g>
+<g class="st s2"><text x="590.0" y="196.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">45 CFR 160.103: creates, receives,</text></g>
+<g class="st s2"><text x="590.0" y="216.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">maintains, or transmits PHI for a</text></g>
+<g class="st s2"><text x="590.0" y="236.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">function such as claims processing</text></g>
+<g class="st s2"><rect x="470.0" y="262.0" width="240.0" height="40.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#6a3d9a" stroke-width="1.6"/></g>
+<g class="st s2"><text x="590.0" y="287.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#6a3d9a" font-weight="bold" text-anchor="middle">Yes, and so is the cloud</text></g>
+<g class="st s2"><text x="590.0" y="340.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">The cloud provider is the vendor&#x27;s</text></g>
+<g class="st s2"><text x="590.0" y="360.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">subcontractor, so the chain needs</text></g>
+<g class="st s2"><text x="590.0" y="380.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">a BAA at each link.</text></g>
+<g class="st s3"><rect x="802.0" y="52.0" width="360.0" height="360.0" rx="12" fill="#f2faf3" fill-opacity="1" stroke="#2e7d32" stroke-width="2"/></g>
+<g class="st s3"><text x="820.0" y="84.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2e7d32" font-weight="bold" text-anchor="start">Patient authorization?</text></g>
+<g class="st s3"><use href="#i-checklist" x="959.0" y="117.0" width="46" height="46"/></g>
+<g class="st s3"><text x="982.0" y="196.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">Adjudicating claims is payment</text></g>
+<g class="st s3"><text x="982.0" y="216.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">(45 CFR 164.501), and 164.506</text></g>
+<g class="st s3"><text x="982.0" y="236.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">permits treatment, payment, and</text></g>
+<g class="st s3"><text x="982.0" y="256.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">health care operations without it.</text></g>
+<g class="st s3"><rect x="862.0" y="280.0" width="240.0" height="40.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.6"/></g>
+<g class="st s3"><text x="982.0" y="305.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#2e7d32" font-weight="bold" text-anchor="middle">Not normally required</text></g>
+<g class="st s3"><text x="982.0" y="360.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">Marketing or a sale of PHI</text></g>
+<g class="st s3"><text x="982.0" y="380.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">would need one.</text></g>
+<g class="st s4"><rect x="18.0" y="430.0" width="560.0" height="190.0" rx="12" fill="#fdf3f2" fill-opacity="1" stroke="#c0392b" stroke-width="2"/></g>
+<g class="st s4"><text x="36.0" y="462.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#c0392b" font-weight="bold" text-anchor="start">What still applies</text></g>
+<g class="st s4"><use href="#i-check" x="41.0" y="488.0" width="22" height="22"/></g>
+<g class="st s4"><text x="72.0" y="504.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#c0392b" font-weight="bold" text-anchor="start">BAA first</text></g>
+<g class="st s4"><text x="220.0" y="504.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">signed before any PHI moves, 164.502(e) and 164.504(e)</text></g>
+<g class="st s4"><use href="#i-check" x="41.0" y="524.0" width="22" height="22"/></g>
+<g class="st s4"><text x="72.0" y="540.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#c0392b" font-weight="bold" text-anchor="start">Minimum necessary</text></g>
+<g class="st s4"><text x="220.0" y="540.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">payment is not exempt; send only the fields needed</text></g>
+<g class="st s4"><use href="#i-check" x="41.0" y="560.0" width="22" height="22"/></g>
+<g class="st s4"><text x="72.0" y="576.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#c0392b" font-weight="bold" text-anchor="start">Risk analysis</text></g>
+<g class="st s4"><text x="220.0" y="576.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">both parties, covering the vendor&#x27;s whole pipeline</text></g>
+<g class="st s5"><rect x="602.0" y="430.0" width="560.0" height="190.0" rx="12" fill="#fbf6ef" fill-opacity="1" stroke="#d9822b" stroke-width="2"/></g>
+<g class="st s5"><text x="620.0" y="462.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#d9822b" font-weight="bold" text-anchor="start">Certifications are evidence</text></g>
+<g class="st s5"><rect x="632.0" y="482.0" width="150.0" height="36.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="1.6"/></g>
+<g class="st s5"><text x="707.0" y="505.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#d9822b" font-weight="bold" text-anchor="middle">SOC 2</text></g>
+<g class="st s5"><rect x="804.0" y="482.0" width="150.0" height="36.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="1.6"/></g>
+<g class="st s5"><text x="879.0" y="505.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#d9822b" font-weight="bold" text-anchor="middle">HITRUST</text></g>
+<g class="st s5"><rect x="976.0" y="482.0" width="150.0" height="36.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="1.6"/></g>
+<g class="st s5"><text x="1051.0" y="505.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#d9822b" font-weight="bold" text-anchor="middle">ISO 27001</text></g>
+<g class="st s5"><text x="882.0" y="548.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">Useful for due diligence. HHS does not recognize private</text></g>
+<g class="st s5"><text x="882.0" y="568.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">Security Rule certifications, and none replaces the BAA.</text></g>
+<g class="st s5"><text x="882.0" y="596.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#52606d" font-weight="normal" text-anchor="middle" font-style="italic">Proposed in 2025: annual written verification from each BA.</text></g>
+<g class="st s6"><rect x="18.0" y="640.0" width="1144.0" height="146.0" rx="12" fill="#fbfbfd" fill-opacity="1" stroke="#52606d" stroke-width="2"/></g>
+<g class="st s6"><text x="36.0" y="672.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#1f2933" font-weight="bold" text-anchor="start">A real case: North Memorial Health Care, 2016</text></g>
+<g class="st s6"><circle cx="56" cy="714" r="15" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
+<g class="st s6"><text x="56.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s6"><text x="82.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">1.55 million dollars</text></g>
+<g class="st s6"><text x="82.0" y="746.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">resolution agreement</text></g>
+<g class="st s6"><circle cx="338" cy="714" r="15" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
+<g class="st s6"><text x="338.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s6"><text x="364.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">Payment contractor</text></g>
+<g class="st s6"><text x="364.0" y="746.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">PHI of about 290,000</text></g>
+<g class="st s6"><circle cx="620" cy="714" r="15" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
+<g class="st s6"><text x="620.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s6"><text x="646.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">No BAA</text></g>
+<g class="st s6"><text x="646.0" y="746.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">before access was given</text></g>
+<g class="st s6"><circle cx="902" cy="714" r="15" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
+<g class="st s6"><text x="902.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s6"><text x="928.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">No risk analysis</text></g>
+<g class="st s6"><text x="928.0" y="746.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">across the organization</text></g>
+<g class="st s1"><circle cx="352" cy="76" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="352.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="744" cy="76" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="744.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="1136" cy="76" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="1136.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="552" cy="454" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="552.0" y="458.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="1136" cy="454" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="1136.0" y="458.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="1136" cy="664" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1136.0" y="668.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+</svg>
