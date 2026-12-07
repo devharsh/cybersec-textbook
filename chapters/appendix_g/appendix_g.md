@@ -31,7 +31,7 @@ Last generated: 2026-12-07.
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
 | Chapter 15: Malware Analysis | 48,737 | 653 | 97.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 166,118 | 25,500 | 332.2 |
+| Chapter 17: Emerging Threats and Future Challenges | 167,342 | 25,819 | 334.7 |
 | Chapter 18: Privacy, Law, and Information Governance | 16,697 | 1,208 | 33.4 |
 | Chapter 19: Security Governance, Policy, and Culture | 18,402 | 481 | 36.8 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-07.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **665,175** | **69,128** | **1330** |
+| **TOTAL** | **666,399** | **69,447** | **1333** |
 ```
 
 ## Detailed Word Count by Section
@@ -1273,15 +1273,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*166,118 markdown words (332.2 pages); 25,500 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*167,342 markdown words (334.7 pages); 25,819 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 1,367 |
-| Key Terms | 7,981 |
+| Learning Objectives | 1,403 |
+| Key Terms | 8,045 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 332 |
@@ -1392,6 +1392,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Threat Modeling AI Systems, from STRIDE to MAESTRO | 1,290 |
 |     One System, Five Lenses: STRIDE, PASTA, MAESTRO, and the Two OWASP Lists | 1,440 |
 |     Building and Running AI Platforms Securely | 2,850 |
+|     Prompts as Configuration Items: Detecting Unapproved Edits | 924 |
 |     NIST SP 800-218A: The SSDF Profile for Generative AI | 636 |
 |     The Output Channel as an Exfiltration Path | 1,843 |
 |     Monitoring and Responding to AI Incidents | 3,162 |
@@ -1401,7 +1402,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Sampling Temperature and Decoding: A Security View | 784 |
 |     Adversarial Robustness and Jailbreaks: Attacks, Defenses, and Guardrail Models | 1,377 |
 |     Open Weights: White-Box Access for Every Attacker | 1,170 |
-|     Models Shipped to Devices: Extraction Is a Matter of Effort | 1,064 |
+|     Models Shipped to Devices: Extraction Is a Matter of Effort | 1,068 |
 |     Evasion Across Three Layers: Packets, Programs, and Models | 1,088 |
 |     Testing AI Systems and Reporting Findings | 1,308 |
 |     Benchmark Contamination and Private Held-Out Sets | 994 |
@@ -1416,9 +1417,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
-| Review Questions (MCQ) | 12,292 |
+| Review Questions (MCQ) | 12,429 |
 | Lab Assignment | 360 |
-| References | 15,520 |
+| References | 15,579 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance
