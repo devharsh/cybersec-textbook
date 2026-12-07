@@ -32,7 +32,7 @@ Last generated: 2026-12-07.
 | Chapter 15: Malware Analysis | 48,737 | 653 | 97.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
 | Chapter 17: Emerging Threats and Future Challenges | 163,387 | 24,797 | 326.8 |
-| Chapter 18: Privacy, Law, and Information Governance | 13,553 | 501 | 27.1 |
+| Chapter 18: Privacy, Law, and Information Governance | 15,228 | 898 | 30.5 |
 | Chapter 19: Security Governance, Policy, and Culture | 18,402 | 481 | 36.8 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
 | Appendix A: Security Command Reference | 2,022 | 0 | 4.0 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-07.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **659,300** | **67,718** | **1319** |
+| **TOTAL** | **660,975** | **68,115** | **1322** |
 ```
 
 ## Detailed Word Count by Section
@@ -1421,15 +1421,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 18: Privacy, Law, and Information Governance
 
-*13,553 markdown words (27.1 pages); 501 code words.* {ref}`Table G.21 <tbl-appg-21>` breaks the prose down by section.
+*15,228 markdown words (30.5 pages); 898 code words.* {ref}`Table G.21 <tbl-appg-21>` breaks the prose down by section.
 
 ```{table} Table G.21: Words by section, Chapter 18: Privacy, Law, and Information Governance
 :name: tbl-appg-21
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 199 |
-| Key Terms | 626 |
+| Learning Objectives | 232 |
+| Key Terms | 756 |
 | 18.1 Foundational Privacy Principles | 53 |
 |     The 1973 HEW Report and Fair Information Practice Principles | 91 |
 |     The OECD Privacy Guidelines | 109 |
@@ -1457,7 +1457,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 18.7 Entrapment versus Enticement in Investigations | 496 |
 | 18.8 Computer-Crime Law: CFAA, DMCA, and the Ethical Hacker | 232 |
 | 18.9 The Global Privacy Landscape and Breach Notification | 222 |
-| 18.10 Cryptography, Lawful Access, and Privacy-Enhancing Technologies | 461 |
+| 18.10 Cryptography, Lawful Access, and Privacy-Enhancing Technologies | 318 |
+|     Hashing Is Not Anonymization: Keyed Hashes, Tokens, and What Differential Privacy Adds | 1,384 |
 | 18.11 Anonymity Networks and Privacy-Focused Operating Systems | 898 |
 |     Exercises | 124 |
 |     Answer Key | 187 |
@@ -1470,9 +1471,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 126 |
 | Why This Matters | 50 |
 | News in Focus: Billion-Euro GDPR Enforcement | 76 |
-| Review Questions (MCQ) | 795 |
+| Review Questions (MCQ) | 948 |
 | Lab Assignment | 263 |
-| References | 626 |
+| References | 744 |
 ```
 
 ### Chapter 19: Security Governance, Policy, and Culture

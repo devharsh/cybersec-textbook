@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 800" width="1180" height="800" role="img" aria-labelledby="t d"><title id="t">Hashing guessable values, keyed hashes and tokens, and the bound that only differential privacy gives</title><desc id="d">Six numbered panels. Step 1, an unkeyed hash: an email goes through SHA-256, and the same input always gives the same output, which anyone can compute. Step 2, dictionary matching: an attacker hashes 110 guesses built from common names and the company address pattern and matches 7 of 8 rows. Step 3, a keyed hash or a token: HMAC with a secret key held in a key management service, or a random token kept in a vault, so guesses no longer match, but the key holder can still re-identify, so the data stays pseudonymous personal data. Step 4, what the rules say: GDPR treats pseudonymised data as personal data for anyone who can re-identify it, the Court of Justice in 2025 said a recipient without reasonable means may not hold personal data, the FTC says hashing does not make data anonymous, and HHS treats an unkeyed hash as an identifying element under Safe Harbor. Step 5, aggregates leak too: the count of all rows minus the count of all rows except Ana reveals Ana, and the query passes every access check. Step 6, differential privacy: noise scaled to one person&#x27;s influence and a privacy budget that refuses queries once spent bound what any one person changes, while hashing and access control give no such bound.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}.s5{animation-delay:3.60s}.s6{animation-delay:4.50s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter><marker id="a-1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1f4e9c"/></marker><marker id="a-c0392b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#c0392b"/></marker><marker id="a-d9822b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#d9822b"/></marker>
+
+<linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5361"/><stop offset=".5" stop-color="#2b313a"/><stop offset="1" stop-color="#1c2027"/></linearGradient>
+<linearGradient id="g-steel-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#4a5361"/></linearGradient>
+<linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#b9c0c9"/></linearGradient>
+<linearGradient id="g-silver-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8dde3"/><stop offset="1" stop-color="#9aa3ae"/></linearGradient>
+<linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc3ff"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient>
+<linearGradient id="g-router" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6e8"/><stop offset="1" stop-color="#1f5f99"/></linearGradient>
+<linearGradient id="g-router-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4fc"/><stop offset="1" stop-color="#a9cdea"/></linearGradient>
+<linearGradient id="g-db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e99a6"/><stop offset=".45" stop-color="#e3e7eb"/><stop offset="1" stop-color="#7b8693"/></linearGradient>
+<linearGradient id="g-brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2774f"/><stop offset="1" stop-color="#b2472a"/></linearGradient>
+<linearGradient id="g-cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b8dcf5"/></linearGradient>
+<linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#e2b394"/></linearGradient>
+<linearGradient id="g-suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#1f2733"/></linearGradient>
+<linearGradient id="g-suit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5ea7"/><stop offset="1" stop-color="#46336b"/></linearGradient>
+<linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient>
+<linearGradient id="g-robot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef5"/><stop offset="1" stop-color="#9fb0c3"/></linearGradient>
+<linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d49a1f"/></linearGradient>
+<linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9ef"/></linearGradient>
+<linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd38b"/><stop offset="1" stop-color="#2e8b45"/></linearGradient>
+<linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+<radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-suit3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e86c1"/><stop offset="1" stop-color="#1b4f72"/></linearGradient>
+<symbol id="i-attacker" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M16 94 C16 64 30 54 50 54 C70 54 84 64 84 94 Z" fill="url(#g-hood)" stroke="#000" stroke-width="1"/>
+<path d="M28 52 C26 22 40 10 50 10 C60 10 74 22 72 52 C66 60 34 60 28 52 Z" fill="url(#g-hood)" stroke="#000" stroke-width="1"/>
+<ellipse cx="50" cy="40" rx="15" ry="16" fill="#0a0c0f"/>
+<path d="M40 38 l7 2.5 -7 2 Z M60 38 l-7 2.5 7 2 Z" fill="#ff3b30"/>
+<path d="M30 74 L70 74 L74 92 L26 92 Z" fill="#3a414b" stroke="#000" stroke-width=".8"/>
+<rect x="33" y="77" width="34" height="12" fill="#b71c1c" opacity=".85"/>
+<path d="M46 80 a4 4 0 0 1 8 0 v1 h-8 Z M45 81 h10 v6 h-10 Z" fill="#ffcdd2"/>
+</symbol>
+<symbol id="i-lock" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M32 44 V30 a18 18 0 0 1 36 0 V44" fill="none" stroke="#7d8796" stroke-width="7"/>
+<rect x="22" y="42" width="56" height="44" rx="6" fill="url(#g-gold)" stroke="#a5760e" stroke-width="1.4"/>
+<circle cx="50" cy="60" r="6" fill="#5d4006"/><rect x="47.5" y="62" width="5" height="12" rx="2" fill="#5d4006"/>
+</symbol>
+<symbol id="i-logbook" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="22" y="12" width="58" height="78" rx="3" fill="#8d6e63" stroke="#4e342e" stroke-width="1.4"/>
+<rect x="28" y="16" width="50" height="70" rx="2" fill="url(#g-paper)"/>
+<line x1="34" y1="26" x2="72" y2="26" stroke="#9aa6b3" stroke-width="2.2"/><line x1="34" y1="35" x2="72" y2="35" stroke="#9aa6b3" stroke-width="2.2"/><line x1="34" y1="44" x2="72" y2="44" stroke="#9aa6b3" stroke-width="2.2"/><line x1="34" y1="53" x2="72" y2="53" stroke="#9aa6b3" stroke-width="2.2"/><line x1="34" y1="62" x2="72" y2="62" stroke="#9aa6b3" stroke-width="2.2"/><line x1="34" y1="71" x2="72" y2="71" stroke="#9aa6b3" stroke-width="2.2"/><line x1="34" y1="80" x2="72" y2="80" stroke="#9aa6b3" stroke-width="2.2"/>
+<g fill="#6b7785" font-family="Courier, monospace" font-size="6"><text x="34" y="24">09:14</text><text x="34" y="33">09:15</text></g>
+</symbol>
+</defs>
+<rect width="1180" height="800" fill="#ffffff"/>
+<text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">Hashing guessable values, keyed hashes and tokens, and the bound that only differential privacy gives</text>
+<g class="st s1"><rect x="18.0" y="52.0" width="360.0" height="360.0" rx="12" fill="#fdf3f2" fill-opacity="1" stroke="#c0392b" stroke-width="2"/></g>
+<g class="st s1"><text x="36.0" y="84.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#c0392b" font-weight="bold" text-anchor="start">An unkeyed hash</text></g>
+<g class="st s1"><rect x="50.0" y="120.0" width="296.0" height="40.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#1f2933" stroke-width="1.6"/></g>
+<g class="st s1"><text x="198.0" y="145.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="None" text-anchor="middle">ana.lopez@example.com</text></g>
+<g class="st s1"><path d="M198.0 165.5 L198.0 192.0" fill="none" stroke="#c0392b" stroke-width="2.2" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s1"><rect x="128.0" y="198.0" width="140.0" height="40.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="1.6"/></g>
+<g class="st s1"><text x="198.0" y="223.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-weight="bold" text-anchor="middle">SHA-256</text></g>
+<g class="st s1"><path d="M198.0 243.5 L198.0 270.0" fill="none" stroke="#c0392b" stroke-width="2.2" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s1"><rect x="50.0" y="276.0" width="296.0" height="40.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#1f2933" stroke-width="1.6"/></g>
+<g class="st s1"><text x="198.0" y="301.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="None" text-anchor="middle">53fd d27c ... 3a98</text></g>
+<g class="st s1"><text x="198.0" y="356.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#c0392b" font-weight="bold" text-anchor="middle">Same input, same output,</text></g>
+<g class="st s1"><text x="198.0" y="378.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#c0392b" font-weight="bold" text-anchor="middle">and anyone can compute it.</text></g>
+<g class="st s2"><rect x="410.0" y="52.0" width="360.0" height="360.0" rx="12" fill="#fbf6ef" fill-opacity="1" stroke="#d9822b" stroke-width="2"/></g>
+<g class="st s2"><text x="428.0" y="84.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#d9822b" font-weight="bold" text-anchor="start">Dictionary matching</text></g>
+<g class="st s2"><use href="#i-attacker" x="442.0" y="122.0" width="56" height="56"/></g>
+<g class="st s2"><text x="508.0" y="140.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">first.last@example.com</text></g>
+<g class="st s2"><text x="508.0" y="160.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#52606d" font-weight="normal" text-anchor="start">10 first x 10 last names</text></g>
+<g class="st s2"><path d="M590.0 182.0 L590.0 210.0" fill="none" stroke="#d9822b" stroke-width="2.2" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
+<g class="st s2"><rect x="470.0" y="216.0" width="240.0" height="40.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="1.6"/></g>
+<g class="st s2"><text x="590.0" y="241.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#d9822b" font-weight="bold" text-anchor="middle">hash each guess, look it up</text></g>
+<g class="st s2"><path d="M590.0 261.5 L590.0 286.0" fill="none" stroke="#d9822b" stroke-width="2.2" marker-end="url(#a-d9822b)" stroke-linejoin="round"/></g>
+<g class="st s2"><rect x="470.0" y="292.0" width="240.0" height="40.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="1.6"/></g>
+<g class="st s2"><text x="590.0" y="317.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="middle">110 guesses, 7 of 8 rows</text></g>
+<g class="st s2"><text x="590.0" y="368.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">Emails, phone numbers, and IDs</text></g>
+<g class="st s2"><text x="590.0" y="388.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">come from small, guessable sets.</text></g>
+<g class="st s3"><rect x="802.0" y="52.0" width="360.0" height="360.0" rx="12" fill="#f2faf3" fill-opacity="1" stroke="#2e7d32" stroke-width="2"/></g>
+<g class="st s3"><text x="820.0" y="84.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2e7d32" font-weight="bold" text-anchor="start">A keyed hash or a token</text></g>
+<g class="st s3"><use href="#i-lock" x="830.0" y="120.0" width="40" height="40"/></g>
+<g class="st s3"><text x="880.0" y="136.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">HMAC(key, email)</text></g>
+<g class="st s3"><text x="880.0" y="156.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#52606d" font-weight="normal" text-anchor="start">key in a KMS or an HSM</text></g>
+<g class="st s3"><use href="#i-logbook" x="830.0" y="186.0" width="40" height="40"/></g>
+<g class="st s3"><text x="880.0" y="202.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">random token</text></g>
+<g class="st s3"><text x="880.0" y="222.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#52606d" font-weight="normal" text-anchor="start">mapping kept in a vault</text></g>
+<g class="st s3"><rect x="840.0" y="252.0" width="284.0" height="40.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.6"/></g>
+<g class="st s3"><text x="982.0" y="277.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#2e7d32" font-weight="bold" text-anchor="middle">guesses without the secret: 0</text></g>
+<g class="st s3"><text x="982.0" y="330.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">Still pseudonymous personal data:</text></g>
+<g class="st s3"><text x="982.0" y="350.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">the key holder can re-identify.</text></g>
+<g class="st s3"><text x="982.0" y="370.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">Protect, log, and rotate the secret.</text></g>
+<g class="st s4"><rect x="18.0" y="430.0" width="560.0" height="190.0" rx="12" fill="#f6f2fb" fill-opacity="1" stroke="#6a3d9a" stroke-width="2"/></g>
+<g class="st s4"><text x="36.0" y="462.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#6a3d9a" font-weight="bold" text-anchor="start">What the rules say</text></g>
+<g class="st s4"><text x="40.0" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#6a3d9a" font-weight="bold" text-anchor="start">GDPR Art. 4(5)</text></g>
+<g class="st s4"><text x="178.0" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">pseudonymised data is personal data if it can be re-identified</text></g>
+<g class="st s4"><text x="40.0" y="526.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#6a3d9a" font-weight="bold" text-anchor="start">CJEU, 2025</text></g>
+<g class="st s4"><text x="178.0" y="526.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">a recipient without reasonable means may not hold personal data</text></g>
+<g class="st s4"><text x="40.0" y="556.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#6a3d9a" font-weight="bold" text-anchor="start">FTC, 2024</text></g>
+<g class="st s4"><text x="178.0" y="556.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">hashing does not make data anonymous</text></g>
+<g class="st s4"><text x="40.0" y="586.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#6a3d9a" font-weight="bold" text-anchor="start">HHS, Safe Harbor</text></g>
+<g class="st s4"><text x="178.0" y="586.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">an unkeyed hash is an identifying element</text></g>
+<g class="st s5"><rect x="602.0" y="430.0" width="560.0" height="190.0" rx="12" fill="#f4f7fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s5"><text x="620.0" y="462.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#1f4e9c" font-weight="bold" text-anchor="start">Aggregates leak too</text></g>
+<g class="st s5"><rect x="630.0" y="480.0" width="220.0" height="38.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#1f2933" stroke-width="1.6"/></g>
+<g class="st s5"><text x="740.0" y="504.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="None" text-anchor="middle">count(all) = 4</text></g>
+<g class="st s5"><rect x="630.0" y="526.0" width="220.0" height="38.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#1f2933" stroke-width="1.6"/></g>
+<g class="st s5"><text x="740.0" y="550.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="None" text-anchor="middle">count(all but Ana) = 3</text></g>
+<g class="st s5"><path d="M854.0 522.0 L900.0 522.0" fill="none" stroke="#1f4e9c" stroke-width="2.2" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s5"><text x="1010.0" y="512.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="middle">4 - 3 = 1:</text></g>
+<g class="st s5"><text x="1010.0" y="534.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="middle">Ana visited</text></g>
+<g class="st s5"><text x="882.0" y="600.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">Both queries pass access control; hashing changes nothing.</text></g>
+<g class="st s6"><rect x="18.0" y="640.0" width="1144.0" height="146.0" rx="12" fill="#fbfbfd" fill-opacity="1" stroke="#52606d" stroke-width="2"/></g>
+<g class="st s6"><text x="36.0" y="672.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#1f2933" font-weight="bold" text-anchor="start">Differential privacy bounds what any one person can change; the others do not</text></g>
+<g class="st s6"><circle cx="56" cy="714" r="15" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
+<g class="st s6"><text x="56.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s6"><text x="82.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">Calibrated noise</text></g>
+<g class="st s6"><text x="82.0" y="746.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">scale = sensitivity / epsilon</text></g>
+<g class="st s6"><circle cx="338" cy="714" r="15" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
+<g class="st s6"><text x="338.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s6"><text x="364.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">A privacy budget</text></g>
+<g class="st s6"><text x="364.0" y="746.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">each query spends epsilon</text></g>
+<g class="st s6"><circle cx="620" cy="714" r="15" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
+<g class="st s6"><text x="620.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s6"><text x="646.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">Refuse when spent</text></g>
+<g class="st s6"><text x="646.0" y="746.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">no repeat-and-average</text></g>
+<g class="st s6"><circle cx="902" cy="714" r="15" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
+<g class="st s6"><text x="902.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s6"><text x="928.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">Hashing, access control</text></g>
+<g class="st s6"><text x="928.0" y="746.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">useful, but no such bound</text></g>
+<g class="st s1"><circle cx="352" cy="76" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="352.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="744" cy="76" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="744.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="1136" cy="76" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="1136.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="552" cy="454" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="552.0" y="458.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="1136" cy="454" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1136.0" y="458.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="1136" cy="664" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1136.0" y="668.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+</svg>
