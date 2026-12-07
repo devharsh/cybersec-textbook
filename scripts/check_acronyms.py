@@ -458,6 +458,8 @@ CHAPTER_LITERAL = {
     ("09_exploitation", "OpenBSD"): "the name of an operating system",
     ("05_risk", "MSDN"): "the name of Microsoft's developer magazine in a citation",
     ("04_social_engineering", "UC"): "part of the name UC Davis Health",
+    ("04_social_engineering", "ASIS"): "the name of ASIS International, a security professional association",
+    ("04_social_engineering", "FAA"): "part of a cited article title (Federal Aviation Administration)",
     ("17_emerging", "MAL"): "part of the OSV identifier MAL-2025-47604",
     ("17_emerging", "D3FEND"): "the name of MITRE's defensive knowledge graph in a citation",
     ("17_emerging", "RCE"): "part of a cited article title",

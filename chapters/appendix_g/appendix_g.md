@@ -2,7 +2,7 @@
 
 This page reports the size of each chapter and of each section within it, measured in markdown words (the prose; code and figures are additional and reported separately per chapter). It is generated automatically from the book source. Approximate pages assume about 500 words per page.
 
-Last generated: 2026-12-06.
+Last generated: 2026-12-07.
 
 ## Summary by Chapter
 
@@ -18,7 +18,7 @@ Last generated: 2026-12-06.
 | Chapter 1: Introduction to Cybersecurity | 23,484 | 1,021 | 47.0 |
 | Chapter 2: Cryptography | 90,490 | 17,814 | 181.0 |
 | Chapter 3: Networking and Network Attacks | 22,268 | 960 | 44.5 |
-| Chapter 4: Social Engineering and the Human Element | 15,363 | 1,347 | 30.7 |
+| Chapter 4: Social Engineering and the Human Element | 17,013 | 1,678 | 34.0 |
 | Chapter 5: Risk Management | 24,984 | 1,996 | 50.0 |
 | Chapter 6: Penetration Testing Methodology | 13,128 | 549 | 26.3 |
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 8,566 | 464 | 17.1 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-06.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **657,650** | **67,387** | **1315** |
+| **TOTAL** | **659,300** | **67,718** | **1319** |
 ```
 
 ## Detailed Word Count by Section
@@ -319,15 +319,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 4: Social Engineering and the Human Element
 
-*15,363 markdown words (30.7 pages); 1,347 code words.* {ref}`Table G.7 <tbl-appg-7>` breaks the prose down by section.
+*17,013 markdown words (34.0 pages); 1,678 code words.* {ref}`Table G.7 <tbl-appg-7>` breaks the prose down by section.
 
 ```{table} Table G.7: Words by section, Chapter 4: Social Engineering and the Human Element
 :name: tbl-appg-7
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 196 |
-| Key Terms | 506 |
+| Learning Objectives | 224 |
+| Key Terms | 616 |
 | 4.1 Why People Are the Weakest Link | 565 |
 | 4.2 The Psychology of Influence | 468 |
 | 4.3 The Social-Engineering Attack Lifecycle | 572 |
@@ -338,6 +338,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Case Study: The Free MyChart Medicare Kit Email | 1,632 |
 |     Case Study: An Amazon Sign-In Alert Written in Look-Alike and Invisible Characters | 1,534 |
 | 4.7 Physical Security as Social Engineering's Partner | 523 |
+|     Tailgating versus Piggybacking | 1,226 |
 |     Environmental and Availability Threats | 338 |
 | 4.8 Authentication Factors | 614 |
 | 4.9 Defending Against Social Engineering | 315 |
@@ -348,10 +349,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 297 |
 | Why This Matters | 169 |
 | News in Focus: The 2020 Twitter Account Takeover | 185 |
-| Review Questions (MCQ) | 815 |
-|     Answer Key | 46 |
+| Review Questions (MCQ) | 927 |
+|     Answer Key | 50 |
 | Lab Assignment | 275 |
-| References | 889 |
+| References | 1,059 |
 ```
 
 ### Chapter 5: Risk Management
