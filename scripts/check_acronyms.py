@@ -852,6 +852,8 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q216"): "question number",
     ("17_emerging", "Q217"): "question number",
     ("17_emerging", "Q218"): "question number",
+    ("17_emerging", "Q219"): "question number",
+    ("17_emerging", "Q220"): "question number",
     ("17_emerging", "CSAM"): "part of a cited article title (child sexual abuse material)",
     ("17_emerging", "M7"): "OWASP Mobile Top 10 item number in a cited title",
     ("17_emerging", "ASQC"): "publisher name in a citation (American Society for Quality Control)",
