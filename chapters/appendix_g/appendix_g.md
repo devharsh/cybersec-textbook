@@ -31,7 +31,7 @@ Last generated: 2026-12-08.
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
 | Chapter 15: Malware Analysis | 48,737 | 653 | 97.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 173,128 | 27,681 | 346.3 |
+| Chapter 17: Emerging Threats and Future Challenges | 174,716 | 28,088 | 349.4 |
 | Chapter 18: Privacy, Law, and Information Governance | 16,697 | 1,208 | 33.4 |
 | Chapter 19: Security Governance, Policy, and Culture | 18,402 | 481 | 36.8 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-08.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **672,185** | **71,309** | **1344** |
+| **TOTAL** | **673,773** | **71,716** | **1348** |
 ```
 
 ## Detailed Word Count by Section
@@ -1273,15 +1273,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*173,128 markdown words (346.3 pages); 27,681 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*174,716 markdown words (349.4 pages); 28,088 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 1,561 |
-| Key Terms | 8,285 |
+| Learning Objectives | 1,597 |
+| Key Terms | 8,338 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 332 |
@@ -1383,6 +1383,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Lab: Verifying a Model File Before Loading It | 134 |
 |     Pickle Scanning: How Scanners Work and How They Are Evaded | 1,134 |
 |     Trusting Derived Models: Quantized, Converted, and Fine-Tuned Copies | 886 |
+|     Model Fingerprints: Recognizing Your Model and Its Derivatives | 1,173 |
 |     Build Provenance for Model Files | 307 |
 |     Content Credentials: Showing Where Media Came From | 1,111 |
 |     Identity and Authorization for AI Agents | 1,928 |
@@ -1420,9 +1421,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
-| Review Questions (MCQ) | 13,123 |
+| Review Questions (MCQ) | 13,264 |
 | Lab Assignment | 360 |
-| References | 15,984 |
+| References | 16,169 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance

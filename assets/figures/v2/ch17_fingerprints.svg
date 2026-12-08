@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 800" width="1180" height="800" role="img" aria-labelledby="t d"><title id="t">Model fingerprints: recognize your model and its derivatives from answers to crafted inputs</title><desc id="d">Six numbered panels. Step 1, three different things: a watermark marks outputs, such as SynthID Text in Gemini; a fingerprint identifies the model itself; and API metadata such as OpenAI&#x27;s system_fingerprint or Gemini&#x27;s modelVersion is what the provider says about itself. Step 2, planting a fingerprint in the style of Chain and Hash: pick k secret questions and 256 candidate answers, let a hash over all of them choose each answer, fine-tune once, and keep the list secret. Step 3, suspects: the owner&#x27;s model, a quantized copy, a copy fine-tuned on new data, and an unrelated model. Step 4, verification in the demo: 10, 8, 7, and 0 of 10 planted answers, with chance probabilities of about 10 to the minus 24, 10 to the minus 18, 10 to the minus 15, and 1, while 2,000 invented question sets matched at most 1 of 10 against the unrelated model. Step 5, fingerprints without planting: HuRef reads invariants of open weights, and LLMmap names which of 42 LLM versions sits behind an app in 3 to 8 queries with over 95 percent accuracy. Step 6, limits: heavy fine-tuning weakens planted pairs, a thief can filter odd prompts, revealing the questions spends them, and a fingerprint detects copying but does not prevent it.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}.s5{animation-delay:3.60s}.s6{animation-delay:4.50s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter><marker id="a-2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#2e7d32"/></marker>
+
+<linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5361"/><stop offset=".5" stop-color="#2b313a"/><stop offset="1" stop-color="#1c2027"/></linearGradient>
+<linearGradient id="g-steel-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#4a5361"/></linearGradient>
+<linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#b9c0c9"/></linearGradient>
+<linearGradient id="g-silver-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8dde3"/><stop offset="1" stop-color="#9aa3ae"/></linearGradient>
+<linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc3ff"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient>
+<linearGradient id="g-router" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6e8"/><stop offset="1" stop-color="#1f5f99"/></linearGradient>
+<linearGradient id="g-router-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4fc"/><stop offset="1" stop-color="#a9cdea"/></linearGradient>
+<linearGradient id="g-db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e99a6"/><stop offset=".45" stop-color="#e3e7eb"/><stop offset="1" stop-color="#7b8693"/></linearGradient>
+<linearGradient id="g-brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2774f"/><stop offset="1" stop-color="#b2472a"/></linearGradient>
+<linearGradient id="g-cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b8dcf5"/></linearGradient>
+<linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#e2b394"/></linearGradient>
+<linearGradient id="g-suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#1f2733"/></linearGradient>
+<linearGradient id="g-suit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5ea7"/><stop offset="1" stop-color="#46336b"/></linearGradient>
+<linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient>
+<linearGradient id="g-robot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef5"/><stop offset="1" stop-color="#9fb0c3"/></linearGradient>
+<linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d49a1f"/></linearGradient>
+<linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9ef"/></linearGradient>
+<linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd38b"/><stop offset="1" stop-color="#2e8b45"/></linearGradient>
+<linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+<radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-suit3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e86c1"/><stop offset="1" stop-color="#1b4f72"/></linearGradient>
+<symbol id="i-robot" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<line x1="50" y1="8" x2="50" y2="18" stroke="#5b6b7d" stroke-width="2.5"/><circle cx="50" cy="7" r="4" fill="#ff9800" stroke="#e65100"/>
+<rect x="24" y="18" width="52" height="40" rx="11" fill="url(#g-robot)" stroke="#4d5d70" stroke-width="1.4"/>
+<rect x="31" y="27" width="38" height="20" rx="7" fill="#183247"/>
+<circle cx="42" cy="37" r="4" fill="#4dd0e1"/><circle cx="58" cy="37" r="4" fill="#4dd0e1"/>
+<rect x="18" y="32" width="6" height="12" rx="2" fill="#7d8ea2"/><rect x="76" y="32" width="6" height="12" rx="2" fill="#7d8ea2"/>
+<path d="M30 92 V70 a8 8 0 0 1 8 -8 h24 a8 8 0 0 1 8 8 V92 Z" fill="url(#g-robot)" stroke="#4d5d70" stroke-width="1.4"/>
+<rect x="40" y="70" width="20" height="10" rx="2" fill="#183247"/><circle cx="45" cy="75" r="1.8" fill="#8fd16a"/><circle cx="55" cy="75" r="1.8" fill="#ff7043"/>
+</symbol>
+<symbol id="i-chip" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="24" y="24" width="52" height="52" rx="4" fill="#2f353d" stroke="#14181d" stroke-width="1.4"/>
+<rect x="34" y="34" width="32" height="32" rx="2" fill="#4a5361"/><text x="50" y="55" font-size="12" text-anchor="middle" fill="#cfd8e3" font-family="Helvetica,Arial,sans-serif" font-weight="bold">CPU</text>
+<rect x="30" y="14" width="4" height="10" fill="#c9a227"/><rect x="30" y="76" width="4" height="10" fill="#c9a227"/><rect x="14" y="30" width="10" height="4" fill="#c9a227"/><rect x="76" y="30" width="10" height="4" fill="#c9a227"/><rect x="39" y="14" width="4" height="10" fill="#c9a227"/><rect x="39" y="76" width="4" height="10" fill="#c9a227"/><rect x="14" y="39" width="10" height="4" fill="#c9a227"/><rect x="76" y="39" width="10" height="4" fill="#c9a227"/><rect x="48" y="14" width="4" height="10" fill="#c9a227"/><rect x="48" y="76" width="4" height="10" fill="#c9a227"/><rect x="14" y="48" width="10" height="4" fill="#c9a227"/><rect x="76" y="48" width="10" height="4" fill="#c9a227"/><rect x="57" y="14" width="4" height="10" fill="#c9a227"/><rect x="57" y="76" width="4" height="10" fill="#c9a227"/><rect x="14" y="57" width="10" height="4" fill="#c9a227"/><rect x="76" y="57" width="10" height="4" fill="#c9a227"/><rect x="66" y="14" width="4" height="10" fill="#c9a227"/><rect x="66" y="76" width="4" height="10" fill="#c9a227"/><rect x="14" y="66" width="10" height="4" fill="#c9a227"/><rect x="76" y="66" width="10" height="4" fill="#c9a227"/></symbol>
+<symbol id="i-gear" viewBox="0 0 100 100">
+<path d="M50 10 l7 2 2 10 8 4 9 -5 5 5 -5 9 4 8 10 2 2 7 -2 7 -10 2 -4 8 5 9 -5 5 -9 -5 -8 4 -2 10 -7 2 -7 -2 -2 -10 -8 -4 -9 5 -5 -5 5 -9 -4 -8 -10 -2 -2 -7 2 -7 10 -2 4 -8 -5 -9 5 -5 9 5 8 -4 2 -10 Z"
+ fill="url(#g-steel-top)" stroke="#3d4450" stroke-width="1.4"/>
+<circle cx="50" cy="50" r="14" fill="#eef1f4" stroke="#3d4450" stroke-width="1.4"/>
+</symbol>
+<symbol id="i-bot" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="20" y="30" width="60" height="44" rx="3" fill="#2f353d" stroke="#14181d" stroke-width="1.2"/>
+<rect x="24" y="34" width="52" height="34" rx="1" fill="#4a0000"/>
+<circle cx="50" cy="48" r="9" fill="#e53935"/><path d="M44 58 h12 v4 h-12 Z" fill="#e53935"/>
+<path d="M12 80 L20 74 H80 L88 80 Z" fill="#7b8693" stroke="#3d4450" stroke-width="1"/>
+</symbol>
+</defs>
+<rect width="1180" height="800" fill="#ffffff"/>
+<text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">Model fingerprints: recognize your model and its derivatives from answers to crafted inputs</text>
+<g class="st s1"><rect x="18.0" y="52.0" width="360.0" height="360.0" rx="12" fill="#f4f7fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s1"><text x="36.0" y="84.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#1f4e9c" font-weight="bold" text-anchor="start">Three different things</text></g>
+<g class="st s1"><rect x="40.0" y="112.0" width="316.0" height="72.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#6a3d9a" stroke-width="1.6"/></g>
+<g class="st s1"><text x="56.0" y="142.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#6a3d9a" font-weight="bold" text-anchor="start">Watermark</text></g>
+<g class="st s1"><text x="56.0" y="166.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">marks outputs (SynthID Text)</text></g>
+<g class="st s1"><rect x="40.0" y="200.0" width="316.0" height="72.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="56.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f4e9c" font-weight="bold" text-anchor="start">Fingerprint</text></g>
+<g class="st s1"><text x="56.0" y="254.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">identifies the model itself</text></g>
+<g class="st s1"><rect x="40.0" y="288.0" width="316.0" height="72.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#52606d" stroke-width="1.6"/></g>
+<g class="st s1"><text x="56.0" y="318.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#52606d" font-weight="bold" text-anchor="start">API metadata</text></g>
+<g class="st s1"><text x="56.0" y="342.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">what the provider says about itself</text></g>
+<g class="st s1"><text x="198.0" y="394.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">system_fingerprint, modelVersion</text></g>
+<g class="st s2"><rect x="410.0" y="52.0" width="360.0" height="360.0" rx="12" fill="#f2faf3" fill-opacity="1" stroke="#2e7d32" stroke-width="2"/></g>
+<g class="st s2"><text x="428.0" y="84.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2e7d32" font-weight="bold" text-anchor="start">Plant it (Chain &amp; Hash style)</text></g>
+<g class="st s2"><rect x="432.0" y="116.0" width="316.0" height="42.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.6"/></g>
+<g class="st s2"><text x="590.0" y="142.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#2e7d32" font-weight="bold" text-anchor="middle">k secret questions</text></g>
+<g class="st s2"><path d="M590.0 161.5 L590.0 172.0" fill="none" stroke="#2e7d32" stroke-width="1.3" marker-end="url(#a-2e7d32)" stroke-linejoin="round"/></g>
+<g class="st s2"><rect x="432.0" y="174.0" width="316.0" height="42.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.6"/></g>
+<g class="st s2"><text x="590.0" y="200.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#2e7d32" font-weight="bold" text-anchor="middle">256 candidate answers</text></g>
+<g class="st s2"><path d="M590.0 219.5 L590.0 230.0" fill="none" stroke="#2e7d32" stroke-width="1.3" marker-end="url(#a-2e7d32)" stroke-linejoin="round"/></g>
+<g class="st s2"><rect x="432.0" y="232.0" width="316.0" height="42.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.6"/></g>
+<g class="st s2"><text x="590.0" y="258.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#2e7d32" font-weight="bold" text-anchor="middle">hash of all of them picks each answer</text></g>
+<g class="st s2"><path d="M590.0 277.5 L590.0 288.0" fill="none" stroke="#2e7d32" stroke-width="1.3" marker-end="url(#a-2e7d32)" stroke-linejoin="round"/></g>
+<g class="st s2"><rect x="432.0" y="290.0" width="316.0" height="42.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.6"/></g>
+<g class="st s2"><text x="590.0" y="316.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#2e7d32" font-weight="bold" text-anchor="middle">fine-tune once, keep the list secret</text></g>
+<g class="st s2"><text x="590.0" y="380.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">The hash stops the owner from picking</text></g>
+<g class="st s2"><text x="590.0" y="398.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">answers to fit someone else&#x27;s model.</text></g>
+<g class="st s3"><rect x="802.0" y="52.0" width="360.0" height="360.0" rx="12" fill="#fbf6ef" fill-opacity="1" stroke="#d9822b" stroke-width="2"/></g>
+<g class="st s3"><text x="820.0" y="84.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#d9822b" font-weight="bold" text-anchor="start">Ask every suspect</text></g>
+<g class="st s3"><use href="#i-robot" x="828.0" y="116.0" width="36" height="36"/></g>
+<g class="st s3"><text x="876.0" y="139.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">the owner&#x27;s model</text></g>
+<g class="st s3"><use href="#i-chip" x="828.0" y="180.0" width="36" height="36"/></g>
+<g class="st s3"><text x="876.0" y="203.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">a quantized copy</text></g>
+<g class="st s3"><use href="#i-gear" x="828.0" y="244.0" width="36" height="36"/></g>
+<g class="st s3"><text x="876.0" y="267.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">a copy fine-tuned on new data</text></g>
+<g class="st s3"><use href="#i-bot" x="828.0" y="308.0" width="36" height="36"/></g>
+<g class="st s3"><text x="876.0" y="331.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">an unrelated model</text></g>
+<g class="st s3"><text x="982.0" y="394.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#d9822b" font-weight="bold" text-anchor="middle">same 10 questions to each</text></g>
+<g class="st s4"><rect x="18.0" y="430.0" width="560.0" height="190.0" rx="12" fill="#fdf3f2" fill-opacity="1" stroke="#c0392b" stroke-width="2"/></g>
+<g class="st s4"><text x="36.0" y="462.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#c0392b" font-weight="bold" text-anchor="start">Count planted answers (demo)</text></g>
+<g class="st s4"><rect x="40.0" y="484.0" width="122.0" height="84.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="1.4"/></g>
+<g class="st s4"><text x="101.0" y="507.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">owner</text></g>
+<g class="st s4"><text x="101.0" y="535.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#c0392b" font-weight="bold" text-anchor="middle">10/10</text></g>
+<g class="st s4"><text x="101.0" y="557.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#52606d" font-weight="normal" text-anchor="middle">luck: 8e-25</text></g>
+<g class="st s4"><rect x="174.0" y="484.0" width="122.0" height="84.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="1.4"/></g>
+<g class="st s4"><text x="235.0" y="507.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">quantized</text></g>
+<g class="st s4"><text x="235.0" y="535.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#c0392b" font-weight="bold" text-anchor="middle">8/10</text></g>
+<g class="st s4"><text x="235.0" y="557.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#52606d" font-weight="normal" text-anchor="middle">luck: 2e-18</text></g>
+<g class="st s4"><rect x="308.0" y="484.0" width="122.0" height="84.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="1.4"/></g>
+<g class="st s4"><text x="369.0" y="507.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">fine-tuned</text></g>
+<g class="st s4"><text x="369.0" y="535.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#c0392b" font-weight="bold" text-anchor="middle">7/10</text></g>
+<g class="st s4"><text x="369.0" y="557.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#52606d" font-weight="normal" text-anchor="middle">luck: 2e-15</text></g>
+<g class="st s4"><rect x="442.0" y="484.0" width="122.0" height="84.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.4"/></g>
+<g class="st s4"><text x="503.0" y="507.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">unrelated</text></g>
+<g class="st s4"><text x="503.0" y="535.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#2e7d32" font-weight="bold" text-anchor="middle">0/10</text></g>
+<g class="st s4"><text x="503.0" y="557.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#52606d" font-weight="normal" text-anchor="middle">luck: 1</text></g>
+<g class="st s4"><text x="298.0" y="598.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">Framing an unrelated model: best of 2,000 tries, 1 of 10.</text></g>
+<g class="st s5"><rect x="602.0" y="430.0" width="560.0" height="190.0" rx="12" fill="#f6f2fb" fill-opacity="1" stroke="#6a3d9a" stroke-width="2"/></g>
+<g class="st s5"><text x="620.0" y="462.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#6a3d9a" font-weight="bold" text-anchor="start">Fingerprints without planting</text></g>
+<g class="st s5"><text x="624.0" y="500.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">HuRef: invariants of open weights survive</text></g>
+<g class="st s5"><text x="624.0" y="526.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">fine-tuning and RLHF (NeurIPS 2024)</text></g>
+<g class="st s5"><text x="624.0" y="552.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">LLMmap: 3 to 8 queries name 1 of 42 LLM</text></g>
+<g class="st s5"><text x="624.0" y="578.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">versions, over 95% (USENIX Security 2025)</text></g>
+<g class="st s6"><rect x="18.0" y="640.0" width="1144.0" height="146.0" rx="12" fill="#fbfbfd" fill-opacity="1" stroke="#52606d" stroke-width="2"/></g>
+<g class="st s6"><text x="36.0" y="672.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#1f2933" font-weight="bold" text-anchor="start">Limits</text></g>
+<g class="st s6"><circle cx="56" cy="714" r="15" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
+<g class="st s6"><text x="56.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s6"><text x="82.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">Heavy fine-tuning</text></g>
+<g class="st s6"><text x="82.0" y="746.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">weakens planted pairs</text></g>
+<g class="st s6"><circle cx="338" cy="714" r="15" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
+<g class="st s6"><text x="338.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s6"><text x="364.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">Trigger filters</text></g>
+<g class="st s6"><text x="364.0" y="746.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">a thief drops odd prompts</text></g>
+<g class="st s6"><circle cx="620" cy="714" r="15" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
+<g class="st s6"><text x="620.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s6"><text x="646.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">One reveal</text></g>
+<g class="st s6"><text x="646.0" y="746.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">spends the secret</text></g>
+<g class="st s6"><circle cx="902" cy="714" r="15" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
+<g class="st s6"><text x="902.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s6"><text x="928.0" y="719.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">Detects, not prevents</text></g>
+<g class="st s6"><text x="928.0" y="746.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">pair with access control</text></g>
+<g class="st s1"><circle cx="352" cy="76" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="352.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="744" cy="76" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="744.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="1136" cy="76" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="1136.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="552" cy="454" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="552.0" y="458.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="1136" cy="454" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="1136.0" y="458.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="1136" cy="664" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1136.0" y="668.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+</svg>
