@@ -27,6 +27,13 @@ def key_terms(cells):
         if k not in seen: seen.add(k); out.append(t)
     return out
 
+def clean_term(t):
+    """Plain text for an index entry: drop inline code marks, turn a math superscript into -X, drop commas."""
+    t = t.replace("`", "")
+    t = re.sub(r"\$\^\{(?:\\mathbf\{)?([A-Za-z0-9]+)\}?\}\$", r"-\1", t)
+    t = t.replace("$", "")
+    return t.replace(",", " ").strip()
+
 n_files=0; n_terms=0
 for path in sorted(glob.glob("chapters/*/*.ipynb")):
     nb=json.load(open(path))
@@ -34,7 +41,9 @@ for path in sorted(glob.glob("chapters/*/*.ipynb")):
     terms=key_terms(nb["cells"])
     if not terms: 
         json.dump(nb, open(path,"w"), indent=1, ensure_ascii=True); continue
-    terms_clean = [t.replace(",", " ").strip() for t in terms]
+    terms_clean = [clean_term(t) for t in terms]
+    # a backtick on the opening line of a fence breaks the fence and leaves an empty code block on the page
+    assert not any("`" in t or "$" in t for t in terms_clean), terms_clean
     body="```{index} " + ", ".join(terms_clean) + "\n```\n"
     cell={"cell_type":"markdown","metadata":{"autoindex":True},
           "source":body.splitlines(keepends=True)}
