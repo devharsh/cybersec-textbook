@@ -84,6 +84,65 @@ def _last_section(sections, chapter_no):
             for m in [re.match(rf"{chapter_no}\.(\d+)\b", hd.strip())] if m]
     return max(nums) if nums else None
 
+def _own_words(sections, chapter_no, n):
+    """Words in the opening text of top-level section chapter_no.n, before its first subsection."""
+    for hd, lvl, w in sections:
+        if lvl == 2 and re.match(rf"{chapter_no}\.{n}\b", hd.strip()):
+            return w
+    print(f"WARNING: Section {chapter_no}.{n} not found for the reading path")
+    return 0
+
+def _sub_words(sections, chapter_no, n, first, last):
+    """Words in the subsections of chapter_no.n from the one titled first through the one titled last."""
+    total, inside, inside_sec, seen_first, seen_last = 0, False, False, False, False
+    for hd, lvl, w in sections:
+        if lvl == 2:
+            inside_sec = bool(re.match(rf"{chapter_no}\.{n}\b", hd.strip()))
+            inside = False
+            continue
+        if not inside_sec:
+            continue
+        title = hd.strip()
+        if title.startswith(first):
+            inside, seen_first = True, True
+        if inside:
+            total += w
+        if title.startswith(last) and inside:
+            inside, seen_last = False, True
+    if not (seen_first and seen_last):
+        print(f"WARNING: reading path range {chapter_no}.{n} '{first}' to '{last}' not found")
+    return total
+
+def _top_named(sections, names):
+    """Words in top-level, unnumbered sections whose titles start with one of names."""
+    return sum(w for hd, lvl, w in sections if lvl == 2 and any(hd.strip().startswith(x) for x in names))
+
+def _chapter17_paths(s17):
+    """Page counts for the Chapter 17 core path, its six tracks, and the optional deeper sections."""
+    core = sum(_section_words(s17, 17, n, n) for n in (1, 2, 5, 6, 10, 11, 12, 14, 16))
+    core += _own_words(s17, 17, 3) + _sub_words(s17, 17, 3, "Pattern Matching", "Deep Learning")
+    core += _sub_words(s17, 17, 3, "Adversarial Machine Learning", "Adversarial Machine Learning")
+    core += _own_words(s17, 17, 8) + _sub_words(s17, 17, 8, "Why Supply Chain", "SBOM and Dependency")
+    core += _own_words(s17, 17, 9) + _sub_words(s17, 17, 9, "The Shared Responsibility", "Cloud Compute Models")
+    core += _own_words(s17, 17, 13) + _sub_words(s17, 17, 13, "AI Building Blocks", "AI Building Blocks")
+    core += _top_named(s17, ["Chapter Summary", "Why This Matters", "News in Focus", "Lab Assignment"])
+    tracks = {
+        "governance": _sub_words(s17, 17, 13, "Governing AI", "Human Oversight Models"),
+        "data": _sub_words(s17, 17, 13, "Protecting AI Data", "Protecting Models in Use"),
+        "models": _sub_words(s17, 17, 13, "Attacks on Models", "Content Credentials"),
+        "agents": _sub_words(s17, 17, 13, "Identity and Authorization for AI Agents", "One System, Five Lenses"),
+        "operations": _sub_words(s17, 17, 13, "Evaluating Models Under Class Imbalance", "Measure, Then Manage")
+                      + _sub_words(s17, 17, 13, "Building and Running AI Platforms", "Benchmark Contamination"),
+        "building": _sub_words(s17, 17, 13, "Choosing Between RAG and Fine-Tuning", "Vector Databases"),
+    }
+    deeper = (_sub_words(s17, 17, 3, "Symbolic, Pattern, and Semantic AI", "Regression Models")
+              + _section_words(s17, 17, 4, 4) + _section_words(s17, 17, 7, 7)
+              + _sub_words(s17, 17, 8, "Build Provenance with in-toto", "Case Study: The LiteLLM")
+              + _sub_words(s17, 17, 9, "Infrastructure as Code", "AI for Security and Security for AI")
+              + _section_words(s17, 17, 15, 15))
+    back = _top_named(s17, ["Review Questions", "References", "Key Terms", "Learning Objectives"])
+    return {k: _pages(v) for k, v in {"core": core, "deeper": deeper, "back": back, **tracks}.items()}
+
 def _replace_block(text, key, body):
     begin = f"<!-- BEGIN generated:{key}"
     end = f"<!-- END generated:{key} -->"
@@ -123,6 +182,48 @@ def _course_table(old, ch_pages, chapters_total, book_total):
         out.append(f"| {name} | {chapters} | {pages} |")
     return "\n".join(out)
 
+def _chapter17_text(pp):
+    """The suggested reading path through Chapter 17, with page counts from the same measure."""
+    r = lambda x: f"{pp[x]:.0f}"
+    return (
+        f"**A reading path through Chapter 17.** Few courses need all of it. The *core path*, about {r('core')} pages, "
+        "gives every course the frontier in outline: Sections 17.1 and 17.2; in Section 17.3 the subsections on "
+        "pattern matching, machine learning, deep learning, and adversarial machine learning; Sections 17.5 and "
+        "17.6; Section 17.8 through its subsection on software bills of materials and dependency management; "
+        "Section 17.9 from *The Shared Responsibility "
+        "Model* through *Cloud Compute Models*; Sections 17.10 through 17.12 in full; the opening of Section 17.13 "
+        "with *AI Building Blocks That Shape the Attack Surface*; Sections 17.14 and 17.16; and the chapter summary, "
+        "*Why This Matters*, *News in Focus*, and the lab assignment.\n\n"
+        "Section 17.13 then divides into six tracks, each a run of consecutive subsections (the operations track is "
+        "two runs), and a course adds the one or two that fit it:\n\n"
+        f"- *Governance, risk, and law* (about {r('governance')} pages): from *Governing AI* through *Human Oversight "
+        "Models*, covering laws and standards, the EU AI Act articles, responsible AI, fairness testing, explanations, "
+        "concentration risk, and human oversight.\n"
+        f"- *AI data and privacy* (about {r('data')} pages): from *Protecting AI Data* through *Protecting Models in "
+        "Use*, covering anonymization, k-anonymity and its attacks, differential privacy, and confidential "
+        "computing.\n"
+        f"- *Attacks on models and model integrity* (about {r('models')} pages): from *Attacks on Models* through "
+        "*Content Credentials*, covering extraction, inversion, poisoning, signing, model cards, pickle scanning, "
+        "derived models, and fingerprints.\n"
+        f"- *Agents and identity* (about {r('agents')} pages): from *Identity and Authorization for AI Agents* "
+        "through *One System, Five Lenses*, covering agent identity, separation of duties, posture management, "
+        "prompt injection by design, tool poisoning, and threat modeling.\n"
+        f"- *Operations, monitoring, and testing* (about {r('operations')} pages): from *Evaluating Models Under "
+        "Class Imbalance* through *Measure, Then Manage*, then from *Building and Running AI Platforms Securely* "
+        "through *Benchmark Contamination*, covering class imbalance and drift, platform operations, prompt baselines "
+        "and chaos testing, incident response, jailbreaks and robustness, and how to test and report results.\n"
+        f"- *Building with models* (about {r('building')} pages): from *Choosing Between RAG and Fine-Tuning* through "
+        "*Vector Databases*.\n\n"
+        "For the courses in Table I.1 that list the chapter, *Cybersecurity and Society* adds the governance track; "
+        "*Advanced Systems Security* adds the operations track, with Sections 17.9 and 17.15 in full; *Fundamentals "
+        "of Cryptography* adds Section 17.4 and the data and privacy track; and the *Computer Security* survey and "
+        "*Computer and Network Security* read the core path, adding the attacks and model integrity track when time "
+        "allows. A course on securing AI, or preparation for the ISC2 AI security certification, reads Sections "
+        "17.12 and 17.13 in full. The rest of the chapter, about "
+        f"{r('deeper')} pages (the remaining subsections of Sections 17.3, 17.8, and 17.9, and Sections 17.4, 17.7, "
+        "and 17.15), is optional depth. The learning objectives, key terms, review questions, and references, about "
+        f"{r('back')} pages, are for reference rather than reading.")
+
 def update_intro(rows):
     if not os.path.exists(INTRO_PATH):
         print(f"{INTRO_PATH} not found; skip reading-load figures")
@@ -155,8 +256,8 @@ def update_intro(rows):
 
     ranked = sorted(ch_pages.items(), key=lambda kv: kv[1], reverse=True)
     (a, pa), (b, pb), (c, pc) = ranked[:3]
-    if {a, b} != {2, 15}:
-        print(f"WARNING: the two longest chapters are now {a} and {b}, not 2 and 15; "
+    if {a, b} != {2, 17}:
+        print(f"WARNING: the two longest chapters are now {a} and {b}, not 2 and 17; "
               f"review the reading-load advice written into {INTRO_PATH}")
     (x, px), (y, py) = sorted([(a, pa), (b, pb)])
     median = statistics.median(ch_pages.values())
@@ -182,7 +283,8 @@ def update_intro(rows):
         "material, including the reverse-engineering overview in Section 15.10. Sections 15.22 through "
         f"15.{last15} (about {p15_deep:.0f} pages) go deeper, mostly into reverse engineering: disassembly, "
         "Windows internals, obfuscation, analysis tooling, and the discipline itself. The *Software Reverse "
-        "Engineering* course draws on them, and other courses can assign them as optional reading."))
+        "Engineering* course draws on them, and other courses can assign them as optional reading.\n\n"
+        + _chapter17_text(_chapter17_paths(ch_sections.get(17, [])))))
 
     if new != text:
         open(INTRO_PATH, "w").write(new)
