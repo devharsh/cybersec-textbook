@@ -136,7 +136,7 @@ def bk(p):
     lines(p, 824, 124, ["Converse on the imported model,", "temperature 0, three tries each,",
                         "majority answer counts"], 3, 13, 24)
     pill(p, 836, 214, 292, 42, "6 of 6 planted answers", ORANGE, 3, 14)
-    lines(p, 824, 300, ["Import and quantization can weaken", "pairs: check before you license."], 3, 12.5, 22)
+    lines(p, 824, 300, ["Conversion and quantization can", "weaken pairs: check before licensing."], 3, 12.5, 22)
 
     panel(p, 18, 430, 560, 190, "Check suspect copies", RED, "#fdf3f2", 4, 4)
     for i, (a, b, c, col) in enumerate([("imported model", "6/6", "4e-15", RED),
