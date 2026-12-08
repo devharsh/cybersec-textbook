@@ -13,7 +13,7 @@ Last generated: 2026-12-08.
 
 | Chapter | Markdown words | Code words | Approx. pages |
 |---|---:|---:|---:|
-| Introduction | 2,594 | 0 | 5.2 |
+| Introduction | 2,595 | 0 | 5.2 |
 | Preface | 486 | 0 | 1.0 |
 | Chapter 1: Introduction to Cybersecurity | 23,484 | 1,021 | 47.0 |
 | Chapter 2: Cryptography | 90,490 | 17,814 | 181.0 |
@@ -31,7 +31,7 @@ Last generated: 2026-12-08.
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
 | Chapter 15: Malware Analysis | 48,737 | 653 | 97.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 176,217 | 28,744 | 352.4 |
+| Chapter 17: Emerging Threats and Future Challenges | 178,438 | 29,251 | 356.9 |
 | Chapter 18: Privacy, Law, and Information Governance | 16,697 | 1,208 | 33.4 |
 | Chapter 19: Security Governance, Policy, and Culture | 18,402 | 481 | 36.8 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-08.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **675,744** | **72,372** | **1351** |
+| **TOTAL** | **677,966** | **72,879** | **1356** |
 ```
 
 ## Detailed Word Count by Section
@@ -55,7 +55,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Introduction
 
-*2,594 markdown words (5.2 pages); 0 code words.* {ref}`Table G.2 <tbl-appg-2>` breaks the prose down by section.
+*2,595 markdown words (5.2 pages); 0 code words.* {ref}`Table G.2 <tbl-appg-2>` breaks the prose down by section.
 
 ```{table} Table G.2: Words by section, Introduction
 :name: tbl-appg-2
@@ -63,7 +63,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Section | Words |
 |---|---:|
 | Course Mapping | 598 |
-|     Adapting the Reading Load | 1,041 |
+|     Adapting the Reading Load | 1,042 |
 | What Every Chapter Contains | 64 |
 | Companion Book: Generative AI with Amazon Bedrock | 260 |
 | How to Cite This Book | 181 |
@@ -1273,15 +1273,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*176,217 markdown words (352.4 pages); 28,744 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*178,438 markdown words (356.9 pages); 29,251 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 1,643 |
-| Key Terms | 8,385 |
+| Learning Objectives | 1,692 |
+| Key Terms | 8,591 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 332 |
@@ -1417,14 +1417,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     gVisor, Kata Containers, and MicroVMs: A Second Kernel Between the Workload and the Host | 1,894 |
 |     Exercises | 177 |
 |     Answer Key | 306 |
-|     Election Security and Electronic Voting | 500 |
-| 17.16 A Map of Open Research Problems | 464 |
+| 17.16 Election Security and Electronic Voting | 665 |
+|     Risk-Limiting Audits Up Close: Why a Few Hundred Ballots Can Confirm Millions | 1,221 |
+| 17.17 A Map of Open Research Problems | 517 |
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
-| Review Questions (MCQ) | 13,412 |
+| Review Questions (MCQ) | 13,740 |
 | Lab Assignment | 360 |
-| References | 16,182 |
+| References | 16,380 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance

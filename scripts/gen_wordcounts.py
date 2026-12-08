@@ -119,7 +119,7 @@ def _top_named(sections, names):
 
 def _chapter17_paths(s17):
     """Page counts for the Chapter 17 core path, its six tracks, and the optional deeper sections."""
-    core = sum(_section_words(s17, 17, n, n) for n in (1, 2, 5, 6, 10, 11, 12, 14, 16))
+    core = sum(_section_words(s17, 17, n, n) for n in (1, 2, 5, 6, 10, 11, 12, 14, 16, 17))
     core += _own_words(s17, 17, 3) + _sub_words(s17, 17, 3, "Pattern Matching", "Deep Learning")
     core += _sub_words(s17, 17, 3, "Adversarial Machine Learning", "Adversarial Machine Learning")
     core += _own_words(s17, 17, 8) + _sub_words(s17, 17, 8, "Why Supply Chain", "SBOM and Dependency")
@@ -192,7 +192,7 @@ def _chapter17_text(pp):
         "17.6; Section 17.8 through its subsection on software bills of materials and dependency management; "
         "Section 17.9 from *The Shared Responsibility "
         "Model* through *Cloud Compute Models*; Sections 17.10 through 17.12 in full; the opening of Section 17.13 "
-        "with *AI Building Blocks That Shape the Attack Surface*; Sections 17.14 and 17.16; and the chapter summary, "
+        "with *AI Building Blocks That Shape the Attack Surface*; Sections 17.14, 17.16, and 17.17; and the chapter summary, "
         "*Why This Matters*, *News in Focus*, and the lab assignment.\n\n"
         "Section 17.13 then divides into six tracks, each a run of consecutive subsections (the operations track is "
         "two runs), and a course adds the one or two that fit it:\n\n"
