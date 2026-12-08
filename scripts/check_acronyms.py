@@ -413,6 +413,7 @@ ALLOW |= set(BOOK_LITERAL)
 # acronym the chapter owes the reader, but the same letters elsewhere might be; scoping the exception
 # to one file keeps a real finding in another file from being silently suppressed.
 CHAPTER_LITERAL = {
+    ("17_emerging", "CAISI"): "expanded in the success-rates subsection as Center for AI Standards and Innovation (CAISI); the initial-letter match cannot see the I inside AI",
     ("17_emerging", "WILDS"): "benchmark name (Koh et al., ICML 2021), written in capitals by its authors; not an acronym",
     ("17_emerging", "SI"): "collides: NIST SP 800-53 control identifiers SI-7, SI-7(1), SI-7(2) of the System and Information Integrity family, expanded in the prompt baseline subsection; super intelligence (SI) is expanded in the NIST publications paragraph",
     ("01_intro", "SL"): "part of the processor name Intel386 SL; elsewhere SL is a security level",
@@ -857,6 +858,8 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q220"): "question number",
     ("17_emerging", "Q221"): "question number",
     ("17_emerging", "Q222"): "question number",
+    ("17_emerging", "Q223"): "question number",
+    ("17_emerging", "Q224"): "question number",
     ("17_emerging", "CSAM"): "part of a cited article title (child sexual abuse material)",
     ("17_emerging", "M7"): "OWASP Mobile Top 10 item number in a cited title",
     ("17_emerging", "ASQC"): "publisher name in a citation (American Society for Quality Control)",

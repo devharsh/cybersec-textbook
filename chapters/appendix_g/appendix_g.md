@@ -31,7 +31,7 @@ Last generated: 2026-12-08.
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
 | Chapter 15: Malware Analysis | 48,737 | 653 | 97.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 171,643 | 27,208 | 343.3 |
+| Chapter 17: Emerging Threats and Future Challenges | 173,128 | 27,681 | 346.3 |
 | Chapter 18: Privacy, Law, and Information Governance | 16,697 | 1,208 | 33.4 |
 | Chapter 19: Security Governance, Policy, and Culture | 18,402 | 481 | 36.8 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-08.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **670,700** | **70,836** | **1341** |
+| **TOTAL** | **672,185** | **71,309** | **1344** |
 ```
 
 ## Detailed Word Count by Section
@@ -1273,15 +1273,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*171,643 markdown words (343.3 pages); 27,208 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*173,128 markdown words (346.3 pages); 27,681 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 1,514 |
-| Key Terms | 8,236 |
+| Learning Objectives | 1,561 |
+| Key Terms | 8,285 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 332 |
@@ -1406,7 +1406,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Open Weights: White-Box Access for Every Attacker | 1,170 |
 |     Models Shipped to Devices: Extraction Is a Matter of Effort | 1,068 |
 |     Evasion Across Three Layers: Packets, Programs, and Models | 1,088 |
-|     Testing AI Systems and Reporting Findings | 1,308 |
+|     Testing AI Systems and Reporting Findings | 1,307 |
+|     Success Rates Over Repeated Attempts: Intervals, Retries, and Per-Scenario Results | 1,168 |
 |     Benchmark Contamination and Private Held-Out Sets | 994 |
 | 17.14 Big Data Security and Access Control | 575 |
 | 17.15 Sandbox and Virtual-Machine Escape, and What "AI Escaped the Sandbox" Really Means | 1,170 |
@@ -1419,9 +1420,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
-| Review Questions (MCQ) | 13,007 |
+| Review Questions (MCQ) | 13,123 |
 | Lab Assignment | 360 |
-| References | 15,878 |
+| References | 15,984 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance
