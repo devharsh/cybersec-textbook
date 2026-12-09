@@ -31,7 +31,7 @@ Last generated: 2026-12-09.
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
 | Chapter 15: Malware Analysis | 48,737 | 653 | 97.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 196,267 | 34,750 | 392.5 |
+| Chapter 17: Emerging Threats and Future Challenges | 197,953 | 35,428 | 395.9 |
 | Chapter 18: Privacy, Law, and Information Governance | 16,697 | 1,208 | 33.4 |
 | Chapter 19: Security Governance, Policy, and Culture | 18,402 | 481 | 36.8 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-09.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **698,571** | **79,216** | **1397** |
+| **TOTAL** | **700,257** | **79,894** | **1401** |
 ```
 
 ## Detailed Word Count by Section
@@ -1274,15 +1274,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*196,267 markdown words (392.5 pages); 34,750 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*197,953 markdown words (395.9 pages); 35,428 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 2,166 |
-| Key Terms | 9,653 |
+| Learning Objectives | 2,206 |
+| Key Terms | 9,727 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 332 |
@@ -1403,6 +1403,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     NIST SP 800-218A: The SSDF Profile for Generative AI | 636 |
 |     The Output Channel as an Exfiltration Path | 1,843 |
 |     Monitoring and Responding to AI Incidents | 3,162 |
+|     Recovering From an AI Incident: Freeze the Pipeline, One Timeline in UTC, and a Clean Point to Return To | 1,200 |
 |     Protecting AI Telemetry: Redact Before the SIEM | 908 |
 |     Retrieval Telemetry: Which Documents Came Back, for Whom, and Under What Filter | 1,366 |
 |     Hijacked AI Compute: ShadowRay, LLMjacking, and Signals That Disagree | 1,126 |
@@ -1428,9 +1429,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
-| Review Questions (MCQ) | 16,167 |
+| Review Questions (MCQ) | 16,401 |
 | Lab Assignment | 360 |
-| References | 17,600 |
+| References | 17,738 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance
