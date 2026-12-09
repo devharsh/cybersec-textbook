@@ -15,7 +15,7 @@ Last generated: 2026-12-09.
 |---|---:|---:|---:|
 | Introduction | 2,595 | 0 | 5.2 |
 | Preface | 486 | 0 | 1.0 |
-| Chapter 1: Introduction to Cybersecurity | 26,251 | 1,859 | 52.5 |
+| Chapter 1: Introduction to Cybersecurity | 26,260 | 1,859 | 52.5 |
 | Chapter 2: Cryptography | 90,490 | 17,814 | 181.0 |
 | Chapter 3: Networking and Network Attacks | 22,268 | 960 | 44.5 |
 | Chapter 4: Social Engineering and the Human Element | 17,013 | 1,678 | 34.0 |
@@ -31,7 +31,7 @@ Last generated: 2026-12-09.
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
 | Chapter 15: Malware Analysis | 48,737 | 653 | 97.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 178,438 | 29,251 | 356.9 |
+| Chapter 17: Emerging Threats and Future Challenges | 179,770 | 29,556 | 359.5 |
 | Chapter 18: Privacy, Law, and Information Governance | 16,697 | 1,208 | 33.4 |
 | Chapter 19: Security Governance, Policy, and Culture | 18,402 | 481 | 36.8 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-09.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **680,733** | **73,717** | **1361** |
+| **TOTAL** | **682,074** | **74,022** | **1364** |
 ```
 
 ## Detailed Word Count by Section
@@ -90,7 +90,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 1: Introduction to Cybersecurity
 
-*26,251 markdown words (52.5 pages); 1,859 code words.* {ref}`Table G.4 <tbl-appg-4>` breaks the prose down by section.
+*26,260 markdown words (52.5 pages); 1,859 code words.* {ref}`Table G.4 <tbl-appg-4>` breaks the prose down by section.
 
 ```{table} Table G.4: Words by section, Chapter 1: Introduction to Cybersecurity
 :name: tbl-appg-4
@@ -98,7 +98,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Section | Words |
 |---|---:|
 | Learning Objectives | 336 |
-| Key Terms | 998 |
+| Key Terms | 1,001 |
 | 1.1 What Is Cybersecurity? | 636 |
 | 1.2 The CIA Triad and Its Extensions | 1,134 |
 |     The DIE Model: A Modern Complement to CIA | 371 |
@@ -113,7 +113,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     The Trusted Platform Module Up Close | 566 |
 |     From BIOS to UEFI: How a PC Starts | 1,433 |
 |     Platform Configuration Registers: How Measured Boot Works | 1,616 |
-|     The Memory Hierarchy: Where Data Lives, and What Each Level Leaks | 1,767 |
+|     The Memory Hierarchy: Where Data Lives, and What Each Level Leaks | 1,773 |
 |     Trusted Execution Environments: Enclaves, Secure Worlds, and Confidential Virtual Machines | 978 |
 |     The Trusted Computing Base and the Reference Monitor | 170 |
 | 1.7 The NIST Cybersecurity Framework | 522 |
@@ -1274,15 +1274,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*178,438 markdown words (356.9 pages); 29,251 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*179,770 markdown words (359.5 pages); 29,556 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 1,692 |
-| Key Terms | 8,591 |
+| Learning Objectives | 1,730 |
+| Key Terms | 8,742 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 332 |
@@ -1297,7 +1297,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Machine Learning: Learning Patterns from Data | 235 |
 |     Deep Learning: Neural Networks at Scale | 364 |
 |     Symbolic, Pattern, and Semantic AI: Three Ways to Hold Knowledge | 988 |
-|     Machine Learning, Large Language Models, and the Architecture Families | 3,308 |
+|     Machine Learning, Large Language Models, and the Architecture Families | 4,163 |
 |     Regression Models: Least Squares, Penalties, and Logistic Regression | 1,224 |
 |     Adversarial Machine Learning | 490 |
 | 17.4 Privacy-Preserving and Collaborative Machine Learning | 464 |
@@ -1424,9 +1424,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
-| Review Questions (MCQ) | 13,740 |
+| Review Questions (MCQ) | 13,941 |
 | Lab Assignment | 360 |
-| References | 16,380 |
+| References | 16,467 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance
