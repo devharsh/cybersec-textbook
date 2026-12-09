@@ -2,7 +2,7 @@
 
 This page reports the size of each chapter and of each section within it, measured in markdown words (the prose; code and figures are additional and reported separately per chapter). It is generated automatically from the book source. Approximate pages assume about 500 words per page.
 
-Last generated: 2026-12-08.
+Last generated: 2026-12-09.
 
 ## Summary by Chapter
 
@@ -15,7 +15,7 @@ Last generated: 2026-12-08.
 |---|---:|---:|---:|
 | Introduction | 2,595 | 0 | 5.2 |
 | Preface | 486 | 0 | 1.0 |
-| Chapter 1: Introduction to Cybersecurity | 23,484 | 1,021 | 47.0 |
+| Chapter 1: Introduction to Cybersecurity | 26,251 | 1,859 | 52.5 |
 | Chapter 2: Cryptography | 90,490 | 17,814 | 181.0 |
 | Chapter 3: Networking and Network Attacks | 22,268 | 960 | 44.5 |
 | Chapter 4: Social Engineering and the Human Element | 17,013 | 1,678 | 34.0 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-08.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **677,966** | **72,879** | **1356** |
+| **TOTAL** | **680,733** | **73,717** | **1361** |
 ```
 
 ## Detailed Word Count by Section
@@ -90,15 +90,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 1: Introduction to Cybersecurity
 
-*23,484 markdown words (47.0 pages); 1,021 code words.* {ref}`Table G.4 <tbl-appg-4>` breaks the prose down by section.
+*26,251 markdown words (52.5 pages); 1,859 code words.* {ref}`Table G.4 <tbl-appg-4>` breaks the prose down by section.
 
 ```{table} Table G.4: Words by section, Chapter 1: Introduction to Cybersecurity
 :name: tbl-appg-4
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 283 |
-| Key Terms | 709 |
+| Learning Objectives | 336 |
+| Key Terms | 998 |
 | 1.1 What Is Cybersecurity? | 636 |
 | 1.2 The CIA Triad and Its Extensions | 1,134 |
 |     The DIE Model: A Modern Complement to CIA | 371 |
@@ -113,6 +113,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     The Trusted Platform Module Up Close | 566 |
 |     From BIOS to UEFI: How a PC Starts | 1,433 |
 |     Platform Configuration Registers: How Measured Boot Works | 1,616 |
+|     The Memory Hierarchy: Where Data Lives, and What Each Level Leaks | 1,767 |
 |     Trusted Execution Environments: Enclaves, Secure Worlds, and Confidential Virtual Machines | 978 |
 |     The Trusted Computing Base and the Reference Monitor | 170 |
 | 1.7 The NIST Cybersecurity Framework | 522 |
@@ -133,10 +134,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 | News in Focus: The Colonial Pipeline Ransomware Incident (2021) | 215 |
 |     A Second Case: The SolarWinds Supply-Chain Compromise (2020) | 266 |
 | News in Focus: Cyber Warfare and the US-Iran Cyber Conflict | 535 |
-| Review Questions (MCQ) | 891 |
-|     Answer Key | 53 |
+| Review Questions (MCQ) | 1,180 |
+|     Answer Key | 63 |
 | Lab Assignment | 290 |
-| References | 1,342 |
+| References | 1,701 |
 ```
 
 ### Chapter 2: Cryptography

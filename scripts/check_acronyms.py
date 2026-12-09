@@ -868,6 +868,8 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q227"): "question number",
     ("17_emerging", "Q228"): "question number",
     ("17_emerging", "Q229"): "question number",
+    ("01_intro", "DDR5"): "memory standard name, fifth-generation double data rate, spelled out at first use",
+    ("01_intro", "TRESOR"): "name of a Linux kernel patch, a recursive acronym (TRESOR Runs Encryption Securely Outside RAM), used as a proper name",
     ("17_emerging", "Q230"): "question number",
     ("17_emerging", "Q231"): "question number",
     ("17_emerging", "Q232"): "question number",

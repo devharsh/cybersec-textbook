@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 752" width="1180" height="752" role="img" aria-labelledby="t d"><title id="t">The memory hierarchy from secondary storage to registers: measured cost and what leaks at each level</title><desc id="d">Six levels stacked as a pyramid, widest at the bottom. A cold load climbs them in numbered steps. Step 1, secondary storage, an SSD or disk, 38 microseconds for a 4 KiB direct read in the demo, persistent; swap and hibernation files keep copies of RAM there, and SSDs keep old copies, so erasing needs the drive&#x27;s sanitize command. Step 2, main memory, DRAM, 224 nanoseconds, 7 GiB on the demo machine; it keeps data for seconds after power loss, which cold boot attacks use, and Rowhammer flips bits in it, as Phoenix showed on fifth-generation double data rate (DDR5) memory in 2025. Step 3, the L3 cache, 56 nanoseconds, shared by all cores; Flush+Reload works across cores and virtual machines through it, and Spectre and Meltdown use it as their covert channel. Step 4, the L2 cache, 4.65 nanoseconds, 2 MiB per core. Step 5, the L1 cache, 1.31 nanoseconds, 48 KiB per core; Prime+Probe works when the attacker shares the core. Step 6, the registers, 0.26 nanoseconds; Zenbleed in 2023 leaked stale vector register contents across processes, and TRESOR keeps a disk key only in registers. Toward the top each level is faster, smaller, and costlier per byte. Forensics collects in the reverse order, most volatile first, as RFC 3227 recommends.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}.s5{animation-delay:3.60s}.s6{animation-delay:4.50s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter>
+
+<linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5361"/><stop offset=".5" stop-color="#2b313a"/><stop offset="1" stop-color="#1c2027"/></linearGradient>
+<linearGradient id="g-steel-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#4a5361"/></linearGradient>
+<linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#b9c0c9"/></linearGradient>
+<linearGradient id="g-silver-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8dde3"/><stop offset="1" stop-color="#9aa3ae"/></linearGradient>
+<linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc3ff"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient>
+<linearGradient id="g-router" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6e8"/><stop offset="1" stop-color="#1f5f99"/></linearGradient>
+<linearGradient id="g-router-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4fc"/><stop offset="1" stop-color="#a9cdea"/></linearGradient>
+<linearGradient id="g-db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e99a6"/><stop offset=".45" stop-color="#e3e7eb"/><stop offset="1" stop-color="#7b8693"/></linearGradient>
+<linearGradient id="g-brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2774f"/><stop offset="1" stop-color="#b2472a"/></linearGradient>
+<linearGradient id="g-cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b8dcf5"/></linearGradient>
+<linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#e2b394"/></linearGradient>
+<linearGradient id="g-suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#1f2733"/></linearGradient>
+<linearGradient id="g-suit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5ea7"/><stop offset="1" stop-color="#46336b"/></linearGradient>
+<linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient>
+<linearGradient id="g-robot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef5"/><stop offset="1" stop-color="#9fb0c3"/></linearGradient>
+<linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d49a1f"/></linearGradient>
+<linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9ef"/></linearGradient>
+<linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd38b"/><stop offset="1" stop-color="#2e8b45"/></linearGradient>
+<linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+<radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-suit3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e86c1"/><stop offset="1" stop-color="#1b4f72"/></linearGradient>
+</defs>
+<rect width="1180" height="752" fill="#ffffff"/>
+<text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">The memory hierarchy from secondary storage to registers: measured cost and what leaks at each level</text>
+<g class="st s6"><rect x="175.0" y="92.0" width="250.0" height="78.0" rx="10" fill="#fdf3f2" fill-opacity="1" stroke="#c0392b" stroke-width="2"/></g>
+<g class="st s6"><text x="300.0" y="120.0" font-family="Helvetica, Arial, sans-serif" font-size="15.5" fill="#c0392b" font-weight="bold" text-anchor="middle">CPU registers</text></g>
+<g class="st s6"><text x="300.0" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">0.26 ns  |  a few hundred bytes</text></g>
+<g class="st s5"><rect x="150.0" y="182.0" width="300.0" height="78.0" rx="10" fill="#fbf6ef" fill-opacity="1" stroke="#d9822b" stroke-width="2"/></g>
+<g class="st s5"><text x="300.0" y="210.0" font-family="Helvetica, Arial, sans-serif" font-size="15.5" fill="#d9822b" font-weight="bold" text-anchor="middle">L1 cache</text></g>
+<g class="st s5"><text x="300.0" y="234.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">1.31 ns  |  48 KiB per core</text></g>
+<g class="st s4"><rect x="125.0" y="272.0" width="350.0" height="78.0" rx="10" fill="#fbf6ef" fill-opacity="1" stroke="#d9822b" stroke-width="2"/></g>
+<g class="st s4"><text x="300.0" y="300.0" font-family="Helvetica, Arial, sans-serif" font-size="15.5" fill="#d9822b" font-weight="bold" text-anchor="middle">L2 cache</text></g>
+<g class="st s4"><text x="300.0" y="324.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">4.65 ns  |  2 MiB per core</text></g>
+<g class="st s3"><rect x="100.0" y="362.0" width="400.0" height="78.0" rx="10" fill="#f6f2fb" fill-opacity="1" stroke="#6a3d9a" stroke-width="2"/></g>
+<g class="st s3"><text x="300.0" y="390.0" font-family="Helvetica, Arial, sans-serif" font-size="15.5" fill="#6a3d9a" font-weight="bold" text-anchor="middle">L3 cache</text></g>
+<g class="st s3"><text x="300.0" y="414.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">56 ns  |  shared by every core</text></g>
+<g class="st s2"><rect x="75.0" y="452.0" width="450.0" height="78.0" rx="10" fill="#f4f7fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s2"><text x="300.0" y="480.0" font-family="Helvetica, Arial, sans-serif" font-size="15.5" fill="#1f4e9c" font-weight="bold" text-anchor="middle">Main memory (DRAM)</text></g>
+<g class="st s2"><text x="300.0" y="504.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">224 ns  |  7 GiB here</text></g>
+<g class="st s1"><rect x="50.0" y="542.0" width="500.0" height="78.0" rx="10" fill="#f2faf3" fill-opacity="1" stroke="#2e7d32" stroke-width="2"/></g>
+<g class="st s1"><text x="300.0" y="570.0" font-family="Helvetica, Arial, sans-serif" font-size="15.5" fill="#2e7d32" font-weight="bold" text-anchor="middle">Secondary storage</text></g>
+<g class="st s1"><text x="300.0" y="594.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">38 us per 4 KiB  |  SSD or disk, persistent</text></g>
+<g class="st s6"><text x="600.0" y="114.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">Zenbleed (2023): stale vector register data</text></g>
+<g class="st s6"><text x="600.0" y="136.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">leaked across processes; TRESOR keeps a</text></g>
+<g class="st s6"><text x="600.0" y="158.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">disk key only in registers</text></g>
+<g class="st s5"><text x="600.0" y="204.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">Prime+Probe: an attacker on the same core</text></g>
+<g class="st s5"><text x="600.0" y="226.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">fills a cache set and times its own reloads</text></g>
+<g class="st s4"><text x="600.0" y="294.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">Private to a core, so attacks need the</text></g>
+<g class="st s4"><text x="600.0" y="316.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">same core or its hyperthread sibling</text></g>
+<g class="st s3"><text x="600.0" y="384.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">Flush+Reload across cores and VMs;</text></g>
+<g class="st s3"><text x="600.0" y="406.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">Spectre and Meltdown send stolen bytes</text></g>
+<g class="st s3"><text x="600.0" y="428.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">through it as a covert channel</text></g>
+<g class="st s2"><text x="600.0" y="474.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">Cold boot: DRAM keeps data for seconds</text></g>
+<g class="st s2"><text x="600.0" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">without power. Rowhammer flips bits,</text></g>
+<g class="st s2"><text x="600.0" y="518.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">Phoenix on DDR5 (2025)</text></g>
+<g class="st s1"><text x="600.0" y="564.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">Swap and hibernation files hold RAM;</text></g>
+<g class="st s1"><text x="600.0" y="586.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">SSDs keep old copies, so erasing needs</text></g>
+<g class="st s1"><text x="600.0" y="608.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">the drive&#x27;s own sanitize command</text></g>
+<g class="st s1"><text x="600.0" y="76.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#52606d" font-weight="bold" text-anchor="start">What leaks or persists at this level</text></g>
+<g class="st s1"><text x="300.0" y="76.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#52606d" font-weight="bold" text-anchor="middle">measured on the demo machine  |  size</text></g>
+<g class="st s6"><rect x="18.0" y="640.0" width="1144.0" height="96.0" rx="10" fill="#f7f7f7" fill-opacity="1" stroke="#52606d" stroke-width="1.5"/></g>
+<g class="st s6"><text x="40.0" y="670.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">Up the pyramid: faster, smaller, costlier per byte, and gone at power-off.</text></g>
+<g class="st s6"><text x="40.0" y="696.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">Down the pyramid: slower, larger, cheaper, and persistent. A cold load climbs steps 1 to 6.</text></g>
+<g class="st s6"><text x="40.0" y="720.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">Forensics collects in the reverse order, most volatile first (RFC 3227, Figure 13.4).</text></g>
+<g class="st s6"><circle cx="153.0" cy="131.0" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="153.0" y="135.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+<g class="st s5"><circle cx="128.0" cy="221.0" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="128.0" y="225.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s4"><circle cx="103.0" cy="311.0" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="103.0" y="315.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s3"><circle cx="78.0" cy="401.0" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="78.0" y="405.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s2"><circle cx="53.0" cy="491.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="53.0" y="495.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s1"><circle cx="28.0" cy="581.0" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="28.0" y="585.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+</svg>
