@@ -18,7 +18,7 @@ Last generated: 2026-12-09.
 | Chapter 1: Introduction to Cybersecurity | 26,260 | 1,859 | 52.5 |
 | Chapter 2: Cryptography | 90,490 | 17,814 | 181.0 |
 | Chapter 3: Networking and Network Attacks | 22,268 | 960 | 44.5 |
-| Chapter 4: Social Engineering and the Human Element | 18,949 | 2,115 | 37.9 |
+| Chapter 4: Social Engineering and the Human Element | 19,032 | 2,124 | 38.1 |
 | Chapter 5: Risk Management | 24,984 | 1,996 | 50.0 |
 | Chapter 6: Penetration Testing Methodology | 13,128 | 549 | 26.3 |
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 8,566 | 464 | 17.1 |
@@ -31,7 +31,7 @@ Last generated: 2026-12-09.
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
 | Chapter 15: Malware Analysis | 48,737 | 653 | 97.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 207,833 | 39,232 | 415.7 |
+| Chapter 17: Emerging Threats and Future Challenges | 207,642 | 39,232 | 415.3 |
 | Chapter 18: Privacy, Law, and Information Governance | 16,697 | 1,208 | 33.4 |
 | Chapter 19: Security Governance, Policy, and Culture | 18,402 | 481 | 36.8 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-09.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **712,073** | **84,135** | **1424** |
+| **TOTAL** | **711,965** | **84,144** | **1424** |
 ```
 
 ## Detailed Word Count by Section
@@ -320,7 +320,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 4: Social Engineering and the Human Element
 
-*18,949 markdown words (37.9 pages); 2,115 code words.* {ref}`Table G.7 <tbl-appg-7>` breaks the prose down by section.
+*19,032 markdown words (38.1 pages); 2,124 code words.* {ref}`Table G.7 <tbl-appg-7>` breaks the prose down by section.
 
 ```{table} Table G.7: Words by section, Chapter 4: Social Engineering and the Human Element
 :name: tbl-appg-7
@@ -328,7 +328,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Section | Words |
 |---|---:|
 | Learning Objectives | 263 |
-| Key Terms | 755 |
+| Key Terms | 760 |
 | 4.1 Why People Are the Weakest Link | 565 |
 | 4.2 The Psychology of Influence | 468 |
 | 4.3 The Social-Engineering Attack Lifecycle | 572 |
@@ -341,7 +341,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 4.7 Physical Security as Social Engineering's Partner | 523 |
 |     Tailgating versus Piggybacking | 1,226 |
 |     Environmental and Availability Threats | 338 |
-|     Gas Fire Suppression: Alarms, Delays, Sealed Rooms, and Early Detection | 1,361 |
+|     Gas Fire Suppression: Alarms, Delays, Sealed Rooms, and Early Detection | 1,407 |
 | 4.8 Authentication Factors | 614 |
 | 4.9 Defending Against Social Engineering | 315 |
 |     Technical Controls That Reinforce the Human Defenses | 233 |
@@ -354,7 +354,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Review Questions (MCQ) | 1,138 |
 |     Answer Key | 58 |
 | Lab Assignment | 275 |
-| References | 1,237 |
+| References | 1,269 |
 ```
 
 ### Chapter 5: Risk Management
@@ -1275,7 +1275,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*207,833 markdown words (415.7 pages); 39,232 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*207,642 markdown words (415.3 pages); 39,232 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
@@ -1438,7 +1438,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | News in Focus: The Post-Quantum Migration Begins | 225 |
 | Review Questions (MCQ) | 17,789 |
 | Lab Assignment | 360 |
-| References | 18,296 |
+| References | 18,105 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance
