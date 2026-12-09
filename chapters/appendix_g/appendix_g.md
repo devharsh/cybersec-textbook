@@ -31,7 +31,7 @@ Last generated: 2026-12-09.
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
 | Chapter 15: Malware Analysis | 48,737 | 653 | 97.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 192,896 | 33,400 | 385.8 |
+| Chapter 17: Emerging Threats and Future Challenges | 194,378 | 33,800 | 388.8 |
 | Chapter 18: Privacy, Law, and Information Governance | 16,697 | 1,208 | 33.4 |
 | Chapter 19: Security Governance, Policy, and Culture | 18,402 | 481 | 36.8 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-09.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **695,200** | **77,866** | **1390** |
+| **TOTAL** | **696,682** | **78,266** | **1393** |
 ```
 
 ## Detailed Word Count by Section
@@ -1274,15 +1274,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*192,896 markdown words (385.8 pages); 33,400 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*194,378 markdown words (388.8 pages); 33,800 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 2,073 |
-| Key Terms | 9,490 |
+| Learning Objectives | 2,117 |
+| Key Terms | 9,576 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 332 |
@@ -1407,6 +1407,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Hijacked AI Compute: ShadowRay, LLMjacking, and Signals That Disagree | 1,126 |
 |     Runaway Agent Loops: Abnormal Consumption per Task | 931 |
 |     Sampling Temperature and Decoding: A Security View | 784 |
+|     A Chatbot's Word Is the Company's Word: Liability, Enforced Limits, and Expected Variation | 1,041 |
 |     Adversarial Robustness and Jailbreaks: Attacks, Defenses, and Guardrail Models | 1,377 |
 |     Open Weights: White-Box Access for Every Attacker | 1,170 |
 |     Models Shipped to Devices: Extraction Is a Matter of Effort | 1,068 |
@@ -1426,9 +1427,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
-| Review Questions (MCQ) | 15,721 |
+| Review Questions (MCQ) | 15,959 |
 | Lab Assignment | 360 |
-| References | 17,374 |
+| References | 17,447 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance
