@@ -31,7 +31,7 @@ DESC = {
         "SXM, linked to the host by PCIe Gen5 at 128 GB/s; every generated token reads every weight from "
         "here. Step 4, the GPU's L2 cache, 50 MB on an H100. Step 5, on-chip SRAM, the shared memory and L1 of "
         "each streaming multiprocessor, about 20 MB in total at about 19 TB/s against 1.5 TB/s for HBM on an A100, where FlashAttention "
-        "keeps attention tiles. Step 6, registers feeding the tensor cores. A side panel gives the rule: at batch "
+        "keeps attention tiles. Step 6, registers feeding the tensor cores. A side panel gives the rule that at batch "
         "size 1, tokens per second cannot exceed HBM bandwidth divided by the bytes of weights, about 209 for an "
         "8-billion-parameter model in BF16 on an H100. A second panel notes LeftoverLocals, CVE-2023-4969, in "
         "which on-chip GPU memory left behind by one process let another rebuild an LLM's responses on AMD, "
