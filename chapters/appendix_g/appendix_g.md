@@ -31,7 +31,7 @@ Last generated: 2026-12-09.
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
 | Chapter 15: Malware Analysis | 48,737 | 653 | 97.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 179,770 | 29,556 | 359.5 |
+| Chapter 17: Emerging Threats and Future Challenges | 181,617 | 30,255 | 363.2 |
 | Chapter 18: Privacy, Law, and Information Governance | 16,697 | 1,208 | 33.4 |
 | Chapter 19: Security Governance, Policy, and Culture | 18,402 | 481 | 36.8 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-09.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **682,074** | **74,022** | **1364** |
+| **TOTAL** | **683,921** | **74,721** | **1368** |
 ```
 
 ## Detailed Word Count by Section
@@ -1274,15 +1274,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*179,770 markdown words (359.5 pages); 29,556 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*181,617 markdown words (363.2 pages); 30,255 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 1,730 |
-| Key Terms | 8,742 |
+| Learning Objectives | 1,772 |
+| Key Terms | 8,924 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 332 |
@@ -1356,6 +1356,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 17.13 Securing AI in Practice: Governance, Data, Identity, and Operations | 192 |
 |     AI Building Blocks That Shape the Attack Surface | 1,145 |
 |     Evaluating Models Under Class Imbalance: Beyond Accuracy | 1,024 |
+|     Four Ways Models Go Off Track: Concept Drift, Label Drift, Behavioral Drift, and Model Collapse | 1,267 |
 |     Data Drift Between Regions: A Baseline per Region, Not per Service | 1,209 |
 |     Measure, Then Manage: Drift Beyond Tolerance as a Reassessment Trigger | 1,098 |
 |     Choosing Between RAG and Fine-Tuning: Knowledge Versus Behavior | 1,857 |
@@ -1424,9 +1425,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
-| Review Questions (MCQ) | 13,941 |
+| Review Questions (MCQ) | 14,167 |
 | Lab Assignment | 360 |
-| References | 16,467 |
+| References | 16,597 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance
