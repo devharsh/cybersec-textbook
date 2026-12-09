@@ -31,7 +31,7 @@ Last generated: 2026-12-09.
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
 | Chapter 15: Malware Analysis | 48,737 | 653 | 97.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 199,414 | 36,118 | 398.8 |
+| Chapter 17: Emerging Threats and Future Challenges | 200,895 | 36,635 | 401.8 |
 | Chapter 18: Privacy, Law, and Information Governance | 16,697 | 1,208 | 33.4 |
 | Chapter 19: Security Governance, Policy, and Culture | 18,402 | 481 | 36.8 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-09.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **701,718** | **80,584** | **1403** |
+| **TOTAL** | **703,199** | **81,101** | **1406** |
 ```
 
 ## Detailed Word Count by Section
@@ -1274,15 +1274,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*199,414 markdown words (398.8 pages); 36,118 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*200,895 markdown words (401.8 pages); 36,635 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 2,240 |
-| Key Terms | 9,806 |
+| Learning Objectives | 2,277 |
+| Key Terms | 9,896 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 332 |
@@ -1392,6 +1392,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Content Credentials: Showing Where Media Came From | 1,111 |
 |     Identity and Authorization for AI Agents | 1,928 |
 |     Separation of Duties for AI Agents: Who Initiates and Who Approves | 2,319 |
+|     Keeping Secrets Out of Reach: Brokered Credentials, Runtime Injection, Complete Revocation, and Every Copy Erased | 1,040 |
 |     Identity Security Posture Management: Watching Every Identity at Once | 2,200 |
 |     Designing Agents to Contain Prompt Injection | 857 |
 |     MCP Tool Poisoning: When Tool Metadata Is the Attack | 1,215 |
@@ -1430,9 +1431,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
-| Review Questions (MCQ) | 16,615 |
+| Review Questions (MCQ) | 16,847 |
 | Lab Assignment | 360 |
-| References | 17,825 |
+| References | 17,907 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance
