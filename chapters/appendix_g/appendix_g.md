@@ -31,7 +31,7 @@ Last generated: 2026-12-09.
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
 | Chapter 15: Malware Analysis | 48,737 | 653 | 97.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 203,720 | 37,874 | 407.4 |
+| Chapter 17: Emerging Threats and Future Challenges | 206,029 | 38,473 | 412.1 |
 | Chapter 18: Privacy, Law, and Information Governance | 16,697 | 1,208 | 33.4 |
 | Chapter 19: Security Governance, Policy, and Culture | 18,402 | 481 | 36.8 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-09.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **706,024** | **82,340** | **1412** |
+| **TOTAL** | **708,333** | **82,939** | **1417** |
 ```
 
 ## Detailed Word Count by Section
@@ -1274,15 +1274,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*203,720 markdown words (407.4 pages); 37,874 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*206,029 markdown words (412.1 pages); 38,473 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 2,350 |
-| Key Terms | 10,064 |
+| Learning Objectives | 2,404 |
+| Key Terms | 10,207 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 332 |
@@ -1363,7 +1363,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     The PEFT Family and QLoRA: Fine-Tuning on Modest Hardware | 1,397 |
 |     Vector Databases: Approximate Nearest Neighbor Search, Hybrid Retrieval, and Embedding Inversion | 2,589 |
 |     Governing AI: Laws, Standards, and Roles | 3,247 |
-|     Certificate, Attestation, or Guidance: ISO/IEC 42001, ISO/IEC 27701, SOC 2, and ISO/IEC 23894 | 1,607 |
+|     Certificate, Attestation, or Guidance: ISO/IEC 42001, ISO/IEC 27701, SOC 2, and ISO/IEC 23894 | 1,606 |
+|     Impact Versus Risk, Framework Claims, Vendor Triggers, Clinical Exceptions, and Training Results | 1,644 |
 |     Article 25: When Another Party Becomes the Provider | 997 |
 |     Article 53: The Training-Content Summary and the Copyright Policy | 2,275 |
 |     Article 50 and Article 15: Transparency Versus Accuracy, Robustness, and Cybersecurity | 1,687 |
@@ -1433,9 +1434,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
-| Review Questions (MCQ) | 17,263 |
+| Review Questions (MCQ) | 17,575 |
 | Lab Assignment | 360 |
-| References | 18,068 |
+| References | 18,225 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance
