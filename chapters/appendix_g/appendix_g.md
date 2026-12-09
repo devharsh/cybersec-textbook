@@ -31,7 +31,7 @@ Last generated: 2026-12-09.
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
 | Chapter 15: Malware Analysis | 48,737 | 653 | 97.5 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 208,782 | 39,721 | 417.6 |
+| Chapter 17: Emerging Threats and Future Challenges | 209,050 | 39,775 | 418.1 |
 | Chapter 18: Privacy, Law, and Information Governance | 16,697 | 1,208 | 33.4 |
 | Chapter 19: Security Governance, Policy, and Culture | 18,402 | 481 | 36.8 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-09.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **714,707** | **85,089** | **1429** |
+| **TOTAL** | **714,975** | **85,143** | **1430** |
 ```
 
 ## Detailed Word Count by Section
@@ -1276,7 +1276,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*208,782 markdown words (417.6 pages); 39,721 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*209,050 markdown words (418.1 pages); 39,775 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
@@ -1304,7 +1304,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Regression Models: Least Squares, Penalties, and Logistic Regression | 1,224 |
 |     Adversarial Machine Learning | 490 |
 | 17.4 Privacy-Preserving and Collaborative Machine Learning | 464 |
-|     Case Study: A Privacy-Preserving ML Research Program (SigML, SplitML, Fairis) | 6,289 |
+|     Case Study: A Privacy-Preserving ML Research Program (SigML, SplitML, Fairis) | 6,543 |
 |     Applied Privacy and Trust Systems | 858 |
 | 17.5 Anomaly Detection Across Domains | 271 |
 | 17.6 Modeling, Simulation, and Control for Security | 275 |
@@ -1439,7 +1439,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | News in Focus: The Post-Quantum Migration Begins | 225 |
 | Review Questions (MCQ) | 17,928 |
 | Lab Assignment | 360 |
-| References | 18,144 |
+| References | 18,158 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance
