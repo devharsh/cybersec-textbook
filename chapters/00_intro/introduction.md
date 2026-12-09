@@ -211,6 +211,13 @@ If you encounter an accessibility barrier, please open an issue in the book's re
 toolbar) so it can be fixed. Because the source is openly licensed (below), readers may also generate
 alternative formats to suit their needs.
 
+## Acknowledgment: Use of AI
+
+This book was prepared with help from Claude, an AI assistant made by Anthropic. Claude helped research and draft
+sections, write the code examples and the scripts that draw the figures, and check references and builds. The author
+chose the topics, directed the work, and is responsible for the content, including any errors. If you find one,
+please open an issue in the book's repository (linked from the toolbar).
+
 ## License
 
 This textbook is released under the Creative Commons Attribution 4.0 International (CC BY 4.0)

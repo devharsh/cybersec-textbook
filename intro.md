@@ -15,7 +15,7 @@ A free, open-source textbook that bridges rigorous theory and hands-on practice 
 City University of New York\
 ORCID: https://orcid.org/0000-0001-6374-7249
 
-*Last updated on 12/09/2026 at 15:02:01 EST*
+*Last updated on 12/09/2026 at 15:52:51 EST*
 
 ---
 
@@ -29,7 +29,7 @@ postdoctoral level and is mapped to the CISSP, Security+, CEH, CISA, and CGRC ce
 If you are new to the book, the links below give a short reading path: the introduction and preface explain how the material is organized and how to use it, and Part I is where the chapters begin.
 
 - {doc}`Introduction <chapters/00_intro/introduction>`: course mapping, what every chapter contains, how
-  to cite this book, and the license.
+  to cite this book, the use of AI in preparing it, and the license.
 - {doc}`Preface <chapters/00_preface/preface>`: about this book and how to use it.
 - Begin the material with **Part I: Foundations** (Chapter 1: Introduction to Cybersecurity).
 

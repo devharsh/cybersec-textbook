@@ -13,12 +13,12 @@ Last generated: 2026-12-09.
 
 | Chapter | Markdown words | Code words | Approx. pages |
 |---|---:|---:|---:|
-| Introduction | 2,595 | 0 | 5.2 |
+| Introduction | 2,664 | 0 | 5.3 |
 | Preface | 486 | 0 | 1.0 |
 | Chapter 1: Introduction to Cybersecurity | 26,260 | 1,859 | 52.5 |
 | Chapter 2: Cryptography | 90,490 | 17,814 | 181.0 |
 | Chapter 3: Networking and Network Attacks | 22,268 | 960 | 44.5 |
-| Chapter 4: Social Engineering and the Human Element | 20,565 | 2,579 | 41.1 |
+| Chapter 4: Social Engineering and the Human Element | 20,565 | 2,580 | 41.1 |
 | Chapter 5: Risk Management | 24,984 | 1,996 | 50.0 |
 | Chapter 6: Penetration Testing Methodology | 13,128 | 549 | 26.3 |
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 8,566 | 464 | 17.1 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-09.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **714,638** | **85,088** | **1429** |
+| **TOTAL** | **714,707** | **85,089** | **1429** |
 ```
 
 ## Detailed Word Count by Section
@@ -55,7 +55,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Introduction
 
-*2,595 markdown words (5.2 pages); 0 code words.* {ref}`Table G.2 <tbl-appg-2>` breaks the prose down by section.
+*2,664 markdown words (5.3 pages); 0 code words.* {ref}`Table G.2 <tbl-appg-2>` breaks the prose down by section.
 
 ```{table} Table G.2: Words by section, Introduction
 :name: tbl-appg-2
@@ -68,6 +68,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Companion Book: Generative AI with Amazon Bedrock | 260 |
 | How to Cite This Book | 181 |
 | Accessibility | 310 |
+| Acknowledgment: Use of AI | 69 |
 | License | 27 |
 ```
 
@@ -320,7 +321,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 4: Social Engineering and the Human Element
 
-*20,565 markdown words (41.1 pages); 2,579 code words.* {ref}`Table G.7 <tbl-appg-7>` breaks the prose down by section.
+*20,565 markdown words (41.1 pages); 2,580 code words.* {ref}`Table G.7 <tbl-appg-7>` breaks the prose down by section.
 
 ```{table} Table G.7: Words by section, Chapter 4: Social Engineering and the Human Element
 :name: tbl-appg-7
