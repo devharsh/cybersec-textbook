@@ -474,6 +474,7 @@ CHAPTER_LITERAL = {
     ("04_social_engineering", "HFC"): "part of a fire suppression agent designation (HFC-227ea)",
     ("04_social_engineering", "KO"): "part of a cited article title (KOs, knocks out)",
     ("04_social_engineering", "GCS"): "part of a cited article title (Google Cloud Storage)",
+    ("11_network_defense", "WC"): "part of an FCC docket number in a reference (Wireline Competition)",
     ("04_social_engineering", "RAT"): "part of a cited article title (remote access trojan)",
     ("04_social_engineering", "WGAL"): "call letters of a television station, cited as a source",
     ("17_emerging", "MAL"): "part of the OSV identifier MAL-2025-47604",

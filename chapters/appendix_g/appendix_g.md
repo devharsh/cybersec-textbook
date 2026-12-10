@@ -2,7 +2,7 @@
 
 This page reports the size of each chapter and of each section within it, measured in markdown words (the prose; code and figures are additional and reported separately per chapter). It is generated automatically from the book source. Approximate pages assume about 500 words per page.
 
-Last generated: 2026-12-09.
+Last generated: 2026-12-10.
 
 ## Summary by Chapter
 
@@ -25,7 +25,7 @@ Last generated: 2026-12-09.
 | Chapter 8: Scanning and Enumeration | 16,232 | 3,008 | 32.5 |
 | Chapter 9: Exploitation and Post-Exploitation | 31,794 | 2,292 | 63.6 |
 | Chapter 10: Web Application Security | 21,433 | 2,859 | 42.9 |
-| Chapter 11: Network Defense and Hardening | 37,286 | 3,174 | 74.6 |
+| Chapter 11: Network Defense and Hardening | 39,869 | 3,882 | 79.7 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 15,627 | 1,496 | 31.3 |
 | Chapter 13: Digital Forensics | 12,459 | 875 | 24.9 |
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-09.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **714,975** | **85,143** | **1430** |
+| **TOTAL** | **717,558** | **85,851** | **1435** |
 ```
 
 ## Detailed Word Count by Section
@@ -713,15 +713,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 11: Network Defense and Hardening
 
-*37,286 markdown words (74.6 pages); 3,174 code words.* {ref}`Table G.14 <tbl-appg-14>` breaks the prose down by section.
+*39,869 markdown words (79.7 pages); 3,882 code words.* {ref}`Table G.14 <tbl-appg-14>` breaks the prose down by section.
 
 ```{table} Table G.14: Words by section, Chapter 11: Network Defense and Hardening
 :name: tbl-appg-14
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 371 |
-| Key Terms | 1,038 |
+| Learning Objectives | 429 |
+| Key Terms | 1,181 |
 | 11.1 Firewalls | 161 |
 |     Firewall Types and Evolution | 188 |
 |     Writing Firewall Rules | 151 |
@@ -752,7 +752,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 11.10 Authentication, Identity, and Access | 355 |
 |     Biometrics and the Reality of False Positives and Negatives | 439 |
 |     Identity Providers, Identity Management, and Who Does What | 1,337 |
-|     What a Login Proves: Identification, the Trusted Path, One-Time Codes, and 1:n Matching | 1,331 |
+|     What a Login Proves: Identification, the Trusted Path, One-Time Codes, and 1:n Matching | 3,318 |
 |     Inside OAuth 2.0 and OpenID Connect: PKCE, ID Tokens, and the Rules of RFC 9700 | 1,574 |
 | 11.11 Network Monitoring and Visibility | 365 |
 | 11.12 Deception: Honeypots, Honeynets, and Honeytokens | 321 |
@@ -816,9 +816,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 222 |
 | Why This Matters | 72 |
 | News in Focus: Flat Networks and Nation-State Lateral Movement | 64 |
-| Review Questions (MCQ) | 1,571 |
+| Review Questions (MCQ) | 1,858 |
 | Lab Assignment | 192 |
-| References | 2,531 |
+| References | 2,639 |
 ```
 
 ### Chapter 12: Intrusion Detection and Prevention Systems
