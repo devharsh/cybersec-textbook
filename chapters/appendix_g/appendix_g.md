@@ -24,7 +24,7 @@ Last generated: 2026-12-10.
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 8,566 | 464 | 17.1 |
 | Chapter 8: Scanning and Enumeration | 16,232 | 3,008 | 32.5 |
 | Chapter 9: Exploitation and Post-Exploitation | 31,794 | 2,292 | 63.6 |
-| Chapter 10: Web Application Security | 21,433 | 2,859 | 42.9 |
+| Chapter 10: Web Application Security | 23,362 | 3,661 | 46.7 |
 | Chapter 11: Network Defense and Hardening | 39,876 | 3,882 | 79.8 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 15,627 | 1,496 | 31.3 |
 | Chapter 13: Digital Forensics | 12,459 | 875 | 24.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-10.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **718,819** | **86,224** | **1438** |
+| **TOTAL** | **720,748** | **87,026** | **1441** |
 ```
 
 ## Detailed Word Count by Section
@@ -654,15 +654,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 10: Web Application Security
 
-*21,433 markdown words (42.9 pages); 2,859 code words.* {ref}`Table G.13 <tbl-appg-13>` breaks the prose down by section.
+*23,362 markdown words (46.7 pages); 3,661 code words.* {ref}`Table G.13 <tbl-appg-13>` breaks the prose down by section.
 
 ```{table} Table G.13: Words by section, Chapter 10: Web Application Security
 :name: tbl-appg-13
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 266 |
-| Key Terms | 822 |
+| Learning Objectives | 325 |
+| Key Terms | 970 |
 | 10.1 How the Web Works: HTTP, Sessions, and the Same-Origin Policy | 432 |
 |     Status Codes Through a Security Lens: 200, 401, 403, and 404 | 1,258 |
 |     201 Created and 401 Unauthorized in Depth: Location, Retries, Challenges, and Protected Resource Metadata | 1,569 |
@@ -675,7 +675,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Cross-Site Request Forgery | 99 |
 |     Server-Side Request Forgery | 65 |
 | 10.4 SQL Injection in Depth | 51 |
-|     Database Models: Traditional and Modern | 971 |
+|     Database Models: Traditional and Modern | 972 |
+|     Finding SQL Injection with Tools: Taint Analysis, Bandit, Pixy, sqlmap, and Practice Targets | 1,365 |
 | 10.5 Cross-Site Scripting (XSS) | 557 |
 | 10.6 Broken Access Control, CSRF, SSRF, and Other High-Impact Flaws | 546 |
 |     Insecure Direct Object References in Depth | 1,195 |
@@ -707,9 +708,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 162 |
 | Why This Matters | 79 |
 | News in Focus: SQL Injection Breaches That Persist | 78 |
-| Review Questions (MCQ) | 1,426 |
+| Review Questions (MCQ) | 1,646 |
 | Lab Assignment | 187 |
-| References | 1,087 |
+| References | 1,223 |
 ```
 
 ### Chapter 11: Network Defense and Hardening
