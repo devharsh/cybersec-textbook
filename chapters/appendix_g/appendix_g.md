@@ -15,7 +15,7 @@ Last generated: 2026-12-10.
 |---|---:|---:|---:|
 | Introduction | 2,664 | 0 | 5.3 |
 | Preface | 486 | 0 | 1.0 |
-| Chapter 1: Introduction to Cybersecurity | 26,260 | 1,859 | 52.5 |
+| Chapter 1: Introduction to Cybersecurity | 27,514 | 2,232 | 55.0 |
 | Chapter 2: Cryptography | 90,490 | 17,814 | 181.0 |
 | Chapter 3: Networking and Network Attacks | 22,268 | 960 | 44.5 |
 | Chapter 4: Social Engineering and the Human Element | 20,565 | 2,580 | 41.1 |
@@ -25,7 +25,7 @@ Last generated: 2026-12-10.
 | Chapter 8: Scanning and Enumeration | 16,232 | 3,008 | 32.5 |
 | Chapter 9: Exploitation and Post-Exploitation | 31,794 | 2,292 | 63.6 |
 | Chapter 10: Web Application Security | 21,433 | 2,859 | 42.9 |
-| Chapter 11: Network Defense and Hardening | 39,869 | 3,882 | 79.7 |
+| Chapter 11: Network Defense and Hardening | 39,876 | 3,882 | 79.8 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 15,627 | 1,496 | 31.3 |
 | Chapter 13: Digital Forensics | 12,459 | 875 | 24.9 |
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-10.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **717,558** | **85,851** | **1435** |
+| **TOTAL** | **718,819** | **86,224** | **1438** |
 ```
 
 ## Detailed Word Count by Section
@@ -91,18 +91,19 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 1: Introduction to Cybersecurity
 
-*26,260 markdown words (52.5 pages); 1,859 code words.* {ref}`Table G.4 <tbl-appg-4>` breaks the prose down by section.
+*27,514 markdown words (55.0 pages); 2,232 code words.* {ref}`Table G.4 <tbl-appg-4>` breaks the prose down by section.
 
 ```{table} Table G.4: Words by section, Chapter 1: Introduction to Cybersecurity
 :name: tbl-appg-4
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 336 |
-| Key Terms | 1,001 |
+| Learning Objectives | 366 |
+| Key Terms | 1,053 |
 | 1.1 What Is Cybersecurity? | 636 |
-| 1.2 The CIA Triad and Its Extensions | 1,134 |
-|     The DIE Model: A Modern Complement to CIA | 371 |
+| 1.2 The CIA Triad and Its Extensions | 1,152 |
+|     The DIE Model: A Modern Complement to CIA | 372 |
+|     Authentication Without Authorization, and Authorization Without Authentication | 927 |
 | 1.3 The Anatomy of an Attack | 987 |
 |     A Concept Map of the Core Terms | 145 |
 | 1.4 Threat Actors and the Adversary Model | 849 |
@@ -135,10 +136,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 | News in Focus: The Colonial Pipeline Ransomware Incident (2021) | 215 |
 |     A Second Case: The SolarWinds Supply-Chain Compromise (2020) | 266 |
 | News in Focus: Cyber Warfare and the US-Iran Cyber Conflict | 535 |
-| Review Questions (MCQ) | 1,180 |
-|     Answer Key | 63 |
+| Review Questions (MCQ) | 1,333 |
+|     Answer Key | 69 |
 | Lab Assignment | 290 |
-| References | 1,701 |
+| References | 1,768 |
 ```
 
 ### Chapter 2: Cryptography
@@ -713,14 +714,14 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 11: Network Defense and Hardening
 
-*39,869 markdown words (79.7 pages); 3,882 code words.* {ref}`Table G.14 <tbl-appg-14>` breaks the prose down by section.
+*39,876 markdown words (79.8 pages); 3,882 code words.* {ref}`Table G.14 <tbl-appg-14>` breaks the prose down by section.
 
 ```{table} Table G.14: Words by section, Chapter 11: Network Defense and Hardening
 :name: tbl-appg-14
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 429 |
+| Learning Objectives | 436 |
 | Key Terms | 1,181 |
 | 11.1 Firewalls | 161 |
 |     Firewall Types and Evolution | 188 |
