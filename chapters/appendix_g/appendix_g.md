@@ -29,7 +29,7 @@ Last generated: 2026-12-10.
 | Chapter 12: Intrusion Detection and Prevention Systems | 15,627 | 1,496 | 31.3 |
 | Chapter 13: Digital Forensics | 12,459 | 875 | 24.9 |
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
-| Chapter 15: Malware Analysis | 48,737 | 653 | 97.5 |
+| Chapter 15: Malware Analysis | 50,563 | 1,285 | 101.1 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
 | Chapter 17: Emerging Threats and Future Challenges | 211,241 | 40,562 | 422.5 |
 | Chapter 18: Privacy, Law, and Information Governance | 16,697 | 1,208 | 33.4 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-10.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **726,917** | **89,416** | **1454** |
+| **TOTAL** | **728,743** | **90,048** | **1457** |
 ```
 
 ## Detailed Word Count by Section
@@ -1055,15 +1055,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 15: Malware Analysis
 
-*48,737 markdown words (97.5 pages); 653 code words.* {ref}`Table G.18 <tbl-appg-18>` breaks the prose down by section.
+*50,563 markdown words (101.1 pages); 1,285 code words.* {ref}`Table G.18 <tbl-appg-18>` breaks the prose down by section.
 
 ```{table} Table G.18: Words by section, Chapter 15: Malware Analysis
 :name: tbl-appg-18
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 153 |
-| Key Terms | 414 |
+| Learning Objectives | 193 |
+| Key Terms | 614 |
 | 15.1 Malware Taxonomy | 52 |
 |     Viruses and Worms | 81 |
 |     Trojans and RATs | 53 |
@@ -1158,6 +1158,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Answer Key | 156 |
 | 15.32 Recognizing C++ in Disassembly | 500 |
 |     Demangling Names with c++filt | 977 |
+|     PE Versus the Microsoft C++ ABI: The Container and the Compiler's Rules | 1,278 |
 |     Exercises | 148 |
 |     Answer Key | 231 |
 | 15.33 Covert and Stealthy Launching | 431 |
@@ -1215,9 +1216,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Why This Matters | 61 |
 | News in Focus: WannaCry and the Worm That Used a Leaked Exploit (2017) | 286 |
 | News in Focus: Fileless and Living-off-the-Land Attacks | 68 |
-| Review Questions (MCQ) | 496 |
+| Review Questions (MCQ) | 674 |
 | Lab Assignment | 218 |
-| References | 1,647 |
+| References | 1,777 |
 ```
 
 ### Chapter 16: Capture the Flag and Competitive Security

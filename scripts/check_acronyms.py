@@ -971,6 +971,7 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q305"): "question number",
     ("17_emerging", "Q306"): "question number",
     ("17_emerging", "Q307"): "question number",
+    ("15_malware", "OpenRCE"): "name of a reverse engineering community site (reference source)",
     ("10_web_security", "WebKit"): "name of Apple's browser engine",
     ("10_web_security", "V8"): "name of Google's JavaScript engine",
     ("10_web_security", "MDN"): "MDN Web Docs, a documentation site name",
