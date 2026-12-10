@@ -154,6 +154,12 @@ ALLOW |= {f"LLM{i:02d}" for i in range(1, 11)}
 # to know whether a term is here because it is not an acronym, because it is a product name, or
 # because it means two different things in two different chapters.
 BOOK_LITERAL = {
+    "POST": "an HTTP method name, not an acronym",
+    "GET": "an HTTP method name, not an acronym",
+    "PUT": "an HTTP method name, not an acronym",
+    "PATCH": "an HTTP method name, not an acronym",
+    "DELETE": "an HTTP method name, not an acronym",
+    "ETag": "the HTTP entity tag header name, written as the header is spelled",
     "DNA": "the molecule, in DNA computing; not an acronym at this level",
     "RIP": "collides: the x86-64 instruction pointer register in Ch. 9, 15, 16; "
            "Routing Information Protocol in Appendix I, where it is already expanded",
@@ -965,6 +971,7 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q305"): "question number",
     ("17_emerging", "Q306"): "question number",
     ("17_emerging", "Q307"): "question number",
+    ("11_network_defense", "Q41"): "question number",
     ("17_emerging", "P100"): "NVIDIA GPU model name (Tesla P100), used as a product name",
     ("17_emerging", "ROSS"): "company name (ROSS Intelligence), a party in a court case, not an acronym",
     ("17_emerging", "BRAVO"): "name of a ballot-polling audit method (Lindeman, Stark, and Yates, 2012), used as a proper name like a tool name",
