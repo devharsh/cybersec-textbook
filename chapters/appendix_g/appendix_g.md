@@ -24,7 +24,7 @@ Last generated: 2026-12-10.
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 8,566 | 464 | 17.1 |
 | Chapter 8: Scanning and Enumeration | 16,232 | 3,008 | 32.5 |
 | Chapter 9: Exploitation and Post-Exploitation | 31,794 | 2,292 | 63.6 |
-| Chapter 10: Web Application Security | 23,369 | 3,661 | 46.7 |
+| Chapter 10: Web Application Security | 25,567 | 4,513 | 51.1 |
 | Chapter 11: Network Defense and Hardening | 41,649 | 4,633 | 83.3 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 15,627 | 1,496 | 31.3 |
 | Chapter 13: Digital Forensics | 12,459 | 875 | 24.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-10.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **724,719** | **88,564** | **1449** |
+| **TOTAL** | **726,917** | **89,416** | **1454** |
 ```
 
 ## Detailed Word Count by Section
@@ -654,18 +654,19 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 10: Web Application Security
 
-*23,369 markdown words (46.7 pages); 3,661 code words.* {ref}`Table G.13 <tbl-appg-13>` breaks the prose down by section.
+*25,567 markdown words (51.1 pages); 4,513 code words.* {ref}`Table G.13 <tbl-appg-13>` breaks the prose down by section.
 
 ```{table} Table G.13: Words by section, Chapter 10: Web Application Security
 :name: tbl-appg-13
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 325 |
-| Key Terms | 977 |
+| Learning Objectives | 361 |
+| Key Terms | 1,121 |
 | 10.1 How the Web Works: HTTP, Sessions, and the Same-Origin Policy | 432 |
 |     Status Codes Through a Security Lens: 200, 401, 403, and 404 | 1,258 |
 |     201 Created and 401 Unauthorized in Depth: Location, Retries, Challenges, and Protected Resource Metadata | 1,569 |
+|     Browsers, Engines, and the User-Agent String | 1,524 |
 | 10.2 The OWASP Top 10 | 62 |
 |     Broken Access Control | 169 |
 |     The OWASP Top 10:2025 | 513 |
@@ -708,9 +709,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 162 |
 | Why This Matters | 79 |
 | News in Focus: SQL Injection Breaches That Persist | 78 |
-| Review Questions (MCQ) | 1,646 |
+| Review Questions (MCQ) | 1,826 |
 | Lab Assignment | 187 |
-| References | 1,223 |
+| References | 1,537 |
 ```
 
 ### Chapter 11: Network Defense and Hardening
