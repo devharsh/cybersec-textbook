@@ -25,13 +25,13 @@ Last generated: 2026-12-11.
 | Chapter 8: Scanning and Enumeration | 16,232 | 3,008 | 32.5 |
 | Chapter 9: Exploitation and Post-Exploitation | 31,794 | 2,292 | 63.6 |
 | Chapter 10: Web Application Security | 25,567 | 4,513 | 51.1 |
-| Chapter 11: Network Defense and Hardening | 43,275 | 5,245 | 86.5 |
+| Chapter 11: Network Defense and Hardening | 43,280 | 5,245 | 86.6 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 15,627 | 1,496 | 31.3 |
 | Chapter 13: Digital Forensics | 12,459 | 875 | 24.9 |
 | Chapter 14: Incident Response | 16,745 | 2,576 | 33.5 |
 | Chapter 15: Malware Analysis | 52,057 | 1,939 | 104.1 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 213,494 | 41,126 | 427.0 |
+| Chapter 17: Emerging Threats and Future Challenges | 214,876 | 41,498 | 429.8 |
 | Chapter 18: Privacy, Law, and Information Governance | 18,464 | 1,843 | 36.9 |
 | Chapter 19: Security Governance, Policy, and Culture | 19,949 | 935 | 39.9 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-11.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **746,058** | **95,639** | **1492** |
+| **TOTAL** | **747,445** | **96,011** | **1495** |
 ```
 
 ## Detailed Word Count by Section
@@ -719,14 +719,14 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 11: Network Defense and Hardening
 
-*43,275 markdown words (86.5 pages); 5,245 code words.* {ref}`Table G.14 <tbl-appg-14>` breaks the prose down by section.
+*43,280 markdown words (86.6 pages); 5,245 code words.* {ref}`Table G.14 <tbl-appg-14>` breaks the prose down by section.
 
 ```{table} Table G.14: Words by section, Chapter 11: Network Defense and Hardening
 :name: tbl-appg-14
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 512 |
+| Learning Objectives | 516 |
 | Key Terms | 1,381 |
 | 11.1 Firewalls | 161 |
 |     Firewall Types and Evolution | 188 |
@@ -760,7 +760,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Identity Providers, Identity Management, and Who Does What | 2,645 |
 |     What a Login Proves: Identification, the Trusted Path, One-Time Codes, and 1:n Matching | 3,318 |
 |     Inside OAuth 2.0 and OpenID Connect: PKCE, ID Tokens, and the Rules of RFC 9700 | 1,574 |
-|     Inside a SAML Assertion: What the Service Provider Must Check, and Where SAML, OpenID Connect, and SCIM Each Fit | 1,159 |
+|     Inside a SAML Assertion: What the Service Provider Must Check, and Where SAML, OpenID Connect, and SCIM Each Fit | 1,160 |
 | 11.11 Network Monitoring and Visibility | 365 |
 | 11.12 Deception: Honeypots, Honeynets, and Honeytokens | 321 |
 | 11.13 Network Forensics in Defense | 159 |
@@ -1286,15 +1286,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*213,494 markdown words (427.0 pages); 41,126 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*214,876 markdown words (429.8 pages); 41,498 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 2,572 |
-| Key Terms | 10,731 |
+| Learning Objectives | 2,609 |
+| Key Terms | 10,803 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 332 |
@@ -1420,6 +1420,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Monitoring and Responding to AI Incidents | 3,162 |
 |     Recovering From an AI Incident: Freeze the Pipeline, One Timeline in UTC, and a Clean Point to Return To | 1,200 |
 |     Protecting AI Telemetry: Redact Before the SIEM | 908 |
+|     Measuring a Redaction or DLP Control: Seeded Records, Misses, and False Hits | 925 |
 |     Retrieval Telemetry: Which Documents Came Back, for Whom, and Under What Filter | 1,366 |
 |     Hijacked AI Compute: ShadowRay, LLMjacking, and Signals That Disagree | 1,126 |
 |     Runaway Agent Loops: Abnormal Consumption per Task | 931 |
@@ -1428,7 +1429,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     A Chatbot's Word Is the Company's Word: Liability, Enforced Limits, and Expected Variation | 1,041 |
 |     Adversarial Robustness and Jailbreaks: Attacks, Defenses, and Guardrail Models | 1,376 |
 |     A Guardrail Is One Layer: Measure It on Your Own Traffic, Defend Past It, and Assess the Joins | 1,048 |
-|     The AI Gateway: Rate Limits, Token Budgets, Input Caps, and Modality Limits in Front of Every Model Call | 1,553 |
+|     The AI Gateway: Rate Limits, Token Budgets, Input Caps, and Modality Limits in Front of Every Model Call | 1,617 |
 |     Open Weights: White-Box Access for Every Attacker | 1,170 |
 |     Models Shipped to Devices: Extraction Is a Matter of Effort | 1,068 |
 |     Evasion Across Three Layers: Packets, Programs, and Models | 1,088 |
@@ -1448,9 +1449,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
-| Review Questions (MCQ) | 18,588 |
+| Review Questions (MCQ) | 18,807 |
 | Lab Assignment | 360 |
-| References | 18,500 |
+| References | 18,565 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance
