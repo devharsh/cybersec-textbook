@@ -646,6 +646,8 @@ CHAPTER_LITERAL = {
     ("02_cryptography", "Q108"): "a review question number",
     ("02_cryptography", "Q109"): "a review question number",
     ("02_cryptography", "FrodoKEM"): "the name of a key encapsulation scheme, not an acronym",
+    ("18_privacy_law", "VU"): "part of a CERT vulnerability note identifier, VU#243585",
+    ("18_privacy_law", "FREAK"): "the name of a 2015 attack, Factoring RSA Export Keys, spelled out at first use",
     ("10_web_security", "ESLint"): "a product name (a JavaScript linter), not an acronym",
     ("10_web_security", "B105"): "a Bandit rule ID",
     ("10_web_security", "B307"): "a Bandit rule ID",
