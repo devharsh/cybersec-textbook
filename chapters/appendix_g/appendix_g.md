@@ -33,7 +33,7 @@ Last generated: 2026-12-11.
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
 | Chapter 17: Emerging Threats and Future Challenges | 211,241 | 40,562 | 422.5 |
 | Chapter 18: Privacy, Law, and Information Governance | 18,464 | 1,843 | 36.9 |
-| Chapter 19: Security Governance, Policy, and Culture | 18,402 | 481 | 36.8 |
+| Chapter 19: Security Governance, Policy, and Culture | 19,949 | 935 | 39.9 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
 | Appendix A: Security Command Reference | 2,022 | 0 | 4.0 |
 | Appendix B: Glossary | 7,187 | 0 | 14.4 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-11.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **737,342** | **93,270** | **1475** |
+| **TOTAL** | **738,889** | **93,724** | **1478** |
 ```
 
 ## Detailed Word Count by Section
@@ -1510,15 +1510,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 19: Security Governance, Policy, and Culture
 
-*18,402 markdown words (36.8 pages); 481 code words.* {ref}`Table G.22 <tbl-appg-22>` breaks the prose down by section.
+*19,949 markdown words (39.9 pages); 935 code words.* {ref}`Table G.22 <tbl-appg-22>` breaks the prose down by section.
 
 ```{table} Table G.22: Words by section, Chapter 19: Security Governance, Policy, and Culture
 :name: tbl-appg-22
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 189 |
-| Key Terms | 391 |
+| Learning Objectives | 219 |
+| Key Terms | 450 |
 | 19.1 What Security Governance Is | 48 |
 |     Why Governance Matters | 50 |
 | 19.2 The CISO Role | 61 |
@@ -1561,6 +1561,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Sticker price is not cost | 151 |
 |     Exercises | 103 |
 |     Answer Key | 88 |
+|     The Security Poverty Line: Who Cannot Buy the Program Above, and How They Cope | 1,081 |
 | 19.13 Risk Appetite and Tolerance, Written So a Board Can Act on Them | 145 |
 |     Writing appetite in numbers | 256 |
 | 19.14 The Three Lines Model, and the Criticisms of It | 361 |
@@ -1596,9 +1597,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 213 |
 | Why This Matters | 63 |
 | News in Focus: What the SolarWinds Case Did and Did Not Settle | 321 |
-| Review Questions (MCQ) | 738 |
+| Review Questions (MCQ) | 951 |
 | Lab Assignment | 243 |
-| References | 688 |
+| References | 852 |
 ```
 
 ### Chapter 20: Industrial Control Systems and OT Security
