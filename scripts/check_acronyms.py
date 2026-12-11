@@ -1039,6 +1039,7 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q346"): "question number",
     ("17_emerging", "Q347"): "question number",
     ("17_emerging", "Q348"): "question number",
+    ("17_emerging", "Q349"): "question number",
     ("17_emerging", "SMOTE"): "expanded at first use as Synthetic Minority Oversampling Technique; the E comes from Technique",
     ("17_emerging", "M12"): "merchant identifier in a toy fraud demo",
     ("17_emerging", "TOPLOC"): "name of a verifiable-inference scheme (Ong et al., ICML 2025); the paper gives no expansion",
