@@ -1009,6 +1009,7 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q323"): "question number",
     ("17_emerging", "Q324"): "question number",
     ("17_emerging", "Q325"): "question number",
+    ("17_emerging", "Q326"): "question number",
     ("17_emerging", "TOPLOC"): "name of a verifiable-inference scheme (Ong et al., ICML 2025); the paper gives no expansion",
     ("17_emerging", "vLLM"): "name of an open-source inference server",
     ("17_emerging", "FP32"): "32-bit floating point, expanded at first use in the nondeterminism subsection",

@@ -31,7 +31,7 @@ Last generated: 2026-12-11.
 | Chapter 14: Incident Response | 16,745 | 2,576 | 33.5 |
 | Chapter 15: Malware Analysis | 52,057 | 1,939 | 104.1 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 215,221 | 41,498 | 430.4 |
+| Chapter 17: Emerging Threats and Future Challenges | 215,306 | 41,498 | 430.6 |
 | Chapter 18: Privacy, Law, and Information Governance | 18,464 | 1,843 | 36.9 |
 | Chapter 19: Security Governance, Policy, and Culture | 19,949 | 935 | 39.9 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-11.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **747,790** | **96,011** | **1496** |
+| **TOTAL** | **747,875** | **96,011** | **1496** |
 ```
 
 ## Detailed Word Count by Section
@@ -1286,7 +1286,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*215,221 markdown words (430.4 pages); 41,498 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*215,306 markdown words (430.6 pages); 41,498 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
@@ -1395,7 +1395,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Attacks on Models: Inversion, Extraction, Membership Inference, and Poisoning | 1,622 |
 |     Model Extraction Versus Model Inversion: Stealing the Model or Its Data | 2,998 |
 |     Poisoning Up Close: Clean Labels, Hard Samples, and a Near-Constant Count | 1,246 |
-|     Model Integrity and Provenance: Signing, AI Bills of Materials, and Watermarks | 1,435 |
+|     Model Integrity and Provenance: Signing, AI Bills of Materials, and Watermarks | 1,466 |
 |     Open Datasets as a Supply Chain: An Intake Gate, Three Records, and the Advisory Join | 1,402 |
 |     Model Cards and System Cards: The Model Versus the Deployed System | 1,170 |
 |     Lab: Verifying a Model File Before Loading It | 134 |
@@ -1449,7 +1449,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
-| Review Questions (MCQ) | 19,015 |
+| Review Questions (MCQ) | 19,069 |
 | Lab Assignment | 360 |
 | References | 18,565 |
 ```
