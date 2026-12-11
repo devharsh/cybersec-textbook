@@ -2,7 +2,7 @@
 
 This page reports the size of each chapter and of each section within it, measured in markdown words (the prose; code and figures are additional and reported separately per chapter). It is generated automatically from the book source. Approximate pages assume about 500 words per page.
 
-Last generated: 2026-12-10.
+Last generated: 2026-12-11.
 
 ## Summary by Chapter
 
@@ -16,7 +16,7 @@ Last generated: 2026-12-10.
 | Introduction | 2,664 | 0 | 5.3 |
 | Preface | 486 | 0 | 1.0 |
 | Chapter 1: Introduction to Cybersecurity | 27,514 | 2,232 | 55.0 |
-| Chapter 2: Cryptography | 90,490 | 17,814 | 181.0 |
+| Chapter 2: Cryptography | 92,489 | 18,342 | 185.0 |
 | Chapter 3: Networking and Network Attacks | 22,268 | 960 | 44.5 |
 | Chapter 4: Social Engineering and the Human Element | 20,565 | 2,580 | 41.1 |
 | Chapter 5: Risk Management | 24,984 | 1,996 | 50.0 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-10.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **728,743** | **90,048** | **1457** |
+| **TOTAL** | **730,742** | **90,576** | **1461** |
 ```
 
 ## Detailed Word Count by Section
@@ -144,15 +144,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 2: Cryptography
 
-*90,490 markdown words (181.0 pages); 17,814 code words.* {ref}`Table G.5 <tbl-appg-5>` breaks the prose down by section.
+*92,489 markdown words (185.0 pages); 18,342 code words.* {ref}`Table G.5 <tbl-appg-5>` breaks the prose down by section.
 
 ```{table} Table G.5: Words by section, Chapter 2: Cryptography
 :name: tbl-appg-5
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 853 |
-| Key Terms | 2,885 |
+| Learning Objectives | 901 |
+| Key Terms | 3,032 |
 | 2.1 What Cryptography Is and What It Promises | 387 |
 |     Encoding versus Encryption versus Hashing | 1,158 |
 |     Codes, Ciphers, Cryptology, and the Words Around Them | 310 |
@@ -251,13 +251,14 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Writing a Security Analysis: Proof Sketches and Experimental Evaluation | 374 |
 | 2.21 Post-Quantum Standards and the Migration Timeline | 378 |
 |     Worked Example: Toy Ring-LWE Encryption | 221 |
+|     When a Break Is Announced: AI-Found Lattice Results and the CIRG Review (November 2026) | 1,404 |
 | Chapter Summary | 206 |
 | Why This Matters | 161 |
 | News in Focus: Heartbleed (2014) | 202 |
-| Review Questions (MCQ) | 4,744 |
-|     Answer Key | 210 |
+| Review Questions (MCQ) | 4,952 |
+|     Answer Key | 218 |
 | Lab Assignment | 622 |
-| References | 6,644 |
+| References | 6,828 |
 ```
 
 ### Chapter 3: Networking and Network Attacks
