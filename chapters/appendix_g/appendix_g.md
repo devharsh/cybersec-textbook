@@ -37,7 +37,7 @@ Last generated: 2026-12-11.
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
 | Appendix A: Security Command Reference | 2,022 | 0 | 4.0 |
 | Appendix B: Glossary | 7,187 | 0 | 14.4 |
-| Appendix C: Certification Mapping | 3,976 | 0 | 8.0 |
+| Appendix C: Certification Mapping | 5,927 | 0 | 11.9 |
 | Appendix D: ABET Outcomes and Bloom's Taxonomy Mapping | 890 | 0 | 1.8 |
 | Appendix E: Selected Works by the Author | 1,839 | 0 | 3.7 |
 | Appendix F: Companion Code and Repositories | 1,361 | 0 | 2.7 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-11.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **740,190** | **94,463** | **1480** |
+| **TOTAL** | **742,141** | **94,463** | **1484** |
 ```
 
 ## Detailed Word Count by Section
@@ -1747,7 +1747,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Appendix C: Certification Mapping
 
-*3,976 markdown words (8.0 pages); 0 code words.* {ref}`Table G.26 <tbl-appg-26>` breaks the prose down by section.
+*5,927 markdown words (11.9 pages); 0 code words.* {ref}`Table G.26 <tbl-appg-26>` breaks the prose down by section.
 
 ```{table} Table G.26: Words by section, Appendix C: Certification Mapping
 :name: tbl-appg-26
@@ -1763,7 +1763,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | C.7 (ISC)2 Certified in Cybersecurity (CC) - 5 Domains | 179 |
 | C.8 GIAC GREM (Reverse Engineering Malware) - Topic Areas | 175 |
 | C.9 ISC2 AI Security Certification (Pilot) - 6 Domains | 1,659 |
-| C.10 Chapter-to-Certification Coverage Matrix | 441 |
+| C.10 CompTIA SecAI+ (CY0-001) - 4 Domains | 1,024 |
+| C.11 ISACA AAISM - 3 Domains | 910 |
+| C.12 Chapter-to-Certification Coverage Matrix | 441 |
 ```
 
 ### Appendix D: ABET Outcomes and Bloom's Taxonomy Mapping

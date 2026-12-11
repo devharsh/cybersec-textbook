@@ -351,6 +351,8 @@ BOOK_LITERAL = {
     "FOCA": "a tool name", "McGraw": "part of the publisher name McGraw-Hill",
     "JCSC": "a journal abbreviation in a citation",
     "CS0": "a CompTIA exam code", "P6": "a certification practice-area label",
+    "CY0": "a CompTIA exam code, as in CY0-001", "SecAI": "part of the CompTIA credential name SecAI+",
+    "AAISM": "advanced in AI security management, an ISACA credential, expanded in Appendix C",
     "APA": "a citation style name", "MLA": "a citation style name",
     "BibTeX": "a citation format name", "NVDA": "a screen reader product name",
     "FreeBSD": "an operating system name", "PowerPC": "a processor architecture name",
