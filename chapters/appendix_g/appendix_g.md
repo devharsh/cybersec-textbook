@@ -31,13 +31,13 @@ Last generated: 2026-12-11.
 | Chapter 14: Incident Response | 16,745 | 2,576 | 33.5 |
 | Chapter 15: Malware Analysis | 52,057 | 1,939 | 104.1 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 211,241 | 40,562 | 422.5 |
+| Chapter 17: Emerging Threats and Future Challenges | 213,318 | 41,126 | 426.6 |
 | Chapter 18: Privacy, Law, and Information Governance | 18,464 | 1,843 | 36.9 |
 | Chapter 19: Security Governance, Policy, and Culture | 19,949 | 935 | 39.9 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
 | Appendix A: Security Command Reference | 2,022 | 0 | 4.0 |
 | Appendix B: Glossary | 7,187 | 0 | 14.4 |
-| Appendix C: Certification Mapping | 5,927 | 0 | 11.9 |
+| Appendix C: Certification Mapping | 5,945 | 0 | 11.9 |
 | Appendix D: ABET Outcomes and Bloom's Taxonomy Mapping | 890 | 0 | 1.8 |
 | Appendix E: Selected Works by the Author | 1,839 | 0 | 3.7 |
 | Appendix F: Companion Code and Repositories | 1,361 | 0 | 2.7 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-11.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **742,141** | **94,463** | **1484** |
+| **TOTAL** | **744,236** | **95,027** | **1488** |
 ```
 
 ## Detailed Word Count by Section
@@ -1285,15 +1285,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*211,241 markdown words (422.5 pages); 40,562 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*213,318 markdown words (426.6 pages); 41,126 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 2,533 |
-| Key Terms | 10,603 |
+| Learning Objectives | 2,572 |
+| Key Terms | 10,731 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 332 |
@@ -1427,6 +1427,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     A Chatbot's Word Is the Company's Word: Liability, Enforced Limits, and Expected Variation | 1,041 |
 |     Adversarial Robustness and Jailbreaks: Attacks, Defenses, and Guardrail Models | 1,376 |
 |     A Guardrail Is One Layer: Measure It on Your Own Traffic, Defend Past It, and Assess the Joins | 1,048 |
+|     The AI Gateway: Rate Limits, Token Budgets, Input Caps, and Modality Limits in Front of Every Model Call | 1,489 |
 |     Open Weights: White-Box Access for Every Attacker | 1,170 |
 |     Models Shipped to Devices: Extraction Is a Matter of Effort | 1,068 |
 |     Evasion Across Three Layers: Packets, Programs, and Models | 1,088 |
@@ -1446,9 +1447,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
-| Review Questions (MCQ) | 18,205 |
+| Review Questions (MCQ) | 18,476 |
 | Lab Assignment | 360 |
-| References | 18,350 |
+| References | 18,500 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance
@@ -1747,7 +1748,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Appendix C: Certification Mapping
 
-*5,927 markdown words (11.9 pages); 0 code words.* {ref}`Table G.26 <tbl-appg-26>` breaks the prose down by section.
+*5,945 markdown words (11.9 pages); 0 code words.* {ref}`Table G.26 <tbl-appg-26>` breaks the prose down by section.
 
 ```{table} Table G.26: Words by section, Appendix C: Certification Mapping
 :name: tbl-appg-26
@@ -1763,7 +1764,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | C.7 (ISC)2 Certified in Cybersecurity (CC) - 5 Domains | 179 |
 | C.8 GIAC GREM (Reverse Engineering Malware) - Topic Areas | 175 |
 | C.9 ISC2 AI Security Certification (Pilot) - 6 Domains | 1,659 |
-| C.10 CompTIA SecAI+ (CY0-001) - 4 Domains | 1,024 |
+| C.10 CompTIA SecAI+ (CY0-001) - 4 Domains | 1,042 |
 | C.11 ISACA AAISM - 3 Domains | 910 |
 | C.12 Chapter-to-Certification Coverage Matrix | 441 |
 ```
