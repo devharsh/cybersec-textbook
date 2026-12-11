@@ -31,7 +31,7 @@ Last generated: 2026-12-11.
 | Chapter 14: Incident Response | 16,745 | 2,576 | 33.5 |
 | Chapter 15: Malware Analysis | 52,057 | 1,939 | 104.1 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 214,876 | 41,498 | 429.8 |
+| Chapter 17: Emerging Threats and Future Challenges | 215,221 | 41,498 | 430.4 |
 | Chapter 18: Privacy, Law, and Information Governance | 18,464 | 1,843 | 36.9 |
 | Chapter 19: Security Governance, Policy, and Culture | 19,949 | 935 | 39.9 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-11.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **747,445** | **96,011** | **1495** |
+| **TOTAL** | **747,790** | **96,011** | **1496** |
 ```
 
 ## Detailed Word Count by Section
@@ -1286,7 +1286,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*214,876 markdown words (429.8 pages); 41,498 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*215,221 markdown words (430.4 pages); 41,498 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
@@ -1367,7 +1367,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Gandalf: Learning Prompt Injection Level by Level | 1,915 |
 |     Case Study: AI Agents Inside Bank Accounts (October 2026) | 842 |
 | 17.13 Securing AI in Practice: Governance, Data, Identity, and Operations | 192 |
-|     AI Building Blocks That Shape the Attack Surface | 1,145 |
+|     AI Building Blocks That Shape the Attack Surface | 1,242 |
 |     Evaluating Models Under Class Imbalance: Beyond Accuracy | 1,024 |
 |     Four Ways Models Go Off Track: Concept Drift, Label Drift, Behavioral Drift, and Model Collapse | 2,339 |
 |     Data Drift Between Regions: A Baseline per Region, Not per Service | 1,209 |
@@ -1417,7 +1417,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Chaos Testing for AI Services: Injected Failures of Models, Tools, and Stores | 1,191 |
 |     NIST SP 800-218A: The SSDF Profile for Generative AI | 636 |
 |     The Output Channel as an Exfiltration Path | 1,843 |
-|     Monitoring and Responding to AI Incidents | 3,162 |
+|     Monitoring and Responding to AI Incidents | 3,202 |
 |     Recovering From an AI Incident: Freeze the Pipeline, One Timeline in UTC, and a Clean Point to Return To | 1,200 |
 |     Protecting AI Telemetry: Redact Before the SIEM | 908 |
 |     Measuring a Redaction or DLP Control: Seeded Records, Misses, and False Hits | 925 |
@@ -1449,7 +1449,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
-| Review Questions (MCQ) | 18,807 |
+| Review Questions (MCQ) | 19,015 |
 | Lab Assignment | 360 |
 | References | 18,565 |
 ```
