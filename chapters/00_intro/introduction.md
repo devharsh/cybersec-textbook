@@ -25,23 +25,23 @@ counted.
 | Course | Recommended Chapters | Approx. Pages |
 |---|---|---|
 | Introduction to IT Security | 1, 2, 3, 4, 5, 19 | 415 |
-| Computer Security (survey) | 1, 4, 5, 9, 10, 11, 12, 15, 17 | 900 |
+| Computer Security (survey) | 1, 4, 5, 9, 10, 11, 12, 15, 17 | 905 |
 | Ethical Hacking | 1, 6, 7, 8, 9, 10, 16 | 275 |
-| Software Reverse Engineering | 9, 15 (+ 3) | 165 |
+| Software Reverse Engineering | 9, 15 (+ 3) | 170 |
 | Computer and Network Security | 2, 3, 5, 11, 12, 17 | 815 |
-| Advanced Network Security (Security+ aligned) | 1, 2, 3, 11, 12, 15, 19 | 535 |
+| Advanced Network Security (Security+ aligned) | 1, 2, 3, 11, 12, 15, 19 | 540 |
 | Advanced Systems Security | 5, 6, 8, 11, 12, 17 | 645 |
 | Fundamentals of Cryptography | 2, 3, 11, 17 | 735 |
 | Incident Response and Digital Forensics | 12, 13, 14, 15 | 190 |
 | Cybersecurity and Society | 1, 4, 5, 17, 18, 19, 20 | 675 |
-| Capstone or Certification Prep | All chapters | 1398 (about 1468 with appendices) |
+| Capstone or Certification Prep | All chapters | 1401 (about 1471 with appendices) |
 ```
 
 <!-- END generated:course-pages -->
 
 <!-- BEGIN generated:page-basis. Written by scripts/gen_wordcounts.py; edit the wording in that script. -->
 
-The page counts are estimates at about 500 words of prose per page, the same measure Appendix G uses, and they count only the listed chapters, not the appendices. Code listings, figures, and tables are not counted, so a typeset copy will run to a different length. These figures, like Appendix G, are regenerated from the book source whenever the book is rebuilt. They are a planning aid for gauging reading load per course: on the same measure the 20 chapters come to about 1398 pages, and the whole book, with its front matter and appendices, to about 1468. Several courses now exceed a single term's reading if every listed chapter is covered in full, so the guidance under *Adapting the Reading Load* below on trimming the encyclopedic back sections of the longer chapters applies directly.
+The page counts are estimates at about 500 words of prose per page, the same measure Appendix G uses, and they count only the listed chapters, not the appendices. Code listings, figures, and tables are not counted, so a typeset copy will run to a different length. These figures, like Appendix G, are regenerated from the book source whenever the book is rebuilt. They are a planning aid for gauging reading load per course: on the same measure the 20 chapters come to about 1401 pages, and the whole book, with its front matter and appendices, to about 1471. Several courses now exceed a single term's reading if every listed chapter is covered in full, so the guidance under *Adapting the Reading Load* below on trimming the encyclopedic back sections of the longer chapters applies directly.
 
 <!-- END generated:page-basis -->
 
@@ -70,11 +70,11 @@ means a chapter can be truncated rather than dropped when a term runs short. Two
 
 <!-- BEGIN generated:outliers. Written by scripts/gen_wordcounts.py; edit the wording in that script. -->
 
-**Chapters 2 and 17 are the outliers.** At about 185 and 422 pages, they are roughly 1.8 and 4.2 times the length of the next-longest chapter, Chapter 15 (about 101 pages), and more than four times the median chapter (about 41 pages), so either one dominates any course that includes it.
+**Chapters 2 and 17 are the outliers.** At about 185 and 422 pages, they are roughly 1.8 and 4.1 times the length of the next-longest chapter, Chapter 15 (about 104 pages), and more than four times the median chapter (about 41 pages), so either one dominates any course that includes it.
 
 For Chapter 2 in a certification-oriented or introductory course, Sections 2.1 through 2.14 (through the TLS handshake) plus 2.16 through 2.19b (key management, the attack taxonomy, applied systems, practical guidance, protecting data in its three states, and tamper-evident mechanisms) carry the examinable material. Sections 2.15 and 2.15a (advanced and emerging cryptography, including homomorphic encryption and lattices, and privacy-preserving constructions such as zero-knowledge proofs) and Section 2.20 (formal security analysis and provable security) are graduate-level and can be assigned as optional reading; Section 2.21 (post-quantum standards) repays a single lecture even in an introductory course, because the migration deadlines are now concrete. Appendix J likewise belongs to the advanced track.
 
-For Chapter 15, Sections 15.1 through 15.21 (about 23 pages) carry the malware-analysis material, including the reverse-engineering overview in Section 15.10. Sections 15.22 through 15.45 (about 70 pages) go deeper, mostly into reverse engineering: disassembly, Windows internals, obfuscation, analysis tooling, and the discipline itself. The *Software Reverse Engineering* course draws on them, and other courses can assign them as optional reading.
+For Chapter 15, Sections 15.1 through 15.21 (about 23 pages) carry the malware-analysis material, including the reverse-engineering overview in Section 15.10. Sections 15.22 through 15.45 (about 72 pages) go deeper, mostly into reverse engineering: disassembly, Windows internals, obfuscation, analysis tooling, and the discipline itself. The *Software Reverse Engineering* course draws on them, and other courses can assign them as optional reading.
 
 **A reading path through Chapter 17.** Few courses need all of it. The *core path*, about 34 pages, gives every course the frontier in outline: Sections 17.1 and 17.2; in Section 17.3 the subsections on pattern matching, machine learning, deep learning, and adversarial machine learning; Sections 17.5 and 17.6; Section 17.8 through its subsection on software bills of materials and dependency management; Section 17.9 from *The Shared Responsibility Model* through *Cloud Compute Models*; Sections 17.10 through 17.12 in full; the opening of Section 17.13 with *AI Building Blocks That Shape the Attack Surface*; Sections 17.14, 17.16, and 17.17; and the chapter summary, *Why This Matters*, *News in Focus*, and the lab assignment.
 

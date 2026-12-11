@@ -29,7 +29,7 @@ Last generated: 2026-12-11.
 | Chapter 12: Intrusion Detection and Prevention Systems | 15,627 | 1,496 | 31.3 |
 | Chapter 13: Digital Forensics | 12,459 | 875 | 24.9 |
 | Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
-| Chapter 15: Malware Analysis | 50,563 | 1,285 | 101.1 |
+| Chapter 15: Malware Analysis | 52,057 | 1,939 | 104.1 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
 | Chapter 17: Emerging Threats and Future Challenges | 211,241 | 40,562 | 422.5 |
 | Chapter 18: Privacy, Law, and Information Governance | 18,464 | 1,843 | 36.9 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-11.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **734,142** | **91,843** | **1468** |
+| **TOTAL** | **735,636** | **92,497** | **1471** |
 ```
 
 ## Detailed Word Count by Section
@@ -1057,15 +1057,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 15: Malware Analysis
 
-*50,563 markdown words (101.1 pages); 1,285 code words.* {ref}`Table G.18 <tbl-appg-18>` breaks the prose down by section.
+*52,057 markdown words (104.1 pages); 1,939 code words.* {ref}`Table G.18 <tbl-appg-18>` breaks the prose down by section.
 
 ```{table} Table G.18: Words by section, Chapter 15: Malware Analysis
 :name: tbl-appg-18
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 193 |
-| Key Terms | 614 |
+| Learning Objectives | 218 |
+| Key Terms | 689 |
 | 15.1 Malware Taxonomy | 52 |
 |     Viruses and Worms | 81 |
 |     Trojans and RATs | 53 |
@@ -1150,6 +1150,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Exercises | 87 |
 |     Answer Key | 137 |
 | 15.29 Case Study: The WannaCry Worm | 450 |
+|     Inside EternalBlue: A 32-Bit Size Written as 16 Bits, the Check That Finds It, and SMBv1 Today | 1,085 |
 |     Exercises | 100 |
 |     Answer Key | 158 |
 | 15.30 A Catalog of Anti-Analysis Techniques | 574 |
@@ -1218,9 +1219,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Why This Matters | 61 |
 | News in Focus: WannaCry and the Worm That Used a Leaked Exploit (2017) | 286 |
 | News in Focus: Fileless and Living-off-the-Land Attacks | 68 |
-| Review Questions (MCQ) | 674 |
+| Review Questions (MCQ) | 892 |
 | Lab Assignment | 218 |
-| References | 1,777 |
+| References | 1,868 |
 ```
 
 ### Chapter 16: Capture the Flag and Competitive Security
