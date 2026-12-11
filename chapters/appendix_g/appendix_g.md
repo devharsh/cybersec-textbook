@@ -16,7 +16,7 @@ Last generated: 2026-12-11.
 | Introduction | 2,664 | 0 | 5.3 |
 | Preface | 486 | 0 | 1.0 |
 | Chapter 1: Introduction to Cybersecurity | 27,514 | 2,232 | 55.0 |
-| Chapter 2: Cryptography | 92,489 | 18,342 | 185.0 |
+| Chapter 2: Cryptography | 94,195 | 19,115 | 188.4 |
 | Chapter 3: Networking and Network Attacks | 22,268 | 960 | 44.5 |
 | Chapter 4: Social Engineering and the Human Element | 22,198 | 3,212 | 44.4 |
 | Chapter 5: Risk Management | 24,984 | 1,996 | 50.0 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-11.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **735,636** | **92,497** | **1471** |
+| **TOTAL** | **737,342** | **93,270** | **1475** |
 ```
 
 ## Detailed Word Count by Section
@@ -144,15 +144,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 2: Cryptography
 
-*92,489 markdown words (185.0 pages); 18,342 code words.* {ref}`Table G.5 <tbl-appg-5>` breaks the prose down by section.
+*94,195 markdown words (188.4 pages); 19,115 code words.* {ref}`Table G.5 <tbl-appg-5>` breaks the prose down by section.
 
 ```{table} Table G.5: Words by section, Chapter 2: Cryptography
 :name: tbl-appg-5
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 901 |
-| Key Terms | 3,032 |
+| Learning Objectives | 953 |
+| Key Terms | 3,111 |
 | 2.1 What Cryptography Is and What It Promises | 387 |
 |     Encoding versus Encryption versus Hashing | 1,158 |
 |     Codes, Ciphers, Cryptology, and the Words Around Them | 310 |
@@ -209,7 +209,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     ElGamal in Code | 266 |
 | 2.12 Elliptic-Curve Cryptography | 495 |
 |     Elliptic Curves Up Close: Group Law, the ECDLP, and the Curve Zoo | 777 |
-|     Inside Elliptic Curves: Point Arithmetic, ECDH, ECDSA, and the Reused Nonce | 1,524 |
+|     Inside Elliptic Curves: Point Arithmetic, ECDH, ECDSA, and the Reused Nonce | 1,523 |
+|     P-256 in 2026: Where Its Seed Came From, and What Still Breaks It | 1,246 |
 |     Hybrid Encryption the KEM/DEM Way: HPKE, ML-KEM, and Hybrid Key Exchange | 1,097 |
 | 2.13 Digital Signatures, Certificates, and PKI | 955 |
 |     Generating a Digital Signature in Code | 146 |
@@ -255,10 +256,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 206 |
 | Why This Matters | 161 |
 | News in Focus: Heartbleed (2014) | 202 |
-| Review Questions (MCQ) | 4,952 |
-|     Answer Key | 218 |
+| Review Questions (MCQ) | 5,191 |
+|     Answer Key | 226 |
 | Lab Assignment | 622 |
-| References | 6,828 |
+| References | 6,911 |
 ```
 
 ### Chapter 3: Networking and Network Attacks
