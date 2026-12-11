@@ -19,7 +19,7 @@ LABELS = {
         "title": "The security poverty line and a small team's Bedrock application",
         "p6_title": "A small team on AWS",
         "p6": [["A managed model service leaves the model", "hosting layers to the provider."],
-               ["Turn on controls that cost nothing extra", "first: MFA, roles, block public access."],
+               ["Turn on the included controls first:", "MFA, roles, block public access."],
                ["Read the provider's audit reports instead", "of auditing it yourself."],
                ["Spend on the force you lack, usually", "expertise, not another tool."]],
     },

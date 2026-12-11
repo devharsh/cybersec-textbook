@@ -28,7 +28,7 @@ Last generated: 2026-12-11.
 | Chapter 11: Network Defense and Hardening | 41,649 | 4,633 | 83.3 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 15,627 | 1,496 | 31.3 |
 | Chapter 13: Digital Forensics | 12,459 | 875 | 24.9 |
-| Chapter 14: Incident Response | 15,444 | 1,837 | 30.9 |
+| Chapter 14: Incident Response | 16,745 | 2,576 | 33.5 |
 | Chapter 15: Malware Analysis | 52,057 | 1,939 | 104.1 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
 | Chapter 17: Emerging Threats and Future Challenges | 211,241 | 40,562 | 422.5 |
@@ -45,7 +45,7 @@ Last generated: 2026-12-11.
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **738,889** | **93,724** | **1478** |
+| **TOTAL** | **740,190** | **94,463** | **1480** |
 ```
 
 ## Detailed Word Count by Section
@@ -984,15 +984,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 14: Incident Response
 
-*15,444 markdown words (30.9 pages); 1,837 code words.* {ref}`Table G.17 <tbl-appg-17>` breaks the prose down by section.
+*16,745 markdown words (33.5 pages); 2,576 code words.* {ref}`Table G.17 <tbl-appg-17>` breaks the prose down by section.
 
 ```{table} Table G.17: Words by section, Chapter 14: Incident Response
 :name: tbl-appg-17
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 186 |
-| Key Terms | 409 |
+| Learning Objectives | 216 |
+| Key Terms | 481 |
 | 14.1 Incidents Versus Events | 63 |
 |     Incident Severity Classification | 157 |
 | 14.2 The NIST SP 800-61 Lifecycle | 13 |
@@ -1018,6 +1018,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 14.12 Writing and Running Playbooks | 58 |
 | 14.13 Evidence Handling and Communication Templates | 225 |
 | 14.14 Tabletop Exercises and Purple Teaming | 119 |
+|     Playbooks as Data, and Tabletop Exercises That Measure Something | 924 |
 |     Exercises | 152 |
 |     Answer Key | 197 |
 | 14.15 Threat Intelligence and Attribution in Response | 206 |
@@ -1051,9 +1052,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 133 |
 | Why This Matters | 75 |
 | News in Focus: Attacker Dwell Time in Major Ransomware Incidents | 88 |
-| Review Questions (MCQ) | 720 |
+| Review Questions (MCQ) | 924 |
 | Lab Assignment | 254 |
-| References | 567 |
+| References | 638 |
 ```
 
 ### Chapter 15: Malware Analysis
