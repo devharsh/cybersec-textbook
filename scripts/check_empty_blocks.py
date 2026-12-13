@@ -5,8 +5,9 @@ Source check: a directive opened with N backticks whose body holds a code fence 
 The inner closing fence ends the directive early, text falls out of the box, and the directive's own
 closing fence opens an empty code block. Use a longer outer fence (````{admonition} ... ````).
 
-HTML check (after jupyter-book build): empty code blocks, empty cell outputs, empty admonitions, and
-images whose files are missing from the build.
+HTML check (after jupyter-book build): empty code blocks, empty cell outputs, empty admonitions, images
+whose files are missing from the build, and raw tags such as <script> typed in prose, which hide the rest
+of the page.
 
 Usage: python scripts/check_empty_blocks.py [path/to/_build/html]
 """
@@ -52,6 +53,9 @@ def source_problems():
     return found
 
 
+RAW_IN_PROSE = re.compile(r'<p>(?:(?!</p>).){0,4000}?<(script|textarea|title|style|xmp|plaintext|noscript|template)\b', re.S | re.I)
+
+
 def html_problems(root):
     checks = {
         'empty code block': re.compile(r'<div class="highlight-[^"]*"><div class="highlight"><pre><span></span>\s*</pre>'),
@@ -64,6 +68,10 @@ def html_problems(root):
         for name, pat in checks.items():
             for _ in pat.finditer(s):
                 found.append((os.path.relpath(f, root), name))
+        # A raw tag such as <script> or <textarea> typed in prose passes through as HTML, and the browser
+        # swallows the rest of the page into it: the file still holds every figure, but none of them render.
+        for m in RAW_IN_PROSE.finditer(s):
+            found.append((os.path.relpath(f, root), 'raw ' + m.group(1) + ' tag inside a paragraph'))
         for src in re.findall(r'<img[^>]+src="([^"]+)"', s):
             if src.startswith(('http:', 'https:', 'data:')):
                 continue
