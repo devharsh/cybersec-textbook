@@ -96,21 +96,26 @@
 <g class="st s5"><text x="38.0" y="358.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#2e7d32" font-weight="bold" text-anchor="start">After deletion: exposure falls in steps</text></g>
 <g class="st s5"><text x="38.0" y="409.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">live database</text></g>
 <g class="st s5"><rect x="170.0" y="403.0" width="450.0" height="2.0" rx="0" fill="#c9d0d8" fill-opacity="1" stroke="#c9d0d8" stroke-width="0.5"/></g>
+<g class="st s5"><rect x="170.0" y="394.0" width="97.9" height="20.0" rx="0" fill="#fbfbfd" fill-opacity="1" stroke="#fbfbfd" stroke-width="0.5"/></g>
 <g class="st s5"><text x="176.0" y="409.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#2e7d32" font-weight="bold" text-anchor="start">gone on day 0</text></g>
 <g class="st s5"><text x="38.0" y="453.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">vector index</text></g>
 <g class="st s5"><rect x="170.0" y="447.0" width="450.0" height="2.0" rx="0" fill="#c9d0d8" fill-opacity="1" stroke="#c9d0d8" stroke-width="0.5"/></g>
+<g class="st s5"><rect x="170.0" y="438.0" width="97.9" height="20.0" rx="0" fill="#fbfbfd" fill-opacity="1" stroke="#fbfbfd" stroke-width="0.5"/></g>
 <g class="st s5"><text x="176.0" y="453.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#2e7d32" font-weight="bold" text-anchor="start">gone on day 0</text></g>
 <g class="st s5"><text x="38.0" y="497.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">vendor copy</text></g>
 <g class="st s5"><rect x="170.0" y="491.0" width="450.0" height="2.0" rx="0" fill="#c9d0d8" fill-opacity="1" stroke="#c9d0d8" stroke-width="0.5"/></g>
 <g class="st s5"><rect x="170.0" y="483.0" width="135.0" height="18.0" rx="4" fill="#f4c7a0" fill-opacity="1" stroke="#d9822b" stroke-width="1.2"/></g>
+<g class="st s5"><rect x="307.0" y="482.0" width="45.2" height="20.0" rx="0" fill="#fbfbfd" fill-opacity="1" stroke="#fbfbfd" stroke-width="0.5"/></g>
 <g class="st s5"><text x="311.0" y="497.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#52606d" font-weight="normal" text-anchor="start">day 30</text></g>
 <g class="st s5"><text x="38.0" y="541.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">nightly backup</text></g>
 <g class="st s5"><rect x="170.0" y="535.0" width="450.0" height="2.0" rx="0" fill="#c9d0d8" fill-opacity="1" stroke="#c9d0d8" stroke-width="0.5"/></g>
 <g class="st s5"><rect x="170.0" y="527.0" width="157.5" height="18.0" rx="4" fill="#d9e6f5" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.2"/></g>
+<g class="st s5"><rect x="329.5" y="526.0" width="45.2" height="20.0" rx="0" fill="#fbfbfd" fill-opacity="1" stroke="#fbfbfd" stroke-width="0.5"/></g>
 <g class="st s5"><text x="333.5" y="541.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#52606d" font-weight="normal" text-anchor="start">day 35</text></g>
 <g class="st s5"><text x="38.0" y="585.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">app log</text></g>
 <g class="st s5"><rect x="170.0" y="579.0" width="450.0" height="2.0" rx="0" fill="#c9d0d8" fill-opacity="1" stroke="#c9d0d8" stroke-width="0.5"/></g>
 <g class="st s5"><rect x="170.0" y="571.0" width="405.0" height="18.0" rx="4" fill="#f4c7a0" fill-opacity="1" stroke="#d9822b" stroke-width="1.2"/></g>
+<g class="st s5"><rect x="577.0" y="570.0" width="45.2" height="20.0" rx="0" fill="#fbfbfd" fill-opacity="1" stroke="#fbfbfd" stroke-width="0.5"/></g>
 <g class="st s5"><text x="581.0" y="585.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#52606d" font-weight="normal" text-anchor="start">day 90</text></g>
 <g class="st s5"><text x="38.0" y="644.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">Backups stay beyond use until overwritten (ICO);</text></g>
 <g class="st s5"><text x="38.0" y="664.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">ask vendors to delete, and log each copy&#x27;s end date</text></g>

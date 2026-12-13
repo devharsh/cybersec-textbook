@@ -71,8 +71,12 @@ def draw(name):
         if end > 0:
             p.rect(X(0), yy - 9, X(end) - X(0), 18, "#f4c7a0" if lab != "nightly backup" else "#d9e6f5",
                    ORANGE if lab != "nightly backup" else BLUE, 1.2, rx=4, step=5)
+            w = text_width(f"day {end}", 12.5)
+            p.rect(X(end) + 2, yy - 10, w + 8, 20, "#fbfbfd", "#fbfbfd", 0.5, rx=0, step=5)
             p.text(X(end) + 6, yy + 5, f"day {end}", 12.5, MUTED, anchor="start", step=5)
         else:
+            w = text_width("gone on day 0", 12.5, True)
+            p.rect(X(0), yy - 10, w + 14, 20, "#fbfbfd", "#fbfbfd", 0.5, rx=0, step=5)
             p.text(X(0) + 6, yy + 5, "gone on day 0", 12.5, GREEN, "bold", anchor="start", step=5)
     p.text(38, y5 + 318, "Backups stay beyond use until overwritten (ICO);", 13.5, INK, anchor="start", step=5)
     p.text(38, y5 + 338, "ask vendors to delete, and log each copy's end date", 13.5, INK, anchor="start", step=5)
