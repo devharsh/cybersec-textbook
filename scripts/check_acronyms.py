@@ -1075,6 +1075,8 @@ CHAPTER_LITERAL = {
     ("17_emerging", "MJD"): "name of the audit firm that first published reference 750, not an acronym",
     ("17_emerging", "H017"): "a new-hire identifier in the assurance-year demo",
     ("17_emerging", "CoPyRIT"): "product name of the PyRIT graphical interface, introduced as such in the PyRIT subsection; PyRIT is expanded at first use",
+    ("17_emerging", "INV"): "CheckList's label for an invariance test, written Invariance test (INV) at first use; a clipped word, not initials",
+    ("17_emerging", "DIR"): "CheckList's label for a directional expectation test, written Directional expectation test (DIR) at first use; a clipped word, not initials",
     ("17_emerging", "SMOTE"): "expanded at first use as Synthetic Minority Oversampling Technique; the E comes from Technique",
     ("17_emerging", "M12"): "merchant identifier in a toy fraud demo",
     ("17_emerging", "TOPLOC"): "name of a verifiable-inference scheme (Ong et al., ICML 2025); the paper gives no expansion",
