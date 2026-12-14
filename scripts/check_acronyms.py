@@ -1463,6 +1463,7 @@ BOOK_EXPANSIONS = {
     "OMAC": "One-Key CBC-MAC",
     "UAPI": "Userspace API",
     "ARX": "add-rotate-XOR",
+    "FP16": "16-bit floating point",
 }
 
 EXPANSIONS = {}
