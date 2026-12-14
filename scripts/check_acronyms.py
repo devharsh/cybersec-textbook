@@ -510,6 +510,8 @@ CHAPTER_LITERAL = {
     ("appendix_c", "SEC535"): "SANS course code, listed among the courses SANS and GIAC mapped to AI-focused certifications",
     ("appendix_c", "AAIR"): "credential name, written Advanced in AI Risk (AAIR) at first use; the AI inside it breaks the letter-by-letter match",
     ("19_governance_culture", "GAIPS"): "credential name in Q23, written GIAC AI Platform Security (GAIPS); the AI inside it breaks the letter-by-letter match",
+    ("19_governance_culture", "H2"): "second half of a year, in a report title in a reference",
+    ("19_governance_culture", "OPB"): "publisher name in a reference (Oregon Public Broadcasting)",
     ("appendix_c", "MCP"): "part of a Chapter 17 section title, MCP Tool Poisoning",
     ("17_emerging", "AML"): "the prefix of a MITRE ATLAS technique ID such as AML.T0024",
     ("17_emerging", "ML01"): "an OWASP Machine Learning Security Top 10 entry ID",
