@@ -490,6 +490,7 @@ CHAPTER_LITERAL = {
     ("10_web_security", "Q39"): "question number",
     ("10_web_security", "Q40"): "question number",
     ("10_web_security", "Q41"): "question number",
+    ("11_network_defense", "Q46"): "question number",
     ("10_web_security", "JCS"): "part of a DOI in a reference (Journal of Computer Security)",
     ("10_web_security", "BEUSTQ"): "sqlmap's default technique string, one letter per technique, spelled out in 10.4",
     ("04_social_engineering", "RAT"): "part of a cited article title (remote access trojan)",
