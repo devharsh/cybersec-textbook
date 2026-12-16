@@ -1467,6 +1467,7 @@ BOOK_EXPANSIONS = {
     "UAPI": "Userspace API",
     "ARX": "add-rotate-XOR",
     "FP16": "16-bit floating point",
+    "GSAR": "General Services Administration Acquisition Regulation",
 }
 
 EXPANSIONS = {}
