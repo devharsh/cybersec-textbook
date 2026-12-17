@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 760" width="1180" height="760" role="img" aria-labelledby="t d"><title id="t">The User-Agent string: a pile of compatibility tokens, three engines underneath, and a claim, not an identity</title><desc id="d">Six numbered panels in two rows. The tokens of one Safari User-Agent string; how the compatibility tokens piled up from Mosaic to Chrome; a browser as a shell with a rendering engine and a JavaScript engine; verifying a claimed identity; what the string reveals or what logs record; and what follows.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 736" width="1180" height="736" role="img" aria-labelledby="t d"><title id="t">The User-Agent string: a pile of compatibility tokens, three engines underneath, and a claim, not an identity</title><desc id="d">Six numbered panels in two rows. The tokens of one Safari User-Agent string; how the compatibility tokens piled up from Mosaic to Chrome; a browser as a shell with a rendering engine and a JavaScript engine; verifying a claimed identity; what the string reveals or what logs record; and what follows.</desc>
 <style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}.s5{animation-delay:3.60s}.s6{animation-delay:4.50s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
 <defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter><marker id="a-1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2933"/></marker><marker id="a-c0392b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#c0392b"/></marker><marker id="a-d9822b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#d9822b"/></marker>
 
@@ -50,7 +50,7 @@
 <symbol id="i-check" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="url(#g-green)" stroke="#1b5e20" stroke-width="2"/>
 <path d="M32 51 L45 64 L69 38" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </defs>
-<rect width="1180" height="760" fill="#ffffff"/>
+<rect width="1180" height="736" fill="#ffffff"/>
 <text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">The User-Agent string: a pile of compatibility tokens, three engines underneath, and a claim, not an identity</text>
 <g class="st s1"><rect x="18.0" y="52.0" width="374.0" height="336.0" rx="12" fill="#f7f9fb" fill-opacity="1" stroke="#52606d" stroke-width="2"/></g>
 <g class="st s1"><text x="66.0" y="83.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Anatomy of one User-Agent string</text></g>
@@ -104,7 +104,7 @@
 <g class="st s3"><text x="806.0" y="320.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">On iOS every browser uses WebKit (rule 2.5.6),</text></g>
 <g class="st s3"><text x="806.0" y="338.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">except with Apple&#x27;s entitlement in the EU</text></g>
 <g class="st s3"><text x="806.0" y="356.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">(iOS 17.4) and Japan (iOS 26.2).</text></g>
-<g class="st s4"><rect x="18.0" y="404.0" width="374.0" height="336.0" rx="12" fill="#ffffff" fill-opacity="1" stroke="#52606d" stroke-width="2"/></g>
+<g class="st s4"><rect x="18.0" y="404.0" width="374.0" height="312" rx="12" fill="#ffffff" fill-opacity="1" stroke="#52606d" stroke-width="2"/></g>
 <g class="st s4"><text x="66.0" y="435.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">A claim, not an identity</text></g>
 <g class="st s4"><use href="#i-attacker" x="53.0" y="479.0" width="50" height="50"/><text x="78.0" y="544.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="bold" text-anchor="middle">198.51.100.7</text></g>
 <g class="st s4"><use href="#i-server" x="293.0" y="479.0" width="50" height="50"/><text x="318.0" y="544.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="bold" text-anchor="middle">your site</text></g>
@@ -122,7 +122,7 @@
 <g class="st s4"><text x="36.0" y="662.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">Anyone can send Googlebot/2.1. Check that the</text></g>
 <g class="st s4"><text x="36.0" y="680.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">address reverse-resolves to googlebot.com and</text></g>
 <g class="st s4"><text x="36.0" y="698.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">that name resolves back: in the demo 3 of 10 pass.</text></g>
-<g class="st s5"><rect x="403.0" y="404.0" width="374.0" height="336.0" rx="12" fill="#f7f9fb" fill-opacity="1" stroke="#52606d" stroke-width="2"/></g>
+<g class="st s5"><rect x="403.0" y="404.0" width="374.0" height="312" rx="12" fill="#f7f9fb" fill-opacity="1" stroke="#52606d" stroke-width="2"/></g>
 <g class="st s5"><text x="451.0" y="435.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Fewer bits in the string</text></g>
 <g class="st s5"><text x="423.0" y="474.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="bold" text-anchor="start">full strings: 182 values</text></g>
 <g class="st s5"><rect x="423.0" y="484.0" width="260.0" height="24.0" rx="3" fill="#eef1f4" fill-opacity="1" stroke="#c5ccd3" stroke-width="1"/></g>
@@ -136,7 +136,7 @@
 <g class="st s5"><text x="421.0" y="662.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">EFF, 2010: about 10.5 bits on average. Reduction</text></g>
 <g class="st s5"><text x="421.0" y="680.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">froze 10_15_7, Windows NT 10.0, Android 10; K</text></g>
 <g class="st s5"><text x="421.0" y="698.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">and 143.0.0.0; ask for more with client hints.</text></g>
-<g class="st s6"><rect x="788.0" y="404.0" width="374.0" height="336.0" rx="12" fill="#ffffff" fill-opacity="1" stroke="#52606d" stroke-width="2"/></g>
+<g class="st s6"><rect x="788.0" y="404.0" width="374.0" height="312" rx="12" fill="#ffffff" fill-opacity="1" stroke="#52606d" stroke-width="2"/></g>
 <g class="st s6"><text x="836.0" y="435.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">One engine, many browsers</text></g>
 <g class="st s6"><use href="#i-warning" x="811.0" y="465.0" width="26" height="26"/></g>
 <g class="st s6"><text x="846.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">A Blink flaw reaches Chrome and Edge; a WebKit</text></g>

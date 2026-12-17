@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 640" width="1180" height="640" role="img" aria-labelledby="t d"><title id="t">Merkle trees and Certificate Transparency: short proofs that a log holds a certificate and never rewrote its past</title><desc id="d">Left: a hash-based structure that makes tampering detectable. Right: the roles in Certificate Transparency, from the certificate authority and log to the browser, monitors, and auditors.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 602" width="1180" height="602" role="img" aria-labelledby="t d"><title id="t">Merkle trees and Certificate Transparency: short proofs that a log holds a certificate and never rewrote its past</title><desc id="d">Left: a hash-based structure that makes tampering detectable. Right: the roles in Certificate Transparency, from the certificate authority and log to the browser, monitors, and auditors.</desc>
 <style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}.s5{animation-delay:3.60s}.s6{animation-delay:4.50s}.s7{animation-delay:5.40s}.s8{animation-delay:6.30s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
 <defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter><marker id="a-1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1f4e9c"/></marker><marker id="a-2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#2e7d32"/></marker><marker id="a-6a3d9a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#6a3d9a"/></marker>
 
@@ -61,9 +61,9 @@
 <circle cx="50" cy="50" r="7" fill="#0d1b2a"/><circle cx="44" cy="44" r="3.5" fill="#fff"/>
 </symbol>
 </defs>
-<rect width="1180" height="640" fill="#ffffff"/>
+<rect width="1180" height="602" fill="#ffffff"/>
 <text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">Merkle trees and Certificate Transparency: short proofs that a log holds a certificate and never rewrote its past</text>
-<rect x="18.0" y="60.0" width="568.0" height="566.0" rx="12" fill="#f4f6f8" fill-opacity="1" stroke="#52606d" stroke-width="2"/>
+<rect x="18.0" y="60.0" width="568.0" height="528" rx="12" fill="#f4f6f8" fill-opacity="1" stroke="#52606d" stroke-width="2"/>
 <text x="36.0" y="88.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">A Merkle tree with an inclusion proof (RFC 9162)</text>
 <g class="st s1"><rect x="32.0" y="540.0" width="56" height="32" rx="6" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.6" filter="url(#f-drop)"/><text x="60.0" y="560.4" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="bold" text-anchor="middle">c0</text></g>
 <g class="st s1"><line x1="60" y1="540" x2="60" y2="506" stroke="#7b8794" stroke-width="1.8"/></g>
@@ -115,7 +115,7 @@
 <g class="st s3"><text x="36.0" y="170.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#d9822b" font-weight="bold" text-anchor="start">Inclusion proof for c5</text></g>
 <g class="st s3"><text x="36.0" y="192.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">h4, h67, h0123: 3 hashes for 8 leaves,</text></g>
 <g class="st s3"><text x="36.0" y="212.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">20 hashes for a million</text></g>
-<rect x="602.0" y="60.0" width="560.0" height="566.0" rx="12" fill="#ffffff" fill-opacity="1" stroke="#1f2933" stroke-width="2"/>
+<rect x="602.0" y="60.0" width="560.0" height="528" rx="12" fill="#ffffff" fill-opacity="1" stroke="#1f2933" stroke-width="2"/>
 <text x="620.0" y="88.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Certificate Transparency: who does what</text>
 <g class="st s4"><use href="#i-certificate" x="662.0" y="142.0" width="56" height="56"/><text x="690.0" y="213.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">Certificate authority</text></g>
 <g class="st s4"><use href="#i-logbook" x="1062.0" y="142.0" width="56" height="56"/><text x="1090.0" y="213.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">CT log</text><text x="1090.0" y="228.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">append-only Merkle tree</text></g>
