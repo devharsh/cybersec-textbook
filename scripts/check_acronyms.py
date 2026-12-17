@@ -541,6 +541,8 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q46"): "a review question number",
     ("17_emerging", "Q400"): "a review question number",
     ("17_emerging", "Q401"): "a review question number",
+    ("17_emerging", "Q402"): "a review question number",
+    ("17_emerging", "Q403"): "a review question number",
     ("17_emerging", "Q47"): "a review question number",
     ("17_emerging", "AICM"): "expanded as AI Controls Matrix; the acronym keeps AI as one unit",
     ("17_emerging", "Q48"): "a review question number",
