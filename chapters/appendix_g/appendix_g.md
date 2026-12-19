@@ -13,17 +13,17 @@ Last generated: 2026-12-19.
 
 | Chapter | Markdown words | Code words | Approx. pages |
 |---|---:|---:|---:|
-| Introduction | 2,690 | 0 | 5.4 |
+| Introduction | 2,682 | 0 | 5.4 |
 | Preface | 486 | 0 | 1.0 |
 | Chapter 1: Introduction to Cybersecurity | 30,529 | 3,057 | 61.1 |
-| Chapter 2: Cryptography | 94,340 | 19,115 | 188.7 |
+| Chapter 2: Cryptography | 96,722 | 19,115 | 193.4 |
 | Chapter 3: Networking and Network Attacks | 22,268 | 960 | 44.5 |
 | Chapter 4: Social Engineering and the Human Element | 22,759 | 3,549 | 45.5 |
-| Chapter 5: Risk Management | 26,278 | 1,996 | 52.6 |
+| Chapter 5: Risk Management | 26,288 | 1,996 | 52.6 |
 | Chapter 6: Penetration Testing Methodology | 13,128 | 549 | 26.3 |
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 8,566 | 464 | 17.1 |
 | Chapter 8: Scanning and Enumeration | 16,231 | 3,008 | 32.5 |
-| Chapter 9: Exploitation and Post-Exploitation | 31,794 | 2,292 | 63.6 |
+| Chapter 9: Exploitation and Post-Exploitation | 34,711 | 2,927 | 69.4 |
 | Chapter 10: Web Application Security | 28,964 | 5,557 | 57.9 |
 | Chapter 11: Network Defense and Hardening | 43,599 | 5,245 | 87.2 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 15,627 | 1,496 | 31.3 |
@@ -31,21 +31,20 @@ Last generated: 2026-12-19.
 | Chapter 14: Incident Response | 16,812 | 2,657 | 33.6 |
 | Chapter 15: Malware Analysis | 52,057 | 1,939 | 104.1 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 261,232 | 54,379 | 522.5 |
+| Chapter 17: Emerging Threats and Future Challenges | 263,337 | 54,379 | 526.7 |
 | Chapter 18: Privacy, Law, and Information Governance | 20,101 | 2,217 | 40.2 |
 | Chapter 19: Security Governance, Policy, and Culture | 23,537 | 1,393 | 47.1 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
 | Appendix A: Security Command Reference | 2,022 | 0 | 4.0 |
-| Appendix B: Glossary | 7,187 | 0 | 14.4 |
+| Appendix B: Glossary | 7,189 | 0 | 14.4 |
 | Appendix C: Certification Mapping | 7,291 | 0 | 14.6 |
-| Appendix D: ABET Outcomes, Bloom's Taxonomy, and Career Readiness Mapping | 1,975 | 0 | 4.0 |
+| Appendix D: ABET Outcomes, Bloom's Taxonomy, and Career Readiness Mapping | 1,998 | 0 | 4.0 |
 | Appendix E: Selected Works by the Author | 1,942 | 0 | 3.9 |
 | Appendix F: Companion Code and Repositories | 1,361 | 0 | 2.7 |
 | Appendix H: Capstone and Group Project Ideas | 3,000 | 0 | 6.0 |
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
-| Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
-| Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **810,483** | **112,011** | **1621** |
+| Appendix J: Course Materials and Sample Assignments | 2,513 | 0 | 5.0 |
+| **TOTAL** | **813,762** | **112,646** | **1628** |
 ```
 
 ## Detailed Word Count by Section
@@ -55,7 +54,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Introduction
 
-*2,690 markdown words (5.4 pages); 0 code words.* {ref}`Table G.2 <tbl-appg-2>` breaks the prose down by section.
+*2,682 markdown words (5.4 pages); 0 code words.* {ref}`Table G.2 <tbl-appg-2>` breaks the prose down by section.
 
 ```{table} Table G.2: Words by section, Introduction
 :name: tbl-appg-2
@@ -63,7 +62,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Section | Words |
 |---|---:|
 | Course Mapping | 598 |
-|     Adapting the Reading Load | 1,068 |
+|     Adapting the Reading Load | 1,060 |
 | What Every Chapter Contains | 64 |
 | Companion Book: Generative AI with Amazon Bedrock | 260 |
 | How to Cite This Book | 181 |
@@ -146,14 +145,14 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 2: Cryptography
 
-*94,340 markdown words (188.7 pages); 19,115 code words.* {ref}`Table G.5 <tbl-appg-5>` breaks the prose down by section.
+*96,722 markdown words (193.4 pages); 19,115 code words.* {ref}`Table G.5 <tbl-appg-5>` breaks the prose down by section.
 
 ```{table} Table G.5: Words by section, Chapter 2: Cryptography
 :name: tbl-appg-5
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 953 |
+| Learning Objectives | 995 |
 | Key Terms | 3,111 |
 | 2.1 What Cryptography Is and What It Promises | 387 |
 |     Encoding versus Encryption versus Hashing | 1,158 |
@@ -244,11 +243,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 2.19 Practical Guidance: Choosing and Using Cryptography | 412 |
 | 2.19a Protecting Data in All Three States | 355 |
 | 2.19b Tamper-Evident and Tamper-Proof Mechanisms | 207 |
-| 2.20 Formal Security Analysis and Provable Security | 206 |
+| 2.20 Formal Security Analysis and Provable Security | 222 |
 |     The Anatomy of a Security Definition | 362 |
 |     Hardness Assumptions and the Random Oracle Model | 234 |
 |     The Zoo of Security Notions | 285 |
 |     Simulation-Based Security and Universal Composability | 234 |
+|     Adversary Models: Behavior, Corruption, and the Game | 2,290 |
 |     Symbolic Models: Dolev-Yao and Automated Verification | 401 |
 |     A Taxonomy of Security Properties | 326 |
 |     Writing a Security Analysis: Proof Sketches and Experimental Evaluation | 374 |
@@ -261,7 +261,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Review Questions (MCQ) | 5,263 |
 |     Answer Key | 228 |
 | Lab Assignment | 622 |
-| References | 6,916 |
+| References | 6,950 |
 ```
 
 ### Chapter 3: Networking and Network Attacks
@@ -366,7 +366,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 5: Risk Management
 
-*26,278 markdown words (52.6 pages); 1,996 code words.* {ref}`Table G.8 <tbl-appg-8>` breaks the prose down by section.
+*26,288 markdown words (52.6 pages); 1,996 code words.* {ref}`Table G.8 <tbl-appg-8>` breaks the prose down by section.
 
 ```{table} Table G.8: Words by section, Chapter 5: Risk Management
 :name: tbl-appg-8
@@ -387,7 +387,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 5.7 Risk Treatment | 1,211 |
 |     A Worked Analogy: The Skateboard and the Scraped Knee | 3,009 |
 |     Five Names, One Choice: Treatment Across Frameworks, and What Insurance Cannot Take | 982 |
-| 5.8 Threat Modeling | 1,081 |
+| 5.8 Threat Modeling | 1,091 |
 |     STRIDE per Element and the Seven Stages of PASTA | 713 |
 | 5.9 Risk Frameworks and Standards | 329 |
 |     The NIST RMF Steps in Detail | 170 |
@@ -544,15 +544,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 9: Exploitation and Post-Exploitation
 
-*31,794 markdown words (63.6 pages); 2,292 code words.* {ref}`Table G.12 <tbl-appg-12>` breaks the prose down by section.
+*34,711 markdown words (69.4 pages); 2,927 code words.* {ref}`Table G.12 <tbl-appg-12>` breaks the prose down by section.
 
 ```{table} Table G.12: Words by section, Chapter 9: Exploitation and Post-Exploitation
 :name: tbl-appg-12
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 147 |
-| Key Terms | 503 |
+| Learning Objectives | 177 |
+| Key Terms | 600 |
 | 9.1 What Exploitation Is (and Is Not) | 48 |
 |     In a Penetration Test | 53 |
 |     Ethical Boundaries | 64 |
@@ -647,14 +647,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     The problem single sign-on solves | 184 |
 |     The three exchanges | 466 |
 |     Where each attack breaks in | 467 |
-| 9.39 Landmark Bugs, from the Morris Worm to the Year 2038 | 1,007 |
+| 9.39 Landmark Bugs, from the Morris Worm to the Year 2038 | 1,067 |
 |     Y2K and the Year 2038, Worked | 128 |
-| Chapter Summary | 181 |
+|     Scheduled Date Limits, and Why a 64-Bit Processor Is Not the Whole Fix | 2,014 |
+| Chapter Summary | 220 |
 | Why This Matters | 62 |
 | News in Focus: The Ransomware Post-Exploitation Playbook | 78 |
-| Review Questions (MCQ) | 783 |
+| Review Questions (MCQ) | 943 |
 | Lab Assignment | 226 |
-| References | 793 |
+| References | 1,310 |
 ```
 
 ### Chapter 10: Web Application Security
@@ -1292,14 +1293,14 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*261,232 markdown words (522.5 pages); 54,379 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*263,337 markdown words (526.7 pages); 54,379 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 3,605 |
+| Learning Objectives | 3,642 |
 | Key Terms | 13,243 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
@@ -1321,8 +1322,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     AI Basics That Change a Security Decision: Model Types, Size, Training, Compression, Prompts, and Data | 1,865 |
 |     Tokens, Not Letters, and a Finite Window: Tokenization, Text Normalization, and Context Limits | 1,403 |
 |     Adversarial Machine Learning | 490 |
-| 17.4 Privacy-Preserving and Collaborative Machine Learning | 464 |
-|     Case Study: A Privacy-Preserving ML Research Program (SigML, SplitML, Fairis) | 6,542 |
+| 17.4 Privacy-Preserving and Collaborative Machine Learning | 463 |
+|     Adversary Models for Collaborative Protocols: Behavior and Corruption | 2,011 |
+|     Case Study: A Privacy-Preserving ML Research Program (SigML, SplitML, Fairis) | 6,555 |
 |     Applied Privacy and Trust Systems | 858 |
 | 17.5 Anomaly Detection Across Domains | 271 |
 | 17.6 Modeling, Simulation, and Control for Security | 275 |
@@ -1475,7 +1477,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | News in Focus: The Post-Quantum Migration Begins | 225 |
 | Review Questions (MCQ) | 25,890 |
 | Lab Assignment | 360 |
-| References | 23,220 |
+| References | 23,265 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance
@@ -1755,7 +1757,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Appendix B: Glossary
 
-*7,187 markdown words (14.4 pages); 0 code words.* {ref}`Table G.25 <tbl-appg-25>` breaks the prose down by section.
+*7,189 markdown words (14.4 pages); 0 code words.* {ref}`Table G.25 <tbl-appg-25>` breaks the prose down by section.
 
 ```{table} Table G.25: Words by section, Appendix B: Glossary
 :name: tbl-appg-25
@@ -1764,7 +1766,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |---|---:|
 | Acronyms Used in More Than One Chapter | 1,434 |
 | Cloud and Infrastructure Terminology | 1,514 |
-| Adversary and Threat-Model Terminology | 579 |
+| Adversary and Threat-Model Terminology | 581 |
 | Reverse Engineering Acronyms and Notation | 54 |
 |     Executable formats and file structure | 284 |
 |     Processor and architecture | 134 |
@@ -1801,7 +1803,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Appendix D: ABET Outcomes, Bloom's Taxonomy, and Career Readiness Mapping
 
-*1,975 markdown words (4.0 pages); 0 code words.* {ref}`Table G.27 <tbl-appg-27>` breaks the prose down by section.
+*1,998 markdown words (4.0 pages); 0 code words.* {ref}`Table G.27 <tbl-appg-27>` breaks the prose down by section.
 
 ```{table} Table G.27: Words by section, Appendix D: ABET Outcomes, Bloom's Taxonomy, and Career Readiness Mapping
 :name: tbl-appg-27
@@ -1895,55 +1897,22 @@ Each chapter below has its own table that breaks the prose word count down by se
 | I.13 How to Use This Reference | 127 |
 ```
 
-### Appendix J: Adversary Models
+### Appendix J: Course Materials and Sample Assignments
 
-*4,154 markdown words (8.3 pages); 0 code words.* {ref}`Table G.32 <tbl-appg-32>` breaks the prose down by section.
+*2,513 markdown words (5.0 pages); 0 code words.* {ref}`Table G.32 <tbl-appg-32>` breaks the prose down by section.
 
-```{table} Table G.32: Words by section, Appendix J: Adversary Models
+```{table} Table G.32: Words by section, Appendix J: Course Materials and Sample Assignments
 :name: tbl-appg-32
 
 | Section | Words |
 |---|---:|
-| J.1 The Three Layers of an Adversary Model | 247 |
-| J.2 Layer 1: Behavioral Models | 139 |
-|     Fully Honest | 22 |
-|     Semi-Honest (Honest-but-Curious, Passive) | 80 |
-|     Honest-but-Lazy (Lazy) | 125 |
-|     Fail-Stop, Fail-Corrupt, and Omission | 33 |
-|     Honest-Looking | 28 |
-|     Semi-Malicious | 61 |
-|     Covert | 91 |
-|     Rational | 78 |
-|     Malicious (Active, Byzantine) | 21 |
-|     Mixed Adversaries | 60 |
-|     Friends-and-Foes (FaF) | 292 |
-| J.3 Layer 2: Corruption Modifiers | 189 |
-| J.4 Layer 3: Single-Key Game Models | 360 |
-| J.5 Extended Single-Key Models | 192 |
-| J.6 Adversary Models for Homomorphic Encryption | 333 |
-| J.7 Multi-Key Settings | 418 |
-| J.8 Composing a Complete Threat Model | 190 |
-| J.9 Worked Numerical Examples | 467 |
-| J.10 Exercises | 275 |
-|     Answer Key | 296 |
-```
-
-### Appendix K: Course Materials and Sample Assignments
-
-*2,511 markdown words (5.0 pages); 0 code words.* {ref}`Table G.33 <tbl-appg-33>` breaks the prose down by section.
-
-```{table} Table G.33: Words by section, Appendix K: Course Materials and Sample Assignments
-:name: tbl-appg-33
-
-| Section | Words |
-|---|---:|
-| K.1 Source-Materials Coverage Map | 626 |
-|     K.1.1 Software Reverse Engineering: A Malware-Analysis Course Map | 342 |
-|     K.1.2 Three Systems- and Network-Security Course Maps | 567 |
-| K.2 Sample Lecture Modules | 28 |
-|     K.2.1 Social Engineering and the Human Attack Surface (pairs with Chapter 4) | 180 |
-|     K.2.2 Ethical Hacking Foundations (pairs with Chapters 1, 5, and 6) | 131 |
-|     K.2.3 Intrusion Detection and Prevention Systems (pairs with Chapters 11 and 12) | 139 |
-| K.3 Sample Assignments and Group Projects | 321 |
-| K.4 Adapting These Materials | 102 |
+| J.1 Source-Materials Coverage Map | 628 |
+|     J.1.1 Software Reverse Engineering: A Malware-Analysis Course Map | 342 |
+|     J.1.2 Three Systems- and Network-Security Course Maps | 567 |
+| J.2 Sample Lecture Modules | 28 |
+|     J.2.1 Social Engineering and the Human Attack Surface (pairs with Chapter 4) | 180 |
+|     J.2.2 Ethical Hacking Foundations (pairs with Chapters 1, 5, and 6) | 131 |
+|     J.2.3 Intrusion Detection and Prevention Systems (pairs with Chapters 11 and 12) | 139 |
+| J.3 Sample Assignments and Group Projects | 321 |
+| J.4 Adapting These Materials | 102 |
 ```

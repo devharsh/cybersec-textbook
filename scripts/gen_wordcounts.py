@@ -278,7 +278,7 @@ def update_intro(rows):
         "and lattices, and privacy-preserving constructions such as zero-knowledge proofs) and Section 2.20 "
         "(formal security analysis and provable security) are graduate-level and can be assigned as optional "
         "reading; Section 2.21 (post-quantum standards) repays a single lecture even in an introductory course, "
-        "because the migration deadlines are now concrete. Appendix J likewise belongs to the advanced track.\n\n"
+        "because the migration deadlines are now concrete.\n\n"
         f"For Chapter 15, Sections 15.1 through 15.21 (about {p15_core:.0f} pages) carry the malware-analysis "
         "material, including the reverse-engineering overview in Section 15.10. Sections 15.22 through "
         f"15.{last15} (about {p15_deep:.0f} pages) go deeper, mostly into reverse engineering: disassembly, "

@@ -15,7 +15,7 @@ A free, open-source textbook that bridges rigorous theory and hands-on practice 
 City University of New York\
 ORCID: https://orcid.org/0000-0001-6374-7249
 
-*Last updated on 12/19/2026 at 08:40:11 EST*
+*Last updated on 12/19/2026 at 09:50:11 EST*
 
 ---
 
@@ -59,7 +59,7 @@ in which a hidden token, the flag, proves that a vulnerability was found and exp
 range exercises scale the same idea to a whole class: a red team of attackers works against a blue team of
 defenders in a simulated security operations center, which lets incident response (Chapter 14) be rehearsed
 under time pressure rather than only read about. Appendix H collects capstone and group project ideas, and
-Appendix K collects sample assignments and course materials.
+Appendix J collects sample assignments and course materials.
 
 A live, continuously updated web version of this book is available at https://book.com.puter.tips/
 

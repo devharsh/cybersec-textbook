@@ -61,7 +61,9 @@ def prefix(path):
         return str(n)
     m = re.match(r"chapters/appendix_([a-z])", rel)
     if m:
-        return m.group(1).upper()
+        # Appendix J (adversary models) was merged into Sections 2.20 and 17.4, so the folder
+        # appendix_k keeps its URL but carries the letter J.
+        return "J" if m.group(1) == "k" else m.group(1).upper()
     return None
 
 

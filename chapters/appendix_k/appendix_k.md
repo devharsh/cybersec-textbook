@@ -1,4 +1,4 @@
-# Appendix K: Course Materials, Coverage Map, and Sample Assignments
+# Appendix J: Course Materials, Coverage Map, and Sample Assignments
 
 This appendix is a resource for instructors. It maps common lecture topics to the chapters that cover them, gives
 three ready-to-adapt lecture-module outlines, and lists sample assignments and group projects. It complements
@@ -6,10 +6,10 @@ Appendix H (capstone and group-project ideas) and Appendix F (companion code); w
 appendix cross-references rather than repeats. The outlines and projects are written to be institution-neutral, so
 they can be dropped into a syllabus and adjusted to local constraints.
 
-## K.1 Source-Materials Coverage Map
+## J.1 Source-Materials Coverage Map
 
 A typical undergraduate ethical-hacking or computer-security course is taught from a sequence of topic lectures.
-{ref}`Table K.1 <tbl-appk-coverage>` maps those standard topics to the chapters of this book, so an instructor moving from an existing
+{ref}`Table J.1 <tbl-appk-coverage>` maps those standard topics to the chapters of this book, so an instructor moving from an existing
 slide deck can find the corresponding reading, worked examples, exercises, and labs. It doubles as a coverage
 check: every topic in a conventional sequence is treated somewhere in the text.
 
@@ -20,7 +20,7 @@ and access management (CIAM), identity governance and administration (IGA), mobi
 Language (SAML), System for Cross-domain Identity Management (SCIM), Unified Extensible Firmware Interface
 (UEFI), and voter-verified paper audit trail (VVPAT). Each is treated in the chapter its row points to.
 
-```{table} Table K.1: Lecture topics of the source materials mapped to chapters
+```{table} Table J.1: Lecture topics of the source materials mapped to chapters
 :name: tbl-appk-coverage
 
 | Lecture topic | Book chapter(s) |
@@ -49,20 +49,20 @@ Language (SAML), System for Cross-domain Identity Management (SCIM), Unified Ext
 | Incident response: before, during, and after the attack; "attacks are inevitable" | 14 |
 | Virtualization and its security | 17 |
 | Capture-the-flag competitions: platforms and tooling | 16 |
-| Formal adversary and threat models | Appendix J |
+| Formal adversary and threat models | Sections 2.20 and 17.4 |
 | Companion source code (cryptography, networking, exploitation) | Appendix F, `code/` |
 ```
 
-### K.1.1 Software Reverse Engineering: A Malware-Analysis Course Map
+### J.1.1 Software Reverse Engineering: A Malware-Analysis Course Map
 
 A common Software Reverse Engineering course is organized around a hands-on malware-analysis textbook and a
 fifteen-week laboratory sequence. The mapping below aligns that standard progression to the chapters and sections
 of this book, so an instructor using such a syllabus can assign the corresponding reading. It also serves as a
 coverage check for the reverse-engineering track (Chapters 9 and 15, with networking analysis from Chapter 3).
 
-{ref}`Table K.2 <tbl-appk-sre>` lists the weekly topics in order, each with the book sections to assign.
+{ref}`Table J.2 <tbl-appk-sre>` lists the weekly topics in order, each with the book sections to assign.
 
-```{table} Table K.2: A software reverse engineering course mapped to sections
+```{table} Table J.2: A software reverse engineering course mapped to sections
 :name: tbl-appk-sre
 
 | Weekly topic (typical SRE sequence) | Book section(s) |
@@ -93,7 +93,7 @@ The standard reference for such a course is Sikorski and Honig's *Practical Malw
 2012), and a concise scholarly overview is Cipresso and Stamp's "Software Reverse Engineering" chapter in the
 *Handbook of Information and Communication Security* (Springer, 2010).
 
-### K.1.2 Three Systems- and Network-Security Course Maps
+### J.1.2 Three Systems- and Network-Security Course Maps
 
 Three further course maps align this book to a twelve-week sequence for an introductory computer-security course,
 a Security+ oriented advanced network-security course, and an advanced systems-security course. Each row is one
@@ -101,9 +101,9 @@ weekly lecture in the order a syllabus would teach it, so an instructor can assi
 sequences are institution-neutral and pair one graded midterm, one final, and one semester-long group research
 project.
 
-{ref}`Table K.3 <tbl-appk-intro-security>` gives the map for Introductory Computer Security.
+{ref}`Table J.3 <tbl-appk-intro-security>` gives the map for Introductory Computer Security.
 
-```{table} Table K.3: Introductory Computer Security mapped to chapters
+```{table} Table J.3: Introductory Computer Security mapped to chapters
 :name: tbl-appk-intro-security
 
 | Weekly lecture | Book chapter(s) |
@@ -122,9 +122,9 @@ project.
 | Cloud security, IoT, electronic voting, and cyber warfare | 17, 20, 18 |
 ```
 
-{ref}`Table K.4 <tbl-appk-network-security>` gives the map for Advanced Network Security, oriented to CompTIA Security+.
+{ref}`Table J.4 <tbl-appk-network-security>` gives the map for Advanced Network Security, oriented to CompTIA Security+.
 
-```{table} Table K.4: Advanced Network Security mapped to chapters
+```{table} Table J.4: Advanced Network Security mapped to chapters
 :name: tbl-appk-network-security
 
 | Weekly lecture | Book chapter(s) |
@@ -143,9 +143,9 @@ project.
 | Assessment and audit techniques, penetration testing, and log management | 6, 8, 12 |
 ```
 
-{ref}`Table K.5 <tbl-appk-systems-security>` gives the map for Advanced Systems Security.
+{ref}`Table J.5 <tbl-appk-systems-security>` gives the map for Advanced Systems Security.
 
-```{table} Table K.5: Advanced Systems Security mapped to chapters
+```{table} Table J.5: Advanced Systems Security mapped to chapters
 :name: tbl-appk-systems-security
 
 | Weekly lecture | Book chapter(s) |
@@ -164,12 +164,12 @@ project.
 | Software-defined networks, clustering, and virtualization | 17, 11 |
 ```
 
-## K.2 Sample Lecture Modules
+## J.2 Sample Lecture Modules
 
 The three outlines below are complete single-topic modules distilled to their teaching structure. Each can be
 delivered as one or two lectures and pairs with the chapter noted.
 
-### K.2.1 Social Engineering and the Human Attack Surface (pairs with Chapter 4)
+### J.2.1 Social Engineering and the Human Attack Surface (pairs with Chapter 4)
 
 A module on why humans, not technology, remain the most consistently exploited attack surface.
 
@@ -187,7 +187,7 @@ A module on why humans, not technology, remain the most consistently exploited a
    out-of-band approval for high-risk actions, least privilege, and phishing-resistant multi-factor
    authentication, plus a culture in which reporting a mistake is safe.
 
-### K.2.2 Ethical Hacking Foundations (pairs with Chapters 1, 5, and 6)
+### J.2.2 Ethical Hacking Foundations (pairs with Chapters 1, 5, and 6)
 
 An opening module that establishes vocabulary and mindset before any hands-on work.
 
@@ -202,7 +202,7 @@ An opening module that establishes vocabulary and mindset before any hands-on wo
 5. The attacker's process. A preview of the reconnaissance, scanning, exploitation, and post-exploitation
    sequence developed in Chapters 7 through 9.
 
-### K.2.3 Intrusion Detection and Prevention Systems (pairs with Chapters 11 and 12)
+### J.2.3 Intrusion Detection and Prevention Systems (pairs with Chapters 11 and 12)
 
 A module on the security-monitoring stack and where each component fits.
 
@@ -218,7 +218,7 @@ A module on the security-monitoring stack and where each component fits.
 6. Detection methods. Signature-based, anomaly-based, stateful-protocol, and log-file analysis, with their
    respective strengths and blind spots, plus trap-and-trace and deception (honeypots).
 
-## K.3 Sample Assignments and Group Projects
+## J.3 Sample Assignments and Group Projects
 
 The projects below are build-oriented and suit teams of two to four students over several weeks. They
 deliberately span offense and defense and map to specific chapters; Appendix H offers additional capstone ideas.
@@ -249,7 +249,7 @@ lab (Chapter 6).
    apply simple signature and anomaly rules to flag suspicious behavior, then measure the true- and false-positive
    rates on benign and malicious activity (Section 12). Pairs with Chapters 12 and 13.
 
-## K.4 Adapting These Materials
+## J.4 Adapting These Materials
 
 The modules and projects are starting points, not prescriptions. Scale them to the term: an introductory course
 might use only the foundations module and the phishing or protocol-analyzer project, while an advanced course can
