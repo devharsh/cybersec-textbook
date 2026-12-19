@@ -16,7 +16,7 @@ Last generated: 2026-12-19.
 | Introduction | 2,682 | 0 | 5.4 |
 | Preface | 486 | 0 | 1.0 |
 | Chapter 1: Introduction to Cybersecurity | 30,529 | 3,057 | 61.1 |
-| Chapter 2: Cryptography | 96,722 | 19,115 | 193.4 |
+| Chapter 2: Cryptography | 99,099 | 19,714 | 198.2 |
 | Chapter 3: Networking and Network Attacks | 22,268 | 960 | 44.5 |
 | Chapter 4: Social Engineering and the Human Element | 23,510 | 4,114 | 47.0 |
 | Chapter 5: Risk Management | 26,288 | 1,996 | 52.6 |
@@ -44,7 +44,7 @@ Last generated: 2026-12-19.
 | Appendix H: Capstone and Group Project Ideas | 3,000 | 0 | 6.0 |
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Course Materials and Sample Assignments | 2,513 | 0 | 5.0 |
-| **TOTAL** | **814,513** | **113,211** | **1629** |
+| **TOTAL** | **816,890** | **113,810** | **1634** |
 ```
 
 ## Detailed Word Count by Section
@@ -145,15 +145,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 2: Cryptography
 
-*96,722 markdown words (193.4 pages); 19,115 code words.* {ref}`Table G.5 <tbl-appg-5>` breaks the prose down by section.
+*99,099 markdown words (198.2 pages); 19,714 code words.* {ref}`Table G.5 <tbl-appg-5>` breaks the prose down by section.
 
 ```{table} Table G.5: Words by section, Chapter 2: Cryptography
 :name: tbl-appg-5
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 995 |
-| Key Terms | 3,111 |
+| Learning Objectives | 1,040 |
+| Key Terms | 3,201 |
 | 2.1 What Cryptography Is and What It Promises | 387 |
 |     Encoding versus Encryption versus Hashing | 1,158 |
 |     Codes, Ciphers, Cryptology, and the Words Around Them | 310 |
@@ -249,19 +249,20 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     The Zoo of Security Notions | 285 |
 |     Simulation-Based Security and Universal Composability | 234 |
 |     Adversary Models: Behavior, Corruption, and the Game | 2,290 |
-|     Symbolic Models: Dolev-Yao and Automated Verification | 401 |
+|     Symbolic Models: Dolev-Yao and Automated Verification | 500 |
+|     Proof Assistants: Lean, Rocq, Isabelle, and F* | 1,444 |
 |     A Taxonomy of Security Properties | 326 |
 |     Writing a Security Analysis: Proof Sketches and Experimental Evaluation | 374 |
 | 2.21 Post-Quantum Standards and the Migration Timeline | 378 |
 |     Worked Example: Toy Ring-LWE Encryption | 221 |
 |     When a Break Is Announced: AI-Found Lattice Results and the CIRG Review (November 2026) | 1,404 |
-| Chapter Summary | 206 |
+| Chapter Summary | 232 |
 | Why This Matters | 161 |
 | News in Focus: Heartbleed (2014) | 202 |
-| Review Questions (MCQ) | 5,263 |
-|     Answer Key | 228 |
+| Review Questions (MCQ) | 5,449 |
+|     Answer Key | 234 |
 | Lab Assignment | 622 |
-| References | 6,950 |
+| References | 7,431 |
 ```
 
 ### Chapter 3: Networking and Network Attacks
