@@ -63,7 +63,7 @@ parts:
       - file: chapters/appendix_c/appendix_c
         title: "Appendix C: Certification Mapping"
       - file: chapters/appendix_d/appendix_d
-        title: "Appendix D: ABET Outcomes and Bloom's Taxonomy Mapping"
+        title: "Appendix D: ABET Outcomes, Bloom's Taxonomy, and Career Readiness Mapping"
       - file: chapters/appendix_e/appendix_e
         title: "Appendix E: Selected Works by the Author"
       - file: chapters/appendix_f/appendix_f

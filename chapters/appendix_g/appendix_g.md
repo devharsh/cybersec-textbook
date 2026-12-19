@@ -2,7 +2,7 @@
 
 This page reports the size of each chapter and of each section within it, measured in markdown words (the prose; code and figures are additional and reported separately per chapter). It is generated automatically from the book source. Approximate pages assume about 500 words per page.
 
-Last generated: 2026-12-11.
+Last generated: 2026-12-19.
 
 ## Summary by Chapter
 
@@ -13,39 +13,39 @@ Last generated: 2026-12-11.
 
 | Chapter | Markdown words | Code words | Approx. pages |
 |---|---:|---:|---:|
-| Introduction | 2,664 | 0 | 5.3 |
+| Introduction | 2,690 | 0 | 5.4 |
 | Preface | 486 | 0 | 1.0 |
-| Chapter 1: Introduction to Cybersecurity | 27,514 | 2,232 | 55.0 |
-| Chapter 2: Cryptography | 94,195 | 19,115 | 188.4 |
+| Chapter 1: Introduction to Cybersecurity | 30,529 | 3,057 | 61.1 |
+| Chapter 2: Cryptography | 94,340 | 19,115 | 188.7 |
 | Chapter 3: Networking and Network Attacks | 22,268 | 960 | 44.5 |
-| Chapter 4: Social Engineering and the Human Element | 22,198 | 3,212 | 44.4 |
-| Chapter 5: Risk Management | 24,984 | 1,996 | 50.0 |
+| Chapter 4: Social Engineering and the Human Element | 22,759 | 3,549 | 45.5 |
+| Chapter 5: Risk Management | 26,278 | 1,996 | 52.6 |
 | Chapter 6: Penetration Testing Methodology | 13,128 | 549 | 26.3 |
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 8,566 | 464 | 17.1 |
-| Chapter 8: Scanning and Enumeration | 16,232 | 3,008 | 32.5 |
+| Chapter 8: Scanning and Enumeration | 16,231 | 3,008 | 32.5 |
 | Chapter 9: Exploitation and Post-Exploitation | 31,794 | 2,292 | 63.6 |
-| Chapter 10: Web Application Security | 25,567 | 4,513 | 51.1 |
-| Chapter 11: Network Defense and Hardening | 43,280 | 5,245 | 86.6 |
+| Chapter 10: Web Application Security | 28,964 | 5,557 | 57.9 |
+| Chapter 11: Network Defense and Hardening | 43,599 | 5,245 | 87.2 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 15,627 | 1,496 | 31.3 |
-| Chapter 13: Digital Forensics | 12,459 | 875 | 24.9 |
-| Chapter 14: Incident Response | 16,745 | 2,576 | 33.5 |
+| Chapter 13: Digital Forensics | 12,579 | 875 | 25.2 |
+| Chapter 14: Incident Response | 16,812 | 2,657 | 33.6 |
 | Chapter 15: Malware Analysis | 52,057 | 1,939 | 104.1 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 216,878 | 41,954 | 433.8 |
-| Chapter 18: Privacy, Law, and Information Governance | 18,464 | 1,843 | 36.9 |
-| Chapter 19: Security Governance, Policy, and Culture | 19,949 | 935 | 39.9 |
+| Chapter 17: Emerging Threats and Future Challenges | 261,232 | 54,379 | 522.5 |
+| Chapter 18: Privacy, Law, and Information Governance | 20,101 | 2,217 | 40.2 |
+| Chapter 19: Security Governance, Policy, and Culture | 23,537 | 1,393 | 47.1 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
 | Appendix A: Security Command Reference | 2,022 | 0 | 4.0 |
 | Appendix B: Glossary | 7,187 | 0 | 14.4 |
-| Appendix C: Certification Mapping | 6,018 | 0 | 12.0 |
-| Appendix D: ABET Outcomes and Bloom's Taxonomy Mapping | 890 | 0 | 1.8 |
-| Appendix E: Selected Works by the Author | 1,839 | 0 | 3.7 |
+| Appendix C: Certification Mapping | 7,291 | 0 | 14.6 |
+| Appendix D: ABET Outcomes, Bloom's Taxonomy, and Career Readiness Mapping | 1,975 | 0 | 4.0 |
+| Appendix E: Selected Works by the Author | 1,942 | 0 | 3.9 |
 | Appendix F: Companion Code and Repositories | 1,361 | 0 | 2.7 |
 | Appendix H: Capstone and Group Project Ideas | 3,000 | 0 | 6.0 |
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Adversary Models | 4,154 | 0 | 8.3 |
 | Appendix K: Course Materials and Sample Assignments | 2,511 | 0 | 5.0 |
-| **TOTAL** | **749,500** | **96,467** | **1499** |
+| **TOTAL** | **810,483** | **112,011** | **1621** |
 ```
 
 ## Detailed Word Count by Section
@@ -55,7 +55,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Introduction
 
-*2,664 markdown words (5.3 pages); 0 code words.* {ref}`Table G.2 <tbl-appg-2>` breaks the prose down by section.
+*2,690 markdown words (5.4 pages); 0 code words.* {ref}`Table G.2 <tbl-appg-2>` breaks the prose down by section.
 
 ```{table} Table G.2: Words by section, Introduction
 :name: tbl-appg-2
@@ -63,7 +63,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Section | Words |
 |---|---:|
 | Course Mapping | 598 |
-|     Adapting the Reading Load | 1,042 |
+|     Adapting the Reading Load | 1,068 |
 | What Every Chapter Contains | 64 |
 | Companion Book: Generative AI with Amazon Bedrock | 260 |
 | How to Cite This Book | 181 |
@@ -91,15 +91,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 1: Introduction to Cybersecurity
 
-*27,514 markdown words (55.0 pages); 2,232 code words.* {ref}`Table G.4 <tbl-appg-4>` breaks the prose down by section.
+*30,529 markdown words (61.1 pages); 3,057 code words.* {ref}`Table G.4 <tbl-appg-4>` breaks the prose down by section.
 
 ```{table} Table G.4: Words by section, Chapter 1: Introduction to Cybersecurity
 :name: tbl-appg-4
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 366 |
-| Key Terms | 1,053 |
+| Learning Objectives | 437 |
+| Key Terms | 1,236 |
 | 1.1 What Is Cybersecurity? | 636 |
 | 1.2 The CIA Triad and Its Extensions | 1,152 |
 |     The DIE Model: A Modern Complement to CIA | 372 |
@@ -131,20 +131,22 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Foundational System Models | 239 |
 |     Security Models versus Cryptographic Security Definitions | 224 |
 | 1.13 Security versus Resilience | 362 |
-| Chapter Summary | 307 |
+| 1.14 Learning by Doing: The Practice Loop | 1,202 |
+|     Showing the Skills: NACE Career Readiness Competencies | 895 |
+| Chapter Summary | 348 |
 | Why This Matters | 133 |
 | News in Focus: The Colonial Pipeline Ransomware Incident (2021) | 215 |
 |     A Second Case: The SolarWinds Supply-Chain Compromise (2020) | 266 |
 | News in Focus: Cyber Warfare and the US-Iran Cyber Conflict | 535 |
-| Review Questions (MCQ) | 1,333 |
-|     Answer Key | 69 |
+| Review Questions (MCQ) | 1,668 |
+|     Answer Key | 79 |
 | Lab Assignment | 290 |
-| References | 1,768 |
+| References | 2,046 |
 ```
 
 ### Chapter 2: Cryptography
 
-*94,195 markdown words (188.4 pages); 19,115 code words.* {ref}`Table G.5 <tbl-appg-5>` breaks the prose down by section.
+*94,340 markdown words (188.7 pages); 19,115 code words.* {ref}`Table G.5 <tbl-appg-5>` breaks the prose down by section.
 
 ```{table} Table G.5: Words by section, Chapter 2: Cryptography
 :name: tbl-appg-5
@@ -230,7 +232,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Anonymous Credentials and Selective Disclosure | 1,535 |
 |     The Signature Zoo: Variants Beyond Sign-and-Verify | 706 |
 |     Primitives Beyond Encryption and Signatures | 952 |
-| 2.16 Key Management | 714 |
+| 2.16 Key Management | 780 |
 |     Key Management Services and Key Escrow | 348 |
 |     The Clipper Chip and Skipjack: Key Escrow Built into Hardware | 300 |
 |     Inside Envelope Encryption: Data Keys, Encryption Context, the KMS Key Hierarchy, and HSMs | 1,523 |
@@ -256,10 +258,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 206 |
 | Why This Matters | 161 |
 | News in Focus: Heartbleed (2014) | 202 |
-| Review Questions (MCQ) | 5,191 |
-|     Answer Key | 226 |
+| Review Questions (MCQ) | 5,263 |
+|     Answer Key | 228 |
 | Lab Assignment | 622 |
-| References | 6,911 |
+| References | 6,916 |
 ```
 
 ### Chapter 3: Networking and Network Attacks
@@ -324,15 +326,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 4: Social Engineering and the Human Element
 
-*22,198 markdown words (44.4 pages); 3,212 code words.* {ref}`Table G.7 <tbl-appg-7>` breaks the prose down by section.
+*22,759 markdown words (45.5 pages); 3,549 code words.* {ref}`Table G.7 <tbl-appg-7>` breaks the prose down by section.
 
 ```{table} Table G.7: Words by section, Chapter 4: Social Engineering and the Human Element
 :name: tbl-appg-7
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 347 |
-| Key Terms | 922 |
+| Learning Objectives | 383 |
+| Key Terms | 968 |
 | 4.1 Why People Are the Weakest Link | 565 |
 | 4.2 The Psychology of Influence | 468 |
 | 4.3 The Social-Engineering Attack Lifecycle | 572 |
@@ -341,7 +343,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 4.6 Recognizing and Analyzing Phishing | 677 |
 |     Look-Alike Text: Homoglyphs, Confusable Characters, and Unicode Spoofing | 1,718 |
 |     Case Study: The Free MyChart Medicare Kit Email | 2,731 |
-|     Case Study: An Amazon Sign-In Alert Written in Look-Alike and Invisible Characters | 1,534 |
+|     Case Study: An Amazon Sign-In Alert Written in Look-Alike and Invisible Characters | 1,929 |
 |     Verify, Do Not Judge: Amazon's 2026 Scam Guidance and Out-of-Band Verification | 1,157 |
 | 4.7 Physical Security as Social Engineering's Partner | 523 |
 |     Tailgating versus Piggybacking | 1,226 |
@@ -356,23 +358,23 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 297 |
 | Why This Matters | 169 |
 | News in Focus: The 2020 Twitter Account Takeover | 185 |
-| Review Questions (MCQ) | 1,547 |
-|     Answer Key | 72 |
+| Review Questions (MCQ) | 1,621 |
+|     Answer Key | 74 |
 | Lab Assignment | 275 |
-| References | 1,510 |
+| References | 1,518 |
 ```
 
 ### Chapter 5: Risk Management
 
-*24,984 markdown words (50.0 pages); 1,996 code words.* {ref}`Table G.8 <tbl-appg-8>` breaks the prose down by section.
+*26,278 markdown words (52.6 pages); 1,996 code words.* {ref}`Table G.8 <tbl-appg-8>` breaks the prose down by section.
 
 ```{table} Table G.8: Words by section, Chapter 5: Risk Management
 :name: tbl-appg-8
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 295 |
-| Key Terms | 565 |
+| Learning Objectives | 329 |
+| Key Terms | 654 |
 | 5.1 Risk as the Organizing Principle of Security | 395 |
 | 5.2 The Vocabulary of Risk | 607 |
 | 5.3 The Risk-Management Lifecycle | 475 |
@@ -392,13 +394,13 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     CSF Tiers and Profiles, and ISO/IEC 27001:2022 | 458 |
 | 5.10 The Security Program: Policies, Standards, and Controls | 306 |
 |     Control Catalogs and Foundational Control Principles | 500 |
-| 5.11 Business Continuity and Disaster Recovery | 530 |
+| 5.11 Business Continuity and Disaster Recovery | 960 |
 |     Resilience Engineering: Backups, Redundancy, and Plan Testing | 590 |
 |     Redundancy Engineering: RAID, Replication, and the Difference From Backup | 490 |
 | 5.12 Third-Party and Supply-Chain Risk | 646 |
 |     Fourth-Party Risk: Your Vendors' Suppliers | 1,092 |
 | 5.13 Assurance Evaluation | 337 |
-| 5.14 Security Roles, Responsibilities, and Accountability | 354 |
+| 5.14 Security Roles, Responsibilities, and Accountability | 608 |
 | 5.15 Measuring Risk: Metrics, Key Performance Indicators, and Key Risk Indicators | 236 |
 | 5.16 Managing Risk Across the System Lifecycle | 244 |
 | 5.17 Compliance as a Risk Driver | 303 |
@@ -410,10 +412,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 242 |
 | Why This Matters | 164 |
 | News in Focus: Repeat Breaches at Neiman Marcus | 682 |
-| Review Questions (MCQ) | 1,097 |
-|     Answer Key | 62 |
+| Review Questions (MCQ) | 1,306 |
+|     Answer Key | 68 |
 | Lab Assignment | 242 |
-| References | 882 |
+| References | 1,154 |
 ```
 
 ### Chapter 6: Penetration Testing Methodology
@@ -494,7 +496,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 8: Scanning and Enumeration
 
-*16,232 markdown words (32.5 pages); 3,008 code words.* {ref}`Table G.11 <tbl-appg-11>` breaks the prose down by section.
+*16,231 markdown words (32.5 pages); 3,008 code words.* {ref}`Table G.11 <tbl-appg-11>` breaks the prose down by section.
 
 ```{table} Table G.11: Words by section, Chapter 8: Scanning and Enumeration
 :name: tbl-appg-11
@@ -506,7 +508,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 8.1 From Reconnaissance to Active Probing | 301 |
 | 8.2 The Scanning Taxonomy and the Tyranny of Time | 311 |
 |     Why Scanning Time Dominates Planning | 304 |
-| 8.3 A TCP/IP Refresher for Scanners | 273 |
+| 8.3 A TCP/IP Refresher for Scanners | 272 |
 |     The Six Nmap Port States | 313 |
 | 8.4 Host Discovery and Network Sweeps | 164 |
 |     What Nmap Probes by Default | 336 |
@@ -657,15 +659,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 10: Web Application Security
 
-*25,567 markdown words (51.1 pages); 4,513 code words.* {ref}`Table G.13 <tbl-appg-13>` breaks the prose down by section.
+*28,964 markdown words (57.9 pages); 5,557 code words.* {ref}`Table G.13 <tbl-appg-13>` breaks the prose down by section.
 
 ```{table} Table G.13: Words by section, Chapter 10: Web Application Security
 :name: tbl-appg-13
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 361 |
-| Key Terms | 1,121 |
+| Learning Objectives | 437 |
+| Key Terms | 1,300 |
 | 10.1 How the Web Works: HTTP, Sessions, and the Same-Origin Policy | 432 |
 |     Status Codes Through a Security Lens: 200, 401, 403, and 404 | 1,258 |
 |     201 Created and 401 Unauthorized in Depth: Location, Retries, Challenges, and Protected Resource Metadata | 1,569 |
@@ -681,7 +683,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 10.4 SQL Injection in Depth | 51 |
 |     Database Models: Traditional and Modern | 972 |
 |     Finding SQL Injection with Tools: Taint Analysis, Bandit, Pixy, sqlmap, and Practice Targets | 1,365 |
-| 10.5 Cross-Site Scripting (XSS) | 557 |
+| 10.5 Cross-Site Scripting (XSS) | 559 |
 | 10.6 Broken Access Control, CSRF, SSRF, and Other High-Impact Flaws | 546 |
 |     Insecure Direct Object References in Depth | 1,195 |
 | 10.7 Authentication and Session Management | 49 |
@@ -695,7 +697,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 10.11 Web Application Firewalls and Their Limits | 40 |
 |     WAF Bypass Techniques | 218 |
 | 10.12 The OWASP API Security Top 10 | 366 |
-|     Rate Limiting and HTTP 429 Too Many Requests | 1,557 |
+|     Rate Limiting and HTTP 429 Too Many Requests | 2,404 |
 | 10.13 Database Systems in Depth: Engines, Replication, and Security | 41 |
 |     Relational Database Management Systems | 247 |
 |     Non-Relational, In-Memory, and Graph Databases | 197 |
@@ -709,17 +711,21 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 10.14 Two Server-Side Bugs from One Week in October 2026: PHP2Shell and a GitLab Regex | 345 |
 |     PHP2Shell | 440 |
 |     A GitLab Bug Reachable Since 2014 | 347 |
+| 10.15 NemesIIS and the December 10 Out-of-Band IIS Update | 507 |
+|     How One Request Becomes Code | 357 |
+|     Seven Days from Report to Mass Exploitation | 243 |
+|     Patching Does Not Evict an Attacker | 512 |
 | Chapter Summary | 162 |
 | Why This Matters | 79 |
 | News in Focus: SQL Injection Breaches That Persist | 78 |
-| Review Questions (MCQ) | 1,826 |
+| Review Questions (MCQ) | 2,221 |
 | Lab Assignment | 187 |
-| References | 1,537 |
+| References | 1,816 |
 ```
 
 ### Chapter 11: Network Defense and Hardening
 
-*43,280 markdown words (86.6 pages); 5,245 code words.* {ref}`Table G.14 <tbl-appg-14>` breaks the prose down by section.
+*43,599 markdown words (87.2 pages); 5,245 code words.* {ref}`Table G.14 <tbl-appg-14>` breaks the prose down by section.
 
 ```{table} Table G.14: Words by section, Chapter 11: Network Defense and Hardening
 :name: tbl-appg-14
@@ -757,7 +763,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     DDoS Mitigation | 60 |
 | 11.10 Authentication, Identity, and Access | 355 |
 |     Biometrics and the Reality of False Positives and Negatives | 439 |
-|     Identity Providers, Identity Management, and Who Does What | 2,645 |
+|     Identity Providers, Identity Management, and Who Does What | 2,904 |
 |     What a Login Proves: Identification, the Trusted Path, One-Time Codes, and 1:n Matching | 3,318 |
 |     Inside OAuth 2.0 and OpenID Connect: PKCE, ID Tokens, and the Rules of RFC 9700 | 1,574 |
 |     Inside a SAML Assertion: What the Service Provider Must Check, and Where SAML, OpenID Connect, and SCIM Each Fit | 1,160 |
@@ -823,9 +829,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 222 |
 | Why This Matters | 72 |
 | News in Focus: Flat Networks and Nation-State Lateral Movement | 64 |
-| Review Questions (MCQ) | 2,293 |
+| Review Questions (MCQ) | 2,348 |
 | Lab Assignment | 192 |
-| References | 2,860 |
+| References | 2,865 |
 ```
 
 ### Chapter 12: Intrusion Detection and Prevention Systems
@@ -909,7 +915,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 13: Digital Forensics
 
-*12,459 markdown words (24.9 pages); 875 code words.* {ref}`Table G.16 <tbl-appg-16>` breaks the prose down by section.
+*12,579 markdown words (25.2 pages); 875 code words.* {ref}`Table G.16 <tbl-appg-16>` breaks the prose down by section.
 
 ```{table} Table G.16: Words by section, Chapter 13: Digital Forensics
 :name: tbl-appg-16
@@ -920,7 +926,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Key Terms | 285 |
 | 13.1 Forensic Principles | 53 |
 |     The Locard Exchange Principle | 69 |
-|     Forensic Soundness | 299 |
+|     Forensic Soundness | 345 |
 |     The Forensic Process, Order of Volatility, and Chain of Custody | 234 |
 | 13.2 Evidence Acquisition | 47 |
 |     Write Blockers | 64 |
@@ -978,14 +984,14 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 96 |
 | Why This Matters | 76 |
 | News in Focus: When Digital Forensic Evidence Decides a Case | 70 |
-| Review Questions (MCQ) | 341 |
+| Review Questions (MCQ) | 412 |
 | Lab Assignment | 206 |
-| References | 209 |
+| References | 212 |
 ```
 
 ### Chapter 14: Incident Response
 
-*16,745 markdown words (33.5 pages); 2,576 code words.* {ref}`Table G.17 <tbl-appg-17>` breaks the prose down by section.
+*16,812 markdown words (33.6 pages); 2,657 code words.* {ref}`Table G.17 <tbl-appg-17>` breaks the prose down by section.
 
 ```{table} Table G.17: Words by section, Chapter 14: Incident Response
 :name: tbl-appg-17
@@ -1023,7 +1029,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Exercises | 152 |
 |     Answer Key | 197 |
 | 14.15 Threat Intelligence and Attribution in Response | 206 |
-|     Sharing Intelligence by Machine: STIX 2.1 and TAXII 2.1 | 1,012 |
+|     Sharing Intelligence by Machine: STIX 2.1 and TAXII 2.1 | 1,079 |
 | 14.16 Cloud and SaaS Incident Response | 189 |
 | 14.17 A Second Scenario: A Data-Breach Investigation | 253 |
 | 14.18 Metrics and Continuous Improvement | 144 |
@@ -1286,15 +1292,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*216,878 markdown words (433.8 pages); 41,954 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*261,232 markdown words (522.5 pages); 54,379 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 2,656 |
-| Key Terms | 10,893 |
+| Learning Objectives | 3,605 |
+| Key Terms | 13,243 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 332 |
@@ -1311,10 +1317,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Symbolic, Pattern, and Semantic AI: Three Ways to Hold Knowledge | 988 |
 |     Machine Learning, Large Language Models, and the Architecture Families | 4,162 |
 |     Narrow, Foundation, and Agentic AI; How Attention Computes; and Keeping Answers Current | 1,295 |
-|     Regression Models: Least Squares, Penalties, and Logistic Regression | 1,224 |
+|     Regression Models: Least Squares, Penalties, and Logistic Regression | 1,225 |
+|     AI Basics That Change a Security Decision: Model Types, Size, Training, Compression, Prompts, and Data | 1,865 |
+|     Tokens, Not Letters, and a Finite Window: Tokenization, Text Normalization, and Context Limits | 1,403 |
 |     Adversarial Machine Learning | 490 |
 | 17.4 Privacy-Preserving and Collaborative Machine Learning | 464 |
-|     Case Study: A Privacy-Preserving ML Research Program (SigML, SplitML, Fairis) | 6,543 |
+|     Case Study: A Privacy-Preserving ML Research Program (SigML, SplitML, Fairis) | 6,542 |
 |     Applied Privacy and Trust Systems | 858 |
 | 17.5 Anomaly Detection Across Domains | 271 |
 | 17.6 Modeling, Simulation, and Control for Security | 275 |
@@ -1339,14 +1347,14 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Static and Dynamic Stability | 165 |
 |     Availability and Durability Risk | 205 |
 |     Cloud Compute Audit and Security | 181 |
-|     VPC and Cloud Network Isolation | 377 |
-|     Cloud Compute Models: VMs, Containers, Serverless, and Edge | 348 |
+|     VPC and Cloud Network Isolation | 376 |
+|     Cloud Compute Models: VMs, Containers, Serverless, and Edge | 347 |
 |     Infrastructure as Code, Containers, and Monitoring: Terraform, Docker Compose, and Prometheus | 1,543 |
 |     Cloud Service Scope, Resiliency, and Data Protection | 304 |
 |     Reliability Properties: Availability, Resiliency, Reliability, Scalability, Elasticity, Durability | 293 |
 |     Cloud Storage Models: Object, Block, and File | 894 |
-|     Storage Media: Solid-State versus Hard Disk Drives | 692 |
-|     Cryptographic Erase: Destroy the Key, Not the Data | 1,285 |
+|     Storage Media: Solid-State versus Hard Disk Drives | 1,233 |
+|     Cryptographic Erase: Destroy the Key, Not the Data | 1,289 |
 |     Tag Naming Conventions, and Why a Tag Is a Security Decision | 1,315 |
 |     Load Balancers, Hypervisors, and Content Delivery | 274 |
 |     Type 1 and Type 2 Hypervisors: Where the Line Blurs and Where Escapes Happen | 1,145 |
@@ -1369,66 +1377,78 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 17.13 Securing AI in Practice: Governance, Data, Identity, and Operations | 192 |
 |     AI Building Blocks That Shape the Attack Surface | 1,242 |
 |     Evaluating Models Under Class Imbalance: Beyond Accuracy | 1,024 |
-|     Four Ways Models Go Off Track: Concept Drift, Label Drift, Behavioral Drift, and Model Collapse | 2,339 |
+|     Four Ways Models Go Off Track: Concept Drift, Label Drift, Behavioral Drift, and Model Collapse | 2,643 |
 |     Data Drift Between Regions: A Baseline per Region, Not per Service | 1,209 |
 |     Measure, Then Manage: Drift Beyond Tolerance as a Reassessment Trigger | 1,098 |
-|     Choosing Between RAG and Fine-Tuning: Knowledge Versus Behavior | 1,857 |
+|     Choosing Between RAG and Fine-Tuning: Knowledge Versus Behavior | 2,230 |
 |     The PEFT Family and QLoRA: Fine-Tuning on Modest Hardware | 1,397 |
 |     Vector Databases: Approximate Nearest Neighbor Search, Hybrid Retrieval, and Embedding Inversion | 2,589 |
-|     Governing AI: Laws, Standards, and Roles | 3,246 |
-|     Running an AI Security Program: Charter, Structures, Roles, Inventory Tiers, and Risk Indicators | 1,220 |
+|     Keeping Tenants Apart in One RAG System: A Pooled Filter, a Namespace per Tenant, or a Silo | 953 |
+|     Governing AI: Laws, Standards, and Roles | 3,301 |
+|     Running an AI Security Program: Charter, Structures, Roles, Inventory Tiers, and Risk Indicators | 2,322 |
 |     Certificate, Attestation, or Guidance: ISO/IEC 42001, ISO/IEC 27701, SOC 2, and ISO/IEC 23894 | 1,606 |
-|     Impact Versus Risk, Framework Claims, Vendor Triggers, Clinical Exceptions, and Training Results | 1,644 |
-|     Article 25: When Another Party Becomes the Provider | 997 |
+|     How the Reports Are Made: SOC 2 Type 1 and Type 2, and CSA STAR for AI Level 1 and Level 2 | 1,463 |
+|     Impact Versus Risk, Framework Claims, Vendor Triggers, Clinical Exceptions, and Training Results | 1,652 |
+|     Article 25: When Another Party Becomes the Provider | 1,134 |
 |     Article 53: The Training-Content Summary and the Copyright Policy | 2,275 |
 |     Article 50 and Article 15: Transparency Versus Accuracy, Robustness, and Cybersecurity | 1,687 |
 |     Social Scoring: Where the EU AI Act Draws the Line | 1,465 |
-|     Responsible AI, Risk Assessment, and Human Oversight | 3,030 |
-|     Testing a Hiring Model for Adverse Impact: The Four-Fifths Rule and Counterfactual Fairness | 1,352 |
-|     Global and Local Explanations: Permutation Importance, SHAP, and Counterfactuals | 2,269 |
+|     Responsible AI, Risk Assessment, and Human Oversight | 4,258 |
+|     Testing a Hiring Model for Adverse Impact: The Four-Fifths Rule and Counterfactual Fairness | 1,706 |
+|     Global and Local Explanations: Permutation Importance, SHAP, and Counterfactuals | 3,175 |
 |     Concentration Risk: Many Processes, One Model | 1,306 |
-|     Human Oversight Models: In the Loop, On the Loop, and In Command | 2,992 |
-|     Protecting AI Data: Anonymization, Synthetic Data, and Unlearning | 3,883 |
+|     Human Oversight Models: In the Loop, On the Loop, and In Command | 3,069 |
+|     Protecting AI Data: Anonymization, Synthetic Data, and Unlearning | 4,839 |
 |     Lab: Checking k-Anonymity Before a Release | 113 |
 |     Attacks on k-Anonymous Releases: Homogeneity, Background Knowledge, Similarity, and Composition | 1,398 |
-|     Differential Privacy for AI Training: Composition, Local DP, and DP-SGD | 732 |
+|     Differential Privacy for AI Training: Composition, Local DP, and DP-SGD | 1,275 |
 |     Protecting Models in Use: CPU TEEs and GPU Confidential Computing | 1,474 |
 |     Attacks on Models: Inversion, Extraction, Membership Inference, and Poisoning | 1,622 |
 |     Model Extraction Versus Model Inversion: Stealing the Model or Its Data | 2,998 |
-|     Poisoning Up Close: Clean Labels, Hard Samples, and a Near-Constant Count | 1,246 |
-|     Model Integrity and Provenance: Signing, AI Bills of Materials, and Watermarks | 1,466 |
+|     Poisoning Up Close: Clean Labels, Hard Samples, and a Near-Constant Count | 1,761 |
+|     Finding Poison at Scale: Tight Clusters and Outliers, Not Spot Checks or Random Deletion | 1,237 |
+|     Model Integrity and Provenance: Signing, AI Bills of Materials, and Watermarks | 1,489 |
 |     Open Datasets as a Supply Chain: An Intake Gate, Three Records, and the Advisory Join | 1,402 |
 |     Model Cards and System Cards: The Model Versus the Deployed System | 1,170 |
 |     Lab: Verifying a Model File Before Loading It | 134 |
-|     Pickle Scanning: How Scanners Work and How They Are Evaded | 1,134 |
+|     Pickle Scanning: How Scanners Work and How They Are Evaded | 1,343 |
 |     Trusting Derived Models: Quantized, Converted, and Fine-Tuned Copies | 886 |
 |     Model Fingerprints: Recognizing Your Model and Its Derivatives | 1,173 |
 |     Build Provenance for Model Files | 307 |
-|     Content Credentials: Showing Where Media Came From | 1,111 |
-|     Identity and Authorization for AI Agents | 1,928 |
+|     Content Credentials: Showing Where Media Came From | 1,562 |
+|     Identity and Authorization for AI Agents | 1,994 |
 |     Separation of Duties for AI Agents: Who Initiates and Who Approves | 2,319 |
 |     Keeping Secrets Out of Reach: Brokered Credentials, Runtime Injection, Complete Revocation, and Every Copy Erased | 1,040 |
 |     Identity Security Posture Management: Watching Every Identity at Once | 2,200 |
-|     Designing Agents to Contain Prompt Injection | 857 |
+|     Buying Agent Governance: Microsoft 365 E5, E7, and Agent 365 | 1,009 |
+|     Copilot, Security Copilot, and Securing Copilot: Three Jobs That Share a Name | 976 |
+|     Designing Agents to Contain Prompt Injection | 883 |
+|     Browser Isolation for People and Agents | 931 |
 |     MCP Tool Poisoning: When Tool Metadata Is the Attack | 1,215 |
-|     Threat Modeling AI Systems, from STRIDE to MAESTRO | 1,290 |
+|     Threat Modeling AI Systems, from STRIDE to MAESTRO | 1,295 |
 |     One System, Five Lenses: STRIDE, PASTA, MAESTRO, and the Two OWASP Lists | 1,440 |
-|     Building and Running AI Platforms Securely | 2,850 |
+|     Where to Look Up AI Threats: The OWASP Lists, MITRE ATLAS, the MIT AI Risk Repository, and the CVE Program | 1,701 |
+|     AI in the Security Workflow: Assistants, MCP Servers, Low-Code Automations, and AI at the Change and CI/CD Gates | 1,052 |
+|     Building and Running AI Platforms Securely | 3,002 |
+|     Recording the Accelerator Stack: GPUs, Firmware, Drivers, Toolkits, and Security Settings | 1,222 |
+|     Choosing an Inference Accelerator: Families, the Memory-Bandwidth Ceiling, and Benchmarks You Can Check | 997 |
+|     How Chips Split the Work: Processor Types, MapReduce, Parameter Servers, and All-Reduce | 1,072 |
 |     Prompts as Configuration Items: Detecting Unapproved Edits | 2,055 |
 |     Chaos Testing for AI Services: Injected Failures of Models, Tools, and Stores | 1,191 |
 |     NIST SP 800-218A: The SSDF Profile for Generative AI | 636 |
 |     The Output Channel as an Exfiltration Path | 1,843 |
-|     Monitoring and Responding to AI Incidents | 3,202 |
+|     Monitoring and Responding to AI Incidents | 3,555 |
 |     Recovering From an AI Incident: Freeze the Pipeline, One Timeline in UTC, and a Clean Point to Return To | 1,200 |
 |     Protecting AI Telemetry: Redact Before the SIEM | 908 |
 |     Measuring a Redaction or DLP Control: Seeded Records, Misses, and False Hits | 925 |
 |     Retrieval Telemetry: Which Documents Came Back, for Whom, and Under What Filter | 1,366 |
 |     Hijacked AI Compute: ShadowRay, LLMjacking, and Signals That Disagree | 1,126 |
-|     Runaway Agent Loops: Abnormal Consumption per Task | 931 |
-|     Controls You Can Use During an Incident: Feature Flags, Run Limits, and Oversight That Can Act | 1,027 |
-|     Sampling Temperature and Decoding: A Security View | 3,168 |
+|     Runaway Agent Loops: Abnormal Consumption per Task | 1,494 |
+|     Controls You Can Use During an Incident: Feature Flags, Run Limits, and Oversight That Can Act | 1,335 |
+|     Sampling Temperature and Decoding: A Security View | 3,175 |
 |     A Chatbot's Word Is the Company's Word: Liability, Enforced Limits, and Expected Variation | 1,041 |
-|     Adversarial Robustness and Jailbreaks: Attacks, Defenses, and Guardrail Models | 1,376 |
+|     Adversarial Robustness and Jailbreaks: Attacks, Defenses, and Guardrail Models | 1,613 |
+|     Best-of-N Jailbreaking: Volume, Temperature Zero, and the Controls That Cap It | 1,186 |
 |     A Guardrail Is One Layer: Measure It on Your Own Traffic, Defend Past It, and Assess the Joins | 1,048 |
 |     The AI Gateway: Rate Limits, Token Budgets, Input Caps, and Modality Limits in Front of Every Model Call | 1,617 |
 |     Open Weights: White-Box Access for Every Attacker | 1,170 |
@@ -1436,12 +1456,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Evasion Across Three Layers: Packets, Programs, and Models | 1,088 |
 |     Detection Models Under Pressure: Thresholds by Cost, Evasion Below the Line, Adversarial Training, and Clean Scans | 980 |
 |     Testing AI Systems and Reporting Findings | 1,307 |
+|     Inside PyRIT: Seeds, Attacks, Converters, Targets, Scorers, and Memory | 1,095 |
 |     Success Rates Over Repeated Attempts: Intervals, Retries, and Per-Scenario Results | 1,168 |
 |     Benchmark Contamination and Private Held-Out Sets | 994 |
+|     Invariance, Directional, and Metamorphic Tests, and How They Differ from Robustness, Regression, and Calibration Tests | 1,100 |
 | 17.14 Big Data Security and Access Control | 575 |
 | 17.15 Sandbox and Virtual-Machine Escape, and What "AI Escaped the Sandbox" Really Means | 1,170 |
 |     Seccomp Profiles: Filtering System Calls | 1,745 |
 |     gVisor, Kata Containers, and MicroVMs: A Second Kernel Between the Workload and the Host | 1,894 |
+|     QEMU: Three Uses, One Security Promise, and QEMU in a Browser | 1,032 |
 |     Exercises | 177 |
 |     Answer Key | 306 |
 | 17.16 Election Security and Electronic Voting | 665 |
@@ -1450,22 +1473,22 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
-| Review Questions (MCQ) | 19,231 |
+| Review Questions (MCQ) | 25,890 |
 | Lab Assignment | 360 |
-| References | 18,619 |
+| References | 23,220 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance
 
-*18,464 markdown words (36.9 pages); 1,843 code words.* {ref}`Table G.21 <tbl-appg-21>` breaks the prose down by section.
+*20,101 markdown words (40.2 pages); 2,217 code words.* {ref}`Table G.21 <tbl-appg-21>` breaks the prose down by section.
 
 ```{table} Table G.21: Words by section, Chapter 18: Privacy, Law, and Information Governance
 :name: tbl-appg-21
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 312 |
-| Key Terms | 898 |
+| Learning Objectives | 348 |
+| Key Terms | 969 |
 | 18.1 Foundational Privacy Principles | 53 |
 |     The 1973 HEW Report and Fair Information Practice Principles | 91 |
 |     The OECD Privacy Guidelines | 109 |
@@ -1496,6 +1519,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 18.10 Cryptography, Lawful Access, and Privacy-Enhancing Technologies | 318 |
 |     The Crypto Wars, 1993 to 2026: Export Limits, Their Long Tail, and Access Systems as Targets | 1,147 |
 |     Hashing Is Not Anonymization: Keyed Hashes, Tokens, and What Differential Privacy Adds | 1,399 |
+|     Delete, Archive, Encrypt, or Tag: What Each Does to Exposure, and Where Compelled Decryption Applies | 1,158 |
 | 18.11 Anonymity Networks and Privacy-Focused Operating Systems | 898 |
 |     Exercises | 124 |
 |     Answer Key | 187 |
@@ -1508,22 +1532,22 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 126 |
 | Why This Matters | 50 |
 | News in Focus: Billion-Euro GDPR Enforcement | 76 |
-| Review Questions (MCQ) | 1,294 |
+| Review Questions (MCQ) | 1,512 |
 | Lab Assignment | 263 |
-| References | 1,157 |
+| References | 1,311 |
 ```
 
 ### Chapter 19: Security Governance, Policy, and Culture
 
-*19,949 markdown words (39.9 pages); 935 code words.* {ref}`Table G.22 <tbl-appg-22>` breaks the prose down by section.
+*23,537 markdown words (47.1 pages); 1,393 code words.* {ref}`Table G.22 <tbl-appg-22>` breaks the prose down by section.
 
 ```{table} Table G.22: Words by section, Chapter 19: Security Governance, Policy, and Culture
 :name: tbl-appg-22
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 219 |
-| Key Terms | 450 |
+| Learning Objectives | 257 |
+| Key Terms | 567 |
 | 19.1 What Security Governance Is | 48 |
 |     Why Governance Matters | 50 |
 | 19.2 The CISO Role | 61 |
@@ -1552,14 +1576,16 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     NIST SP 800-53 in Depth | 316 |
 |     FedRAMP in Depth | 449 |
 | 19.7 NIST Cybersecurity Framework 2.0 and the Govern Function | 343 |
-|     The NIST AI Risk Management Framework (AI RMF 1.0) | 249 |
-|     CSF 2.0 versus AI RMF 1.0 | 255 |
+|     The NIST AI Risk Management Framework (AI RMF 1.0) | 290 |
+|     The SI RMF 2.0 Draft (December 2026) | 312 |
+|     CSF 2.0 versus AI RMF 1.0 | 261 |
 | 19.8 Cybersecurity Governance at the Municipal Level | 135 |
-|     Benchmarking Readiness with Automated Policy Analytics | 337 |
-|     Governance and Supply-Chain Gaps | 350 |
-|     Compliance Reports, Certifications, and Agreements | 346 |
+|     Benchmarking Readiness with Automated Policy Analytics | 350 |
+|     Governance and Supply-Chain Gaps | 349 |
+|     When a State Portal Goes Dark: Maryland's BEACON Outage, December 2026 | 2,013 |
+|     Compliance Reports, Certifications, and Agreements | 471 |
 | 19.9 Governance, Risk, and Compliance (GRC) as an Integrated Discipline | 229 |
-| 19.10 Audits, Assurance, and Security Maturity | 226 |
+| 19.10 Audits, Assurance, and Security Maturity | 258 |
 | 19.11 Third-Party Risk and the Human Layer of Governance | 344 |
 | 19.12 What a Security Program Costs, and How It Gets Funded | 100 |
 |     A build-up, with numbers | 228 |
@@ -1602,9 +1628,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 213 |
 | Why This Matters | 63 |
 | News in Focus: What the SolarWinds Case Did and Did Not Settle | 321 |
-| Review Questions (MCQ) | 951 |
+| Review Questions (MCQ) | 1,350 |
 | Lab Assignment | 243 |
-| References | 852 |
+| References | 1,345 |
 ```
 
 ### Chapter 20: Industrial Control Systems and OT Security
@@ -1751,7 +1777,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Appendix C: Certification Mapping
 
-*6,018 markdown words (12.0 pages); 0 code words.* {ref}`Table G.26 <tbl-appg-26>` breaks the prose down by section.
+*7,291 markdown words (14.6 pages); 0 code words.* {ref}`Table G.26 <tbl-appg-26>` breaks the prose down by section.
 
 ```{table} Table G.26: Words by section, Appendix C: Certification Mapping
 :name: tbl-appg-26
@@ -1767,29 +1793,32 @@ Each chapter below has its own table that breaks the prose word count down by se
 | C.7 (ISC)2 Certified in Cybersecurity (CC) - 5 Domains | 179 |
 | C.8 GIAC GREM (Reverse Engineering Malware) - Topic Areas | 175 |
 | C.9 ISC2 AI Security Certification (Pilot) - 6 Domains | 1,659 |
-| C.10 CompTIA SecAI+ (CY0-001) - 4 Domains | 1,053 |
+| C.10 CompTIA SecAI+ (CY0-001) - 4 Domains | 1,095 |
 | C.11 ISACA AAISM - 3 Domains | 972 |
 | C.12 Chapter-to-Certification Coverage Matrix | 441 |
+| C.13 The Wider AI Security and Governance Credential Landscape | 1,212 |
 ```
 
-### Appendix D: ABET Outcomes and Bloom's Taxonomy Mapping
+### Appendix D: ABET Outcomes, Bloom's Taxonomy, and Career Readiness Mapping
 
-*890 markdown words (1.8 pages); 0 code words.* {ref}`Table G.27 <tbl-appg-27>` breaks the prose down by section.
+*1,975 markdown words (4.0 pages); 0 code words.* {ref}`Table G.27 <tbl-appg-27>` breaks the prose down by section.
 
-```{table} Table G.27: Words by section, Appendix D: ABET Outcomes and Bloom's Taxonomy Mapping
+```{table} Table G.27: Words by section, Appendix D: ABET Outcomes, Bloom's Taxonomy, and Career Readiness Mapping
 :name: tbl-appg-27
 
 | Section | Words |
 |---|---:|
-| ABET Student Outcomes (computing programs, Criterion 3) | 140 |
-| Bloom's Revised Cognitive Taxonomy (lowest to highest order) | 133 |
-| Chapter Mapping | 416 |
-| Coverage Summary | 137 |
+| ABET Student Outcomes (computing programs, Criterion 3) | 277 |
+| Bloom's Revised Cognitive Taxonomy (lowest to highest order) | 152 |
+| NACE Career Readiness Competencies | 241 |
+| Chapter Mapping | 847 |
+| Coverage Summary | 228 |
+| References | 107 |
 ```
 
 ### Appendix E: Selected Works by the Author
 
-*1,839 markdown words (3.7 pages); 0 code words.* {ref}`Table G.28 <tbl-appg-28>` breaks the prose down by section.
+*1,942 markdown words (3.9 pages); 0 code words.* {ref}`Table G.28 <tbl-appg-28>` breaks the prose down by section.
 
 ```{table} Table G.28: Words by section, Appendix E: Selected Works by the Author
 :name: tbl-appg-28
@@ -1801,7 +1830,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Security Analytics, Monitoring, and Detection | 99 |
 | Networking, Wireless, and Packet Analysis | 163 |
 | Offensive Security, Social Engineering, and Capture the Flag | 179 |
-| Software, Systems, Data, and Governance | 362 |
+| Software, Systems, Data, and Governance | 465 |
 | Additional Notes, Talks, and Early Works (by topic) | 405 |
 ```
 
