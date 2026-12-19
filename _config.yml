@@ -67,7 +67,6 @@ parse:
     - html_admonition
     - html_image
     - linkify
-    - replacements
     - smartquotes
     - substitution
     - tasklist
@@ -82,6 +81,8 @@ sphinx:
     html_no_numfig: _ext/
   config:
     language: en
+    # Keep quotes and ellipses smart, but leave -- as typed: CLI flags, xn-- labels, SQL comments, STIX ids.
+    smartquotes_action: qe
     # Figures and tables carry chapter-based numbers written into their captions by
     # scripts/number_figures.py. sphinx_jupyterbook_latex turns numfig back on, so
     # _ext/html_no_numfig.py turns it off again for HTML builds, and
