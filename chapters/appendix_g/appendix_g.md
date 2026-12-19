@@ -31,7 +31,7 @@ Last generated: 2026-12-19.
 | Chapter 14: Incident Response | 16,812 | 2,657 | 33.6 |
 | Chapter 15: Malware Analysis | 52,057 | 1,939 | 104.1 |
 | Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 263,337 | 54,379 | 526.7 |
+| Chapter 17: Emerging Threats and Future Challenges | 265,175 | 54,900 | 530.4 |
 | Chapter 18: Privacy, Law, and Information Governance | 20,101 | 2,217 | 40.2 |
 | Chapter 19: Security Governance, Policy, and Culture | 23,537 | 1,393 | 47.1 |
 | Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
@@ -44,7 +44,7 @@ Last generated: 2026-12-19.
 | Appendix H: Capstone and Group Project Ideas | 3,000 | 0 | 6.0 |
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Course Materials and Sample Assignments | 2,513 | 0 | 5.0 |
-| **TOTAL** | **816,890** | **113,810** | **1634** |
+| **TOTAL** | **818,728** | **114,331** | **1637** |
 ```
 
 ## Detailed Word Count by Section
@@ -1294,15 +1294,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*263,337 markdown words (526.7 pages); 54,379 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*265,175 markdown words (530.4 pages); 54,900 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 3,642 |
-| Key Terms | 13,243 |
+| Learning Objectives | 3,684 |
+| Key Terms | 13,345 |
 | 17.1 Post-Quantum Cryptography | 56 |
 |     The Quantum Threat to Current Cryptography | 60 |
 |     NIST PQC Standardization | 332 |
@@ -1451,6 +1451,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Sampling Temperature and Decoding: A Security View | 3,175 |
 |     A Chatbot's Word Is the Company's Word: Liability, Enforced Limits, and Expected Variation | 1,041 |
 |     Adversarial Robustness and Jailbreaks: Attacks, Defenses, and Guardrail Models | 1,613 |
+|     FGSM, Gradient Masking, and the Accuracy-versus-Budget Curve | 1,341 |
 |     Best-of-N Jailbreaking: Volume, Temperature Zero, and the Controls That Cap It | 1,186 |
 |     A Guardrail Is One Layer: Measure It on Your Own Traffic, Defend Past It, and Assess the Joins | 1,048 |
 |     The AI Gateway: Rate Limits, Token Budgets, Input Caps, and Modality Limits in Front of Every Model Call | 1,617 |
@@ -1476,9 +1477,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Chapter Summary | 288 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
-| Review Questions (MCQ) | 25,890 |
+| Review Questions (MCQ) | 26,044 |
 | Lab Assignment | 360 |
-| References | 23,265 |
+| References | 23,464 |
 ```
 
 ### Chapter 18: Privacy, Law, and Information Governance
