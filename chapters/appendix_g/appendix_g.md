@@ -18,7 +18,7 @@ Last generated: 2026-12-19.
 | Chapter 1: Introduction to Cybersecurity | 30,529 | 3,057 | 61.1 |
 | Chapter 2: Cryptography | 96,722 | 19,115 | 193.4 |
 | Chapter 3: Networking and Network Attacks | 22,268 | 960 | 44.5 |
-| Chapter 4: Social Engineering and the Human Element | 22,759 | 3,549 | 45.5 |
+| Chapter 4: Social Engineering and the Human Element | 23,510 | 4,114 | 47.0 |
 | Chapter 5: Risk Management | 26,288 | 1,996 | 52.6 |
 | Chapter 6: Penetration Testing Methodology | 13,128 | 549 | 26.3 |
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 8,566 | 464 | 17.1 |
@@ -44,7 +44,7 @@ Last generated: 2026-12-19.
 | Appendix H: Capstone and Group Project Ideas | 3,000 | 0 | 6.0 |
 | Appendix I: Protocol Security Reference | 4,806 | 0 | 9.6 |
 | Appendix J: Course Materials and Sample Assignments | 2,513 | 0 | 5.0 |
-| **TOTAL** | **813,762** | **112,646** | **1628** |
+| **TOTAL** | **814,513** | **113,211** | **1629** |
 ```
 
 ## Detailed Word Count by Section
@@ -326,15 +326,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 4: Social Engineering and the Human Element
 
-*22,759 markdown words (45.5 pages); 3,549 code words.* {ref}`Table G.7 <tbl-appg-7>` breaks the prose down by section.
+*23,510 markdown words (47.0 pages); 4,114 code words.* {ref}`Table G.7 <tbl-appg-7>` breaks the prose down by section.
 
 ```{table} Table G.7: Words by section, Chapter 4: Social Engineering and the Human Element
 :name: tbl-appg-7
 
 | Section | Words |
 |---|---:|
-| Learning Objectives | 383 |
-| Key Terms | 968 |
+| Learning Objectives | 404 |
+| Key Terms | 1,000 |
 | 4.1 Why People Are the Weakest Link | 565 |
 | 4.2 The Psychology of Influence | 468 |
 | 4.3 The Social-Engineering Attack Lifecycle | 572 |
@@ -342,7 +342,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 4.5 Vectors and the Role of Open-Source Intelligence | 429 |
 | 4.6 Recognizing and Analyzing Phishing | 677 |
 |     Look-Alike Text: Homoglyphs, Confusable Characters, and Unicode Spoofing | 1,718 |
-|     Case Study: The Free MyChart Medicare Kit Email | 2,731 |
+|     Case Study: The Free MyChart Medicare Kit Email | 3,305 |
 |     Case Study: An Amazon Sign-In Alert Written in Look-Alike and Invisible Characters | 1,929 |
 |     Verify, Do Not Judge: Amazon's 2026 Scam Guidance and Out-of-Band Verification | 1,157 |
 | 4.7 Physical Security as Social Engineering's Partner | 523 |
@@ -355,13 +355,13 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Measuring and Sustaining the Human Firewall | 359 |
 | 4.10 Social Engineering in the Age of Artificial Intelligence | 636 |
 | 4.11 Deepfakes, Voice Cloning, and Synthetic Identities | 239 |
-| Chapter Summary | 297 |
+| Chapter Summary | 328 |
 | Why This Matters | 169 |
 | News in Focus: The 2020 Twitter Account Takeover | 185 |
-| Review Questions (MCQ) | 1,621 |
-|     Answer Key | 74 |
+| Review Questions (MCQ) | 1,698 |
+|     Answer Key | 76 |
 | Lab Assignment | 275 |
-| References | 1,518 |
+| References | 1,532 |
 ```
 
 ### Chapter 5: Risk Management
