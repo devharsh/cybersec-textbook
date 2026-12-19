@@ -17,7 +17,7 @@ DESC = ("Six numbered cards. Step 1, a lab you own, with an isolated network, sn
         "2 minutes. Step 3, detect, by finding the attack in the logs and asking whether an alert fired and on what "
         "evidence; a rule of 10 failures in 5 minutes fires at 13:00:27. Step 4, respond, by containing, checking "
         "what got in, and fixing the cause; the block lands 15 minutes later, but user17 was already in at "
-        "13:00:51, so detection is not prevention. Step 5, adapt the attack and retest, an arrow back to step 2: "
+        "13:00:51, so detection is not prevention. Step 5, adapt the attack and retest, an arrow back to step 2, where "
         "one account every 20 minutes keeps the 5-minute rule silent, while a rule of 10 accounts from one source "
         "in 24 hours alerts at 16:00:00, so rules are written from how the attack works. ")
 DESC6 = {
