@@ -601,6 +601,7 @@ CHAPTER_LITERAL = {
     ("17_emerging", "GLM"): "the name of a language model family from Zhipu AI, as listed by the FBI",
     ("17_emerging", "PentAGI"): "the name of an open-source agentic testing tool",
     ("17_emerging", "WSJ"): "part of an article title in a reference",
+    ("15_malware", "TDS"): "part of an article title in a reference (traffic distribution system)",
     ("17_emerging", "NBER"): "the name of a publisher, in a reference",
     ("17_emerging", "LeNet"): "the name of a neural network architecture, in a citation",
     ("09_exploitation", "Q19"): "a review question number",
