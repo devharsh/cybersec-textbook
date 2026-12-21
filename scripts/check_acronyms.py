@@ -606,6 +606,7 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q443"): "a review question number",
     ("17_emerging", "Q444"): "a review question number",
     ("17_emerging", "Q445"): "a review question number",
+    ("05_risk", "C20B"): "a document number of The Open Group, in a reference",
     ("17_emerging", "Q446"): "a review question number",
     ("17_emerging", "Q447"): "a review question number",
     ("17_emerging", "LAION"): "the name of a dataset publisher (LAION e.V.) and its datasets",
