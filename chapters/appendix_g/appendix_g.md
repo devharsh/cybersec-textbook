@@ -25,7 +25,7 @@ Last generated: 2026-12-22.
 | Chapter 8: Scanning and Enumeration | 17,268 | 3,008 | 34.5 |
 | Chapter 9: Exploitation and Post-Exploitation | 41,033 | 3,663 | 82.1 |
 | Chapter 10: Web Application Security | 35,757 | 6,335 | 71.5 |
-| Chapter 11: Network Defense and Hardening | 65,409 | 6,430 | 130.8 |
+| Chapter 11: Network Defense and Hardening | 65,414 | 6,430 | 130.8 |
 | Chapter 12: Intrusion Detection and Prevention Systems | 24,037 | 2,393 | 48.1 |
 | Chapter 13: Digital Forensics | 12,579 | 875 | 25.2 |
 | Chapter 14: Incident Response | 16,811 | 2,657 | 33.6 |
@@ -44,7 +44,7 @@ Last generated: 2026-12-22.
 | Appendix H: Capstone and Group Project Ideas | 3,000 | 0 | 6.0 |
 | Appendix I: Protocol Security Reference | 4,838 | 0 | 9.7 |
 | Appendix J: Course Materials and Sample Assignments | 2,590 | 0 | 5.2 |
-| **TOTAL** | **949,249** | **131,543** | **1898** |
+| **TOTAL** | **949,254** | **131,543** | **1899** |
 ```
 
 ## Detailed Word Count by Section
@@ -805,7 +805,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 11: Network Defense and Hardening
 
-*65,409 markdown words (130.8 pages); 6,430 code words.* {ref}`Table G.14 <tbl-appg-14>` breaks the prose down by section.
+*65,414 markdown words (130.8 pages); 6,430 code words.* {ref}`Table G.14 <tbl-appg-14>` breaks the prose down by section.
 
 ```{table} Table G.14: Words by section, Chapter 11: Network Defense and Hardening
 :name: tbl-appg-14
@@ -856,7 +856,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 11.13 Network Forensics in Defense | 159 |
 | 11.14 CVE Case Study: When the Firewall Is the Door (CVE-2024-3400) | 345 |
 | 11.15 Operating System and Host Hardening | 437 |
-|     From Checklist to Proof: Testing a Hardening Baseline | 1,039 |
+|     From Checklist to Proof: Testing a Hardening Baseline | 1,044 |
 |     Which Programs May Run: Allowlisting, and Knowing That Every Host Is Watched | 504 |
 |     Mobile Devices, Bring Your Own Device (BYOD), and the Hardware Root of Trust | 479 |
 |     A Lost Phone, Step by Step: Ownership Decides the Wipe | 626 |

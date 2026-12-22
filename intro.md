@@ -15,7 +15,7 @@ A free, open-source textbook that bridges rigorous theory and hands-on practice 
 City University of New York\
 ORCID: https://orcid.org/0000-0001-6374-7249
 
-*Last updated on 12/22/2026 at 18:47:05 EST*
+*Last updated on 12/22/2026 at 18:48:25 EST*
 
 ---
 
