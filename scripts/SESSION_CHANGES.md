@@ -835,3 +835,13 @@ practice questions with worked answers and a guided lab with answers. Examinatio
 
 Checks: every lab command was run and compared with its answer; amplification factors match CISA alert TA14-017A; RFC
 4765 status and date and the DIDS authors were checked against the sources; all scripts/check_*.py are clean.
+
+## 2026-12-22: computer security course materials, Chapters 4 and 15
+
+Chapter 4 gained spam and malspam with a filtering model. Chapter 15 gained worm growth arithmetic with code, a payload
+table, and a comparison of endpoint protection platforms, sandboxes, and endpoint detection and response. Chapter 4
+gained practice questions, and Chapter 15 gained practice questions and two guided labs, all with answers. Examinations
+are covered by topic only.
+
+Checks: every lab command was run and compared with its answer; the worm figures match Moore and colleagues (2003), and
+the macro figure matches Proofpoint (2022); all scripts/check_*.py are clean.
