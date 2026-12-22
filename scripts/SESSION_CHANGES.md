@@ -845,3 +845,13 @@ are covered by topic only.
 
 Checks: every lab command was run and compared with its answer; the worm figures match Moore and colleagues (2003), and
 the macro figure matches Proofpoint (2022); all scripts/check_*.py are clean.
+
+## 2026-12-22: computer security course materials, Chapters 9 and 10 (software security)
+
+Chapter 9 gained nonmalicious programming flaws, spatial and temporal memory safety with compiled C programs and
+AddressSanitizer output, and safe use of the shell, environment, and temporary files. Chapter 10 gained input handling at a
+trust boundary and context-aware output encoding. Both gained practice questions and a guided lab with answers.
+Examinations are covered by topic only.
+
+Checks: every code cell and every lab command was run; the C programs were compiled with gcc and their real output is
+stored; the CVSS arithmetic was recomputed; all scripts/check_*.py are clean.
