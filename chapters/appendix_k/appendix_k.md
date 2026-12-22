@@ -148,20 +148,20 @@ project.
 ```{table} Table J.5: Advanced Systems Security mapped to chapters
 :name: tbl-appk-systems-security
 
-| Weekly lecture | Book chapter(s) |
-|---|---|
-| Access controls and the identity-management life cycle | 11 |
-| Security concepts and asset management | 1, 5 |
-| Documenting and operating controls; change and patch management | 19, 11 |
-| Risk management | 5 |
-| Security assessment activities | 6, 8 |
-| Monitoring systems and security analytics | 12 |
-| Cryptography and key management | 2 |
-| Network and communications security | 3, 11 |
-| Endpoint device security: host-based intrusion detection systems (HIDS), TPM, and mobile device management | 11, 15 |
-| Cloud security | 17 |
-| Data-warehouse and big-data security | 10, 17 |
-| Software-defined networks, clustering, and virtualization | 17, 11 |
+| Weekly lecture | Book chapter(s) | Sections to start with |
+|---|---|---|
+| Access controls and the identity-management life cycle | 11 | 11.8, 11.10 |
+| Security concepts and asset management | 1, 5 | 1.2, 1.5, 5.4 (data lifecycle and sanitization) |
+| Documenting and operating controls; change and patch management | 19, 11 | 19.3, 19.10 (audit findings), 11.18 |
+| Risk management | 5 | 5.5 to 5.7, 5.9 (one system through the RMF), 5.10 (layers in numbers) |
+| Security assessment activities | 6, 8 | 8.3, 8.11 (credentialed scans), 8.15 |
+| Monitoring systems and security analytics | 12 | 12.3, 12.9, 12.11, 12.13 (SIEM sizing), 12.16 |
+| Cryptography and key management | 2 | 2.16 (key management) |
+| Network and communications security | 3, 11 | 3.5 (converged communications), 11.2, 11.3, 11.8 |
+| Endpoint device security: host-based intrusion detection systems (HIDS), TPM, and mobile device management | 11, 15 | 11.15 |
+| Cloud security | 17, 18 | 17.9, 18.2 (jurisdiction and contracts) |
+| Data-warehouse and big-data security | 10, 17 | 10.13, 17.14 |
+| Software-defined networks, clustering, and virtualization | 17, 11 | 11.17, 17.9, 17.15 |
 ```
 
 ## J.2 Sample Lecture Modules

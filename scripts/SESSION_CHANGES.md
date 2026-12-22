@@ -889,3 +889,44 @@ are covered by topic only. Permission strings that had lost dashes in the source
 
 Checks: every lab command was run as an ordinary user; the New York monitoring law was checked against the statute; all
 scripts/check_*.py are clean.
+
+## 2026-12-22: Advanced Systems Security topics merged into existing chapters
+
+The author asked that the topics behind the MAC 247 exams, assignments, labs, quizzes, and slides be covered in the
+book, in the existing chapters, without copying any question or answer key. Every topic was first checked against the
+current text; topics that were already covered well were left alone. New material went into subsections of existing
+sections, with new scenarios and new numbers. An automatic comparison of the new text with the course files (runs of
+eight or more shared words) finds one match, a standard OpenSCAP command line.
+
+What was added:
+
+- Chapter 3, Section 3.5: converged communications (SIP, RTP, SRTP, toll fraud, STIR, iSCSI, FCoE).
+- Chapter 5, Sections 5.4, 5.9, 5.10: data lifecycle and media sanitization (SP 800-88 Rev. 2), one system through the
+  RMF (FIPS 199, high-water mark, baselines, inheritance, ATO), and the math of layered controls.
+- Chapter 8, Sections 8.3 and 8.11: refused, dropped, and slow ports with scan-time math; credentialed scans.
+- Chapter 11, Sections 11.8, 11.9, 11.10, 11.15, 11.17, 11.18: access control outcomes and MAC bypass, RADIUS and
+  TACACS+ with BlastRADIUS, DDoS time to divert, identity proofing and assurance levels, biometric error math, proving a
+  baseline (OpenSCAP, sshd -T, nftables, ACLs, file integrity), allowlisting, osquery, lost phones, SDN
+  planes, NFV, clusters and availability math, and change control in detail.
+- Chapter 12, Sections 12.9, 12.11, 12.13, 12.16: monitoring kinds, sampling and mirror port loss, DNS hunting, SIEM
+  sizing, syslog priority, and continuous monitoring (SP 800-137).
+- Chapter 17, Sections 17.9, 17.14, 17.15: service and deployment models, IMDSv2, running virtual machines safely, data
+  warehouse access control, and Linux namespaces.
+- Chapter 18, Section 18.2: CLOUD Act, GDPR Article 48, e-Evidence Regulation, cloud contracts, EU Data Act, and
+  records of processing.
+- Chapter 19, Section 19.10: writing an audit finding.
+- Appendix I: TACACS+ over TLS 1.3 (RFC 9887) and VRRP version 3 (RFC 9568, which has no authentication) replace two
+  stale rows. Appendix J, Table J.5 now names the sections to start with.
+
+Verification: configuration output is from real runs in a lab container (OpenSCAP 1.3.9 with ComplianceAsCode 0.1.79,
+OpenSSH 9.6p1, nftables, PostgreSQL 16.15, osquery 5.19.0, unshare). The RADIUS code reproduces both values of the worked
+example in RFC 2865, section 7.1. Control counts were taken from the NIST OSCAL baselines, Release 5.2.0. NIST and RFC
+statements were checked in the documents themselves, CVE and KEV facts in the CVE and CISA records.
+
+Nine figures were added, with sources in scripts/figures/v2/net_defense_topics.py and security_topics.py. Adding tables moved the budget
+table of Chapter 19 from 19.8 to 19.9, and its plain-text mentions were updated.
+
+### Still left for you
+
+- RADIUS over TLS was waiting in the RFC Editor's queue; update the reference in Chapter 11 when the RFC number appears.
+- The EU ban on cloud switching charges starts January 12, 2027; Chapter 18 already gives that date.

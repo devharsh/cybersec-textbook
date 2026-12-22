@@ -207,8 +207,8 @@ Discussed mainly in Chapters 3, 9, 11, and 13.
 | SNMP (Simple Network Management Protocol) | RFC 1157 v1 (1990); RFC 3411-3418 v3 (2002) | 161, 162 (traps) UDP | Monitoring and managing network devices | Default community strings, info leak, amplification | SNMPv3 (authentication and privacy), ACLs, change defaults |
 | LDAP / LDAPS (Lightweight Directory Access Protocol) | RFC 4511 (2006) | 389, 636 (LDAPS) | Directory lookups and authentication | Anonymous bind, LDAP injection, sniffing | LDAPS/StartTLS, restricted binds, input validation |
 | Kerberos | RFC 4120 v5 (2005) | 88 | Ticket-based network authentication | Kerberoasting, AS-REP roasting, golden/silver tickets | Strong service-account passwords, AES, PKINIT, monitoring |
-| RADIUS (Remote Authentication Dial-In User Service) | RFC 2865 (2000) | 1812/1813 UDP (legacy 1645/1646) | AAA for network access | Shared-secret/MD5 weaknesses (Blast-RADIUS), sniffing | RADSEC (TLS), strong secrets, IPsec |
-| TACACS+ (Terminal Access Controller Access-Control System Plus) | RFC 8907 (2020) | 49 TCP | AAA for device administration | Weak body obfuscation, MITM | TLS transport (draft), strong key, management network |
+| RADIUS (Remote Authentication Dial-In User Service) | RFC 2865 (2000) | 1812/1813 UDP (legacy 1645/1646); 2083 TCP with TLS | AAA for network access | Shared-secret/MD5 weaknesses (Blast-RADIUS), sniffing | Required Message-Authenticator, RADSEC (TLS), strong secrets, IPsec |
+| TACACS+ (Terminal Access Controller Access-Control System Plus) | RFC 8907 (2020); RFC 9887 over TLS 1.3 (2025) | 49 TCP; 300 TCP with TLS | AAA for device administration | Weak body obfuscation, MITM | TLS 1.3 transport (RFC 9887), strong key, management network |
 | NTP (Network Time Protocol) | RFC 5905 v4 (2010) | 123 UDP | Time synchronization | Amplification DDoS (monlist), spoofing | NTPv4 hardening, NTS (RFC 8915), restrict queries |
 | syslog | RFC 5424 (2009) | 514 UDP (6514 TLS) | Event and log transport | Forged/spoofed logs, cleartext exposure | TLS (RFC 5425), source authentication, segmentation |
 | 802.1X / EAP (port access control; Extensible Authentication Protocol) | IEEE 802.1X-2020; EAP RFC 3748 (2004) | EAPOL (layer 2) | Port-based network access control | Rogue supplicant, EAP downgrade, bypass | EAP-TLS, MACsec, certificate-based auth |
@@ -250,7 +250,7 @@ Discussed mainly in Chapter 11.
 | RIP (Routing Information Protocol) | RFC 2453 v2 (1998) | 520 UDP | Legacy distance-vector routing | Route spoofing/poisoning | Authentication, prefer OSPF, disable |
 | STP (Spanning Tree Protocol) | IEEE 802.1D | n/a (layer-2 BPDUs) | Loop prevention in switched LANs | BPDU spoofing, root-bridge takeover | BPDU guard, root guard |
 | VLAN / 802.1Q | IEEE 802.1Q | n/a (layer-2 tag) | Network segmentation | VLAN hopping (double-tagging, switch spoofing) | Disable DTP, change native VLAN, VLAN pruning |
-| VRRP (Virtual Router Redundancy Protocol) | RFC 5798 (2010) | IP proto 112 | Default-gateway redundancy | Spoofed master takeover | Authentication, control-plane filtering |
+| VRRP (Virtual Router Redundancy Protocol) | RFC 9568 v3 (2024; replaces RFC 5798) | IP proto 112 | Default-gateway redundancy | Spoofed active-router takeover (version 3 has no authentication) | Drop protocol 112 at access ports, control-plane filtering |
 ```
 
 Discussed mainly in Chapters 3 and 11.
