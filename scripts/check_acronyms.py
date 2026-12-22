@@ -617,6 +617,8 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q453"): "a review question number",
     ("10_web_security", "Q42"): "a review question number",
     ("10_web_security", "Q43"): "a review question number",
+    ("10_web_security", "Q44"): "a review question number",
+    ("10_web_security", "Q45"): "a review question number",
     ("17_emerging", "LAION"): "the name of a dataset publisher (LAION e.V.) and its datasets",
     ("17_emerging", "JSONL"): "expanded in the text as JSON Lines; the initials do not match the letters",
     ("17_emerging", "CC3M"): "the name of a dataset (Conceptual Captions 3M)",
