@@ -8,13 +8,13 @@ PUB, PRIV = "#2e7d32", "#c0392b"
 f = Fig(1000, 400, "Asymmetric encryption: encrypt with the recipient's public key",
         "Bob makes a key pair and publishes the public key. Alice encrypts message m with Bob's public key into ciphertext c. "
         "c crosses the network, where Eve sees only c. Bob decrypts c with his private key, which never leaves him.")
-f.box(700, 58, 140, 44, "Gen (key pair)", step=1)
-f.arrow([(700, 82), (300, 82), (262, 228)], None, PUB, step=1)
+f.box(656, 58, 184, 44, "Gen (key pair)", step=1)
+f.arrow([(656, 82), (300, 82), (262, 228)], None, PUB, step=1)
 f.icon("key", 470, 82, 44, step=1); f.text(470, 62, "Bob's public key, published to anyone", 13, PUB, "bold", step=1)
 f.arrow([(800, 104), (760, 228)], None, PRIV, step=1)
 f.icon("key", 862, 150, 40, step=1); f.text(862, 186, "Bob's private key", 13, PRIV, "bold", step=1)
 f.text(862, 202, "never leaves Bob", 12, MUTED, step=1)
-f.badge(1, 690, 60)
+f.badge(1, 656, 58)
 f.icon("user2-phone", 78, 255, 96, "Alice", step=2)
 f.arrow([(130, 258), (196, 258)], "m", BLUE, step=2, size=16)
 f.box(200, 232, 110, 52, "Enc", step=2); f.badge(2, 200, 232, step=2)

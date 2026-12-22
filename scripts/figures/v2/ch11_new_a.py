@@ -129,6 +129,7 @@ for i, (x1, x2, layers) in enumerate([(140, 280, 3), (380, 510, 2), (610, 740, 1
     for k in range(layers):
         r.rect(x1 + k * 9, 120 + k * 9, x2 - x1 - k * 18, 60 - k * 18, "#ffffff" if k == 0 else "none", ["#8e44ad", "#2471a3", "#16a085"][k + (3 - layers)], 3, rx=14, step=i + 2)
     r.icon("envelope", (x1 + x2) / 2, 150, 26, step=i + 2)
+    r.badge(i + 2, (x1 + x2) / 2, 202, step=i + 2, pin=True)      # under its packet, in one row
 r.arrow([(840, 150), (960, 150)], "HTTPS still needed", ORANGE, step=5, size=12, width=2.4); r.badge(5, 900, 170, step=5, color=ORANGE)
 for i, (col, lab) in enumerate([("#8e44ad", "layer for the guard"), ("#2471a3", "layer for the middle"), ("#16a085", "layer for the exit")]):
     r.rect(180 + i * 250, 320, 30, 18, "none", col, 3, rx=9, step=6); r.text(220 + i * 250, 334, lab, 13, INK, anchor="start", step=6)

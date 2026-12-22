@@ -70,7 +70,7 @@ def draw(name):
     p.arrow([(348, 514), (376, 514)], None, INK, step=4)
     p.text(40, 592, "Two 128-byte messages, 6 bits apart, both hash to", 12.5, INK, anchor="start", step=4)
     p.text(40, 610, "79054025255fb1a26e4bc422aef54eb4; any common suffix keeps it.", 12.5, INK, anchor="start", step=4)
-    p.badge(3, 40, 466, step=3, color=RED)
+    p.badge(3, 324, 443, step=3, color=RED)
     p.badge(4, 560, 448, step=4, color=RED)
     tl = [(70, "2004", "Wang et al."), (190, "2007", "chosen prefix"), (310, "2008", "rogue CA"),
           (430, "2012", "Flame malware")]

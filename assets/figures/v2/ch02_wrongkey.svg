@@ -72,7 +72,7 @@
 <g class="st s3"><text x="710.0" y="352.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Clean rejection</text></g>
 <g class="st s3"><text x="710.0" y="372.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="start">authentication fails</text></g>
 <text x="500.0" y="428.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle" font-style="italic">Only authenticated encryption tells you the key or ciphertext is wrong; the other modes fail silently or leak.</text>
-<g class="st s1"><circle cx="306" cy="90" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="306.0" y="94.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
-<g class="st s2"><circle cx="306" cy="208" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="306.0" y="212.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
-<g class="st s3"><circle cx="306" cy="326" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="306.0" y="330.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s1"><circle cx="323.0" cy="107.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="323.0" y="111.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="323.0" cy="225.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="323.0" y="229.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="323.0" cy="343.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="323.0" y="347.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 </svg>

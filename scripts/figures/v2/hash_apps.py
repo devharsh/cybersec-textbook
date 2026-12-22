@@ -81,7 +81,7 @@ def draw(name):
         p.box(x, 402, 116, 36, f"mk{i}", step=4, kind="ok" if erased else "danger", size=13, style="bold")
         if i < 3:
             p.arrow([(x + 118, 346), (x + 148, 346)], None, PURPLE, step=4)
-    p.badge(4, 40, 326, step=4, color=PURPLE)
+    p.badge(4, 1140, 288, step=4, color=PURPLE)
     p.icon("attacker", 700, 346, 52, "Break-in", None, step=5, label_color=RED, label_size=13)
     p.arrow([(670, 346), (610, 346)], "steals ck3", RED, step=5, size=12)
     p.badge(5, 728, 312, step=5, color=RED)

@@ -29,8 +29,8 @@ for i, (d, lab, lev, ic, col) in enumerate(ev):
     j.raw(f'<line x1="{x(d)}" y1="{Y}" x2="{xx}" y2="{yy + (40 if lev > 0 else -40)}" stroke="#9aa5b1" stroke-width="1.6"/>', step=i + 1)
     j.circle(x(d), Y, 8, col, "#ffffff", 2, step=i + 1)
     j.rect(xx - 150, yy - 36, 300, 76, "#ffffff", col, 1.8, rx=8, step=i + 1)
-    j.icon(ic, xx - 125, yy + 2, 36, step=i + 1)
-    j.text(xx + 22, yy - 6, lab, 12, INK, "bold", step=i + 1); j.badge(i + 1, xx + 142, yy - 36, step=i + 1, color=col)
+    j.icon(ic, xx - 125, yy + 17, 30, step=i + 1)
+    j.text(xx + 22, yy - 6, lab, 12, INK, "bold", step=i + 1); j.badge(i + 1, xx - 150, yy - 36, step=i + 1, color=col)
 j.save(OUT + "ch14_japan_timeline_v2")
 
 # The six-phase lifecycle

@@ -216,7 +216,7 @@ for k in range(9):
 c.arrow([(548, 210), (666, 116)], None, RED, step=4, width=2.4); c.arrow([(548, 210), (666, 202)], None, RED, step=4, width=2.4)
 c.arrow([(548, 210), (666, 288)], None, RED, step=4, width=2.4)
 c.text(820, 370, "thousands of trusting customers", 15, RED, "bold", step=4)
-c.badge(1, 552, 80, step=1); c.badge(2, 456, 236, step=2); c.badge(3, 340, 340, step=3, color=RED); c.badge(4, 640, 80, step=4, color=RED)
+c.badge(1, 550, 90, step=1, pin=True); c.badge(2, 456, 236, step=2); c.badge(3, 340, 340, step=3, color=RED); c.badge(4, 640, 80, step=4, color=RED)
 ctl = ["vendor assessment: SOC 2, ISO/IEC 27001", "contract: security terms, right to audit", "SBOM: know every component",
        "verify update integrity and provenance", "harden and monitor the build pipeline", "monitor vendors over time"]
 c.rect(30, 400, 1040, 100, "#e8f5e9", GREEN, 1.6, rx=8, step=5); c.icon("shield", 66, 450, 44, step=5); c.badge(5, 30, 400, step=5)

@@ -84,7 +84,7 @@
 <g class="st s4"><text x="724.0" y="353.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="start">REJECT if changed</text></g>
 <text x="500.0" y="404.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle" font-style="italic">Gives authenticity, integrity, and non-repudiation: only Alice&#x27;s private key could have made s.</text>
 <g class="st s1"><circle cx="250" cy="128" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="250.0" y="132.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
-<g class="st s2"><circle cx="200" cy="232" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="200.0" y="236.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s2"><circle cx="217.0" cy="249.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="217.0" y="253.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
 <g class="st s3"><circle cx="395.0" cy="287.4" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="395.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
-<g class="st s4"><circle cx="690" cy="232" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="690.0" y="236.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s4"><circle cx="707.0" cy="249.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="707.0" y="253.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
 </svg>

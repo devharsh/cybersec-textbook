@@ -56,7 +56,7 @@
 <g class="st s3"><text x="850.0" y="354.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="start">each block is chained to</text></g>
 <g class="st s3"><text x="850.0" y="370.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="start">the one before it</text></g>
 <text x="550.0" y="540.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="normal" text-anchor="middle" font-style="italic">Never use ECB for data longer than one block; prefer an AEAD mode such as AES-GCM.</text>
-<g class="st s1"><circle cx="50" cy="150" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="50.0" y="154.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
-<g class="st s2"><circle cx="570" cy="60" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="570.0" y="64.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
-<g class="st s3"><circle cx="570" cy="290" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="570.0" y="294.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s1"><circle cx="67.0" cy="167.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="67.0" y="171.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="587.0" cy="77.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="587.0" y="81.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="587.0" cy="307.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="587.0" y="311.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 </svg>

@@ -71,7 +71,7 @@
 <g class="st s1"><path d="M122.0 160.0 L154.0 160.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s3"><path d="M926.0 160.0 L958.0 160.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
 <g class="st s3"><use href="#i-server" x="959.0" y="106.0" width="92" height="92"/><text x="1005.0" y="213.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Resource</text></g>
-<g class="st s1"><circle cx="174" cy="76" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="174.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
-<g class="st s2"><circle cx="429" cy="76" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="429.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
-<g class="st s3"><circle cx="684" cy="76" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="684.0" y="80.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s1"><circle cx="177.0" cy="81.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="177.0" y="85.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="432.0" cy="81.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="432.0" y="85.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="687.0" cy="81.0" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="687.0" y="85.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
 </svg>
