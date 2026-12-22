@@ -940,3 +940,13 @@ answers. Examinations are covered by topic only.
 
 Checks: the Digest code reproduces the test vector of RFC 7616; the CORS demonstration runs two local servers and stores
 their real output; every lab command was run; all scripts/check_*.py are clean.
+
+## 2026-12-22: computer security course materials, Chapter 10 (database security)
+
+Chapter 10 gained keys and constraints, database roles with views and stored procedures, SQL injection in numeric fields,
+inside procedures, and out of storage, the difference attack on averages, and database encryption, with four figures from
+the course slides, practice questions, and two guided labs with answers. Examinations are covered by topic only. The
+sample identification numbers in the lab were replaced with numbers that can never be issued.
+
+Checks: the role, procedure, and dynamic SQL examples were run on PostgreSQL 16 and the printed answers are its real
+output; every lab command was run; all scripts/check_*.py are clean.
