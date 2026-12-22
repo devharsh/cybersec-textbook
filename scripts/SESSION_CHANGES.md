@@ -811,3 +811,17 @@ card, and each card's recipe line names the operations, so no click reveals an e
 The paragraph in Section 16.14 that described the old Part 2 buttons now says both pages work
 the same way. All five evidence items were solved on the CyberChef 11.5.0 copy with only the
 operations the cards name, and all five answers pass the live page's Check button.
+
+## 2026-12-22: computer security course materials, Chapters 1, 2, and 11
+
+The author asked to bring the materials of a complete computer security course into the book, inside the existing
+chapters and in session order. Examinations are covered by topic only; no examination question is reproduced.
+
+Chapter 1 gained attack classes (active, passive, inside, outside) and policy, mechanism, and assurance. Chapter 2
+gained counting keys and storage encryption levels. Chapter 11 gained authorization models, a bank role-based access
+control case, an ATM case, biometrics at scale, and identity federation. Each chapter also gained practice questions
+with worked answers and a guided lab with answers.
+
+Checks: every lab command was run as an ordinary user and the printed outputs were compared with the answers; the new
+facts were checked against RFC 4949, NIST SP 800-111, and the original case-study papers. number_figures.py,
+check_empty_blocks.py, check_dollars.py, check_math.py, and check_acronyms.py are clean.
