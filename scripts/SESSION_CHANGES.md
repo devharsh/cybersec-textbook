@@ -825,3 +825,13 @@ with worked answers and a guided lab with answers.
 Checks: every lab command was run as an ordinary user and the printed outputs were compared with the answers; the new
 facts were checked against RFC 4949, NIST SP 800-111, and the original case-study papers. number_figures.py,
 check_empty_blocks.py, check_dollars.py, check_math.py, and check_acronyms.py are clean.
+
+## 2026-12-22: computer security course materials, Chapters 3 and 12
+
+Chapter 3 gained application-layer floods (HTTP, Slowloris, slow POST, Session Initiation Protocol, HTTP/2 Rapid Reset),
+backscatter and network telescopes, sizing calculations with code, and responding to a denial-of-service attack. Chapter
+12 gained the base-rate fallacy, distributed and hybrid intrusion detection, and the IDMEF and IDXP formats. Both gained
+practice questions with worked answers and a guided lab with answers. Examinations are covered by topic only.
+
+Checks: every lab command was run and compared with its answer; amplification factors match CISA alert TA14-017A; RFC
+4765 status and date and the DIDS authors were checked against the sources; all scripts/check_*.py are clean.
