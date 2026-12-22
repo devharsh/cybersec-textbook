@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 644" width="1180" height="644" role="img" aria-labelledby="t d"><title id="t">Ramanujan graphs in cryptography: a good place to walk, and what was built on it</title><desc id="d">Six numbered panels. Step 1, a real supersingular isogeny graph for p = 421, 35 curves with three neighbors each, and a highlighted walk of six steps from a start curve to an end curve. Step 2, Ramanujan means the best mixing a graph of this degree can have, 56 steps against 24,745 for a ring of the same size, and fast mixing is not hardness. Step 3, two hash functions from 2006, the one on LPS graphs broken in 2008 and the one on supersingular isogeny graphs with no efficient attack known. Step 4, SIDH and SIKE, broken in July 2022 through the extra points they publish. Step 5, SQIsign, in the third NIST signature round, with larger parameters since September 2026. Step 6, what to use now, ML-KEM, ML-DSA, and SLH-DSA.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}.s5{animation-delay:3.60s}.s6{animation-delay:4.50s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter>
+
+<linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5361"/><stop offset=".5" stop-color="#2b313a"/><stop offset="1" stop-color="#1c2027"/></linearGradient>
+<linearGradient id="g-steel-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#4a5361"/></linearGradient>
+<linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#b9c0c9"/></linearGradient>
+<linearGradient id="g-silver-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8dde3"/><stop offset="1" stop-color="#9aa3ae"/></linearGradient>
+<linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc3ff"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient>
+<linearGradient id="g-router" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6e8"/><stop offset="1" stop-color="#1f5f99"/></linearGradient>
+<linearGradient id="g-router-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4fc"/><stop offset="1" stop-color="#a9cdea"/></linearGradient>
+<linearGradient id="g-db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e99a6"/><stop offset=".45" stop-color="#e3e7eb"/><stop offset="1" stop-color="#7b8693"/></linearGradient>
+<linearGradient id="g-brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2774f"/><stop offset="1" stop-color="#b2472a"/></linearGradient>
+<linearGradient id="g-cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b8dcf5"/></linearGradient>
+<linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#e2b394"/></linearGradient>
+<linearGradient id="g-suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#1f2733"/></linearGradient>
+<linearGradient id="g-suit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5ea7"/><stop offset="1" stop-color="#46336b"/></linearGradient>
+<linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient>
+<linearGradient id="g-robot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef5"/><stop offset="1" stop-color="#9fb0c3"/></linearGradient>
+<linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d49a1f"/></linearGradient>
+<linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9ef"/></linearGradient>
+<linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd38b"/><stop offset="1" stop-color="#2e8b45"/></linearGradient>
+<linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+<radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-suit3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e86c1"/><stop offset="1" stop-color="#1b4f72"/></linearGradient>
+<symbol id="i-cross" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="url(#g-red)" stroke="#7f0000" stroke-width="2"/>
+<path d="M35 35 L65 65 M65 35 L35 65" stroke="#fff" stroke-width="9" stroke-linecap="round"/></symbol>
+<symbol id="i-lock" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M32 44 V30 a18 18 0 0 1 36 0 V44" fill="none" stroke="#7d8796" stroke-width="7"/>
+<rect x="22" y="42" width="56" height="44" rx="6" fill="url(#g-gold)" stroke="#a5760e" stroke-width="1.4"/>
+<circle cx="50" cy="60" r="6" fill="#5d4006"/><rect x="47.5" y="62" width="5" height="12" rx="2" fill="#5d4006"/>
+</symbol>
+<symbol id="i-certificate" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="12" y="16" width="76" height="56" rx="3" fill="url(#g-paper)" stroke="#6b7785" stroke-width="1.2"/>
+<rect x="17" y="21" width="66" height="46" rx="2" fill="none" stroke="#c9a227" stroke-width="1.4"/>
+<g stroke="#9aa6b3" stroke-width="2.2" stroke-linecap="round"><line x1="24" y1="32" x2="62" y2="32"/><line x1="24" y1="41" x2="56" y2="41"/><line x1="24" y1="50" x2="50" y2="50"/></g>
+<path d="M66 60 l-5 26 7 -5 7 5 -5 -26" fill="#c62828"/>
+<circle cx="70" cy="56" r="10" fill="url(#g-gold)" stroke="#a5760e" stroke-width="1.2"/>
+</symbol>
+<symbol id="i-shield" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M50 8 L84 20 V48 C84 70 68 84 50 92 C32 84 16 70 16 48 V20 Z" fill="url(#g-green)" stroke="#1b5e20" stroke-width="1.6"/>
+<path d="M36 50 L46 60 L66 38" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</symbol>
+</defs>
+<rect width="1180" height="644" fill="#ffffff"/>
+<text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">Ramanujan graphs in cryptography: a good place to walk, and what was built on it</text>
+<g class="st s1"><rect x="14.0" y="48.0" width="470.0" height="342.0" rx="12" fill="#f7f9fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s1"><text x="30.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="start">A walk on a real isogeny graph</text></g>
+<g class="st s1"><polygon points="458.0,238.1 415.8,212.1" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="458.0,238.1 387.8,234.1" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="56.3,176.8 110.2,119.3" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="56.3,176.8 40.0,214.3" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="56.3,176.8 93.5,235.6" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="91.4,191.9 166.7,141.3" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="91.4,191.9 56.7,236.3" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="91.4,191.9 93.5,235.6" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="110.2,119.3 165.8,120.4" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="110.2,119.3 208.0,92.0" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="166.7,141.3 214.3,156.4" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="166.7,141.3 252.8,100.0" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="165.8,120.4 254.0,140.8" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="165.8,120.4 144.5,160.4" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="214.3,156.4 303.3,171.3" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="214.3,156.4 144.5,160.4" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="40.0,214.3 56.7,236.3" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="40.0,214.3 130.3,229.6" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="56.7,236.3 138.2,253.6" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="281.6,217.4 253.6,191.9" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="281.6,217.4 303.3,171.3" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="281.6,217.4 239.8,261.8" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="253.6,191.9 254.0,140.8" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="253.6,191.9 230.6,233.0" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="303.3,171.3 382.3,145.3" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="254.0,140.8 338.5,138.2" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="260.7,294.0 250.3,314.0" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="260.7,294.0 175.8,289.8" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="260.7,294.0 323.4,251.6" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="250.3,314.0 175.8,289.8" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="250.3,314.0 318.0,281.6" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="144.5,160.4 129.5,208.1" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="138.2,253.6 129.5,208.1" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="138.2,253.6 239.8,261.8" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="130.3,229.6 129.5,208.1" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="130.3,229.6 230.6,233.0" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="175.8,289.8 93.5,235.6" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="309.6,111.1 356.8,105.3" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="309.6,111.1 366.5,168.1" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="309.6,111.1 208.0,92.0" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="356.8,105.3 424.1,151.7" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="356.8,105.3 252.8,100.0" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="366.5,168.1 387.8,234.1" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="366.5,168.1 338.5,138.2" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="424.1,151.7 415.8,212.1" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="424.1,151.7 382.3,145.3" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="252.8,100.0 208.0,92.0" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="415.8,212.1 323.4,251.6" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="387.8,234.1 318.0,281.6" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="323.4,251.6 230.6,233.0" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="318.0,281.6 239.8,261.8" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="338.5,138.2 382.3,145.3" fill="none" stroke="#b8c2cc" stroke-width="1.4" fill-opacity="1"/></g>
+<g class="st s1"><polygon points="458.0,238.1 387.8,234.1 366.5,168.1 338.5,138.2 382.3,145.3 303.3,171.3 281.6,217.4" fill="none" stroke="#1f4e9c" stroke-width="4" fill-opacity="1"/></g>
+<g class="st s1"><circle cx="458.0" cy="238.076" r="8" fill="#2e7d32" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="56.302" cy="176.804" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="91.414" cy="191.9" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="110.224" cy="119.306" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="166.654" cy="141.284" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="165.81799999999998" cy="120.416" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="214.30599999999998" cy="156.38" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="40.0" cy="214.322" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="56.72" cy="236.3" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="281.604" cy="217.43" r="8" fill="#c0392b" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="253.598" cy="191.9" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="303.34" cy="171.254" r="5.5" fill="#1f4e9c" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="254.016" cy="140.84" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="260.704" cy="294.02" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="250.254" cy="314.0" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="144.5" cy="160.376" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="138.23" cy="253.61599999999999" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="130.288" cy="229.64" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="129.452" cy="208.106" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="175.85" cy="289.802" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="93.50399999999999" cy="235.63400000000001" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="309.61" cy="111.092" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="356.844" cy="105.32" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="366.458" cy="168.14600000000002" r="5.5" fill="#1f4e9c" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="424.142" cy="151.71800000000002" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="252.762" cy="99.992" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="208.036" cy="92.0" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="415.782" cy="212.102" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="387.776" cy="234.08" r="5.5" fill="#1f4e9c" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="323.404" cy="251.618" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="317.97" cy="281.58799999999997" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="338.452" cy="138.176" r="5.5" fill="#1f4e9c" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="382.342" cy="145.28" r="5.5" fill="#1f4e9c" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="239.804" cy="261.83000000000004" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><circle cx="230.608" cy="232.97" r="5.5" fill="#7b8794" fill-opacity="1" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="st s1"><text x="30.0" y="342.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">35 supersingular curves for p = 421, three neighbors each</text></g>
+<g class="st s1"><text x="30.0" y="364.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Message bits pick the turns; the end point (red) is the hash</text></g>
+<g class="st s2"><rect x="498.0" y="48.0" width="326.0" height="342.0" rx="12" fill="#f1f8f1" fill-opacity="1" stroke="#2e7d32" stroke-width="2"/></g>
+<g class="st s2"><text x="514.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e7d32" font-weight="bold" text-anchor="start">What Ramanujan promises</text></g>
+<g class="st s2"><text x="514.0" y="104.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">The best mixing a graph with this</text></g>
+<g class="st s2"><text x="514.0" y="123.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">many neighbors can have</text></g>
+<g class="st s2"><text x="514.0" y="164.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">Steps until a walk looks random, 280 nodes</text></g>
+<g class="st s2"><rect x="514.0" y="176.0" width="6.0" height="24.0" rx="2" fill="#2e7d32" fill-opacity="1" stroke="#2e7d32" stroke-width="1"/></g>
+<g class="st s2"><text x="530.0" y="193.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">isogeny graph: 56</text></g>
+<g class="st s2"><rect x="514.0" y="212.0" width="294.0" height="24.0" rx="2" fill="#c9ced4" fill-opacity="1" stroke="#7b8794" stroke-width="1"/></g>
+<g class="st s2"><text x="524.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">ring: 24,745</text></g>
+<g class="st s2"><text x="514.0" y="276.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Named for a conjecture of Ramanujan</text></g>
+<g class="st s2"><text x="514.0" y="297.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">used in the proof; he did not</text></g>
+<g class="st s2"><text x="514.0" y="318.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">study these graphs</text></g>
+<g class="st s2"><text x="514.0" y="339.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start"></text></g>
+<g class="st s2"><text x="514.0" y="360.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Fast mixing is not hardness</text></g>
+<g class="st s3"><rect x="838.0" y="48.0" width="328.0" height="342.0" rx="12" fill="#fdf7ef" fill-opacity="1" stroke="#d9822b" stroke-width="2"/></g>
+<g class="st s3"><text x="854.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d9822b" font-weight="bold" text-anchor="start">Two hash functions, 2006</text></g>
+<g class="st s3"><use href="#i-cross" x="854.0" y="106.0" width="44" height="44"/></g>
+<g class="st s3"><text x="910.0" y="110.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">LPS graphs: Ramanujan too</text></g>
+<g class="st s3"><text x="910.0" y="130.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Collisions found in 2008,</text></g>
+<g class="st s3"><text x="910.0" y="150.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">preimages the same year</text></g>
+<g class="st s3"><use href="#i-lock" x="853.0" y="213.0" width="46" height="46"/></g>
+<g class="st s3"><text x="910.0" y="208.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Supersingular isogeny graphs:</text></g>
+<g class="st s3"><text x="910.0" y="228.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">no efficient attack known,</text></g>
+<g class="st s3"><text x="910.0" y="248.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">but the hash was never</text></g>
+<g class="st s3"><text x="910.0" y="268.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">standardized</text></g>
+<g class="st s3"><text x="854.0" y="330.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Same mixing, different algebra</text></g>
+<g class="st s3"><text x="854.0" y="351.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">The algebra decides the security</text></g>
+<g class="st s4"><rect x="14.0" y="404.0" width="376.0" height="226" rx="12" fill="#fdf3f2" fill-opacity="1" stroke="#c0392b" stroke-width="2"/></g>
+<g class="st s4"><text x="30.0" y="431.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-weight="bold" text-anchor="start">SIDH and SIKE, 2011 to 2022</text></g>
+<g class="st s4"><use href="#i-cross" x="32.0" y="458.0" width="48" height="48"/></g>
+<g class="st s4"><text x="94.0" y="460.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Two secret walks agree on a key</text></g>
+<g class="st s4"><text x="94.0" y="480.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Each side also published extra points</text></g>
+<g class="st s4"><text x="94.0" y="500.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">to make the walks fit together</text></g>
+<g class="st s4"><text x="30.0" y="546.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">July 2022: those points give the key away</text></g>
+<g class="st s4"><text x="30.0" y="568.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Ten minutes on one core, no quantum computer</text></g>
+<g class="st s4"><text x="30.0" y="590.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">SIKE had just reached NIST round 4</text></g>
+<g class="st s4"><text x="30.0" y="612.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">The path problem itself did not fall</text></g>
+<g class="st s5"><rect x="402.0" y="404.0" width="376.0" height="226" rx="12" fill="#f6f2fb" fill-opacity="1" stroke="#6a3d9a" stroke-width="2"/></g>
+<g class="st s5"><text x="418.0" y="431.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#6a3d9a" font-weight="bold" text-anchor="start">SQIsign, a signature candidate</text></g>
+<g class="st s5"><use href="#i-certificate" x="419.0" y="457.0" width="50" height="50"/></g>
+<g class="st s5"><text x="484.0" y="460.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Built without the points that broke SIKE</text></g>
+<g class="st s5"><text x="484.0" y="480.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">May 2026: NIST round 3, the only</text></g>
+<g class="st s5"><text x="484.0" y="500.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">isogeny scheme left</text></g>
+<g class="st s5"><text x="418.0" y="546.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">July 2026: a faster path attack,</text></g>
+<g class="st s5"><text x="418.0" y="568.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">from about p^(1/2) to p^(1/3) steps</text></g>
+<g class="st s5"><text x="418.0" y="590.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">September 2026: signature 148 to 200 bytes</text></g>
+<g class="st s5"><text x="418.0" y="612.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Still a candidate, not a standard</text></g>
+<g class="st s6"><rect x="790.0" y="404.0" width="376.0" height="226" rx="12" fill="#f4f7fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s6"><text x="806.0" y="431.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="start">What to use now</text></g>
+<g class="st s6"><use href="#i-shield" x="807.0" y="457.0" width="50" height="50"/></g>
+<g class="st s6"><text x="872.0" y="460.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Keys: ML-KEM</text></g>
+<g class="st s6"><text x="872.0" y="480.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Signatures: ML-DSA or SLH-DSA</text></g>
+<g class="st s6"><text x="872.0" y="500.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Pair a new key exchange with X25519</text></g>
+<g class="st s6"><text x="806.0" y="546.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Do not deploy SIDH or SIKE</text></g>
+<g class="st s6"><text x="806.0" y="568.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Keep SQIsign for research and tests</text></g>
+<g class="st s6"><text x="806.0" y="590.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Be ready to swap algorithms</text></g>
+<g class="st s6"><text x="806.0" y="612.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">A break in one family must not break all</text></g>
+<g class="st s1"><circle cx="462" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="462.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="802" cy="70" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="802.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="1144" cy="70" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="1144.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="368" cy="426" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="368.0" y="430.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="756" cy="426" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="756.0" y="430.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="1144" cy="426" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1144.0" y="430.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+</svg>

@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 660" width="1180" height="660" role="img" aria-labelledby="t d"><title id="t">The Diffie-Hellman family: who is given what, and what each problem protects</title><desc id="d">Six numbered panels. Step 1, two laptops exchange g^a and g^b and both compute g^ab while an eavesdropper sees the two public values. Step 2, three questions about them, find a, compute g^ab, and recognize g^ab, each easier to answer than the one before, so each needs a stronger assumption. Step 3, in the wrong group anyone recognizes g^ab 75 percent of the time, in a prime-order subgroup 50 percent. Step 4, squaring or inverting the exponent is as hard as CDH. Step 5, a pairing makes recognizing easy and computing stays hard, which gives BLS signatures and identity-based encryption. Step 6, extra powers and boxes that answer questions give the attacker more, and a box must return a hash.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}.s5{animation-delay:3.60s}.s6{animation-delay:4.50s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter><marker id="a-1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1f4e9c"/></marker>
+
+<linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5361"/><stop offset=".5" stop-color="#2b313a"/><stop offset="1" stop-color="#1c2027"/></linearGradient>
+<linearGradient id="g-steel-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#4a5361"/></linearGradient>
+<linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#b9c0c9"/></linearGradient>
+<linearGradient id="g-silver-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8dde3"/><stop offset="1" stop-color="#9aa3ae"/></linearGradient>
+<linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc3ff"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient>
+<linearGradient id="g-router" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6e8"/><stop offset="1" stop-color="#1f5f99"/></linearGradient>
+<linearGradient id="g-router-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4fc"/><stop offset="1" stop-color="#a9cdea"/></linearGradient>
+<linearGradient id="g-db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e99a6"/><stop offset=".45" stop-color="#e3e7eb"/><stop offset="1" stop-color="#7b8693"/></linearGradient>
+<linearGradient id="g-brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2774f"/><stop offset="1" stop-color="#b2472a"/></linearGradient>
+<linearGradient id="g-cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b8dcf5"/></linearGradient>
+<linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#e2b394"/></linearGradient>
+<linearGradient id="g-suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#1f2733"/></linearGradient>
+<linearGradient id="g-suit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5ea7"/><stop offset="1" stop-color="#46336b"/></linearGradient>
+<linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient>
+<linearGradient id="g-robot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef5"/><stop offset="1" stop-color="#9fb0c3"/></linearGradient>
+<linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d49a1f"/></linearGradient>
+<linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9ef"/></linearGradient>
+<linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd38b"/><stop offset="1" stop-color="#2e8b45"/></linearGradient>
+<linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+<radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-suit3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e86c1"/><stop offset="1" stop-color="#1b4f72"/></linearGradient>
+<symbol id="i-laptop" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="20" y="22" width="60" height="42" rx="3" fill="#2f353d" stroke="#14181d" stroke-width="1.2"/>
+<rect x="24" y="26" width="52" height="34" rx="1" fill="url(#g-screen)"/>
+<path d="M24 26 h52 v12 Q50 31 24 41 Z" fill="#fff" opacity=".18"/>
+<path d="M12 70 L20 64 H80 L88 70 Z" fill="url(#g-silver)" stroke="#5b6570" stroke-width="1"/>
+<rect x="12" y="70" width="76" height="5" rx="2" fill="#9aa3ae" stroke="#5b6570" stroke-width=".8"/>
+<rect x="42" y="66" width="16" height="2.4" rx="1" fill="#8892a0"/>
+</symbol>
+<symbol id="i-eye" viewBox="0 0 100 100">
+<path d="M8 50 C26 22 74 22 92 50 C74 78 26 78 8 50 Z" fill="url(#g-paper)" stroke="#2f6fae" stroke-width="3"/>
+<circle cx="50" cy="50" r="17" fill="url(#g-screen)" stroke="#0b4f9c" stroke-width="2"/>
+<circle cx="50" cy="50" r="7" fill="#0d1b2a"/><circle cx="44" cy="44" r="3.5" fill="#fff"/>
+</symbol>
+<symbol id="i-certificate" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="12" y="16" width="76" height="56" rx="3" fill="url(#g-paper)" stroke="#6b7785" stroke-width="1.2"/>
+<rect x="17" y="21" width="66" height="46" rx="2" fill="none" stroke="#c9a227" stroke-width="1.4"/>
+<g stroke="#9aa6b3" stroke-width="2.2" stroke-linecap="round"><line x1="24" y1="32" x2="62" y2="32"/><line x1="24" y1="41" x2="56" y2="41"/><line x1="24" y1="50" x2="50" y2="50"/></g>
+<path d="M66 60 l-5 26 7 -5 7 5 -5 -26" fill="#c62828"/>
+<circle cx="70" cy="56" r="10" fill="url(#g-gold)" stroke="#a5760e" stroke-width="1.2"/>
+</symbol>
+<symbol id="i-envelope" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="12" y="26" width="76" height="52" rx="3" fill="url(#g-paper)" stroke="#6b7785" stroke-width="1.4"/>
+<path d="M12 28 L50 56 L88 28" fill="none" stroke="#6b7785" stroke-width="1.6"/>
+</symbol>
+<symbol id="i-key" viewBox="0 0 100 100">
+<circle cx="32" cy="50" r="18" fill="url(#g-gold)" stroke="#a5760e" stroke-width="2"/>
+<circle cx="28" cy="50" r="6" fill="#fff8e1" stroke="#a5760e" stroke-width="1.5"/>
+<path d="M48 45 H90 V55 H84 V64 H76 V55 H70 V62 H62 V55 H48 Z" fill="url(#g-gold)" stroke="#a5760e" stroke-width="2"/>
+</symbol>
+<symbol id="i-server" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M28 16 L40 8 L72 8 L60 16 Z" fill="url(#g-steel-top)" stroke="#14181d" stroke-width="1"/>
+<path d="M60 16 L72 8 L72 82 L60 91 Z" fill="#1b1f25" stroke="#14181d" stroke-width="1"/>
+<rect x="28" y="16" width="32" height="75" rx="1.5" fill="url(#g-steel)" stroke="#14181d" stroke-width="1"/>
+<g fill="#59626f" stroke="#14181d" stroke-width=".6">
+<rect x="32" y="21" width="24" height="5" rx="1"/><rect x="32" y="28" width="24" height="5" rx="1"/>
+<rect x="32" y="35" width="24" height="5" rx="1"/><rect x="32" y="42" width="24" height="5" rx="1"/></g>
+<g fill="#8fd16a"><circle cx="53" cy="23.5" r="1"/><circle cx="53" cy="30.5" r="1"/><circle cx="53" cy="37.5" r="1"/></g>
+<g stroke="#3d4450" stroke-width="1"><line x1="32" y1="56" x2="56" y2="56"/><line x1="32" y1="60" x2="56" y2="60"/><line x1="32" y1="64" x2="56" y2="64"/></g>
+<circle cx="44" cy="80" r="3" fill="#2196f3" stroke="#0d47a1" stroke-width=".8"/>
+</symbol>
+</defs>
+<rect width="1180" height="660" fill="#ffffff"/>
+<text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">The Diffie-Hellman family: who is given what, and what each problem protects</text>
+<g class="st s1"><rect x="14.0" y="48.0" width="376.0" height="290.0" rx="12" fill="#f4f7fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s1"><text x="30.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="start">The exchange</text></g>
+<g class="st s1"><use href="#i-laptop" x="33.0" y="105.0" width="66" height="66"/><text x="66.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">Alice</text><text x="66.0" y="202.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">secret a</text></g>
+<g class="st s1"><use href="#i-laptop" x="305.0" y="105.0" width="66" height="66"/><text x="338.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">Bob</text><text x="338.0" y="202.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">secret b</text></g>
+<g class="st s1"><path d="M106.0 116.0 L298.0 116.0" fill="none" stroke="#1f4e9c" stroke-width="2.2" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/><text data-al="0" x="202.0" y="108.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f4e9c" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">g^a</text></g>
+<g class="st s1"><path d="M298.0 158.0 L106.0 158.0" fill="none" stroke="#1f4e9c" stroke-width="2.2" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/><text data-al="1" x="202.0" y="150.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f4e9c" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">g^b</text></g>
+<g class="st s1"><use href="#i-eye" x="179.0" y="201.0" width="46" height="46"/></g>
+<g class="st s1"><text x="202.0" y="266.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">the eavesdropper has g, g^a, and g^b</text></g>
+<g class="st s1"><text x="202.0" y="296.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">Both sides compute g^ab</text></g>
+<g class="st s1"><text x="202.0" y="318.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">Can the eavesdropper?</text></g>
+<g class="st s2"><rect x="402.0" y="48.0" width="376.0" height="290.0" rx="12" fill="#f6f2fb" fill-opacity="1" stroke="#6a3d9a" stroke-width="2"/></g>
+<g class="st s2"><text x="418.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#6a3d9a" font-weight="bold" text-anchor="start">Three questions</text></g>
+<g class="st s2"><rect x="420.0" y="98.0" width="330.0" height="40.0" rx="6" fill="#e6dcf3" fill-opacity="1" stroke="#6a3d9a" stroke-width="1.5"/></g>
+<g class="st s2"><text x="434.0" y="123.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#6a3d9a" font-weight="bold" text-anchor="start">DLP</text></g>
+<g class="st s2"><text x="480.0" y="123.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">find a</text></g>
+<g class="st s2"><rect x="420.0" y="154.0" width="250.0" height="40.0" rx="6" fill="#e6dcf3" fill-opacity="1" stroke="#6a3d9a" stroke-width="1.5"/></g>
+<g class="st s2"><text x="434.0" y="179.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#6a3d9a" font-weight="bold" text-anchor="start">CDH</text></g>
+<g class="st s2"><text x="480.0" y="179.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">compute g^ab</text></g>
+<g class="st s2"><rect x="420.0" y="210.0" width="170.0" height="40.0" rx="6" fill="#e6dcf3" fill-opacity="1" stroke="#6a3d9a" stroke-width="1.5"/></g>
+<g class="st s2"><text x="434.0" y="235.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#6a3d9a" font-weight="bold" text-anchor="start">DDH</text></g>
+<g class="st s2"><text x="480.0" y="235.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">recognize g^ab</text></g>
+<g class="st s2"><text x="420.0" y="284.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Shorter bar: easier for the attacker</text></g>
+<g class="st s2"><text x="420.0" y="304.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">An easier problem to solve needs</text></g>
+<g class="st s2"><text x="420.0" y="324.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">a stronger assumption to rely on</text></g>
+<g class="st s3"><rect x="790.0" y="48.0" width="376.0" height="290.0" rx="12" fill="#fdf3f2" fill-opacity="1" stroke="#c0392b" stroke-width="2"/></g>
+<g class="st s3"><text x="806.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-weight="bold" text-anchor="start">DDH fails in the wrong group</text></g>
+<g class="st s3"><text x="808.0" y="104.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Is this g^ab or a random value?</text></g>
+<g class="st s3"><text x="808.0" y="125.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Right answers in 20,000 tries:</text></g>
+<g class="st s3"><rect x="808.0" y="146.0" width="340.0" height="32.0" rx="4" fill="#ffffff" fill-opacity="1" stroke="#b8c2cc" stroke-width="1"/></g>
+<g class="st s3"><rect x="808.0" y="146.0" width="258.0" height="32.0" rx="4" fill="#f3c9c5" fill-opacity="1" stroke="#c0392b" stroke-width="1.5"/></g>
+<g class="st s3"><text x="820.0" y="167.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">all numbers: 75%</text></g>
+<g class="st s3"><rect x="808.0" y="196.0" width="340.0" height="32.0" rx="4" fill="#ffffff" fill-opacity="1" stroke="#b8c2cc" stroke-width="1"/></g>
+<g class="st s3"><rect x="808.0" y="196.0" width="172.0" height="32.0" rx="4" fill="#cfe6cf" fill-opacity="1" stroke="#2e7d32" stroke-width="1.5"/></g>
+<g class="st s3"><text x="820.0" y="217.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">prime subgroup: 50%</text></g>
+<g class="st s3"><text x="808.0" y="258.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Squares give it away: g^ab is a square</text></g>
+<g class="st s3"><text x="808.0" y="279.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">when g^a or g^b is one</text></g>
+<g class="st s3"><text x="808.0" y="300.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">CDH still looks hard in both groups</text></g>
+<g class="st s4"><rect x="14.0" y="352.0" width="376.0" height="294.0" rx="12" fill="#f1f8f1" fill-opacity="1" stroke="#2e7d32" stroke-width="2"/></g>
+<g class="st s4"><text x="30.0" y="379.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e7d32" font-weight="bold" text-anchor="start">Just as hard as CDH</text></g>
+<g class="st s4"><text x="32.0" y="408.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Square: from g^a, compute g^(a*a)</text></g>
+<g class="st s4"><text x="32.0" y="432.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Inverse: from g^a, compute g^(1/a)</text></g>
+<g class="st s4"><text x="32.0" y="456.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start"></text></g>
+<g class="st s4"><text x="32.0" y="480.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">A box for either one computes g^ab,</text></g>
+<g class="st s4"><text x="32.0" y="504.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">and a CDH box computes both</text></g>
+<g class="st s4"><text x="32.0" y="528.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start"></text></g>
+<g class="st s4"><text x="32.0" y="552.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">(a + b)^2 - a^2 - b^2 = 2ab</text></g>
+<g class="st s4"><text x="32.0" y="576.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start"></text></g>
+<g class="st s4"><text x="32.0" y="600.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Three calls to the box are enough</text></g>
+<g class="st s5"><rect x="402.0" y="352.0" width="376.0" height="294.0" rx="12" fill="#fdf7ef" fill-opacity="1" stroke="#d9822b" stroke-width="2"/></g>
+<g class="st s5"><text x="418.0" y="379.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d9822b" font-weight="bold" text-anchor="start">Pairings: a gap opens</text></g>
+<g class="st s5"><text x="420.0" y="408.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">e(g^a, g^b) = e(g, g)^ab</text></g>
+<g class="st s5"><text x="420.0" y="430.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Recognizing g^ab becomes easy,</text></g>
+<g class="st s5"><text x="420.0" y="452.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">computing it stays hard</text></g>
+<g class="st s5"><use href="#i-certificate" x="423.0" y="485.0" width="46" height="46"/></g>
+<g class="st s5"><text x="484.0" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Gap: BLS signatures</text></g>
+<g class="st s5"><text x="484.0" y="516.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">anyone checks, only the key signs</text></g>
+<g class="st s5"><use href="#i-envelope" x="423.0" y="555.0" width="46" height="46"/></g>
+<g class="st s5"><text x="484.0" y="566.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Bilinear: identity-based encryption</text></g>
+<g class="st s5"><text x="484.0" y="586.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">an email address is the public key</text></g>
+<g class="st s5"><text x="420.0" y="630.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Today&#x27;s curves use two groups, G1 and G2</text></g>
+<g class="st s6"><rect x="790.0" y="352.0" width="376.0" height="294.0" rx="12" fill="#f4f7fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s6"><text x="806.0" y="379.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="start">Extra help for the attacker</text></g>
+<g class="st s6"><use href="#i-key" x="812.0" y="406.0" width="44" height="44"/></g>
+<g class="st s6"><text x="872.0" y="408.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">q-strong: many powers of the secret</text></g>
+<g class="st s6"><text x="872.0" y="429.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">g^x, g^(x^2), and so on</text></g>
+<g class="st s6"><text x="872.0" y="450.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Costs some security margin</text></g>
+<g class="st s6"><use href="#i-server" x="810.0" y="504.0" width="48" height="48"/></g>
+<g class="st s6"><text x="872.0" y="498.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Oracle: a server answers questions</text></g>
+<g class="st s6"><text x="872.0" y="519.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Raw answers h^a: broken in one call</text></g>
+<g class="st s6"><text x="872.0" y="540.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Hashed answers: this is the version</text></g>
+<g class="st s6"><text x="872.0" y="561.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">that proofs for TLS build on</text></g>
+<g class="st s6"><text x="808.0" y="606.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">More help means a stronger assumption</text></g>
+<g class="st s6"><text x="808.0" y="627.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">and less evidence behind it</text></g>
+<g class="st s1"><circle cx="368" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="368.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="756" cy="70" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="756.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="1144" cy="70" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="1144.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="368" cy="374" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="368.0" y="378.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="756" cy="374" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="756.0" y="378.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="1144" cy="374" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1144.0" y="378.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+</svg>
