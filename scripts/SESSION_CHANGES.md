@@ -855,3 +855,27 @@ Examinations are covered by topic only.
 
 Checks: every code cell and every lab command was run; the C programs were compiled with gcc and their real output is
 stored; the CVSS arithmetic was recomputed; all scripts/check_*.py are clean.
+
+## 2026-12-22: reverse engineering topics merged into Chapters 15 and 12
+
+The author asked to cover the topics of a course in software reverse engineering inside the existing chapters, with no
+new chapters and without printing examination questions. A first version had printed the midterm and final as a
+separate Chapter 21 (commit c398435); it was removed the same day (commit c77dd41).
+
+Each examination topic was checked against the book, and the gaps were filled where they belong, with new examples
+that share no data with the examinations: 15.20 (a YARA recipe with a file-type gate and wide strings), 15.27 (code
+that runs before main), 15.31 (from observation to finding), 15.32 (from displacement to vtable slot), 15.34 (stable
+and volatile indicators, fast flux, jitter arithmetic, and a tested Snort 3 rule), 15.36 (the verdict ledger, the
+context window budget, and the disclosure sentence), 15.37 (address to file offset, image base under ASLR, and
+recording a patch), 15.40 (linear sweep and recursive descent), and 12.7 (Snort 3 syntax). Seven key terms and one
+learning objective were added to Chapter 15.
+
+Two errors in the book were fixed. YARA recipe 3 in Section 15.20 called math.entropy without importing the math
+module, so it did not compile. The Snort rule in Section 12.7 uses Snort 2 modifiers, which Snort 3 rejects; the text
+now says so and gives the Snort 3 form.
+
+Checks: the rules were extracted from the chapters as printed and run. The Snort 3 rule in 15.34 alerts on two of five
+sessions in a synthetic capture, the rule in 12.7 loads, and all five YARA recipes compile, with recipe 5 matching one
+of three test files. The listings come from small programs compiled for this purpose (GCC and MinGW), and the bytes at
+the computed file offset match the disassembly. The repository checks are clean and jupyter-book builds with no
+warnings.
