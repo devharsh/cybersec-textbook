@@ -95,6 +95,65 @@ def embeddings():
     p.save(OUT + "bk_dl2_embeddings")
 
 
+def rnn():
+    p = Fig(1180, 610, "Recurrent neural networks: one set of weights carried across time",
+            "Six numbered cards. Step 1, a recurrent unit takes the current input X t and the previous hidden state H t "
+            "minus 1 and produces the output O t and the new hidden state H t, with the same weights at every step. "
+            "Step 2, order matters: dog bites man and man bites dog have the same bag of words but different final RNN "
+            "states. Step 3, inputs and outputs combine as one to many, many to one, or many to many, as in captioning, "
+            "sentiment, translation, and tagging. Step 4, training runs backpropagation through time, and long "
+            "sequences make gradients vanish or explode and make training slow and sequential. Step 5, gated units "
+            "help: the LSTM of 1997 has input and output gates and a separate cell state, with a forget gate "
+            "added in 2000, and the later GRU of 2014 has reset and update gates and no separate cell state. Step 6, the course's sentiment model "
+            "pads reviews to 50 tokens, looks up frozen 300-dimensional GloVe vectors, runs a two-layer RNN with "
+            "88,064 weights, and classifies from the last time step.")
+    six(p, [BLUE, BLUE, BLUE, RED, GREEN, PURPLE], ["nodes", "gear", "document", "warning", "lock", "chip"],
+        ["A recurrent unit", "Order matters", "Input and output shapes", "Training troubles", "Gated units",
+         "The course's model"],
+        [["Inputs: X(t) and H(t-1)", "Outputs: O(t) and H(t)", "Same weights at every step",
+          "Stack layers for depth", "", "*A memory of the sequence"],
+         ["dog bites man and", "man bites dog: same bag", "of words, different final",
+          "RNN states (distance 2.39)", "", "*Sequence, not a set"],
+         ["One to many: captioning", "Many to one: sentiment", "Many to many: translation",
+          "(encoder-decoder) and", "tagging each token", "*Pick the pattern"],
+         ["Backpropagation through time", "Gradients vanish or explode", "over long sequences",
+          "Steps run one after another,", "so training is slow", "*Early words fade"],
+         ["LSTM (1997): input and output", "gates, cell state; forget", "gate added in 2000",
+          "GRU (2014): reset and", "update gates, no cell state", "*Gates protect memory"],
+         ["Pad reviews to 50 tokens", "Frozen 300-d GloVe vectors", "Two-layer RNN: 88,064",
+          "weights, hidden size 128", "Classify the last step", "*Sentiment from reviews"]])
+    p.save(OUT + "bk_dl2_rnn")
+
+
+def transformer():
+    p = Fig(1180, 610, "From encoder-decoder RNNs to attention and transformers",
+            "Six numbered cards. Step 1, sequence to sequence models map an input sequence to an output sequence of "
+            "another length, as in translation and summarization. Step 2, an RNN encoder squeezes the input into one "
+            "fixed-length context vector, a bottleneck for long sentences. Step 3, attention, from Bahdanau, Cho, and "
+            "Bengio in 2014, lets the decoder weigh every encoder state at each output step. Step 4, self-attention "
+            "turns each token into a query, key, and value, scores every pair by the dot product divided by the square "
+            "root of the key size, and mixes the values with softmax weights. Step 5, attention alone ignores order: "
+            "shuffling the tokens only shuffles the outputs, so the 2017 transformer adds positional encodings to the "
+            "embeddings, keeping the width, rather than concatenating them. Step 6, BERT is an encoder-only "
+            "transformer pretrained by masking words, and Lab 5 fine-tunes DistilBERT, 40 percent smaller and 60 "
+            "percent faster, training 592,130 classifier weights while the encoder stays frozen.")
+    six(p, [BLUE, RED, BLUE, PURPLE, PURPLE, GREEN], ["document", "warning", "search", "nodes", "checklist", "cloud"],
+        ["Sequence to sequence", "The bottleneck", "Attention", "Self-attention", "Positions", "BERT and Lab 5"],
+        [["Input and output sequences", "of different lengths", "Translation, summaries,",
+          "speech recognition", "", "*Encoder, then decoder"],
+         ["An RNN encoder squeezes the", "whole input into one", "fixed-length context vector",
+          "Long sentences lose detail", "", "*One vector is too small"],
+         ["Bahdanau, Cho, Bengio, 2014", "The decoder weighs every", "encoder state at each step",
+          "Weights show what it reads", "", "*Look back at the input"],
+         ["Query, key, value per token", "Score = Q K / sqrt(d)", "Softmax, then mix the values",
+          "Many heads in parallel", "", "*Every token sees all"],
+         ["Shuffle tokens: outputs only", "shuffle; order is invisible", "Transformer (2017) adds",
+          "positional encodings: width", "stays 8, concatenating gives 16", "*Add, not concatenate"],
+         ["BERT: encoder-only, masked", "words; DistilBERT: 40% smaller,", "60% faster", "Lab 5 trains 592,130",
+          "classifier weights only", "*Pretrain, then adapt"]])
+    p.save(OUT + "bk_dl2_transformer")
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
-    nlp(); processing(); embeddings(); print("ok")
+    nlp(); processing(); embeddings(); rnn(); transformer(); print("ok")
