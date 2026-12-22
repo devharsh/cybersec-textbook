@@ -145,6 +145,69 @@ def descent():
     p.save(OUT + "bk_ml2_gradient_descent")
 
 
+def tuning():
+    p = Fig(1180, 610, "Hyperparameter tuning: choosing settings on validation data, testing once",
+            "Six numbered cards. Step 1, parameters such as weights are learned in training, while hyperparameters "
+            "such as max_depth, the learning rate, or alpha are set before training and change the model, its "
+            "training time, and its cost. Step 2, split the data: a training set to fit, a validation set to choose "
+            "hyperparameters, and a test set used once at the end, because the validation score is biased by the "
+            "choice. Step 3, k-fold cross-validation with k equal to 5 trains five times, each time validating on a "
+            "different fold, and averages the scores. Step 4, grid search tries every combination: 5 depths times 5 "
+            "leaf sizes is 25 settings and 125 fits with 5 folds; the best scored 0.868 in cross-validation and 0.857 "
+            "on the test set. Step 5, randomized search samples a fixed number of settings, here 7 draws and 35 fits, "
+            "and scored 0.865 and 0.852; integer ranges use randint, and the slide's uniform(15, 35, 5) raises a "
+            "TypeError. Step 6, Bayesian search uses past results to pick the next setting, balancing exploration and "
+            "exploitation; SageMaker AI automatic model tuning offers Bayesian, Hyperband, random, and grid "
+            "strategies, and the original scikit-optimize repository was archived in 2024.")
+    six(p, [BLUE, BLUE, BLUE, BLUE, BLUE, PURPLE], ["gear", "database", "nodes", "checklist", "search", "cloud"],
+        ["Settings, not weights", "Three splits", "k-fold validation", "Grid search", "Randomized search",
+         "Bayesian search"],
+        [["Parameters: learned weights", "Hyperparameters: set before", "training: max_depth, rate, alpha",
+          "They change accuracy, time,", "and compute cost", "*Tune what you set"],
+         ["Training: fit the model", "Validation: choose settings", "Test: once, at the end",
+          "The validation score is biased", "by the choice it made", "*Keep the test set unseen"],
+         ["Split training data in k = 5", "Train on 4 folds, validate on 1", "Repeat with each fold",
+          "Average the 5 scores", "", "*Every row validates once"],
+         ["Every combination: 5 depths", "x 5 leaf sizes = 25 settings", "x 5 folds = 125 fits",
+          "Best: CV 0.868, test 0.857", "Cost grows with each dimension", "*Exhaustive, not smart"],
+         ["7 random settings = 35 fits", "Best: CV 0.865, test 0.852", "Integers: randint(15, 36)",
+          "uniform(15, 35, 5) raises", "a TypeError", "*Cheaper, nearly as good"],
+         ["Learns from past results", "Explore new regions, exploit", "promising ones", "SageMaker AI: Bayesian,",
+          "Hyperband, random, grid", "*Smarter, partly parallel"]])
+    p.save(OUT + "bk_ml2_tuning")
+
+
+def ensembles():
+    p = Fig(1180, 610, "Ensembles: bagging, random forests, boosting, and stacking",
+            "Six numbered cards. Step 1, an ensemble combines the predictions of many models; one deep decision tree "
+            "scores 1.000 on its training data and 0.838 on the test set. Step 2, bootstrap sampling draws rows with "
+            "replacement, so each sample repeats some rows and leaves out others, about 37 percent of them on "
+            "average. Step 3, bagging trains one tree per bootstrap sample and takes a vote, which lowers variance: "
+            "10 trees score 0.877 on the test set. Step 4, a random forest also picks a random subset of features at "
+            "every split, the square root of the number of features for classification by default; 100 trees score "
+            "0.890. Step 5, boosting adds shallow trees one at a time, each fitted to the errors left by the trees "
+            "before it, which lowers bias: on a curve, the mean squared error falls from 0.281 after 1 tree to 0.044 "
+            "after 5 and 0.006 after 50; gradient boosting scores 0.878 and histogram-based boosting 0.892. Step 6, "
+            "stacking trains a final model on the cross-validated predictions of different base models, here a "
+            "random forest and gradient boosting under a logistic regression, scoring 0.883; AutoGluon stacks "
+            "several layers.")
+    six(p, [BLUE, BLUE, GREEN, GREEN, PURPLE, RED], ["nodes", "database", "checklist", "gear", "check", "robot"],
+        ["Many models, one answer", "Bootstrap samples", "Bagging", "Random forest", "Boosting", "Stacking"],
+        [["Combine many predictions", "One deep tree: train 1.000,", "test 0.838: high variance",
+          "Ensembles cost more compute", "and are harder to explain", "*Average out instability"],
+         ["Draw rows with replacement", "Some rows repeat, about 37%", "are left out of each sample",
+          "Each model sees different data", "", "*Diversity from resampling"],
+         ["One tree per bootstrap sample", "Vote or average the answers", "Lowers variance, not bias",
+          "10 trees: test 0.877", "", "*Parallel and independent"],
+         ["Bagged trees, plus a random", "feature subset at every split", "Default: sqrt(features)",
+          "for classification", "100 trees: test 0.890", "*Decorrelated trees"],
+         ["Shallow trees, one at a time,", "each fits the remaining error", "Curve MSE: 0.281, 0.044, 0.006",
+          "after 1, 5, and 50 trees", "Boosting 0.878, histogram 0.892", "*Lowers bias, sequential"],
+         ["Different base models", "A final model learns from their", "cross-validated predictions",
+          "Forest + boosting: test 0.883", "AutoGluon stacks layers", "*Combine different strengths"]])
+    p.save(OUT + "bk_ml2_ensembles")
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
-    eda(); features(); trees(); descent(); print("ok")
+    eda(); features(); trees(); descent(); tuning(); ensembles(); print("ok")
