@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 640" width="1180" height="640" role="img" aria-labelledby="t d"><title id="t">Five tools, five views: CASB, SSPM, DSPM, CSPM, and DLP around the same data</title><desc id="d">A network diagram with five numbered tools. Step 1, a CASB sits between users and cloud apps: a laptop&#x27;s traffic passes through it on the way to approved SaaS apps and to an unapproved AI app; its proxy modes act in real time and its API mode acts after the event. Step 2, SSPM connects to the admin side of the approved SaaS apps and checks settings and third-party OAuth grants; a vendor app reaches the SaaS app with its own token and never crosses the proxy. Step 3, DSPM looks inside the data stores, a database, a storage bucket, and a forgotten copy, to find what is sensitive and who can reach it; in the demo the forgotten copy with 42 grants and 3 in use ranks first. Step 4, CSPM checks the configuration of the cloud accounts that hold those stores; in the demo it ranks a public bucket of web images first. Step 5, DLP rules use the labels to warn or block when sensitive data is at rest, in use, or in motion.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}.s5{animation-delay:3.60s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter><marker id="a-1f4e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1f4e9c"/></marker><marker id="a-2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#2e7d32"/></marker><marker id="a-6a3d9a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#6a3d9a"/></marker><marker id="a-c0392b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#c0392b"/></marker><marker id="a-d9822b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#d9822b"/></marker>
+
+<linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5361"/><stop offset=".5" stop-color="#2b313a"/><stop offset="1" stop-color="#1c2027"/></linearGradient>
+<linearGradient id="g-steel-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#4a5361"/></linearGradient>
+<linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#b9c0c9"/></linearGradient>
+<linearGradient id="g-silver-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8dde3"/><stop offset="1" stop-color="#9aa3ae"/></linearGradient>
+<linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc3ff"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient>
+<linearGradient id="g-router" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6e8"/><stop offset="1" stop-color="#1f5f99"/></linearGradient>
+<linearGradient id="g-router-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4fc"/><stop offset="1" stop-color="#a9cdea"/></linearGradient>
+<linearGradient id="g-db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e99a6"/><stop offset=".45" stop-color="#e3e7eb"/><stop offset="1" stop-color="#7b8693"/></linearGradient>
+<linearGradient id="g-brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2774f"/><stop offset="1" stop-color="#b2472a"/></linearGradient>
+<linearGradient id="g-cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b8dcf5"/></linearGradient>
+<linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#e2b394"/></linearGradient>
+<linearGradient id="g-suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#1f2733"/></linearGradient>
+<linearGradient id="g-suit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5ea7"/><stop offset="1" stop-color="#46336b"/></linearGradient>
+<linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient>
+<linearGradient id="g-robot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef5"/><stop offset="1" stop-color="#9fb0c3"/></linearGradient>
+<linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d49a1f"/></linearGradient>
+<linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9ef"/></linearGradient>
+<linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd38b"/><stop offset="1" stop-color="#2e8b45"/></linearGradient>
+<linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+<radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-suit3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e86c1"/><stop offset="1" stop-color="#1b4f72"/></linearGradient>
+<symbol id="i-user-laptop" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M18 94 C18 66 32 58 50 58 C68 58 82 66 82 94 Z" fill="url(#g-suit)" stroke="#11161c" stroke-width="1"/>
+<path d="M44 58 L50 70 L56 58 Z" fill="#fff"/><path d="M48.5 60 L51.5 60 L52.5 76 L50 80 L47.5 76 Z" fill="#c62828"/>
+<rect x="45" y="48" width="10" height="11" fill="url(#g-skin)"/>
+<ellipse cx="50" cy="34" rx="15" ry="17" fill="url(#g-skin)" stroke="#c89273" stroke-width=".8"/>
+<path d="M35 28 C34 14 66 12 66 28 C62 22 52 20 44 22 C40 23 37 25 35 28 Z" fill="#3b2a20"/><path d="M58 78 L88 70 L92 88 L62 94 Z" fill="#2f353d"/><path d="M60.5 79.5 L86 73 L89 86 L63 92 Z" fill="url(#g-screen)"/></symbol>
+<symbol id="i-robot" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<line x1="50" y1="8" x2="50" y2="18" stroke="#5b6b7d" stroke-width="2.5"/><circle cx="50" cy="7" r="4" fill="#ff9800" stroke="#e65100"/>
+<rect x="24" y="18" width="52" height="40" rx="11" fill="url(#g-robot)" stroke="#4d5d70" stroke-width="1.4"/>
+<rect x="31" y="27" width="38" height="20" rx="7" fill="#183247"/>
+<circle cx="42" cy="37" r="4" fill="#4dd0e1"/><circle cx="58" cy="37" r="4" fill="#4dd0e1"/>
+<rect x="18" y="32" width="6" height="12" rx="2" fill="#7d8ea2"/><rect x="76" y="32" width="6" height="12" rx="2" fill="#7d8ea2"/>
+<path d="M30 92 V70 a8 8 0 0 1 8 -8 h24 a8 8 0 0 1 8 8 V92 Z" fill="url(#g-robot)" stroke="#4d5d70" stroke-width="1.4"/>
+<rect x="40" y="70" width="20" height="10" rx="2" fill="#183247"/><circle cx="45" cy="75" r="1.8" fill="#8fd16a"/><circle cx="55" cy="75" r="1.8" fill="#ff7043"/>
+</symbol>
+<symbol id="i-firewall" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="14" y="26" width="72" height="62" rx="2" fill="url(#g-brick)" stroke="#7a2e18" stroke-width="1.2"/>
+<g stroke="#f6d3c4" stroke-width="2.2" fill="none">
+<path d="M14 41 H86 M14 57 H86 M14 73 H86"/>
+<path d="M38 26 V41 M62 26 V41 M26 41 V57 M50 41 V57 M74 41 V57 M38 57 V73 M62 57 V73 M26 73 V88 M50 73 V88 M74 73 V88"/></g>
+<path d="M50 4 C58 14 66 16 62 26 H38 C34 18 44 14 50 4 Z" fill="#ffb300" stroke="#e65100" stroke-width="1"/>
+<path d="M50 12 C55 18 57 21 55 26 H45 C43 21 47 18 50 12 Z" fill="#fff176"/>
+</symbol>
+<symbol id="i-cross" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="url(#g-red)" stroke="#7f0000" stroke-width="2"/>
+<path d="M35 35 L65 65 M65 35 L35 65" stroke="#fff" stroke-width="9" stroke-linecap="round"/></symbol>
+<symbol id="i-cloud" viewBox="0 0 100 100">
+<path d="M22 74 C8 74 4 56 18 50 C16 34 36 26 46 36 C52 20 78 22 80 42 C96 42 98 72 80 74 Z"
+ fill="url(#g-cloud)" stroke="#5b9bd5" stroke-width="2"/>
+<path d="M26 66 C20 66 18 60 22 58" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+</symbol>
+<symbol id="i-gear" viewBox="0 0 100 100">
+<path d="M50 10 l7 2 2 10 8 4 9 -5 5 5 -5 9 4 8 10 2 2 7 -2 7 -10 2 -4 8 5 9 -5 5 -9 -5 -8 4 -2 10 -7 2 -7 -2 -2 -10 -8 -4 -9 5 -5 -5 5 -9 -4 -8 -10 -2 -2 -7 2 -7 10 -2 4 -8 -5 -9 5 -5 9 5 8 -4 2 -10 Z"
+ fill="url(#g-steel-top)" stroke="#3d4450" stroke-width="1.4"/>
+<circle cx="50" cy="50" r="14" fill="#eef1f4" stroke="#3d4450" stroke-width="1.4"/>
+</symbol>
+<symbol id="i-database" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M24 22 v56 a26 9 0 0 0 52 0 v-56" fill="url(#g-db)" stroke="#4f5964" stroke-width="1.2"/>
+<path d="M24 41 a26 9 0 0 0 52 0 M24 60 a26 9 0 0 0 52 0" fill="none" stroke="#5f6a76" stroke-width="1.2"/>
+<ellipse cx="50" cy="22" rx="26" ry="9" fill="#f1f3f5" stroke="#4f5964" stroke-width="1.2"/>
+<ellipse cx="50" cy="22" rx="18" ry="5" fill="#dfe4e9"/>
+</symbol>
+<symbol id="i-server" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M28 16 L40 8 L72 8 L60 16 Z" fill="url(#g-steel-top)" stroke="#14181d" stroke-width="1"/>
+<path d="M60 16 L72 8 L72 82 L60 91 Z" fill="#1b1f25" stroke="#14181d" stroke-width="1"/>
+<rect x="28" y="16" width="32" height="75" rx="1.5" fill="url(#g-steel)" stroke="#14181d" stroke-width="1"/>
+<g fill="#59626f" stroke="#14181d" stroke-width=".6">
+<rect x="32" y="21" width="24" height="5" rx="1"/><rect x="32" y="28" width="24" height="5" rx="1"/>
+<rect x="32" y="35" width="24" height="5" rx="1"/><rect x="32" y="42" width="24" height="5" rx="1"/></g>
+<g fill="#8fd16a"><circle cx="53" cy="23.5" r="1"/><circle cx="53" cy="30.5" r="1"/><circle cx="53" cy="37.5" r="1"/></g>
+<g stroke="#3d4450" stroke-width="1"><line x1="32" y1="56" x2="56" y2="56"/><line x1="32" y1="60" x2="56" y2="60"/><line x1="32" y1="64" x2="56" y2="64"/></g>
+<circle cx="44" cy="80" r="3" fill="#2196f3" stroke="#0d47a1" stroke-width=".8"/>
+</symbol>
+<symbol id="i-rack" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="24" y="10" width="52" height="82" rx="3" fill="url(#g-steel)" stroke="#14181d" stroke-width="1.2"/>
+<rect x="29" y="15" width="42" height="11" rx="1.5" fill="#3b424d" stroke="#14181d" stroke-width=".7"/><rect x="32" y="18" width="20" height="5" rx="1" fill="#55606e"/><circle cx="64" cy="20.5" r="1.4" fill="#8fd16a"/><circle cx="68" cy="20.5" r="1.4" fill="#4fc3f7"/><rect x="29" y="30" width="42" height="11" rx="1.5" fill="#3b424d" stroke="#14181d" stroke-width=".7"/><rect x="32" y="33" width="20" height="5" rx="1" fill="#55606e"/><circle cx="64" cy="35.5" r="1.4" fill="#8fd16a"/><circle cx="68" cy="35.5" r="1.4" fill="#4fc3f7"/><rect x="29" y="45" width="42" height="11" rx="1.5" fill="#3b424d" stroke="#14181d" stroke-width=".7"/><rect x="32" y="48" width="20" height="5" rx="1" fill="#55606e"/><circle cx="64" cy="50.5" r="1.4" fill="#8fd16a"/><circle cx="68" cy="50.5" r="1.4" fill="#4fc3f7"/><rect x="29" y="60" width="42" height="11" rx="1.5" fill="#3b424d" stroke="#14181d" stroke-width=".7"/><rect x="32" y="63" width="20" height="5" rx="1" fill="#55606e"/><circle cx="64" cy="65.5" r="1.4" fill="#8fd16a"/><circle cx="68" cy="65.5" r="1.4" fill="#4fc3f7"/><rect x="29" y="75" width="42" height="11" rx="1.5" fill="#3b424d" stroke="#14181d" stroke-width=".7"/><rect x="32" y="78" width="20" height="5" rx="1" fill="#55606e"/><circle cx="64" cy="80.5" r="1.4" fill="#8fd16a"/><circle cx="68" cy="80.5" r="1.4" fill="#4fc3f7"/></symbol>
+<symbol id="i-search" viewBox="0 0 100 100">
+<circle cx="42" cy="42" r="24" fill="#e3f2fd" stroke="#2f6fae" stroke-width="7"/>
+<line x1="60" y1="60" x2="86" y2="86" stroke="#5b6570" stroke-width="11" stroke-linecap="round"/>
+<path d="M30 34 a14 14 0 0 1 12 -8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+</symbol>
+</defs>
+<rect width="1180" height="640" fill="#ffffff"/>
+<text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">Five tools, five views: CASB, SSPM, DSPM, CSPM, and DLP around the same data</text>
+<use href="#i-user-laptop" x="50.0" y="100.0" width="80" height="80"/><text x="90.0" y="195.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">employee</text><text x="90.0" y="211.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">browser, managed laptop</text>
+<use href="#i-robot" x="60.0" y="248.0" width="60" height="60"/><text x="90.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">vendor app</text><text x="90.0" y="339.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">holds an OAuth token</text>
+<g class="st s1"><rect x="220.0" y="66.0" width="268.0" height="172.0" rx="12" fill="#f4f7fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s1"><text x="236.0" y="93.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="start">CASB: in the user&#x27;s path</text></g>
+<g class="st s1"><use href="#i-firewall" x="240.0" y="128.0" width="52" height="52"/></g>
+<g class="st s1"><text x="306.0" y="120.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Forward or reverse proxy:</text></g>
+<g class="st s1"><text x="306.0" y="139.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">acts in real time</text></g>
+<g class="st s1"><text x="306.0" y="158.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">API mode: acts after</text></g>
+<g class="st s1"><text x="306.0" y="177.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">the event</text></g>
+<g class="st s1"><text x="306.0" y="196.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Who uses which app?</text></g>
+<use href="#i-cross" x="605.0" y="80.0" width="40" height="40"/><text x="625.0" y="135.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">unapproved AI app</text>
+<use href="#i-cloud" x="558.0" y="187.0" width="134" height="134"/><text x="625.0" y="336.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">approved SaaS apps</text><text x="625.0" y="352.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">files, CRM, mail</text>
+<g class="st s1"><path d="M134.0 140.0 L214.0 140.0" fill="none" stroke="#1f4e9c" stroke-width="2.2" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M493.5 100.0 L597.0 100.0" fill="none" stroke="#c0392b" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/><text data-al="1" x="542.5" y="92.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">blocked</text></g>
+<g class="st s1"><path d="M493.5 226.0 L564.5 226.0" fill="none" stroke="#1f4e9c" stroke-width="2.2" marker-end="url(#a-1f4e9c)" stroke-linejoin="round"/></g>
+<g class="st s2"><path d="M134.0 278.0 L558.0 278.0" fill="none" stroke="#d9822b" stroke-width="2.2" marker-end="url(#a-d9822b)" stroke-linejoin="round"/><text data-al="3" x="346.0" y="270.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#d9822b" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">server to server: never crosses the proxy</text></g>
+<g class="st s2"><rect x="772.0" y="66.0" width="390.0" height="232.0" rx="12" fill="#f6f2fb" fill-opacity="1" stroke="#6a3d9a" stroke-width="2"/></g>
+<g class="st s2"><text x="788.0" y="93.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#6a3d9a" font-weight="bold" text-anchor="start">SSPM: the SaaS admin side</text></g>
+<g class="st s2"><use href="#i-gear" x="795.0" y="133.0" width="54" height="54"/></g>
+<g class="st s2"><text x="866.0" y="130.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">MFA, default share links, app consent</text></g>
+<g class="st s2"><text x="866.0" y="149.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Third-party OAuth grants and scopes</text></g>
+<g class="st s2"><text x="866.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Demo: 3 settings drifted; one app</text></g>
+<g class="st s2"><text x="866.0" y="187.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">with full access and no owner</text></g>
+<g class="st s2"><text x="866.0" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Is each app set up safely?</text></g>
+<g class="st s2"><path d="M766.5 260.0 L694.0 260.0" fill="none" stroke="#6a3d9a" stroke-width="2.2" marker-end="url(#a-6a3d9a)" stroke-linejoin="round"/></g>
+<rect x="18" y="392" width="560" height="230" rx="14" fill="#f3f8fd" stroke="#5b9bd5" stroke-width="2"/><text x="32.0" y="414.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5b9bd5" font-weight="bold" text-anchor="start">Cloud accounts</text>
+<use href="#i-database" x="67.0" y="441.0" width="58" height="58"/><text x="96.0" y="514.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">crm-prod</text><text x="96.0" y="529.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">14 granted, 11 used</text>
+<use href="#i-server" x="211.0" y="441.0" width="58" height="58"/><text x="240.0" y="514.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">crm-copy-2024</text><text x="240.0" y="529.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">42 granted, 3 used</text>
+<use href="#i-rack" x="351.0" y="441.0" width="58" height="58"/><text x="380.0" y="514.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">web-images</text><text x="380.0" y="529.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">public, not sensitive</text>
+<g class="st s3"><use href="#i-search" x="485.0" y="445.0" width="50" height="50"/><text x="510.0" y="510.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">scan</text><text x="510.0" y="525.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">content, access</text></g>
+<g class="st s3"><path d="M482.0 470.0 L412.0 470.0" fill="none" stroke="#2e7d32" stroke-width="2.2" marker-end="url(#a-2e7d32)" stroke-linejoin="round"/></g>
+<g class="st s4"><text x="298.0" y="575.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">By configuration, web-images ranks first.</text></g>
+<g class="st s3"><text x="298.0" y="596.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">By data and reach, crm-copy-2024 ranks first.</text></g>
+<g class="st s3"><rect x="596.0" y="372.0" width="278.0" height="122.0" rx="12" fill="#f1f8f1" fill-opacity="1" stroke="#2e7d32" stroke-width="2"/></g>
+<g class="st s3"><text x="612.0" y="399.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e7d32" font-weight="bold" text-anchor="start">DSPM: the data itself</text></g>
+<g class="st s3"><text x="612.0" y="424.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Find, classify, map access,</text></g>
+<g class="st s3"><text x="612.0" y="443.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">rank, fix, scan again</text></g>
+<g class="st s3"><text x="612.0" y="462.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">What is it, who can reach it?</text></g>
+<g class="st s4"><rect x="884.0" y="372.0" width="278.0" height="122.0" rx="12" fill="#fbf6ef" fill-opacity="1" stroke="#d9822b" stroke-width="2"/></g>
+<g class="st s4"><text x="900.0" y="399.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d9822b" font-weight="bold" text-anchor="start">CSPM: the infrastructure</text></g>
+<g class="st s4"><text x="900.0" y="424.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Public storage, open networks,</text></g>
+<g class="st s4"><text x="900.0" y="443.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">missing encryption or logging</text></g>
+<g class="st s4"><text x="900.0" y="462.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Is the cloud set up safely?</text></g>
+<g class="st s5"><rect x="596.0" y="506.0" width="566.0" height="116.0" rx="12" fill="#fdf3f2" fill-opacity="1" stroke="#c0392b" stroke-width="2"/></g>
+<g class="st s5"><text x="612.0" y="533.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-weight="bold" text-anchor="start">DLP: rules that act on what the others find</text></g>
+<g class="st s5"><text x="612.0" y="556.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Warn, block, or encrypt at rest, in use, and in motion. A CASB enforces</text></g>
+<g class="st s5"><text x="612.0" y="575.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">DLP rules in its path; endpoints and mail systems enforce them elsewhere.</text></g>
+<g class="st s5"><text x="612.0" y="594.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Should this action be allowed on this data?</text></g>
+<g class="st s1"><circle cx="466" cy="88" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="466.0" y="92.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="1140" cy="88" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="1140.0" y="92.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="852" cy="394" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="852.0" y="398.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="1140" cy="394" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="1140.0" y="398.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="1140" cy="528" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="1140.0" y="532.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+</svg>

@@ -168,6 +168,13 @@ def assurance_holds(name):
            "than replace it. Step 6, LLMjacking for resale: attackers sell stolen model access through reverse "
            "proxies, which shows as many clients, new models, new Regions, and token volume far above baseline on "
            "one key.")
+    if not cy:
+        alt = alt.replace("one caught 16 of 20 seeded errors and the other 7", "one caught 18 of 20 seeded errors "
+                          "and the other 8")
+        alt = alt.replace("token volume far above baseline on one key.", "token volume far above baseline on one "
+                          "key; in the demo one key has 187 source addresses and 41 user agents.")
+    demo2 = "Demo: catches 16/20 vs 7/20" if cy else "Demo: catches 18/20 vs 8/20"
+    six6 = "new Regions, 38x tokens" if cy else "187 IPs, 41 agents, 1 key"
     p = Fig(1180, 610, title, alt)
     six(p, [PURPLE, GREEN, RED, BLUE, ORANGE, RED], ["user", "checklist", "cross", "lock", "document", "devil"],
         ["Automation bias", "Seeded known cases", "What does not measure", "Verify at load time",
@@ -175,7 +182,7 @@ def assurance_holds(name):
         [["People over-trust advice", "Experts too, and training", "or instructions alone", "do not prevent it",
           "(Parasuraman and Manzey)", "*Measure, do not assume"],
          ["Mix known-wrong outputs", "into the queue, as TIP does", "for airport X-ray screeners",
-          "Demo: catches 16/20 vs 7/20", "Feedback, then re-measure", "*Catch rates show vigilance"],
+          demo2, "Feedback, then re-measure", "*Catch rates show vigilance"],
          ["A big confidence score:", "miscalibrated, raises", "acceptance (AAAI-26)", "A signature line",
           "Switching the tool off", "*None measures catching"],
          ["The gate checked the file;", "it can be swapped after", "Serving process checks the",
@@ -183,7 +190,7 @@ def assurance_holds(name):
          ["New tool, data source, or", "MCP server: new boundary", "Revisit at every change",
           "(continuous refinement)", "Tests complement, not replace", "*The model moves with the system"],
          ["Stolen keys sold through", "reverse proxies (Sysdig)", "Many clients, new models,",
-          "new Regions, 38x tokens", "Revoke, cap spend, review", "*Profit drives the theft"]])
+          six6, "Revoke, cap spend, review", "*Profit drives the theft"]])
     p.save(OUT + name)
 
 
