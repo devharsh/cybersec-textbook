@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 674" width="1180" height="674" role="img" aria-labelledby="t d"><title id="t">Finite fields, rings, and local fields: what each one is for</title><desc id="d">Six numbered panels. Step 1, a finite field, the 256 bytes of AES, where 57 plus 83 is d4 by XOR, 57 times 83 is c1, and all 255 nonzero bytes have an inverse. Step 2, a ring that is not a field, the numbers modulo the RSA modulus 3233, where 112 of 3,232 nonzero numbers have no inverse and each one reveals a factor. Step 3, a local field, the 5-adic numbers, where minus 1 is a row of 4s that runs left without end and two numbers are close when their low digits agree. Step 4, Hensel lifting, a square root of 2 modulo 7 grows from one digit to 2, 4, and 8 correct digits. Step 5, the attack on a curve with exactly p points, lift P and Q modulo p squared, multiply by p, read two logarithms, and divide to get the private key. Step 6, where each one is used, finite fields in AES, GCM, P-256, and ML-KEM, and local fields in attacks, point counting, and Montgomery multiplication.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}.s5{animation-delay:3.60s}.s6{animation-delay:4.50s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter><marker id="a-1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2933"/></marker>
+
+<linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5361"/><stop offset=".5" stop-color="#2b313a"/><stop offset="1" stop-color="#1c2027"/></linearGradient>
+<linearGradient id="g-steel-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#4a5361"/></linearGradient>
+<linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#b9c0c9"/></linearGradient>
+<linearGradient id="g-silver-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8dde3"/><stop offset="1" stop-color="#9aa3ae"/></linearGradient>
+<linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc3ff"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient>
+<linearGradient id="g-router" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6e8"/><stop offset="1" stop-color="#1f5f99"/></linearGradient>
+<linearGradient id="g-router-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4fc"/><stop offset="1" stop-color="#a9cdea"/></linearGradient>
+<linearGradient id="g-db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e99a6"/><stop offset=".45" stop-color="#e3e7eb"/><stop offset="1" stop-color="#7b8693"/></linearGradient>
+<linearGradient id="g-brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2774f"/><stop offset="1" stop-color="#b2472a"/></linearGradient>
+<linearGradient id="g-cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b8dcf5"/></linearGradient>
+<linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#e2b394"/></linearGradient>
+<linearGradient id="g-suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#1f2733"/></linearGradient>
+<linearGradient id="g-suit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5ea7"/><stop offset="1" stop-color="#46336b"/></linearGradient>
+<linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient>
+<linearGradient id="g-robot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef5"/><stop offset="1" stop-color="#9fb0c3"/></linearGradient>
+<linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d49a1f"/></linearGradient>
+<linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9ef"/></linearGradient>
+<linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd38b"/><stop offset="1" stop-color="#2e8b45"/></linearGradient>
+<linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+<radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-suit3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e86c1"/><stop offset="1" stop-color="#1b4f72"/></linearGradient>
+<symbol id="i-cross" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="url(#g-red)" stroke="#7f0000" stroke-width="2"/>
+<path d="M35 35 L65 65 M65 35 L35 65" stroke="#fff" stroke-width="9" stroke-linecap="round"/></symbol>
+<symbol id="i-lock" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M32 44 V30 a18 18 0 0 1 36 0 V44" fill="none" stroke="#7d8796" stroke-width="7"/>
+<rect x="22" y="42" width="56" height="44" rx="6" fill="url(#g-gold)" stroke="#a5760e" stroke-width="1.4"/>
+<circle cx="50" cy="60" r="6" fill="#5d4006"/><rect x="47.5" y="62" width="5" height="12" rx="2" fill="#5d4006"/>
+</symbol>
+<symbol id="i-search" viewBox="0 0 100 100">
+<circle cx="42" cy="42" r="24" fill="#e3f2fd" stroke="#2f6fae" stroke-width="7"/>
+<line x1="60" y1="60" x2="86" y2="86" stroke="#5b6570" stroke-width="11" stroke-linecap="round"/>
+<path d="M30 34 a14 14 0 0 1 12 -8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+</symbol>
+</defs>
+<rect width="1180" height="674" fill="#ffffff"/>
+<text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">Finite fields, rings, and local fields: what each one is for</text>
+<g class="st s1"><rect x="14.0" y="48.0" width="376.0" height="284" rx="12" fill="#f4f7fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s1"><text x="30.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="start">A finite field: the bytes of AES</text></g>
+<g class="st s1"><text x="52.0" y="111.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="end">57</text></g>
+<g class="st s1"><rect x="64.0" y="92.0" width="26.0" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="77.0" y="110.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s1"><rect x="90.0" y="92.0" width="26.0" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="103.0" y="110.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s1"><rect x="116.0" y="92.0" width="26.0" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="129.0" y="110.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s1"><rect x="142.0" y="92.0" width="26.0" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="155.0" y="110.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s1"><rect x="168.0" y="92.0" width="26.0" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="181.0" y="110.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s1"><rect x="194.0" y="92.0" width="26.0" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="207.0" y="110.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s1"><rect x="220.0" y="92.0" width="26.0" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="233.0" y="110.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s1"><rect x="246.0" y="92.0" width="26.0" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="259.0" y="110.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s1"><text x="52.0" y="145.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="end">83</text></g>
+<g class="st s1"><rect x="64.0" y="126.0" width="26.0" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="77.0" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s1"><rect x="90.0" y="126.0" width="26.0" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="103.0" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s1"><rect x="116.0" y="126.0" width="26.0" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="129.0" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s1"><rect x="142.0" y="126.0" width="26.0" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="155.0" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s1"><rect x="168.0" y="126.0" width="26.0" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="181.0" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s1"><rect x="194.0" y="126.0" width="26.0" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="207.0" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s1"><rect x="220.0" y="126.0" width="26.0" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="233.0" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s1"><rect x="246.0" y="126.0" width="26.0" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="259.0" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s1"><text x="52.0" y="187.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="end">d4</text></g>
+<g class="st s1"><rect x="64.0" y="168.0" width="26.0" height="26.0" rx="3" fill="#dbe7f7" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="77.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s1"><rect x="90.0" y="168.0" width="26.0" height="26.0" rx="3" fill="#dbe7f7" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="103.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s1"><rect x="116.0" y="168.0" width="26.0" height="26.0" rx="3" fill="#dbe7f7" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="129.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s1"><rect x="142.0" y="168.0" width="26.0" height="26.0" rx="3" fill="#dbe7f7" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="155.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s1"><rect x="168.0" y="168.0" width="26.0" height="26.0" rx="3" fill="#dbe7f7" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="181.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s1"><rect x="194.0" y="168.0" width="26.0" height="26.0" rx="3" fill="#dbe7f7" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="207.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s1"><rect x="220.0" y="168.0" width="26.0" height="26.0" rx="3" fill="#dbe7f7" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="233.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s1"><rect x="246.0" y="168.0" width="26.0" height="26.0" rx="3" fill="#dbe7f7" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="259.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s1"><text x="282.0" y="145.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">+  (XOR)</text></g>
+<g class="st s1"><text x="30.0" y="228.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">57 times 83 = c1, reduced by x^8 + x^4 + x^3 + x + 1</text></g>
+<g class="st s1"><text x="30.0" y="253.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">All 255 nonzero bytes have an inverse</text></g>
+<g class="st s1"><text x="30.0" y="278.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Exact: no rounding and no overflow</text></g>
+<g class="st s1"><text x="30.0" y="303.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Used inside AES itself</text></g>
+<g class="st s2"><rect x="402.0" y="48.0" width="376.0" height="284" rx="12" fill="#fdf3f2" fill-opacity="1" stroke="#c0392b" stroke-width="2"/></g>
+<g class="st s2"><text x="418.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-weight="bold" text-anchor="start">A ring is not a field: RSA</text></g>
+<g class="st s2"><use href="#i-cross" x="424.0" y="100.0" width="44" height="44"/></g>
+<g class="st s2"><text x="484.0" y="108.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Numbers modulo n = 61 x 53 = 3233</text></g>
+<g class="st s2"><text x="484.0" y="132.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">112 of 3,232 have no inverse</text></g>
+<g class="st s2"><rect x="424.0" y="172.0" width="332.0" height="40.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="1.6"/></g>
+<g class="st s2"><text x="590.0" y="198.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="middle">gcd(122, 3233) = 61, a secret prime</text></g>
+<g class="st s2"><text x="418.0" y="244.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">A number with no inverse gives away a factor</text></g>
+<g class="st s2"><text x="418.0" y="267.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">In a 2048-bit modulus nobody finds one by chance</text></g>
+<g class="st s2"><text x="418.0" y="290.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start"></text></g>
+<g class="st s2"><text x="418.0" y="313.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">RSA needs n to be composite, so it has no field</text></g>
+<g class="st s3"><rect x="790.0" y="48.0" width="376.0" height="284" rx="12" fill="#f1f8f1" fill-opacity="1" stroke="#2e7d32" stroke-width="2"/></g>
+<g class="st s3"><text x="806.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e7d32" font-weight="bold" text-anchor="start">A local field: 5-adic numbers</text></g>
+<g class="st s3"><text x="806.0" y="113.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">-1 =</text></g>
+<g class="st s3"><text x="846.0" y="113.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1f2933" font-weight="bold" text-anchor="start">...</text></g>
+<g class="st s3"><rect x="868.0" y="94.0" width="26.0" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s3"><text x="881.0" y="112.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s3"><rect x="894.0" y="94.0" width="26.0" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s3"><text x="907.0" y="112.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s3"><rect x="920.0" y="94.0" width="26.0" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s3"><text x="933.0" y="112.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s3"><rect x="946.0" y="94.0" width="26.0" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s3"><text x="959.0" y="112.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s3"><rect x="972.0" y="94.0" width="26.0" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s3"><text x="985.0" y="112.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s3"><rect x="998.0" y="94.0" width="26.0" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s3"><text x="1011.0" y="112.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s3"><rect x="1024.0" y="94.0" width="26.0" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s3"><text x="1037.0" y="112.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s3"><rect x="1050.0" y="94.0" width="26.0" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s3"><text x="1063.0" y="112.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s3"><text x="806.0" y="148.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Add 1: every 4 turns into 0 and carries left</text></g>
+<g class="st s3"><circle cx="876" cy="250" r="66" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.8"/></g>
+<g class="st s3"><circle cx="876" cy="250" r="43" fill="#dff0df" fill-opacity="1" stroke="#2e7d32" stroke-width="1.8"/></g>
+<g class="st s3"><circle cx="876" cy="250" r="20" fill="#b5dcb5" fill-opacity="1" stroke="#2e7d32" stroke-width="1.8"/></g>
+<g class="st s3"><circle cx="876" cy="250" r="4" fill="#1f2933" fill-opacity="1" stroke="#1f2933" stroke-width="1"/></g>
+<g class="st s3"><text x="954.0" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Inner circle: same last 3 digits</text></g>
+<g class="st s3"><text x="954.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Middle: same last 2 digits</text></g>
+<g class="st s3"><text x="954.0" y="252.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Outer: same last digit</text></g>
+<g class="st s3"><text x="954.0" y="275.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start"></text></g>
+<g class="st s3"><text x="954.0" y="298.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Close: low digits agree</text></g>
+<g class="st s4"><rect transform="translate(0 -16)" x="14.0" y="364.0" width="376.0" height="310.0" rx="12" fill="#f6f2fb" fill-opacity="1" stroke="#6a3d9a" stroke-width="2"/></g>
+<g class="st s4"><text transform="translate(0 -16)" x="30.0" y="391.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#6a3d9a" font-weight="bold" text-anchor="start">Hensel lifting: double the digits</text></g>
+<g class="st s4"><text transform="translate(0 -16)" x="30.0" y="420.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">A square root of 2 in base 7, exact at every step</text></g>
+<g class="st s4"><rect transform="translate(0 -16)" x="212.0" y="436.0" width="26.0" height="28.0" rx="3" fill="#ede4f8" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text transform="translate(0 -16)" x="225.0" y="456.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><text transform="translate(0 -16)" x="256.0" y="456.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">mod 7</text></g>
+<g class="st s4"><rect transform="translate(0 -16)" x="186.0" y="476.0" width="26.0" height="28.0" rx="3" fill="#ede4f8" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text transform="translate(0 -16)" x="199.0" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect transform="translate(0 -16)" x="212.0" y="476.0" width="26.0" height="28.0" rx="3" fill="#ede4f8" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text transform="translate(0 -16)" x="225.0" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><text transform="translate(0 -16)" x="256.0" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">mod 7^2</text></g>
+<g class="st s4"><rect transform="translate(0 -16)" x="134.0" y="516.0" width="26.0" height="28.0" rx="3" fill="#ede4f8" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text transform="translate(0 -16)" x="147.0" y="536.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">6</text></g>
+<g class="st s4"><rect transform="translate(0 -16)" x="160.0" y="516.0" width="26.0" height="28.0" rx="3" fill="#ede4f8" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text transform="translate(0 -16)" x="173.0" y="536.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s4"><rect transform="translate(0 -16)" x="186.0" y="516.0" width="26.0" height="28.0" rx="3" fill="#ede4f8" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text transform="translate(0 -16)" x="199.0" y="536.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect transform="translate(0 -16)" x="212.0" y="516.0" width="26.0" height="28.0" rx="3" fill="#ede4f8" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text transform="translate(0 -16)" x="225.0" y="536.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><text transform="translate(0 -16)" x="256.0" y="536.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">mod 7^4</text></g>
+<g class="st s4"><rect transform="translate(0 -16)" x="30.0" y="556.0" width="26.0" height="28.0" rx="3" fill="#ede4f8" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text transform="translate(0 -16)" x="43.0" y="576.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s4"><rect transform="translate(0 -16)" x="56.0" y="556.0" width="26.0" height="28.0" rx="3" fill="#ede4f8" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text transform="translate(0 -16)" x="69.0" y="576.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect transform="translate(0 -16)" x="82.0" y="556.0" width="26.0" height="28.0" rx="3" fill="#ede4f8" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text transform="translate(0 -16)" x="95.0" y="576.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s4"><rect transform="translate(0 -16)" x="108.0" y="556.0" width="26.0" height="28.0" rx="3" fill="#ede4f8" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text transform="translate(0 -16)" x="121.0" y="576.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect transform="translate(0 -16)" x="134.0" y="556.0" width="26.0" height="28.0" rx="3" fill="#ede4f8" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text transform="translate(0 -16)" x="147.0" y="576.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">6</text></g>
+<g class="st s4"><rect transform="translate(0 -16)" x="160.0" y="556.0" width="26.0" height="28.0" rx="3" fill="#ede4f8" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text transform="translate(0 -16)" x="173.0" y="576.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s4"><rect transform="translate(0 -16)" x="186.0" y="556.0" width="26.0" height="28.0" rx="3" fill="#ede4f8" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text transform="translate(0 -16)" x="199.0" y="576.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect transform="translate(0 -16)" x="212.0" y="556.0" width="26.0" height="28.0" rx="3" fill="#ede4f8" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text transform="translate(0 -16)" x="225.0" y="576.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><text transform="translate(0 -16)" x="256.0" y="576.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">mod 7^8</text></g>
+<g class="st s4"><text transform="translate(0 -16)" x="30.0" y="622.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Newton&#x27;s method, with digits on the left</text></g>
+<g class="st s4"><text transform="translate(0 -16)" x="30.0" y="646.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">The same step sets up fast RSA arithmetic</text></g>
+<g class="st s5"><rect transform="translate(0 -16)" x="402.0" y="364.0" width="376.0" height="310.0" rx="12" fill="#fdf7ef" fill-opacity="1" stroke="#d9822b" stroke-width="2"/></g>
+<g class="st s5"><text transform="translate(0 -16)" x="418.0" y="391.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d9822b" font-weight="bold" text-anchor="start">A curve with exactly p points</text></g>
+<g class="st s5"><rect transform="translate(0 -16)" x="424.0" y="404.0" width="332.0" height="46.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="1.6"/></g>
+<g class="st s5"><text transform="translate(0 -16)" x="590.0" y="423.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">P and Q = dP modulo p</text></g>
+<g class="st s5"><text transform="translate(0 -16)" x="590.0" y="441.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">the hard problem, about 2^128 steps</text></g>
+<g class="st s5"><rect transform="translate(0 -16)" x="424.0" y="468.0" width="332.0" height="46.0" rx="6" fill="#fdebd0" fill-opacity="1" stroke="#d9822b" stroke-width="1.6"/></g>
+<g class="st s5"><text transform="translate(0 -16)" x="590.0" y="487.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">Lift both points modulo p^2</text></g>
+<g class="st s5"><text transform="translate(0 -16)" x="590.0" y="505.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">Hensel finds the new y values</text></g>
+<g class="st s5"><path transform="translate(0 -16)" d="M590.0 455.0 L590.0 465.5" fill="none" stroke="#1f2933" stroke-width="1.3" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s5"><rect transform="translate(0 -16)" x="424.0" y="532.0" width="332.0" height="46.0" rx="6" fill="#fdebd0" fill-opacity="1" stroke="#d9822b" stroke-width="1.6"/></g>
+<g class="st s5"><text transform="translate(0 -16)" x="590.0" y="551.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">Multiply both by p</text></g>
+<g class="st s5"><text transform="translate(0 -16)" x="590.0" y="569.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">only a multiple of p is left</text></g>
+<g class="st s5"><path transform="translate(0 -16)" d="M590.0 519.0 L590.0 529.5" fill="none" stroke="#1f2933" stroke-width="1.3" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s5"><rect transform="translate(0 -16)" x="424.0" y="596.0" width="332.0" height="46.0" rx="6" fill="#f8d7d3" fill-opacity="1" stroke="#c0392b" stroke-width="1.6"/></g>
+<g class="st s5"><text transform="translate(0 -16)" x="590.0" y="615.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">Divide the two results</text></g>
+<g class="st s5"><text transform="translate(0 -16)" x="590.0" y="633.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">the private key d, in under a second</text></g>
+<g class="st s5"><path transform="translate(0 -16)" d="M590.0 583.0 L590.0 593.5" fill="none" stroke="#1f2933" stroke-width="1.3" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s6"><rect transform="translate(0 -16)" x="790.0" y="364.0" width="376.0" height="310.0" rx="12" fill="#f4f7fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s6"><text transform="translate(0 -16)" x="806.0" y="391.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="start">Where you meet each one</text></g>
+<g class="st s6"><use transform="translate(0 -16)" href="#i-lock" x="805.0" y="419.0" width="42" height="42"/></g>
+<g class="st s6"><text transform="translate(0 -16)" x="858.0" y="416.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Finite fields: inside the ciphers</text></g>
+<g class="st s6"><text transform="translate(0 -16)" x="858.0" y="437.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">AES and GCM bytes and blocks</text></g>
+<g class="st s6"><text transform="translate(0 -16)" x="858.0" y="458.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">P-256 coordinates</text></g>
+<g class="st s6"><text transform="translate(0 -16)" x="858.0" y="479.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">ML-KEM numbers modulo 3329</text></g>
+<g class="st s6"><use transform="translate(0 -16)" href="#i-search" x="805.0" y="525.0" width="42" height="42"/></g>
+<g class="st s6"><text transform="translate(0 -16)" x="858.0" y="522.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Local fields: around them</text></g>
+<g class="st s6"><text transform="translate(0 -16)" x="858.0" y="543.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">The attack in step 5</text></g>
+<g class="st s6"><text transform="translate(0 -16)" x="858.0" y="564.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Counting points for small p</text></g>
+<g class="st s6"><text transform="translate(0 -16)" x="858.0" y="585.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Constants for fast RSA and ECC code</text></g>
+<g class="st s6"><text transform="translate(0 -16)" x="806.0" y="634.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">SP 800-186 rules out step 5 with one check:</text></g>
+<g class="st s6"><text transform="translate(0 -16)" x="806.0" y="656.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">the number of points must not equal p</text></g>
+<g class="st s1"><circle cx="368" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="368.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="756" cy="70" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="756.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="1144" cy="70" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="1144.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle transform="translate(0 -16)" cx="368" cy="386" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text transform="translate(0 -16)" x="368.0" y="390.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle transform="translate(0 -16)" cx="756" cy="386" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text transform="translate(0 -16)" x="756.0" y="390.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle transform="translate(0 -16)" cx="1144" cy="386" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text transform="translate(0 -16)" x="1144.0" y="390.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+</svg>

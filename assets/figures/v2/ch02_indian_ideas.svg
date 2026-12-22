@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 656" width="1180" height="656" role="img" aria-labelledby="t d"><title id="t">Fifteen centuries of Indian mathematics, and where each idea meets cryptography</title><desc id="d">Six numbered panels in order of date. Step 1, year 499, the kuttaka method of Aryabhata solves 26y minus 7x equals 1, and the same steps give the RSA private exponent 2753 from 17d minus 3120k equals 1. Step 2, year 628, Brahmagupta combines two solutions into a third, an idea that leads through Gauss to class groups. Step 3, tenth to thirteenth century, a commentary on the Kama Sutra gives a cipher of fixed letter pairs, while the Kama Sutra itself only names the art. Step 4, years 1959 and 1960, BCH codes by Hocquenghem and by Bose and Ray-Chaudhuri repair wrong bits. Step 5, year 2002, Agrawal, Kayal, and Saxena prove that testing for a prime is in polynomial time, while key generation still uses Miller-Rabin. Step 6, since 1987, lattice attacks, curve safety, attribute-based encryption, homomorphic encryption, and lightweight ciphers.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}.s5{animation-delay:3.60s}.s6{animation-delay:4.50s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter><marker id="a-1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2933"/></marker>
+
+<linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5361"/><stop offset=".5" stop-color="#2b313a"/><stop offset="1" stop-color="#1c2027"/></linearGradient>
+<linearGradient id="g-steel-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#4a5361"/></linearGradient>
+<linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#b9c0c9"/></linearGradient>
+<linearGradient id="g-silver-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8dde3"/><stop offset="1" stop-color="#9aa3ae"/></linearGradient>
+<linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc3ff"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient>
+<linearGradient id="g-router" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6e8"/><stop offset="1" stop-color="#1f5f99"/></linearGradient>
+<linearGradient id="g-router-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4fc"/><stop offset="1" stop-color="#a9cdea"/></linearGradient>
+<linearGradient id="g-db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e99a6"/><stop offset=".45" stop-color="#e3e7eb"/><stop offset="1" stop-color="#7b8693"/></linearGradient>
+<linearGradient id="g-brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2774f"/><stop offset="1" stop-color="#b2472a"/></linearGradient>
+<linearGradient id="g-cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b8dcf5"/></linearGradient>
+<linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#e2b394"/></linearGradient>
+<linearGradient id="g-suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#1f2733"/></linearGradient>
+<linearGradient id="g-suit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5ea7"/><stop offset="1" stop-color="#46336b"/></linearGradient>
+<linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient>
+<linearGradient id="g-robot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef5"/><stop offset="1" stop-color="#9fb0c3"/></linearGradient>
+<linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d49a1f"/></linearGradient>
+<linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9ef"/></linearGradient>
+<linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd38b"/><stop offset="1" stop-color="#2e8b45"/></linearGradient>
+<linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+<radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-suit3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e86c1"/><stop offset="1" stop-color="#1b4f72"/></linearGradient>
+</defs>
+<rect width="1180" height="656" fill="#ffffff"/>
+<text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">Fifteen centuries of Indian mathematics, and where each idea meets cryptography</text>
+<g class="st s1"><rect x="14.0" y="48.0" width="376.0" height="296.0" rx="12" fill="#f4f7fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s1"><text x="30.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="start">499: kuttaka, the pulverizer</text></g>
+<g class="st s1"><text x="30.0" y="104.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Aryabhata: whole numbers with</text></g>
+<g class="st s1"><text x="30.0" y="130.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1f4e9c" font-weight="bold" text-anchor="start">26y - 7x = 1</text></g>
+<g class="st s1"><text x="30.0" y="162.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Divide, then work back up:</text></g>
+<g class="st s1"><rect x="200.0" y="144.0" width="30.0" height="26.0" rx="3" fill="#dbe7f7" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="215.0" y="162.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s1"><rect x="230.0" y="144.0" width="30.0" height="26.0" rx="3" fill="#dbe7f7" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="245.0" y="162.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s1"><rect x="260.0" y="144.0" width="30.0" height="26.0" rx="3" fill="#dbe7f7" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s1"><text x="275.0" y="162.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s1"><text x="304.0" y="162.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">y = 3</text></g>
+<g class="st s1"><path d="M202.0 182.0 L202.0 202.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s1"><rect x="30.0" y="208.0" width="344.0" height="58.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="202.0" y="232.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">17d - 3120k = 1 gives d = 2753</text></g>
+<g class="st s1"><text x="202.0" y="253.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">an RSA private exponent, by the same steps</text></g>
+<g class="st s1"><text x="30.0" y="296.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Direct link: every RSA key needs this inverse</text></g>
+<g class="st s1"><text x="30.0" y="318.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">The oldest known text of the method</text></g>
+<g class="st s2"><rect x="402.0" y="48.0" width="376.0" height="296.0" rx="12" fill="#f6f2fb" fill-opacity="1" stroke="#6a3d9a" stroke-width="2"/></g>
+<g class="st s2"><text x="418.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#6a3d9a" font-weight="bold" text-anchor="start">628: Brahmagupta&#x27;s composition</text></g>
+<g class="st s2"><text x="418.0" y="104.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Two solutions of N x^2 + z = y^2</text></g>
+<g class="st s2"><text x="418.0" y="126.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">combine into a third</text></g>
+<g class="st s2"><rect x="424.0" y="146.0" width="332.0" height="38.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#6a3d9a" stroke-width="1.6"/></g>
+<g class="st s2"><text x="590.0" y="171.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">83 x 1 - 2 = 9^2, used twice</text></g>
+<g class="st s2"><rect x="424.0" y="208.0" width="332.0" height="38.0" rx="6" fill="#ede4f8" fill-opacity="1" stroke="#6a3d9a" stroke-width="1.6"/></g>
+<g class="st s2"><text x="590.0" y="233.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">83 x 9^2 + 1 = 82^2</text></g>
+<g class="st s2"><path d="M590.0 189.0 L590.0 202.5" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s2"><text x="418.0" y="274.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Gauss found the general law in 1801,</text></g>
+<g class="st s2"><text x="418.0" y="296.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Bhargava found more in 2001</text></g>
+<g class="st s2"><text x="418.0" y="318.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Indirect link: class groups</text></g>
+<g class="st s3"><rect x="790.0" y="48.0" width="376.0" height="296.0" rx="12" fill="#fdf7ef" fill-opacity="1" stroke="#d9822b" stroke-width="2"/></g>
+<g class="st s3"><text x="806.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d9822b" font-weight="bold" text-anchor="start">Before 1300: letter pairs</text></g>
+<g class="st s3"><text x="806.0" y="104.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">The Kama Sutra lists secret writing as</text></g>
+<g class="st s3"><text x="806.0" y="126.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">art 44 and gives no method</text></g>
+<g class="st s3"><rect x="812.0" y="150.0" width="30.0" height="26.0" rx="3" fill="#fdebd0" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s3"><text x="827.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">a</text></g>
+<g class="st s3"><rect x="842.0" y="150.0" width="30.0" height="26.0" rx="3" fill="#fdebd0" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s3"><text x="857.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">k</text></g>
+<g class="st s3"><rect x="898.0" y="150.0" width="30.0" height="26.0" rx="3" fill="#fdebd0" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s3"><text x="913.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">t</text></g>
+<g class="st s3"><rect x="928.0" y="150.0" width="30.0" height="26.0" rx="3" fill="#fdebd0" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s3"><text x="943.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">p</text></g>
+<g class="st s3"><rect x="984.0" y="150.0" width="30.0" height="26.0" rx="3" fill="#fdebd0" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s3"><text x="999.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">n</text></g>
+<g class="st s3"><rect x="1014.0" y="150.0" width="30.0" height="26.0" rx="3" fill="#fdebd0" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s3"><text x="1029.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">m</text></g>
+<g class="st s3"><rect x="1070.0" y="150.0" width="30.0" height="26.0" rx="3" fill="#fdebd0" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s3"><text x="1085.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">l</text></g>
+<g class="st s3"><rect x="1100.0" y="150.0" width="30.0" height="26.0" rx="3" fill="#fdebd0" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s3"><text x="1115.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">s</text></g>
+<g class="st s3"><text x="806.0" y="208.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">A commentary from the 10th to 13th century</text></g>
+<g class="st s3"><text x="806.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">gives the pairs: a becomes k, k becomes a</text></g>
+<g class="st s3"><text x="806.0" y="270.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Anyone who knows the pairs can read it</text></g>
+<g class="st s3"><text x="806.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">No key, so it hides a message only from</text></g>
+<g class="st s3"><text x="806.0" y="314.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">people who have not seen the table</text></g>
+<g class="st s4"><rect x="14.0" y="360.0" width="376.0" height="280" rx="12" fill="#f1f8f1" fill-opacity="1" stroke="#2e7d32" stroke-width="2"/></g>
+<g class="st s4"><text x="30.0" y="387.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e7d32" font-weight="bold" text-anchor="start">1960: BCH codes</text></g>
+<g class="st s4"><rect x="30.0" y="402.0" width="22.6" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="41.3" y="420.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect x="52.6" y="402.0" width="22.6" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="63.9" y="420.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s4"><rect x="75.2" y="402.0" width="22.6" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="86.5" y="420.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect x="97.8" y="402.0" width="22.6" height="26.0" rx="3" fill="#f8d7d3" fill-opacity="1" stroke="#c0392b" stroke-width="1.2"/></g>
+<g class="st s4"><text x="109.1" y="420.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect x="120.4" y="402.0" width="22.6" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="131.7" y="420.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect x="143.0" y="402.0" width="22.6" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="154.3" y="420.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect x="165.6" y="402.0" width="22.6" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="176.9" y="420.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s4"><rect x="188.2" y="402.0" width="22.6" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="199.5" y="420.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s4"><rect x="210.8" y="402.0" width="22.6" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="222.1" y="420.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect x="233.4" y="402.0" width="22.6" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="244.7" y="420.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s4"><rect x="256.0" y="402.0" width="22.6" height="26.0" rx="3" fill="#f8d7d3" fill-opacity="1" stroke="#c0392b" stroke-width="1.2"/></g>
+<g class="st s4"><text x="267.3" y="420.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect x="278.6" y="402.0" width="22.6" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="289.9" y="420.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s4"><rect x="301.2" y="402.0" width="22.6" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="312.5" y="420.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect x="323.8" y="402.0" width="22.6" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="335.1" y="420.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect x="346.4" y="402.0" width="22.6" height="26.0" rx="3" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="357.7" y="420.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><path d="M202.0 433.5 L202.0 450.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/></g>
+<g class="st s4"><rect x="30.0" y="456.0" width="22.6" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="41.3" y="474.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect x="52.6" y="456.0" width="22.6" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="63.9" y="474.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s4"><rect x="75.2" y="456.0" width="22.6" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="86.5" y="474.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect x="97.8" y="456.0" width="22.6" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="109.1" y="474.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s4"><rect x="120.4" y="456.0" width="22.6" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="131.7" y="474.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect x="143.0" y="456.0" width="22.6" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="154.3" y="474.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect x="165.6" y="456.0" width="22.6" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="176.9" y="474.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s4"><rect x="188.2" y="456.0" width="22.6" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="199.5" y="474.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s4"><rect x="210.8" y="456.0" width="22.6" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="222.1" y="474.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect x="233.4" y="456.0" width="22.6" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="244.7" y="474.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s4"><rect x="256.0" y="456.0" width="22.6" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="267.3" y="474.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s4"><rect x="278.6" y="456.0" width="22.6" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="289.9" y="474.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">0</text></g>
+<g class="st s4"><rect x="301.2" y="456.0" width="22.6" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="312.5" y="474.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect x="323.8" y="456.0" width="22.6" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="335.1" y="474.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><rect x="346.4" y="456.0" width="22.6" height="26.0" rx="3" fill="#dff0df" fill-opacity="1" stroke="#7b8794" stroke-width="1.2"/></g>
+<g class="st s4"><text x="357.7" y="474.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s4"><text x="30.0" y="512.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Two wrong bits in 15 are found and fixed</text></g>
+<g class="st s4"><text x="30.0" y="538.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Hocquenghem 1959; Bose and Ray-Chaudhuri 1960</text></g>
+<g class="st s4"><text x="30.0" y="564.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Turns a noisy chip into a stable key</text></g>
+<g class="st s4"><text x="30.0" y="590.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Used in the first design of HQC</text></g>
+<g class="st s4"><text x="30.0" y="616.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Direct link, and built on finite fields</text></g>
+<g class="st s5"><rect x="402.0" y="360.0" width="376.0" height="280" rx="12" fill="#fdf3f2" fill-opacity="1" stroke="#c0392b" stroke-width="2"/></g>
+<g class="st s5"><text x="418.0" y="387.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-weight="bold" text-anchor="start">2002: PRIMES is in P</text></g>
+<g class="st s5"><text x="418.0" y="416.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Agrawal, Kayal, and Saxena, IIT Kanpur</text></g>
+<g class="st s5"><text x="418.0" y="438.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Godel Prize and Fulkerson Prize, 2006</text></g>
+<g class="st s5"><rect x="424.0" y="458.0" width="332.0" height="58.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="1.6"/></g>
+<g class="st s5"><text x="590.0" y="482.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">Always right, always polynomial time,</text></g>
+<g class="st s5"><text x="590.0" y="503.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">no unproven assumption</text></g>
+<g class="st s5"><text x="418.0" y="546.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">RSA keys still use Miller-Rabin:</text></g>
+<g class="st s5"><text x="418.0" y="569.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">for a 1024-bit prime, one AKS polynomial</text></g>
+<g class="st s5"><text x="418.0" y="592.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">takes about 134 MB</text></g>
+<g class="st s5"><text x="418.0" y="615.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">A landmark theorem, not the tool in use</text></g>
+<g class="st s6"><rect x="790.0" y="360.0" width="376.0" height="280" rx="12" fill="#f4f7fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s6"><text x="806.0" y="387.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="start">Since 1987: modern cryptography</text></g>
+<g class="st s6"><rect x="806.0" y="400.0" width="50.0" height="26.0" rx="5" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
+<g class="st s6"><text x="831.0" y="418.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#ffffff" font-weight="bold" text-anchor="middle">1987</text></g>
+<g class="st s6"><text x="868.0" y="412.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">Kannan</text></g>
+<g class="st s6"><text x="868.0" y="430.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">lattice step used to size ML-KEM</text></g>
+<g class="st s6"><rect x="806.0" y="448.0" width="50.0" height="26.0" rx="5" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
+<g class="st s6"><text x="831.0" y="466.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#ffffff" font-weight="bold" text-anchor="middle">1998</text></g>
+<g class="st s6"><text x="868.0" y="460.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">Balasubramanian, Koblitz</text></g>
+<g class="st s6"><text x="868.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">why random curves resist pairings</text></g>
+<g class="st s6"><rect x="806.0" y="496.0" width="50.0" height="26.0" rx="5" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
+<g class="st s6"><text x="831.0" y="514.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#ffffff" font-weight="bold" text-anchor="middle">2005</text></g>
+<g class="st s6"><text x="868.0" y="508.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">Sahai, Waters</text></g>
+<g class="st s6"><text x="868.0" y="526.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">attribute-based encryption</text></g>
+<g class="st s6"><rect x="806.0" y="544.0" width="50.0" height="26.0" rx="5" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
+<g class="st s6"><text x="831.0" y="562.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#ffffff" font-weight="bold" text-anchor="middle">2011</text></g>
+<g class="st s6"><text x="868.0" y="556.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">Brakerski, Vaikuntanathan</text></g>
+<g class="st s6"><text x="868.0" y="574.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">homomorphic encryption</text></g>
+<g class="st s6"><rect x="806.0" y="592.0" width="50.0" height="26.0" rx="5" fill="#1f4e9c" fill-opacity="1" stroke="#1f4e9c" stroke-width="1"/></g>
+<g class="st s6"><text x="831.0" y="610.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#ffffff" font-weight="bold" text-anchor="middle">2021</text></g>
+<g class="st s6"><text x="868.0" y="604.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">Nandi and coauthors</text></g>
+<g class="st s6"><text x="868.0" y="622.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">GIFT-COFB, a NIST finalist</text></g>
+<g class="st s1"><circle cx="368" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="368.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="756" cy="70" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="756.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="1144" cy="70" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="1144.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="368" cy="382" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="368.0" y="386.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle cx="756" cy="382" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="756.0" y="386.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><circle cx="1144" cy="382" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1144.0" y="386.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text></g>
+</svg>
