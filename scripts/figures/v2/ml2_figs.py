@@ -85,6 +85,66 @@ def features():
     p.save(OUT + "bk_ml2_feature_paths")
 
 
+def trees():
+    p = Fig(1180, 610, "Building a decision tree: questions, impurity, and information gain",
+            "Six numbered cards. Step 1, a decision tree asks yes or no questions about features: the root node is "
+            "the first question, split nodes ask more, and leaf nodes return a prediction. Step 2, impurity measures "
+            "how mixed a node is: Gini impurity is 1 minus the sum of squared class shares, 0 for a pure node and 0.5 "
+            "for a 50-50 split of two classes, and entropy reaches 1 bit at 50-50. Step 3, the course's 14 deliveries, "
+            "9 on time and 5 late, have Gini impurity 0.46. Step 4, information gain is impurity before a split minus "
+            "the weighted impurity after it: weather gains 0.12 by Gini and 0.25 by entropy, demand 0.09 and 0.15, "
+            "and address 0.03 and 0.05, so weather becomes the root. Step 5, ID3, from 1986, uses entropy and one "
+            "branch per category and builds a 5-leaf tree here, while CART, which scikit-learn implements, makes "
+            "binary splits on numbers or category groups and builds 7 leaves. Step 6, stop before the tree memorizes "
+            "the data with max_depth, min_samples_leaf, or cost-complexity pruning; scikit-learn 1.10 splits on up to "
+            "255 categories natively for binary classification and single-output regression.")
+    six(p, [BLUE, BLUE, BLUE, BLUE, PURPLE, GREEN], ["nodes", "search", "database", "gear", "checklist", "check"],
+        ["Questions in a tree", "Impurity", "14 deliveries", "Information gain", "ID3 and CART", "Stop in time"],
+        [["Root node: the first question", "Split nodes: more questions", "Leaf nodes: the prediction",
+          "Each answer, yes or no, sends", "a row down one branch", "*Follow the path to a leaf"],
+         ["Gini = 1 - sum of p squared", "Pure node: 0", "50-50, two classes: 0.5",
+          "Entropy: 0 pure, 1 bit at 50-50", "", "*Lower means more separated"],
+         ["9 on time, 5 late", "Gini before any split:", "1 - (9/14)^2 - (5/14)^2 = 0.46",
+          "Features: weather, demand,", "address", "*Start from the whole table"],
+         ["Gain = before - weighted after", "Weather: 0.12 Gini, 0.25 bits", "Demand: 0.09 Gini, 0.15 bits",
+          "Address: 0.03 Gini, 0.05 bits", "", "*Weather becomes the root"],
+         ["ID3 (1986): entropy, one branch", "per category: 5 leaves here", "CART: binary splits on numbers",
+          "or category groups: 7 leaves", "scikit-learn implements CART", "*Same data, different trees"],
+         ["Limit growth: max_depth,", "min_samples_leaf, ccp_alpha", "scikit-learn 1.10: native splits",
+          "on up to 255 categories, binary", "classification and regression", "*A pure tree can overfit"]])
+    p.save(OUT + "bk_ml2_decision_tree")
+
+
+def descent():
+    p = Fig(1180, 610, "Gradient descent: following the slope of the error down to a good model",
+            "Six numbered cards. Step 1, training is optimization: the error depends on the weights w, and the best "
+            "model has the lowest error, here f of w equals 0.6 w squared. Step 2, the gradient is the slope of the "
+            "error: 1.2 w, so 2.4 at w equals 2, 4.8 at 4, minus 3.6 at minus 3, and 0 at the minimum. Step 3, each "
+            "step moves against the gradient, w new equals w minus the learning rate times the gradient; with "
+            "learning rate 0.8, w goes from 4 to 0.16 to 0.01. Step 4, the step size matters: 0.1 still leaves w at "
+            "1.11 after 10 steps, 1.7 overshoots and grows to 5.92, and real error surfaces have local minima, so the "
+            "learning rate is a hyperparameter tuned on validation data. Step 5, the same steps fit models: gradient "
+            "descent on the mean squared error finds the least-squares line, 52.07 plus 149.02 x, and logistic "
+            "regression uses the sigmoid and log loss. Step 6, regularization adds a penalty, alpha times the size of "
+            "the weights: L2 in ridge shrinks them, L1 in the lasso zeroes some, and the elastic net mixes both; scale "
+            "the features first, and in scikit-learn 1.10 logistic regression takes alpha, with C deprecated.")
+    six(p, [BLUE, BLUE, BLUE, RED, GREEN, PURPLE], ["gear", "search", "nodes", "warning", "check", "shield"],
+        ["Error as a function", "The gradient", "Step downhill", "Step size", "Fit real models", "Regularize"],
+        [["Prediction vs target: an error", "The error depends on the", "weights w: f(w) = 0.6 w^2",
+          "Best model: lowest error", "", "*Training is optimization"],
+         ["Slope of f: 1.2 w", "w = 2: +2.4, w = 4: +4.8", "w = -3: -3.6, w = 0: 0",
+          "The sign shows where the", "error rises", "*Go the other way"],
+         ["w new = w - rate x gradient", "Rate 0.8, from w = 4:", "4, then 0.16, then 0.01",
+          "Steps shrink as the slope", "flattens near the minimum", "*Gradient descent"],
+         ["Rate 0.1: w = 1.11 after 10", "Rate 1.7: overshoots, 5.92", "Real surfaces have local",
+          "minima and many dimensions", "Tune the rate on validation data", "*A hyperparameter"],
+         ["Linear: minimize mean squared", "error; descent and least", "squares agree: 52.07 + 149.02 x",
+          "Logistic: sigmoid output,", "minimize the log loss", "*Same steps, other losses"],
+         ["Loss + alpha x penalty", "L2 (ridge): shrink all weights", "L1 (lasso): zero some weights",
+          "Elastic net: both; scale first", "sklearn 1.10: alpha, C deprecated", "*Trade fit for simplicity"]])
+    p.save(OUT + "bk_ml2_gradient_descent")
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
-    eda(); features(); print("ok")
+    eda(); features(); trees(); descent(); print("ok")
