@@ -429,6 +429,7 @@
     "Y2K": "year 2000 problem"
   },
   "literal": [
+    "CWE-79",
     "AAL2",
     "BAF",
     "EHchtZk",

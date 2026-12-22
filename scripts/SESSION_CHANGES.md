@@ -930,3 +930,13 @@ table of Chapter 19 from 19.8 to 19.9, and its plain-text mentions were updated.
 
 - RADIUS over TLS was waiting in the RFC Editor's queue; update the reference in Chapter 11 when the RFC number appears.
 - The EU ban on cloud switching charges starts January 12, 2027; Chapter 18 already gives that date.
+
+## 2026-12-22: computer security course materials, Chapter 10 (web and browser security)
+
+Chapter 10 gained HTTP method semantics and verb tampering, Basic and Digest authentication, six attacks on a session
+token, attacks on the browser and its user, the same-origin policy with its exceptions and CORS, and a strict Content
+Security Policy, with seven figures from the course slides. It also gained practice questions and four guided labs with
+answers. Examinations are covered by topic only.
+
+Checks: the Digest code reproduces the test vector of RFC 7616; the CORS demonstration runs two local servers and stores
+their real output; every lab command was run; all scripts/check_*.py are clean.
