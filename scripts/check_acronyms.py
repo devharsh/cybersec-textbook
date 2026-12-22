@@ -623,6 +623,7 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q459"): "a review question number",
     ("17_emerging", "Q460"): "a review question number",
     ("17_emerging", "Q461"): "a review question number",
+    ("17_emerging", "Q462"): "a review question number",
     ("17_emerging", "ASI"): "an entry code of the OWASP Top 10 for Agentic Applications",
     ("17_emerging", "ASI02"): "an entry code of the OWASP Top 10 for Agentic Applications",
     ("17_emerging", "ASI05"): "an entry code of the OWASP Top 10 for Agentic Applications",
