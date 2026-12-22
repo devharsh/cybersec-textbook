@@ -879,3 +879,13 @@ sessions in a synthetic capture, the rule in 12.7 loads, and all five YARA recip
 of three test files. The listings come from small programs compiled for this purpose (GCC and MinGW), and the bytes at
 the computed file offset match the disassembly. The repository checks are clean and jupyter-book builds with no
 warnings.
+
+## 2026-12-22: computer security course materials, Chapters 11 and 19 (operating systems and people)
+
+Chapter 11 gained server security planning, Unix permission bits with the special bits and the umask, and application
+security on a host, plus practice questions and a second guided lab with answers. Chapter 19 gained the four stages of
+employment security with an account audit in code, e-mail and Internet use policies, and practice questions. Examinations
+are covered by topic only. Permission strings that had lost dashes in the source quiz were restored.
+
+Checks: every lab command was run as an ordinary user; the New York monitoring law was checked against the statute; all
+scripts/check_*.py are clean.
