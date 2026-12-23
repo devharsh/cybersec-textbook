@@ -1047,3 +1047,12 @@ Examinations are covered by topic only.
 
 Checks: every lab command was run, including the second scenario; the chance that a random sample misses the defect was
 computed; the share of paper ballots was checked against the 2024 survey of the Election Assistance Commission.
+
+## 2026-12-23: computer security course materials, worked exercises in ten chapters
+
+The weekly exercises of the course were added as Worked Exercises before the practice questions they prepare, in Chapters 1, 2,
+3, 4, 5, 9, 10, 11, 12, 15, and 17: cases, tables to complete, ten calculations with solutions, and discussion questions with
+points to consider. Twenty-two short questions were added to the practice sets. Questions close to an examination were left out.
+
+Checks: every calculation was computed again; two answers were corrected (strncpy adds no null byte for long input, and fuzz
+testing belongs to verification while the final review belongs to release).
