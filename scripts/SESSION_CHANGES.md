@@ -972,3 +972,10 @@ comparison), 15.27 (Linux persistence, signs of injected code), and 15.37 (measu
 Checks: every listing comes from small harmless programs compiled for this purpose. The header script was extracted from
 the page and run. VirtualBox option names were checked against the VBoxManage manual page and INetSim setting names
 against the inetsim.conf manual page. Section 15.27 pointed to 15.4 for the PE format; it now points to 15.10.
+
+Sessions 4 to 9 followed the same day. Added to Chapter 15: 15.8 (evidence that separates similar types), 15.22 (mov and
+lea, division by a constant, jump tables, structure padding), 15.23 (reading Windows API names and constants, services,
+DLL execution, COM, Windows persistence, WOW64 redirection), 15.26 (.NET, Java, and Python triage with real files), 15.33
+(hooking and how to check for it), and 15.35 (three kinds of breakpoint, watchpoints, stepping, and what runs before the
+entry point). Three wrong cross-references in 15.23 and 15.33 were corrected. The listings come from GCC, MinGW, the .NET
+SDK, javac, Python 3.13, and gdb, run on small harmless programs.
