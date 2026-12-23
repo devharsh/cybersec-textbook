@@ -881,6 +881,11 @@
     "picoCTF",
     "psABI",
     "regreSSHion",
-    "sepOS"
+    "sepOS",
+    "GoReSym",
+    "LoJax",
+    "UEFITool",
+    "SIGTRAP",
+    "ASUS"
   ]
 }

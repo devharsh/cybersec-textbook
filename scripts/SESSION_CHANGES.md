@@ -979,3 +979,13 @@ DLL execution, COM, Windows persistence, WOW64 redirection), 15.26 (.NET, Java, 
 (hooking and how to check for it), and 15.35 (three kinds of breakpoint, watchpoints, stepping, and what runs before the
 entry point). Three wrong cross-references in 15.23 and 15.33 were corrected. The listings come from GCC, MinGW, the .NET
 SDK, javac, Python 3.13, and gdb, run on small harmless programs.
+
+Sessions 9 to 15 and the quiz topics came third. Added to Chapter 15: 15.5 (packing indicators with innocent causes, and
+three kinds of packer), 15.10 (official PE field names with one address worked through, and shellcode emulators), 15.14
+(five firmware and bootkit cases, and why kernel rootkits became less common), 15.15 (Android manifests, Go and Rust
+files), 15.17 (Conficker), 15.18 (the Zeus source leak), 15.20 (the parts of a YARA rule), 15.22 (64-bit code), 15.23
+(page permissions and call groups), 15.24 (recognizing encodings and ciphers), 15.30 (environment checks, for
+recognition and reporting only), 15.32 (an object in memory and its constructor), 15.34 (what TLS still shows, and
+domain generation), 15.35 (hardware breakpoints and read watchpoints), and 15.36 (rule-based tools beside language
+models). Section 12.7 gained the Snort 3 position limits, tested on three small captures. Sources 100 to 107 were added
+to the chapter's list. No exam, quiz, or lab question was copied. scripts/acronyms.json gained five names.
