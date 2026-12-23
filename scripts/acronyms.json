@@ -426,7 +426,9 @@
     "CCADB": "Common CA Database",
     "FX": "foreign exchange",
     "LDP": "Liberal Democratic Party",
-    "Y2K": "year 2000 problem"
+    "Y2K": "year 2000 problem",
+    "DPAPI": "Data Protection API",
+    "LAPS": "Local Administrator Password Solution"
   },
   "literal": [
     "CWE-79",

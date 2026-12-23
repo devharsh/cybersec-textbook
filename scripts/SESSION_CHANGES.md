@@ -989,3 +989,11 @@ recognition and reporting only), 15.32 (an object in memory and its constructor)
 domain generation), 15.35 (hardware breakpoints and read watchpoints), and 15.36 (rule-based tools beside language
 models). Section 12.7 gained the Snort 3 position limits, tested on three small captures. Sources 100 to 107 were added
 to the chapter's list. No exam, quiz, or lab question was copied. scripts/acronyms.json gained five names.
+
+A second pass compared every teaching slide of the 13 decks with the book, topic by topic, and filled the last gaps: six
+terms of the field (15.39), a command-line primer (15.37), bringing samples into the lab (15.21), looking at a running
+process (15.4), Ghidra settings (15.3), array, loop, and tail-call shapes (15.22), registry value types and the loader
+lock (15.23), changed Base64 alphabets (15.24), .NET tokens and the Agent Tesla case (15.26), older environment checks
+(15.30), exceptions, strings, vectors, and class diagrams in C++ (15.32), capture reading and rule placement (15.34),
+library breakpoints and the memory map (15.35), the AI Cyber Challenge results (15.36), Control Flow Guard (9.2), and
+Windows credential protection (9.36). Sources 108 to 113 were added to Chapter 15.
