@@ -1024,3 +1024,15 @@ was added or renumbered: from now on this material goes inside the existing sect
 
 Checks: every lab command was run and the answers match its output; the four approaches were checked against the contents of
 ISO/IEC TR 13335-3:1998; all scripts/check_*.py are clean.
+
+## 2026-12-23: computer security course materials, Chapter 17 (cloud and connected devices)
+
+Section 17.12 gained the five characteristics of a cloud and two ways to lose cloud data, with a small signed-request model in
+code. Its subsections were put in teaching order: what a cloud is, how it is built, what goes wrong, how to defend it.
+Section 17.14 gained the parts of a device and its system, the message hub with a working model of topics and rules, four common
+weak spots, the rules for makers as of December 2026, and protection at home and at work. The chapter also gained practice
+questions and two guided labs with answers. Four figures come from the course slides. Two instructions that stood twice in the
+guided labs of Chapter 10 were removed. Examinations are covered by topic only.
+
+Checks: every lab command was run and the answers match its output; the Toyota, Ring, and Cloud Security Alliance figures and the
+dates of the laws were checked on the web on December 23, 2026; all scripts/check_*.py are clean.
