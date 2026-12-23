@@ -1013,3 +1013,14 @@ YARA exercises moved from the lab section to the YARA section (15.43).
 
 Checks: the build has no warnings, all 10,710 internal links resolve, and every heading of the previous version is
 present.
+
+## 2026-12-23: computer security course materials, Chapter 5 (managing risk)
+
+Section 5.3 gained the security management cycle and four depths of risk assessment, with a worked screening in code.
+Section 5.11 gained the security plan and the work that keeps controls alive, with two small programs (a plan checker and a
+baseline audit). The chapter also gained practice questions and a guided lab with answers, and Chapter 19 gained four practice
+questions on controls for people. Three figures come from the course slides. Examinations are covered by topic only. No section
+was added or renumbered: from now on this material goes inside the existing sections, in the logical order set on December 23.
+
+Checks: every lab command was run and the answers match its output; the four approaches were checked against the contents of
+ISO/IEC TR 13335-3:1998; all scripts/check_*.py are clean.

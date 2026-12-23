@@ -431,6 +431,7 @@
     "LAPS": "Local Administrator Password Solution"
   },
   "literal": [
+    "TR",
     "CWE-79",
     "AAL2",
     "BAF",
