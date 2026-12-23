@@ -892,8 +892,8 @@ scripts/check_*.py are clean.
 
 ## 2026-12-22: Advanced Systems Security topics merged into existing chapters
 
-The author asked that the topics behind the MAC 247 exams, assignments, labs, quizzes, and slides be covered in the
-book, in the existing chapters, without copying any question or answer key. Every topic was first checked against the
+The author asked for fuller coverage of Advanced Systems Security in the existing chapters, without new chapters and
+without copying any course question or answer key. Every topic was first checked against the
 current text; topics that were already covered well were left alone. New material went into subsections of existing
 sections, with new scenarios and new numbers. An automatic comparison of the new text with the course files (runs of
 eight or more shared words) finds one match, a standard OpenSCAP command line.
