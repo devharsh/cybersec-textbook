@@ -959,3 +959,16 @@ answers. Examinations are covered by topic only.
 
 Checks: every lab command was run; the numbers for BSIMM16 (128 activities, 111 organizations, February 2026) were checked
 against the publisher; all scripts/check_*.py are clean.
+
+## 2026-12-23: reverse engineering course materials, assignments, labs, and Sessions 1 to 3
+
+Topics from the course assignments, the in-class lab exercises, and the first three lecture sessions were compared with
+the book term by term, and the missing ones were merged into Chapter 15 with new examples. No assignment, lab, or
+examination question is copied. Added: 15.3 (fingerprints, strings in two encodings, stack strings), 15.4 (strace and
+ltrace, one run proves little), 15.10 (the PE header chain with a script, how an import resolves, exports and version
+data), 15.21 (network modes, VirtualBox settings, isolation tests, INetSim settings, snapshot budget), 15.25 (baseline
+comparison), 15.27 (Linux persistence, signs of injected code), and 15.37 (measured effect of packing on strings).
+
+Checks: every listing comes from small harmless programs compiled for this purpose. The header script was extracted from
+the page and run. VirtualBox option names were checked against the VBoxManage manual page and INetSim setting names
+against the inetsim.conf manual page. Section 15.27 pointed to 15.4 for the PE format; it now points to 15.10.
