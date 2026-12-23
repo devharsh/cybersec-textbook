@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 550" width="1100" height="550" role="img" aria-labelledby="t d"><title id="t">Only the delay that comes after detection counts</title><desc id="d">Two timelines of the same break-in. The fence takes 60 seconds, the outer door 90 and the cage 120, and guards need 180 seconds. With the first alarm on the fence, 210 seconds of delay remain and the guards arrive 30 seconds early. With the first alarm on the door, only 120 seconds remain and the guards are 60 seconds late.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}.s5{animation-delay:3.60s}.s6{animation-delay:4.50s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient><linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient><linearGradient id="g-suit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5ea7"/><stop offset="1" stop-color="#46336b"/></linearGradient><linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#e2b394"/></linearGradient><marker id="a-2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#2e7d32"/></marker><marker id="a-c0392b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#c0392b"/></marker>
+<symbol id="i-attacker" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M16 94 C16 64 30 54 50 54 C70 54 84 64 84 94 Z" fill="url(#g-hood)" stroke="#000" stroke-width="1"/>
+<path d="M28 52 C26 22 40 10 50 10 C60 10 74 22 72 52 C66 60 34 60 28 52 Z" fill="url(#g-hood)" stroke="#000" stroke-width="1"/>
+<ellipse cx="50" cy="40" rx="15" ry="16" fill="#0a0c0f"/>
+<path d="M40 38 l7 2.5 -7 2 Z M60 38 l-7 2.5 7 2 Z" fill="#ff3b30"/>
+<path d="M30 74 L70 74 L74 92 L26 92 Z" fill="#3a414b" stroke="#000" stroke-width=".8"/>
+<rect x="33" y="77" width="34" height="12" fill="#b71c1c" opacity=".85"/>
+<path d="M46 80 a4 4 0 0 1 8 0 v1 h-8 Z M45 81 h10 v6 h-10 Z" fill="#ffcdd2"/>
+</symbol>
+<symbol id="i-user2" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M18 94 C18 66 32 58 50 58 C68 58 82 66 82 94 Z" fill="url(#g-suit2)" stroke="#11161c" stroke-width="1"/>
+<path d="M44 58 L50 70 L56 58 Z" fill="#fff"/>
+<rect x="45" y="48" width="10" height="11" fill="url(#g-skin)"/>
+<ellipse cx="50" cy="34" rx="15" ry="17" fill="url(#g-skin)" stroke="#c89273" stroke-width=".8"/>
+<path d="M33 30 C33 12 67 12 67 30 L68 46 C64 40 62 34 60 30 C52 32 44 31 38 26 C36 34 34 40 32 46 Z" fill="#1f1a17"/></symbol></defs>
+<rect width="1100" height="550" fill="#ffffff"/>
+<text x="550.0" y="30" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">Only the delay that comes after detection counts</text>
+<text x="30" y="94" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#2e7d32" font-weight="bold" text-anchor="start">First alarm on the fence</text>
+<use href="#i-attacker" x="59.0" y="128.0" width="52" height="52"/>
+<use href="#i-user2" x="62.0" y="195.0" width="46" height="46"/>
+<text x="125" y="158" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="start">Intruder</text>
+<text x="125" y="222" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="start">Guards</text>
+<g class="st s1"><rect x="190.0" y="130" width="147.0" height="48" rx="5" fill="#f5f7fa" stroke="#52606d" stroke-width="2"/></g>
+<g class="st s1"><text x="263.5" y="151" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="bold" text-anchor="middle">Climb the fence</text></g>
+<g class="st s1"><text x="263.5" y="168" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">60 s</text></g>
+<g class="st s1"><rect x="337.0" y="130" width="220.50000000000003" height="48" rx="5" fill="#eef4fc" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s1"><text x="447.25" y="151" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f4e9c" font-weight="bold" text-anchor="middle">Force the outer door</text></g>
+<g class="st s1"><text x="447.25" y="168" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f4e9c" font-weight="normal" text-anchor="middle">90 s</text></g>
+<g class="st s1"><rect x="557.5" y="130" width="294.0" height="48" rx="5" fill="#eef4fc" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s1"><text x="704.5" y="151" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f4e9c" font-weight="bold" text-anchor="middle">Cut the cage</text></g>
+<g class="st s1"><text x="704.5" y="168" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f4e9c" font-weight="normal" text-anchor="middle">120 s</text></g>
+<g class="st s1"><circle cx="192.0" cy="128" r="11" fill="#1f4e9c" stroke="#ffffff" stroke-width="2"/><text x="192.0" y="132.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><path d="M337.0 108 L337.0 242" stroke="#d9822b" stroke-width="2.4" stroke-dasharray="5 4"/></g>
+<g class="st s2"><text x="359.0" y="118" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#d9822b" font-weight="bold" text-anchor="start">alarm</text></g>
+<g class="st s2"><circle cx="337.0" cy="108" r="11" fill="#d9822b" stroke="#ffffff" stroke-width="2"/><text x="337.0" y="112.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><path d="M340.0 214 L778.0 214" fill="none" stroke="#2e7d32" stroke-width="2.6" marker-end="url(#a-2e7d32)"/></g>
+<g class="st s3"><text x="557.5" y="206" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">guards on the way, 180 s</text></g>
+<g class="st s3"><circle cx="796.0" cy="214" r="11" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/><text x="796.0" y="218.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s3"><text x="30" y="260" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#2e7d32" font-weight="bold" text-anchor="start">Guards arrive 30 seconds before the cage opens</text></g>
+<text x="30" y="314" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#c0392b" font-weight="bold" text-anchor="start">First alarm on the outer door</text>
+<use href="#i-attacker" x="59.0" y="348.0" width="52" height="52"/>
+<use href="#i-user2" x="62.0" y="415.0" width="46" height="46"/>
+<text x="125" y="378" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="start">Intruder</text>
+<text x="125" y="442" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="start">Guards</text>
+<g class="st s4"><rect x="190.0" y="350" width="147.0" height="48" rx="5" fill="#f5f7fa" stroke="#52606d" stroke-width="2"/></g>
+<g class="st s4"><text x="263.5" y="371" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="bold" text-anchor="middle">Climb the fence</text></g>
+<g class="st s4"><text x="263.5" y="388" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">60 s</text></g>
+<g class="st s4"><rect x="337.0" y="350" width="220.50000000000003" height="48" rx="5" fill="#f5f7fa" stroke="#52606d" stroke-width="2"/></g>
+<g class="st s4"><text x="447.25" y="371" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#52606d" font-weight="bold" text-anchor="middle">Force the outer door</text></g>
+<g class="st s4"><text x="447.25" y="388" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">90 s</text></g>
+<g class="st s4"><rect x="557.5" y="350" width="294.0" height="48" rx="5" fill="#eef4fc" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s4"><text x="704.5" y="371" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f4e9c" font-weight="bold" text-anchor="middle">Cut the cage</text></g>
+<g class="st s4"><text x="704.5" y="388" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f4e9c" font-weight="normal" text-anchor="middle">120 s</text></g>
+<g class="st s4"><circle cx="192.0" cy="348" r="11" fill="#1f4e9c" stroke="#ffffff" stroke-width="2"/><text x="192.0" y="352.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><path d="M557.5 328 L557.5 462" stroke="#d9822b" stroke-width="2.4" stroke-dasharray="5 4"/></g>
+<g class="st s5"><text x="579.5" y="338" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#d9822b" font-weight="bold" text-anchor="start">alarm</text></g>
+<g class="st s5"><circle cx="557.5" cy="328" r="11" fill="#d9822b" stroke="#ffffff" stroke-width="2"/><text x="557.5" y="332.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" font-weight="bold" text-anchor="middle">5</text></g>
+<g class="st s6"><path d="M560.5 434 L998.5000000000001 434" fill="none" stroke="#c0392b" stroke-width="2.6" marker-end="url(#a-c0392b)"/></g>
+<g class="st s6"><text x="778.0" y="426" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">guards on the way, 180 s</text></g>
+<g class="st s6"><circle cx="1016.5000000000001" cy="434" r="11" fill="#c0392b" stroke="#ffffff" stroke-width="2"/><text x="1016.5000000000001" y="438.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" font-weight="bold" text-anchor="middle">6</text></g>
+<g class="st s6"><text x="30" y="480" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="start">Guards arrive 60 seconds after the cage opens</text></g>
+<text x="550" y="533" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">The barriers and the guards are the same. Only the place of the first sensor changed.</text>
+</svg>

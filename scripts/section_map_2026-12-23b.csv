@@ -1,0 +1,14 @@
+Old section,New section,Title
+11.11,11.23,Zero-Trust Architecture
+11.12,11.11,DNS Security
+11.13,11.12,VPNs and Remote Access
+11.14,11.13,"Proxies, VPNs, and Tor"
+11.15,11.14,"Egress Filtering, and the Price of Seeing Inside TLS"
+11.16,11.15,Case Study: What a Cash Machine Sends in the Clear
+11.17,11.16,DDoS and Mitigation
+11.18,11.17,Network Access Control and 802.1X
+11.19,11.18,"Authentication, Identity, and Access"
+11.20,11.19,"Biometrics at Scale: Verification, Identification, and the Size of the List"
+11.21,11.20,"Authorization Models: Who Decides, and on What Basis"
+11.22,11.21,Case Study: Role-Based Access Control in a Large Bank
+11.23,11.22,"Identity as a Program: Proofing, Credentials, Access, and Trust"

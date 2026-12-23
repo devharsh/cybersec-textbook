@@ -1082,3 +1082,39 @@ with a new situation. The letters of the correct options are unchanged, so the a
 
 Changed: Chapter 1 Q1; Chapter 2 Q3, Q8, Q11; Chapter 4 Q2, Q3, Q5, and one knowledge check; Chapter 12 Q2, Q6, and one knowledge
 check; Chapter 15 Q6 and one knowledge check.
+
+## 2026-12-23: Advanced Network Security course material merged into the chapters
+
+The author asked to bring the MAC 246 material into the book in course order: the topics of the midterm and final examinations, the
+graded lab assignments, the 23 session labs, the quizzes, and the lecture slides. No new chapters, no examination questions, and every piece in its logical
+place. The work was first done on the version of December 22 and was then rebuilt on the version of December 23, after the material of three other
+courses had arrived and the sections had been reordered. Pieces that the book had gained in the meantime were left out: counting
+keys, the base-rate fallacy, second-order SQL injection, RADIUS and TACACS+, credentialed scans, and the table of access control models.
+
+What was added:
+
+- **25 subsections**, each inside the section that covers its topic. 1.6: a fourth control category. 2.16: protecting email. 3.12: attacks on Wi-Fi and WPA3. 4.4, 4.8, 4.12:
+  watering holes, physical security as a race, access to a machine, DMARC alignment. 5.13, 5.14: a worked business impact analysis, vendor agreements. 8.6, 8.11, 8.15: sizing a scan, true and
+  false findings, the CVSS formula. 10.7: the cost of blind injection. 11.6, 11.8, 11.12, 11.17, 11.18, 11.20, 11.23, 11.28, 11.29: shapes of a screened subnet, router protections, IPsec, EAP methods,
+  login levels, decision and enforcement, the parts of zero trust, file servers, the manageable network plan. 12.7: audit records. 13.2: what a hash proves. 14.26: measuring one incident.
+- **207 practice questions** with answers in 16 chapters, and **47 guided labs** with answers in 14 chapters. Both follow the existing practice material, just before the references.
+- **3 figures** (`scripts/figures/course_merge_2026_12.py`), evidence files in `assets/labs/guided/`, glossary terms, shared acronyms, learning objectives, and references.
+- Appendix J: Table J.4 now names the sections to start with, and the new Section J.4 lists every guided lab in the book.
+
+Order of the sections:
+
+- **Zero trust moved from 11.11 to 11.23**, because it builds on VPNs, network access control, identity, and authorization. Sections 11.12 to 11.23 moved up by
+  one. `scripts/section_map_2026-12-23b.csv` lists old and new numbers. Anchors are built from titles, so old links still work.
+- Subsections that stood in the wrong section moved without a new number: access control lists from 3.13 to 3.18, Shodan from the news item of Chapter 7 to 7.10,
+  IPv6 scanning from 8.14 to 8.4, mapping tools from 8.14 to 8.5, and from 9.25 privilege escalation to 9.33, post-exploitation to 9.40, and design patterns to 9.42.
+
+Errors fixed on the way: Section 8.14 had the IPv6 multicast addresses for all nodes and all routers swapped. In the course material, a certificate chain lacked critical
+extensions that Python 3.13 requires, a firewall exercise put rules for forwarded traffic in the INPUT chain, and the phishing lab used look-alike names that anyone could register (now under .example).
+Chapter 1 Q6 was close to a midterm question and now tests the same idea with a new situation; its answer letter is unchanged.
+
+Checks: every command and script of the labs was run, and the code in the book is identical to the code that was run. Arithmetic was recomputed. A line-by-line comparison shows that no line of the
+previous version was lost. No question matches the wording of the 74 examination questions in all versions. The build has no warnings, and the internal links, formulas, figures, tables, and acronyms are clean.
+
+### Still left for you
+
+- The answers are public. Change the data or numbers before you reuse a lab, an assignment, or a quiz question for a grade.

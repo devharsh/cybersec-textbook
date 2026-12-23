@@ -109,7 +109,7 @@ project.
 | Weekly lecture | Book chapter(s) | Sections to start with |
 |---|---|---|
 | Security overview and cryptographic tools | 1, 2 | 1.2 through 1.4, 2.5 through 2.8, 2.10 (counting keys), 2.11, 2.14 |
-| User authentication and access control | 11, 1, 2 | 11.19, 11.21 (authorization models), 1.12, 2.9 (salted password storage) |
+| User authentication and access control | 11, 1, 2 | 11.18, 11.20 (authorization models), 1.12, 2.9 (salted password storage) |
 | Denial-of-service attacks, intrusion detection, and honeypots | 3, 12 | 3.13 through 3.17, 12.1 through 12.4, 12.18 |
 | Malicious software and countermeasures | 15, 4 | 15.1 through 15.4, 15.48, 4.7 (spam and malspam) |
 | Software security: buffer overflows and safe coding | 9, 10 | 9.2, 9.9, 9.11, 9.15, 9.16, 10.5 (input at a trust boundary) |
@@ -127,20 +127,21 @@ project.
 ```{table} Table J.4: Advanced Network Security mapped to chapters
 :name: tbl-appk-network-security
 
-| Weekly lecture | Book chapter(s) |
-|---|---|
-| Introduction to security and access-control models | 1, 11 |
-| Threats: malware, social engineering, and application attacks | 4, 15, 10 |
-| Identifying and mitigating threats | 4, 9 |
-| Policies, network plans, risk management, and incident response | 5, 19, 14 |
-| Physical security, tailgating, and breaking into a system | 4, 11 |
-| Cryptography | 2 |
-| Denial of service, DNS attacks, and firewalls | 3, 11 |
-| Virtual private networks | 11, 2 |
-| Securing network devices and file-server security | 3, 11 |
-| Web application attacks, browsers, and wireless security | 10, 3 |
-| Data defenses: redundancy, backup, and file encryption | 5, 2, 11 |
-| Assessment and audit techniques, penetration testing, and log management | 6, 8, 12 |
+| Weekly lecture | Book chapter(s) | Sections to start with |
+|---|---|---|
+| Introduction to security and access-control models | 1, 11 | 1.2, 1.6, 11.20 |
+| Threats: malware, social engineering, and application attacks | 4, 15, 10 | 4.4, 4.6, 15.1 through 15.3, 10.6 |
+| Identifying and mitigating threats | 4, 9 | 4.12, 9.2, 9.33, 8.11, 8.15 (reading a CVSS score) |
+| Policies, network plans, risk management, and incident response | 5, 19, 14 | 19.6, 11.29 (the manageable network plan), 5.4 through 5.7, 5.13, 14.3, 14.26 |
+| Physical security, tailgating, and breaking into a system | 4, 11 | 4.8, 11.24 |
+| Cryptography | 2 | 2.5 through 2.8, 2.10, 2.11, 2.14 through 2.16 |
+| Denial of service, DNS attacks, and firewalls | 3, 11 | 3.10, 3.13 through 3.17, 11.1 through 11.3, 11.6, 11.11 |
+| Virtual private networks | 11, 2 | 11.12, 2.15 |
+| Zero trust, network access control, and enterprise wireless | 11, 3 | 11.23, 11.17, 3.12 |
+| Securing network devices and file-server security | 3, 11 | 11.8, 11.9, 11.17, 11.28 |
+| Web application attacks, browsers, and wireless security | 10, 3 | 10.4, 10.7, 10.9, 10.15, 3.11, 3.12 |
+| Data defenses: redundancy, backup, and file encryption | 5, 2, 11 | 5.13, 2.18, 2.19 |
+| Assessment and audit techniques, penetration testing, and log management | 6, 8, 12 | 6.5, 6.7, 6.15, 8.11, 12.7, 19.13 |
 ```
 
 {ref}`Table J.5 <tbl-appk-systems-security>` gives the map for Advanced Systems Security.
@@ -150,14 +151,14 @@ project.
 
 | Weekly lecture | Book chapter(s) | Sections to start with |
 |---|---|---|
-| Access controls and the identity-management life cycle | 11 | 11.18, 11.19 |
+| Access controls and the identity-management life cycle | 11 | 11.17, 11.18 |
 | Security concepts and asset management | 1, 5 | 1.2, 1.6, 5.4 (data lifecycle and sanitization) |
 | Documenting and operating controls; change and patch management | 19, 11 | 19.6, 19.13 (audit findings), 11.29 |
-| Risk management | 5 | 5.5 through 5.7, 5.9 (one system through the RMF), 5.11 (layers in numbers) |
+| Risk management | 5 | 5.5 through 5.7, 5.9 (one system through the Risk Management Framework (RMF)), 5.11 (layers in numbers) |
 | Security assessment activities | 6, 8 | 8.3, 8.11 (credentialed scans), 8.15 |
 | Monitoring systems and security analytics | 12 | 12.6, 12.12, 12.16, 12.7 (SIEM sizing), 12.21 |
 | Cryptography and key management | 2 | 2.17 (key management) |
-| Network and communications security | 3, 11 | 3.5 (converged communications), 11.2, 11.6, 11.18 |
+| Network and communications security | 3, 11 | 3.5 (converged communications), 11.2, 11.6, 11.17 |
 | Endpoint device security: host-based intrusion detection systems (HIDS), TPM, and mobile device management | 11, 15 | 11.24 |
 | Cloud security | 17, 18 | 17.12, 18.2 (jurisdiction and contracts) |
 | Data-warehouse and big-data security | 10, 17 | 10.19, 17.13 |
@@ -222,7 +223,7 @@ A module on the security-monitoring stack and where each component fits.
 
 The main chapters of the introductory course end with practice material in the order of their topics: practice questions,
 worked exercises, guided labs, and, in ten chapters, report assignments. These parts have answers, and an answer stays hidden
-until the reader opens it.
+until the reader opens it. Practice questions and guided labs of the advanced network-security course follow them in Chapters 1 through 15, 18, and 19.
 
 The projects below are build-oriented and suit teams of two to four students over several weeks. They
 deliberately span offense and defense and map to specific chapters; Appendix H offers additional capstone ideas.
@@ -253,7 +254,36 @@ lab (Chapter 6).
    apply simple signature and anomaly rules to flag suspicious behavior, then measure the true- and false-positive
    rates on benign and malicious activity (Section 12). Pairs with Chapters 12 and 13.
 
-## J.4 Adapting These Materials
+## J.4 Guided Labs by Chapter
+
+The chapters contain 69 guided labs with complete answers, after the practice questions of each chapter. They need a Linux machine, and most of them
+need no administrator rights and no network. {ref}`Table J.6 <tbl-appk-guided-labs>` lists them, so an instructor can assign one next to the reading. The organizations and
+people in the labs are invented. Because the answers are printed, change the data or the numbers before you use a lab for a grade. The last part of each long lab gives a second case for that purpose.
+
+```{table} Table J.6: Guided labs with answers, by chapter
+:name: tbl-appk-guided-labs
+
+| Chapter | Labs |
+|---|---|
+| 1 | 1. Proving the Security Properties on a Real Machine; 2. Threat, Vulnerability, or Risk?; 3. Placing Eight Controls; 4. Building One Control of Every Function |
+| 2 | 1. Telling Encoding, Hashing, and Encryption Apart at the Keyboard; 2. Read a Stored Password Hash; 3. Building a Chain of Trust and Watching Electronic Codebook (ECB) Leak; 4. Build a Certificate Chain and Use It; 5. Encrypt a File at Rest |
+| 3 | 1. Simulating State Exhaustion and Doing the DDoS Arithmetic; 2. Map an Incident Across the Layers; 3. Filling a CAM Table and Rewriting a Header; 4. Read a Wireless Capture; 5. Collapsing a Wi-Fi Protected Setup (WPS) PIN and Pricing a Passphrase; 6. Filling an Accept Queue and Sizing an Amplifier; 7. Measure a DNS Amplification Attack |
+| 4 | 1. Triage a Phishing Message; 2. Reading the Evidence a Phish and a Beacon Leave Behind; 3. Find Tailgating in a Badge Log; 4. Proving That Physical Access Beats File Permissions; 5. Read a Domain's Email Policy with dig |
+| 5 | 1. Scoring a Risk Matrix, Simulating the Loss Distribution, and Choosing a Treatment; 2. Build a Risk Register and Write the Briefing; 3. Costing an Outage and Choosing What to Restore First; 4. A Backup You Can Trust |
+| 6 | 1. Writing the Scope Before You Touch Anything; 2. Checking a Claim Before You Repeat It |
+| 8 | 1. Build a Small Port Scanner; 2. Reading a Port State and Rebuilding a Timeline; 3. Score Three Vulnerabilities by Hand; 4. Scoring a Vulnerability and Then Arguing With the Score; 5. Look Up Public Exploits Offline |
+| 9 | 1. Walking an Overflow From the Buffer to the Return Address |
+| 10 | 1. Injecting a Query, Encoding the Output, and Scoring the Flaw; 2. Tampering an Object Reference and Pricing a Password Crack; 3. Inspecting a Certificate, Watching a TLS Handshake, and Sizing a Token; 4. Reflecting a Payload, Forging a Request, and Pricing the Encoding Fix; 5. Serving Security Headers, Validating a CSP, and Stopping SSRF with an Allow-List; 6. Building a Least-Privilege Grant Model Over a Real Database File; 7. Turning a SQL Injection On and Off With One Line of Code; 8. Threat Modeling, a Mini SAST Scan, and the Economics of Shifting Left; 9. Scoring a Maturity Model and Building a Secure File-Upload Check; 10. Making the Injection Fire, Then Making It Impossible; 11. Response Headers and an Escaped Page |
+| 11 | 1. Storing Secrets and Measuring Password Strength on Kali; 2. Reading Permission Bits and Finding the Privileged Programs; 3. Finding the Rule That Never Fires; 4. A Five-Rule Policy with a Hidden Mistake; 5. Which Packets Actually Go Through the Tunnel; 6. WireGuard Keys and AllowedIPs; 7. Four Ways to Decide Who May Open the File; 8. Roles on Linux, and an Access Design on Paper; 9. A Policy Engine That Decides Every Request; 10. Scoring Yourself Against the Blueprint and Running a Decoy |
+| 12 | 1. Signatures, Anomalies, and the Math of Whether a Detector Works; 2. Correlate Two Logs; 3. Ask a JSON Log Questions with jq; 4. Writing the Rule, Then Finding What the Rule Misses; 5. Measuring How Long You Were Exposed and How Much You Would Have Seen |
+| 13 | 1. Evidence That Holds Up When Somebody Else Reads It |
+| 14 | 1. Running an Incident by the Clock; 2. Rebuild an Incident from Four Files |
+| 15 | 1. Fingerprinting Samples and Reading the Ransomware Economy; 2. Static Triage of a Sample and the Cost of an Outage; 3. Triage a Program Without Running It |
+| 17 | 1. Splitting the Responsibility, Finding the Open Bucket, and Pricing a Misconfiguration; 2. Evaluating Firewall Rules, Wrapping a Key, and Counting a Mirai-Style Takeover; 3. Auditing a Tally, Sealing the Record, and Sizing the Post-Quantum Migration |
+| 19 | 1. Turning a Policy Into a Register, a Register Into a Decision |
+```
+
+## J.5 Adapting These Materials
 
 The modules and projects are starting points, not prescriptions. Scale them to the term: an introductory course
 might use only the foundations module and the phishing or protocol-analyzer project, while an advanced course can

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 540" width="1100" height="540" role="img" aria-labelledby="t d"><title id="t">An evil twin pushes a client off the real network and waits for it to return</title><desc id="d">A laptop is connected to the real access point named example-lab. An attacker sends forged deauthentication frames, the laptop disconnects and joins a second access point with the same name, and its traffic now passes through the attacker. Protected Management Frames stop the forged frames, and a checked server certificate stops the login to the twin.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}.s5{animation-delay:3.60s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient><linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient><linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9ef"/></linearGradient><linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d49a1f"/></linearGradient><linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc3ff"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient><linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#b9c0c9"/></linearGradient><linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd38b"/><stop offset="1" stop-color="#2e8b45"/></linearGradient><linearGradient id="g-steel-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#4a5361"/></linearGradient><marker id="a-2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#2e7d32"/></marker><marker id="a-c0392b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#c0392b"/></marker><marker id="a-d9822b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#d9822b"/></marker>
+<symbol id="i-attacker" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M16 94 C16 64 30 54 50 54 C70 54 84 64 84 94 Z" fill="url(#g-hood)" stroke="#000" stroke-width="1"/>
+<path d="M28 52 C26 22 40 10 50 10 C60 10 74 22 72 52 C66 60 34 60 28 52 Z" fill="url(#g-hood)" stroke="#000" stroke-width="1"/>
+<ellipse cx="50" cy="40" rx="15" ry="16" fill="#0a0c0f"/>
+<path d="M40 38 l7 2.5 -7 2 Z M60 38 l-7 2.5 7 2 Z" fill="#ff3b30"/>
+<path d="M30 74 L70 74 L74 92 L26 92 Z" fill="#3a414b" stroke="#000" stroke-width=".8"/>
+<rect x="33" y="77" width="34" height="12" fill="#b71c1c" opacity=".85"/>
+<path d="M46 80 a4 4 0 0 1 8 0 v1 h-8 Z M45 81 h10 v6 h-10 Z" fill="#ffcdd2"/>
+</symbol>
+<symbol id="i-certificate" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="12" y="16" width="76" height="56" rx="3" fill="url(#g-paper)" stroke="#6b7785" stroke-width="1.2"/>
+<rect x="17" y="21" width="66" height="46" rx="2" fill="none" stroke="#c9a227" stroke-width="1.4"/>
+<g stroke="#9aa6b3" stroke-width="2.2" stroke-linecap="round"><line x1="24" y1="32" x2="62" y2="32"/><line x1="24" y1="41" x2="56" y2="41"/><line x1="24" y1="50" x2="50" y2="50"/></g>
+<path d="M66 60 l-5 26 7 -5 7 5 -5 -26" fill="#c62828"/>
+<circle cx="70" cy="56" r="10" fill="url(#g-gold)" stroke="#a5760e" stroke-width="1.2"/>
+</symbol>
+<symbol id="i-laptop" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="20" y="22" width="60" height="42" rx="3" fill="#2f353d" stroke="#14181d" stroke-width="1.2"/>
+<rect x="24" y="26" width="52" height="34" rx="1" fill="url(#g-screen)"/>
+<path d="M24 26 h52 v12 Q50 31 24 41 Z" fill="#fff" opacity=".18"/>
+<path d="M12 70 L20 64 H80 L88 70 Z" fill="url(#g-silver)" stroke="#5b6570" stroke-width="1"/>
+<rect x="12" y="70" width="76" height="5" rx="2" fill="#9aa3ae" stroke="#5b6570" stroke-width=".8"/>
+<rect x="42" y="66" width="16" height="2.4" rx="1" fill="#8892a0"/>
+</symbol>
+<symbol id="i-shield" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M50 8 L84 20 V48 C84 70 68 84 50 92 C32 84 16 70 16 48 V20 Z" fill="url(#g-green)" stroke="#1b5e20" stroke-width="1.6"/>
+<path d="M36 50 L46 60 L66 38" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</symbol>
+<symbol id="i-wifi" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M26 26 L22 52" stroke="#3b424d" stroke-width="3.4" stroke-linecap="round"/><path d="M74 26 L78 52" stroke="#3b424d" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M14 58 L22 50 H82 L90 58 Z" fill="url(#g-silver)" stroke="#5b6570" stroke-width="1.2"/>
+<path d="M14 58 H90 V76 H14 Z" fill="url(#g-steel-top)" stroke="#5b6570" stroke-width="1.2"/>
+<circle cx="30" cy="67" r="2" fill="#8fd16a"/><circle cx="40" cy="67" r="2" fill="#8fd16a"/><circle cx="50" cy="67" r="2" fill="#4fc3f7"/><circle cx="60" cy="67" r="2" fill="#4fc3f7"/><circle cx="70" cy="67" r="2" fill="#f5b041"/>
+<g fill="none" stroke="#1e88e5" stroke-width="3" stroke-linecap="round">
+<path d="M40 30 a14 14 0 0 1 20 0"/><path d="M34 23 a22 22 0 0 1 32 0"/><path d="M28 16 a30 30 0 0 1 44 0"/></g>
+<circle cx="50" cy="36" r="3" fill="#1e88e5"/>
+</symbol></defs>
+<rect width="1100" height="540" fill="#ffffff"/>
+<text x="550.0" y="30" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">An evil twin pushes a client off the real network and waits for it to return</text>
+<use href="#i-laptop" x="102.0" y="202.0" width="96" height="96"/>
+<text x="150" y="322" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Client</text>
+<text x="150" y="341" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">looks for example-lab</text>
+<use href="#i-wifi" x="530.0" y="75.0" width="60" height="60"/>
+<text x="610" y="96" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Real access point</text>
+<text x="610" y="115" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="start">example-lab, channel 6</text>
+<use href="#i-attacker" x="518.0" y="330.0" width="84" height="84"/>
+<text x="620" y="352" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-weight="bold" text-anchor="start">Attacker with an evil twin</text>
+<text x="620" y="371" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="start">example-lab, channel 11, stronger signal</text>
+<g class="st s1"><path d="M215 222 L520 118" fill="none" stroke="#2e7d32" stroke-width="2.6" marker-end="url(#a-2e7d32)"/></g>
+<g class="st s1"><text x="330" y="150" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">connected</text></g>
+<g class="st s1"><circle cx="205" cy="196" r="11" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/><text x="205" y="200.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><path d="M512 340 L222 252" fill="none" stroke="#c0392b" stroke-width="2.6" stroke-dasharray="7 5" marker-end="url(#a-c0392b)"/></g>
+<g class="st s2"><text x="405" y="274" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">forged deauthentication</text></g>
+<g class="st s2"><circle cx="520" cy="316" r="11" fill="#c0392b" stroke="#ffffff" stroke-width="2"/><text x="520" y="320.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><path d="M210 292 L508 388" fill="none" stroke="#d9822b" stroke-width="2.6" marker-end="url(#a-d9822b)"/></g>
+<g class="st s3"><text x="330" y="372" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#d9822b" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">reconnects to the same name</text></g>
+<g class="st s3"><circle cx="200" cy="312" r="11" fill="#d9822b" stroke="#ffffff" stroke-width="2"/><text x="200" y="316.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><rect x="885" y="60" width="195" height="105" rx="12" fill="#eef8ef" stroke="#2e7d32" stroke-width="2"/></g>
+<g class="st s4"><use href="#i-shield" x="893.0" y="90.0" width="44" height="44"/></g>
+<g class="st s4"><text x="945" y="92" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="start">Stops step 2</text></g>
+<g class="st s4"><text x="945" y="113" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">Protected</text></g>
+<g class="st s4"><text x="945" y="129" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">Management</text></g>
+<g class="st s4"><text x="945" y="145" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">Frames (802.11w)</text></g>
+<g class="st s4"><circle cx="1066" cy="60" r="11" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/><text x="1066" y="64.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><rect x="885" y="215" width="195" height="105" rx="12" fill="#eef8ef" stroke="#2e7d32" stroke-width="2"/></g>
+<g class="st s5"><use href="#i-certificate" x="893.0" y="245.0" width="44" height="44"/></g>
+<g class="st s5"><text x="945" y="247" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="start">Stops step 3</text></g>
+<g class="st s5"><text x="945" y="268" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">802.1X with a</text></g>
+<g class="st s5"><text x="945" y="284" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">checked server</text></g>
+<g class="st s5"><text x="945" y="300" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="start">certificate</text></g>
+<g class="st s5"><circle cx="1066" cy="215" r="11" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/><text x="1066" y="219.5" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" font-weight="bold" text-anchor="middle">5</text></g>
+<rect x="60" y="440" width="980" height="74" rx="12" fill="#f5f7fa" stroke="#52606d" stroke-width="2"/>
+<text x="80" y="466" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">A shared password does not help.</text>
+<text x="80" y="488" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Anyone who knows the password can build a perfect twin. A wireless intrusion detection system finds the twin by its hardware address,</text>
+<text x="80" y="505" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">because example-lab is being announced by a device that is not on your list.</text>
+</svg>
