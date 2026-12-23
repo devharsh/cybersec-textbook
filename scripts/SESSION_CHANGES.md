@@ -1036,3 +1036,14 @@ guided labs of Chapter 10 were removed. Examinations are covered by topic only.
 
 Checks: every lab command was run and the answers match its output; the Toyota, Ring, and Cloud Security Alliance figures and the
 dates of the laws were checked on the web on December 23, 2026; all scripts/check_*.py are clean.
+
+## 2026-12-23: computer security course materials, Chapters 17 and 20 (elections and cyber warfare)
+
+Section 17.16 gained the three ways machines help people vote and software independence, before the argument for paper that
+builds on them. Chapter 20 gained a table that separates cyber warfare from espionage, crime, and hacktivism, with the United
+Nations norms of 2015. Chapter 17 gained a guided lab on tallies, sealed files, sampling, key sizes, and signed announcements,
+with answers. Review questions were added to the practice sets of Chapters 1, 2, 5, 11, 12, and 17, and one to Chapter 20.
+Examinations are covered by topic only.
+
+Checks: every lab command was run, including the second scenario; the chance that a random sample misses the defect was
+computed; the share of paper ballots was checked against the 2024 survey of the Election Assistance Commission.
