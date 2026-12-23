@@ -950,3 +950,12 @@ sample identification numbers in the lab were replaced with numbers that can nev
 
 Checks: the role, procedure, and dynamic SQL examples were run on PostgreSQL 16 and the printed answers are its real
 output; every lab command was run; all scripts/check_*.py are clean.
+
+## 2026-12-22: computer security course materials, Chapter 10 (secure development)
+
+Chapter 10 gained security in every step of development with a cost model in code, four tasks that catch different flaws,
+and four secure development models, with three figures from the course slides, practice questions, and two guided labs with
+answers. Examinations are covered by topic only.
+
+Checks: every lab command was run; the numbers for BSIMM16 (128 activities, 111 organizations, February 2026) were checked
+against the publisher; all scripts/check_*.py are clean.
