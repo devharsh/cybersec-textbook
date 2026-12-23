@@ -119,27 +119,27 @@ def _top_named(sections, names):
 
 def _chapter17_paths(s17):
     """Page counts for the Chapter 17 core path, its six tracks, and the optional deeper sections."""
-    core = sum(_section_words(s17, 17, n, n) for n in (1, 2, 5, 6, 10, 11, 12, 14, 16, 17))
+    core = sum(_section_words(s17, 17, n, n) for n in (1, 2, 6, 7, 8, 13, 14, 15, 16, 17))
     core += _own_words(s17, 17, 3) + _sub_words(s17, 17, 3, "Pattern Matching", "Deep Learning")
     core += _sub_words(s17, 17, 3, "Adversarial Machine Learning", "Adversarial Machine Learning")
-    core += _own_words(s17, 17, 8) + _sub_words(s17, 17, 8, "Why Supply Chain", "SBOM and Dependency")
-    core += _own_words(s17, 17, 9) + _sub_words(s17, 17, 9, "The Shared Responsibility", "Cloud Compute Models")
-    core += _own_words(s17, 17, 13) + _sub_words(s17, 17, 13, "AI Building Blocks", "AI Building Blocks")
+    core += _own_words(s17, 17, 11) + _sub_words(s17, 17, 11, "Why Supply Chain", "SBOM and Dependency")
+    core += _own_words(s17, 17, 12) + _sub_words(s17, 17, 12, "The Shared Responsibility", "Cloud Compute Models")
+    core += _own_words(s17, 17, 9) + _sub_words(s17, 17, 9, "AI Building Blocks", "AI Building Blocks")
     core += _top_named(s17, ["Chapter Summary", "Why This Matters", "News in Focus", "Lab Assignment"])
     tracks = {
-        "governance": _sub_words(s17, 17, 13, "Governing AI", "Human Oversight Models"),
-        "data": _sub_words(s17, 17, 13, "Protecting AI Data", "Protecting Models in Use"),
-        "models": _sub_words(s17, 17, 13, "Attacks on Models", "Content Credentials"),
-        "agents": _sub_words(s17, 17, 13, "Identity and Authorization for AI Agents", "One System, Five Lenses"),
-        "operations": _sub_words(s17, 17, 13, "Evaluating Models Under Class Imbalance", "Measure, Then Manage")
-                      + _sub_words(s17, 17, 13, "Building and Running AI Platforms", "Benchmark Contamination"),
-        "building": _sub_words(s17, 17, 13, "Choosing Between RAG and Fine-Tuning", "Vector Databases"),
+        "governance": _sub_words(s17, 17, 9, "Governing AI", "Human Oversight Models"),
+        "data": _sub_words(s17, 17, 9, "Protecting AI Data", "Protecting Models in Use"),
+        "models": _sub_words(s17, 17, 9, "Attacks on Models", "Content Credentials"),
+        "agents": _sub_words(s17, 17, 9, "Identity and Authorization for AI Agents", "One System, Five Lenses"),
+        "operations": _sub_words(s17, 17, 9, "Evaluating Models Under Class Imbalance", "Measure, Then Manage")
+                      + _sub_words(s17, 17, 9, "Building and Running AI Platforms", "Benchmark Contamination"),
+        "building": _sub_words(s17, 17, 9, "Choosing Between RAG and Fine-Tuning", "Vector Databases"),
     }
     deeper = (_sub_words(s17, 17, 3, "Symbolic, Pattern, and Semantic AI", "Regression Models")
-              + _section_words(s17, 17, 4, 4) + _section_words(s17, 17, 7, 7)
-              + _sub_words(s17, 17, 8, "Build Provenance with in-toto", "Case Study: The LiteLLM")
-              + _sub_words(s17, 17, 9, "Infrastructure as Code", "AI for Security and Security for AI")
-              + _section_words(s17, 17, 15, 15))
+              + _section_words(s17, 17, 4, 4) + _section_words(s17, 17, 5, 5)
+              + _sub_words(s17, 17, 11, "Build Provenance with in-toto", "Case Study: The LiteLLM")
+              + _sub_words(s17, 17, 12, "Infrastructure as Code", "AI for Security and Security for AI")
+              + _section_words(s17, 17, 10, 10))
     back = _top_named(s17, ["Review Questions", "References", "Key Terms", "Learning Objectives"])
     return {k: _pages(v) for k, v in {"core": core, "deeper": deeper, "back": back, **tracks}.items()}
 
@@ -188,13 +188,13 @@ def _chapter17_text(pp):
     return (
         f"**A reading path through Chapter 17.** Few courses need all of it. The *core path*, about {r('core')} pages, "
         "gives every course the frontier in outline: Sections 17.1 and 17.2; in Section 17.3 the subsections on "
-        "pattern matching, machine learning, deep learning, and adversarial machine learning; Sections 17.5 and "
-        "17.6; Section 17.8 through its subsection on software bills of materials and dependency management; "
-        "Section 17.9 from *The Shared Responsibility "
-        "Model* through *Cloud Compute Models*; Sections 17.10 through 17.12 in full; the opening of Section 17.13 "
-        "with *AI Building Blocks That Shape the Attack Surface*; Sections 17.14, 17.16, and 17.17; and the chapter summary, "
+        "pattern matching, machine learning, deep learning, and adversarial machine learning; Sections 17.6 and "
+        "17.7; Section 17.11 through its subsection on software bills of materials and dependency management; "
+        "Section 17.12 from *The Shared Responsibility "
+        "Model* through *Cloud Compute Models*; Sections 17.8, 17.14, and 17.15 in full; the opening of Section 17.9 "
+        "with *AI Building Blocks That Shape the Attack Surface*; Sections 17.13, 17.16, and 17.17; and the chapter summary, "
         "*Why This Matters*, *News in Focus*, and the lab assignment.\n\n"
-        "Section 17.13 then divides into six tracks, each a run of consecutive subsections (the operations track is "
+        "Section 17.9 then divides into six tracks, each a run of consecutive subsections (the operations track is "
         "two runs), and a course adds the one or two that fit it:\n\n"
         f"- *Governance, risk, and law* (about {r('governance')} pages): from *Governing AI* through *Human Oversight "
         "Models*, covering laws and standards, the EU AI Act articles, responsible AI, fairness testing, explanations, "
@@ -215,13 +215,13 @@ def _chapter17_text(pp):
         f"- *Building with models* (about {r('building')} pages): from *Choosing Between RAG and Fine-Tuning* through "
         "*Vector Databases*.\n\n"
         "For the courses in Table I.1 that list the chapter, *Cybersecurity and Society* adds the governance track; "
-        "*Advanced Systems Security* adds the operations track, with Sections 17.9 and 17.15 in full; *Fundamentals "
+        "*Advanced Systems Security* adds the operations track, with Sections 17.10 and 17.12 in full; *Fundamentals "
         "of Cryptography* adds Section 17.4 and the data and privacy track; and the *Computer Security* survey and "
         "*Computer and Network Security* read the core path, adding the attacks and model integrity track when time "
         "allows. A course on securing AI, or preparation for the ISC2 AI security certification, reads Sections "
-        "17.12 and 17.13 in full. The rest of the chapter, about "
-        f"{r('deeper')} pages (the remaining subsections of Sections 17.3, 17.8, and 17.9, and Sections 17.4, 17.7, "
-        "and 17.15), is optional depth. The learning objectives, key terms, review questions, and references, about "
+        "17.8 and 17.9 in full. The rest of the chapter, about "
+        f"{r('deeper')} pages (the remaining subsections of Sections 17.3, 17.11, and 17.12, and Sections 17.4, 17.5, "
+        "and 17.10), is optional depth. The learning objectives, key terms, review questions, and references, about "
         f"{r('back')} pages, are for reference rather than reading.")
 
 def update_intro(rows):
@@ -264,26 +264,27 @@ def update_intro(rows):
     times_median = int(min(px, py) // median)
     s15 = ch_sections.get(15, [])
     last15 = _last_section(s15, 15) or 22
-    p15_core = _pages(_section_words(s15, 15, 1, 21))
-    p15_deep = _pages(_section_words(s15, 15, 22, last15))
+    p15_core = _pages(_section_words(s15, 15, 1, 12) + _section_words(s15, 15, 31, last15))
+    p15_deep = _pages(_section_words(s15, 15, 13, 30))
     new = _replace_block(new, "outliers", (
         f"**Chapters {x} and {y} are the outliers.** At about {px:.0f} and {py:.0f} pages, they are roughly "
         f"{px / pc:.1f} and {py / pc:.1f} times the length of the next-longest chapter, Chapter {c} (about "
         f"{pc:.0f} pages), and more than {_NUMBER_WORDS.get(times_median, str(times_median))} times the median "
         f"chapter (about {median:.0f} pages), so either one dominates any course that includes it.\n\n"
-        "For Chapter 2 in a certification-oriented or introductory course, Sections 2.1 through 2.14 (through the "
-        "TLS handshake) plus 2.16 through 2.19b (key management, the attack taxonomy, applied systems, practical "
-        "guidance, protecting data in its three states, and tamper-evident mechanisms) carry the examinable "
-        "material. Sections 2.15 and 2.15a (advanced and emerging cryptography, including homomorphic encryption "
-        "and lattices, and privacy-preserving constructions such as zero-knowledge proofs) and Section 2.20 "
+        "For Chapter 2 in a certification-oriented or introductory course, Sections 2.1 through 2.21 (from "
+        "classical ciphers through the TLS handshake, applied systems, key management, protecting data in its three "
+        "states, tamper-evident mechanisms, and the attack taxonomy) and Section 2.26 (practical guidance) carry the "
+        "examinable material. Sections 2.22 and 2.23 (advanced and emerging cryptography, including homomorphic encryption "
+        "and lattices, and privacy-preserving constructions such as zero-knowledge proofs) and Section 2.25 "
         "(formal security analysis and provable security) are graduate-level and can be assigned as optional "
-        "reading; Section 2.21 (post-quantum standards) repays a single lecture even in an introductory course, "
+        "reading; Section 2.24 (post-quantum standards) repays a single lecture even in an introductory course, "
         "because the migration deadlines are now concrete.\n\n"
-        f"For Chapter 15, Sections 15.1 through 15.21 (about {p15_core:.0f} pages) carry the malware-analysis "
-        "material, including the reverse-engineering overview in Section 15.10. Sections 15.22 through "
-        f"15.{last15} (about {p15_deep:.0f} pages) go deeper, mostly into reverse engineering: disassembly, "
-        "Windows internals, obfuscation, analysis tooling, and the discipline itself. The *Software Reverse "
-        "Engineering* course draws on them, and other courses can assign them as optional reading.\n\n"
+        f"For Chapter 15, Sections 15.1 through 15.12 and 15.31 through 15.{last15} (about {p15_core:.0f} pages) carry the "
+        "malware-analysis material: what malware is, the lab, first static and dynamic analysis, the families, indicators, "
+        f"rules, reports, and defenses. Sections 15.13 through 15.30 (about {p15_deep:.0f} pages) go deeper into reverse "
+        "engineering, beginning with number representation and memory and the overview in Section 15.16, then disassembly, "
+        "Windows internals, debuggers, and obfuscation. The *Software Reverse Engineering* course draws on them, and other "
+        "courses can assign them as optional reading.\n\n"
         + _chapter17_text(_chapter17_paths(ch_sections.get(17, [])))))
 
     if new != text:

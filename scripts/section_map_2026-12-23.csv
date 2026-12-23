@@ -1,0 +1,465 @@
+﻿Old section,New section,Moved,Title
+1.1,1.1,,What Is Cybersecurity?
+1.2,1.2,,The CIA Triad and Its Extensions
+1.3,1.3,,The Anatomy of an Attack
+1.4,1.5,yes,Threat Actors and the Adversary Model
+1.5,1.6,yes,Defense in Depth and Security Controls
+1.6,1.8,yes,"Hardware Foundations: Rings, Modes, and the Trusted Computing Base"
+1.7,1.9,yes,The NIST Cybersecurity Framework
+1.8,1.10,yes,Quantifying Risk in Monetary Terms
+1.9,1.11,yes,The Saltzer and Schroeder Design Principles
+1.10,1.14,yes,"The Security Mindset, Ethics, and the Law"
+1.11,1.15,yes,A Taxonomy of Threats and a Roadmap to This Book
+1.12,1.12,,Classic Security Models
+1.13,1.13,,Security versus Resilience
+1.14,1.16,yes,Learning by Doing: The Practice Loop
+1.15,1.4,yes,"Attacks Classified: Active, Passive, Inside, and Outside"
+1.16,1.7,yes,"Security Strategy: Policy, Mechanism, and Assurance"
+2.1,2.1,,What Cryptography Is and What It Promises
+2.2,2.2,,Classical Ciphers and Why They Fall
+2.3,2.3,,Perfect Secrecy and the One-Time Pad
+2.4,2.4,,"Randomness: True, Pseudo, and Cryptographically Secure"
+2.5,2.5,,Symmetric Encryption: Stream and Block Ciphers
+2.6,2.6,,Block Cipher Modes of Operation
+2.7,2.7,,Cryptographic Hash Functions
+2.8,2.8,,Message Authentication Codes and Authenticated Encryption
+2.9,2.9,,Key Derivation and Password Storage
+2.10,2.11,yes,Public-Key Cryptography and RSA
+2.11,2.12,yes,Diffie-Hellman Key Exchange
+2.12,2.13,yes,Elliptic-Curve Cryptography
+2.13,2.14,yes,"Digital Signatures, Certificates, and PKI"
+2.14,2.15,yes,Putting It Together: The TLS Handshake
+2.15,2.22,yes,Advanced and Emerging Cryptography
+2.15a,2.23,yes,Privacy-Preserving Cryptography and the Wider Toolbox
+2.16,2.17,yes,Key Management
+2.17,2.21,yes,A Taxonomy of Cryptographic Attacks
+2.18,2.16,yes,Applied Cryptographic Systems
+2.19,2.26,yes,Practical Guidance: Choosing and Using Cryptography
+2.19a,2.18,yes,Protecting Data in All Three States
+2.19b,2.20,yes,Tamper-Evident and Tamper-Proof Mechanisms
+2.20,2.25,yes,Formal Security Analysis and Provable Security
+2.21,2.24,yes,Post-Quantum Standards and the Migration Timeline
+2.22,2.10,yes,Counting Keys: Why Large Groups Need Public-Key Cryptography
+2.23,2.19,yes,"Encrypting Stored Data: Disk, Volume, and File"
+3.1,3.1,,Why Networking Is the Battleground
+3.2,3.2,,The OSI Model
+3.3,3.3,,The TCP/IP Model and Encapsulation
+3.4,3.4,,IP Addressing: IPv4 and IPv6
+3.5,3.5,,Ports and Common Protocols
+3.6,3.6,,"The Core Protocols: TCP, UDP, ICMP, and Their Headers"
+3.7,3.10,yes,ARP and DHCP: Convenience and Its Abuse
+3.8,3.11,yes,Sniffing: Listening on the Wire
+3.9,3.12,yes,"Spoofing, Man-in-the-Middle, and Session Hijacking"
+3.10,3.13,yes,Denial-of-Service and Distributed Denial-of-Service Attacks
+3.11,3.18,yes,Securing the Network: A Preview
+3.12,3.7,yes,"QUIC, HTTP/3, and Encrypted Client Hello"
+3.13,3.8,yes,The Access Link: How a Network Connects to the Internet
+3.14,3.9,yes,"Premises Wireless: Wi-Fi Generations, Extenders, and Mesh"
+3.15,3.14,yes,"Application-Layer Floods: HTTP, Slowloris, and Voice Calls"
+3.16,3.15,yes,Backscatter: Seeing an Attack You Are Not Part Of
+3.17,3.16,yes,Sizing an Attack and Sizing a Defense
+3.18,3.17,yes,Responding to a Denial-of-Service Attack
+4.1,4.1,,Why People Are the Weakest Link
+4.2,4.2,,The Psychology of Influence
+4.3,4.3,,The Social-Engineering Attack Lifecycle
+4.4,4.4,,The Taxonomy of Social-Engineering Attacks
+4.5,4.5,,Vectors and the Role of Open-Source Intelligence
+4.6,4.6,,Recognizing and Analyzing Phishing
+4.7,4.8,yes,Physical Security as Social Engineering's Partner
+4.8,4.11,yes,Authentication Factors
+4.9,4.12,yes,Defending Against Social Engineering
+4.10,4.9,yes,Social Engineering in the Age of Artificial Intelligence
+4.11,4.10,yes,"Deepfakes, Voice Cloning, and Synthetic Identities"
+4.12,4.7,yes,Spam and Malspam: Phishing at Industrial Scale
+5.1,5.1,,Risk as the Organizing Principle of Security
+5.2,5.2,,The Vocabulary of Risk
+5.3,5.3,,The Risk-Management Lifecycle
+5.4,5.4,,Risk Identification
+5.5,5.5,,Qualitative Risk Assessment
+5.6,5.6,,Quantitative Risk Assessment
+5.7,5.7,,Risk Treatment
+5.8,5.8,,Threat Modeling
+5.9,5.9,,Risk Frameworks and Standards
+5.10,5.11,yes,"The Security Program: Policies, Standards, and Controls"
+5.11,5.13,yes,Business Continuity and Disaster Recovery
+5.12,5.14,yes,Third-Party and Supply-Chain Risk
+5.13,5.18,yes,Assurance Evaluation
+5.14,5.12,yes,"Security Roles, Responsibilities, and Accountability"
+5.15,5.19,yes,"Measuring Risk: Metrics, Key Performance Indicators, and Key Risk Indicators"
+5.16,5.16,,Managing Risk Across the System Lifecycle
+5.17,5.17,,Compliance as a Risk Driver
+5.18,5.15,yes,Insider Risk and Human Factors
+5.19,5.20,yes,"Emerging Risks: AI, Quantum, and the Expanding Attack Surface"
+5.20,5.21,yes,Bringing It Together: An End-to-End Risk Scenario
+5.21,5.22,yes,Common Pitfalls in Risk Management
+5.22,5.10,yes,"Comparing FAIR, NIST RMF, and ISO/IEC 27005"
+6.1,6.1,,Why Methodology Matters
+6.2,6.2,,"What Penetration Testing Is, and Is Not"
+6.3,6.3,,Hats and Team Colors
+6.4,6.4,,"Knowledge Levels: Black, Gray, and White Box"
+6.5,6.5,,The Phases of a Penetration Test
+6.6,6.6,,Types of Penetration Tests
+6.7,6.7,,Pre-Engagement: Scope and the Rules of Engagement
+6.8,6.8,,The Legal Framework
+6.9,6.9,,Ethics and Professional Conduct
+6.10,6.10,,Vulnerability Disclosure
+6.11,6.11,,The Test Environment and Toolkit
+6.12,6.12,,Threat Modeling and Intelligence in the Engagement
+6.13,6.13,,"Post-Exploitation, Pivoting, and Operational Discipline"
+6.14,6.14,,Compliance-Driven and Standards-Based Testing
+6.15,6.15,,Reporting
+6.16,6.18,yes,Professional Certifications for Penetration Testers
+6.17,6.16,yes,"An End-to-End Engagement, Start to Finish"
+6.18,6.17,yes,"Limitations, Pitfalls, and Misconceptions"
+7.1,7.1,,Why Reconnaissance Comes First
+7.2,7.2,,Footprinting: Passive and Active
+7.3,7.3,,Open-Source Intelligence (OSINT)
+7.4,7.4,,"Search-Engine Reconnaissance (""Google Dorking"")"
+7.5,7.5,,WHOIS and the Regional Internet Registries
+7.6,7.6,,DNS Reconnaissance
+7.7,7.7,,"Email Harvesting, Metadata, and Social-Media Profiling"
+7.8,7.8,,Reconnaissance of Cloud and Modern Infrastructure
+7.9,7.13,yes,The Intelligence Cycle and Organizing Findings
+7.10,7.10,,Reconnaissance Tools
+7.11,7.9,yes,Passive Fingerprinting
+7.12,7.14,yes,Defending Against Reconnaissance
+7.13,7.12,yes,AI-Assisted Reconnaissance and Modern WHOIS
+7.14,7.11,yes,"Network Analysis Tools, and Reading a Tool's License"
+8.1,8.1,,From Reconnaissance to Active Probing
+8.2,8.2,,The Scanning Taxonomy and the Tyranny of Time
+8.3,8.3,,A TCP/IP Refresher for Scanners
+8.4,8.4,,Host Discovery and Network Sweeps
+8.5,8.5,,"Network Mapping: Traceroute, Firewalking, and Nmap"
+8.6,8.6,,Port Scanning with Nmap
+8.7,8.7,,hping3: Crafting Packets by Hand
+8.8,8.8,,Always Sniff the Wire
+8.9,8.9,,Operating-System Fingerprinting
+8.10,8.10,,"Service and Version Scanning, and Enumeration"
+8.11,8.11,,Vulnerability Scanning
+8.12,8.12,,The Nmap Scripting Engine (NSE)
+8.13,8.13,,Detection and Evasion
+8.14,8.14,,"Scanning Safely, Legally, and Within Scope"
+8.15,8.15,,Attack Surface Management and Continuous Exposure Management
+9.1,9.1,,What Exploitation Is (and Is Not)
+9.2,9.2,,Common Vulnerability Classes
+9.3,9.6,yes,From Source to Machine Code: The Compilation Pipeline
+9.4,9.9,yes,"Memory Corruption: The Stack, the Heap, and Buffer Overflows"
+9.5,9.10,yes,From Stack Smashing to Return-Oriented Programming
+9.6,9.7,yes,Programming Survival Skills for Exploitation
+9.7,9.18,yes,Shellcode and Shellcode Strategies
+9.8,9.29,yes,The Exploit-Development Workflow
+9.9,9.25,yes,Passive and Static Analysis: Reverse Engineering for Exploitation
+9.10,9.31,yes,Metasploit Framework
+9.11,9.33,yes,Privilege Escalation
+9.12,9.38,yes,Lateral Movement
+9.13,9.39,yes,Persistence
+9.14,9.34,yes,"Privilege Escalation Paths: Windows, Linux, and Active Directory"
+9.15,9.11,yes,"A Worked Stack Buffer Overflow, Start to Finish"
+9.16,9.13,yes,Format-String and Heap Vulnerabilities
+9.17,9.20,yes,Defeating Mitigations: Return-Oriented Programming
+9.18,9.35,yes,Linux Privilege Escalation in Depth
+9.19,9.23,yes,Windows Exploitation Specifics
+9.20,9.40,yes,Command-and-Control and Post-Exploitation Frameworks
+9.21,9.26,yes,Finding Vulnerabilities: Fuzzing in Depth
+9.22,9.30,yes,From Crash to Exploit: Reliability and Weaponization
+9.23,9.41,yes,Case Study: Chaining Vulnerabilities into a Full Compromise
+9.24,9.42,yes,Defending Against Exploitation
+9.25,9.19,yes,Shellcode in Practice
+9.26,9.32,yes,"The Metasploit Workflow, End to End"
+9.27,9.8,yes,"The Machine Underneath: Registers, the Stack, and Calling Conventions"
+9.28,9.12,yes,"A Debugger Session, Step by Step"
+9.29,9.21,yes,"Return-Oriented Programming, Worked"
+9.30,9.14,yes,Heap Exploitation Internals
+9.31,9.22,yes,Defeating Modern Mitigations: Information Leaks and Canary Bypasses
+9.32,9.24,yes,Windows Exploitation: Structured Exception Handler Overwrites
+9.33,9.28,yes,Patch Diffing and N-Day Exploitation
+9.34,9.27,yes,Toward Automated Vulnerability Discovery: Symbolic Execution
+9.35,9.4,yes,A Field Guide to Bug Classes
+9.36,9.36,,Password Cracking and Credential Attacks
+9.37,9.17,yes,Lab: Memory-Corruption Bugs in C
+9.38,9.37,yes,"How Kerberos Works, and Where Each Attack Breaks In"
+9.39,9.5,yes,"Landmark Bugs, from the Morris Worm to the Year 2038"
+9.40,9.3,yes,Nonmalicious Programming Flaws
+9.41,9.15,yes,Spatial and Temporal Memory Safety
+9.42,9.16,yes,Working with the Operating System Safely
+10.1,10.1,,"How the Web Works: HTTP, Sessions, and the Same-Origin Policy"
+10.2,10.4,yes,The OWASP Top 10
+10.3,10.6,yes,Injection Attacks
+10.4,10.7,yes,SQL Injection in Depth
+10.5,10.9,yes,Cross-Site Scripting (XSS)
+10.6,10.14,yes,"Broken Access Control, CSRF, SSRF, and Other High-Impact Flaws"
+10.7,10.11,yes,Authentication and Session Management
+10.8,10.16,yes,Security Misconfigurations
+10.9,10.26,yes,The Web-Application Testing Toolkit
+10.10,10.27,yes,"Application Security Testing: Static, Dynamic, Interactive, and DevSecOps"
+10.11,10.28,yes,Web Application Firewalls and Their Limits
+10.12,10.18,yes,The OWASP API Security Top 10
+10.13,10.19,yes,"Database Systems in Depth: Engines, Replication, and Security"
+10.14,10.24,yes,Two Server-Side Bugs from One Week in October 2026: PHP2Shell and a GitLab Regex
+10.15,10.25,yes,NemesIIS and the December 10 Out-of-Band IIS Update
+10.16,10.5,yes,"Input at a Trust Boundary: Canonicalize, Then Validate"
+10.17,10.10,yes,Encoding for the Place Where Data Lands
+10.18,10.2,yes,"HTTP Methods: What May Be Repeated, and What Must Be Authorized"
+10.19,10.12,yes,The Login Built Into HTTP: Basic and Digest
+10.20,10.13,yes,Six Ways to Take Over a Session
+10.21,10.15,yes,Attacks on the Browser and on the Person Using It
+10.22,10.3,yes,"What the Same-Origin Policy Allows, and How a Server Opens It"
+10.23,10.17,yes,A Strict Content Security Policy
+10.24,10.20,yes,Keys and Constraints: The Rules a Database Enforces
+10.25,10.21,yes,Deciding Who May Do What Inside a Database
+10.26,10.8,yes,"SQL Injection Without Quotes, Inside Procedures, and Out of Storage"
+10.27,10.22,yes,Averages That Tell on One Person
+10.28,10.23,yes,Encryption and the Building Around the Database
+10.29,10.29,,Security in Every Step of Development
+10.30,10.30,,Four Tasks That Catch Different Flaws
+10.31,10.31,,Four Secure Development Models
+11.1,11.1,,Firewalls
+11.2,11.2,,Firewall Types and Topologies
+11.3,11.6,yes,Network Segmentation
+11.4,11.11,yes,Zero-Trust Architecture
+11.5,11.12,yes,DNS Security
+11.6,11.13,yes,VPNs and Remote Access
+11.7,11.14,yes,"Proxies, VPNs, and Tor"
+11.8,11.18,yes,Network Access Control and 802.1X
+11.9,11.17,yes,DDoS and Mitigation
+11.10,11.19,yes,"Authentication, Identity, and Access"
+11.11,11.30,yes,Network Monitoring and Visibility
+11.12,11.31,yes,"Deception: Honeypots, Honeynets, and Honeytokens"
+11.13,11.32,yes,Network Forensics in Defense
+11.14,11.33,yes,CVE Case Study: When the Firewall Is the Door (CVE-2024-3400)
+11.15,11.24,yes,Operating System and Host Hardening
+11.16,11.8,yes,Network Device Hardening: Switches and Routers
+11.17,11.10,yes,"Software-Defined Networking, Virtualization, and Clustering"
+11.18,11.29,yes,"Asset, Configuration, Change, and Patch Management"
+11.19,11.34,yes,Capstone and Group Project Ideas (Network Defense)
+11.20,11.3,yes,"How a Firewall Decides, and the Four Ways a Ruleset Lies"
+11.21,11.4,yes,What Connection State Costs
+11.22,11.5,yes,"Network Address Translation, and the Security It Does Not Provide"
+11.23,11.7,yes,A Worked Segmentation of a Small Enterprise
+11.24,11.9,yes,"The 802.1Q Tag, and the Two Ways Out of a VLAN"
+11.25,11.15,yes,"Egress Filtering, and the Price of Seeing Inside TLS"
+11.26,11.28,yes,"SMB File Sharing on Windows and macOS, and How to Secure It"
+11.27,11.21,yes,"Authorization Models: Who Decides, and on What Basis"
+11.28,11.22,yes,Case Study: Role-Based Access Control in a Large Bank
+11.29,11.16,yes,Case Study: What a Cash Machine Sends in the Clear
+11.30,11.20,yes,"Biometrics at Scale: Verification, Identification, and the Size of the List"
+11.31,11.23,yes,"Identity as a Program: Proofing, Credentials, Access, and Trust"
+11.32,11.25,yes,Planning a Server Before Installing It
+11.33,11.26,yes,Reading and Setting Unix Permission Bits
+11.34,11.27,yes,Securing the Applications on a Host
+12.1,12.1,,Detection System Types
+12.2,12.2,,Detection Methods
+12.3,12.6,yes,SIEM and Log Aggregation
+12.4,12.15,yes,UEBA and Threat Hunting
+12.5,12.5,,The Cyber Kill Chain and MITRE ATT&CK
+12.6,12.9,yes,"Modern SOC Operations: EDR, XDR, SOAR, and Detection Engineering"
+12.7,12.10,yes,"Writing Detection Rules: Snort, YARA, and Sigma"
+12.8,12.11,yes,SIEM Correlation and Tuning
+12.9,12.12,yes,Network Security Monitoring
+12.10,12.14,yes,Host Telemetry and EDR Internals
+12.11,12.16,yes,Threat Hunting
+12.12,12.18,yes,Deception: Honeypots and Honeytokens
+12.13,12.7,yes,"Log Sources, Normalization, and the SOC Workflow"
+12.14,12.19,yes,Evading Detection
+12.15,12.20,yes,Case Study: Detecting an Intrusion Across the Kill Chain
+12.16,12.21,yes,Measuring and Maturing Detection
+12.17,12.23,yes,A Detection Content Library
+12.18,12.24,yes,Lab: A Mini Detection Pipeline
+12.19,12.13,yes,Packet Analysis for Detection
+12.20,12.22,yes,"Building and Tuning a Detection, End to End"
+12.21,12.17,yes,Threat Hunting with the Logs You Already Have
+12.22,12.3,yes,The Base-Rate Fallacy: Why a Good Detector Produces Bad Alerts
+12.23,12.4,yes,Distributed and Hybrid Intrusion Detection
+12.24,12.8,yes,A Common Language for Alerts
+13.1,13.1,,Forensic Principles
+13.2,13.2,,Evidence Acquisition
+13.3,13.5,yes,File System Forensics
+13.4,13.12,yes,Memory Forensics
+13.5,13.14,yes,Network Forensics
+13.6,13.20,yes,Anti-Forensics
+13.7,13.22,yes,Artificial Intelligence in Digital Evidence Triage
+13.8,13.18,yes,IoT Forensics and Explainable AI
+13.9,13.24,yes,AI-Driven Cybercrime Analytics and Attribution
+13.10,13.28,yes,Legal Admissibility and Reporting
+13.11,13.16,yes,Cloud Forensics
+13.12,13.4,yes,Disk Imaging and File Carving in Practice
+13.13,13.13,,Memory Forensics with Volatility
+13.14,13.19,yes,Timeline Analysis
+13.15,13.8,yes,Windows Forensic Artifacts
+13.16,13.6,yes,File System Internals for Investigators
+13.17,13.17,,Mobile Device Forensics
+13.18,13.15,yes,"Email, Log, and Cloud-Account Forensics"
+13.19,13.29,yes,The Forensic Report and Expert Testimony
+13.20,13.3,yes,"Acquisition in Practice: Live versus Dead, and Verification"
+13.21,13.21,,Anti-Forensics in Depth
+13.22,13.25,yes,From Artifact to Narrative
+13.23,13.26,yes,Case Study: Reconstructing an Intrusion
+13.24,13.27,yes,The Forensic Toolkit
+13.25,13.10,yes,Windows Event Log Reference for Investigators
+13.26,13.11,yes,Lab: Parsing Artifacts at Scale
+13.27,13.7,yes,A Disk Forensics Walkthrough with The Sleuth Kit
+13.28,13.9,yes,Windows Registry Forensics in Depth
+13.29,13.23,yes,Artificial Intelligence in Digital Forensics
+14.1,14.1,,Incidents Versus Events
+14.2,14.3,yes,The NIST SP 800-61 Lifecycle
+14.3,14.10,yes,Legal and Regulatory Obligations
+14.4,14.2,yes,The Assume-Breach Mindset
+14.5,14.4,yes,"Before, During, and After: An Operational IR Playbook"
+14.6,14.5,yes,Case Study: The Locky Ransomware Incident
+14.7,14.6,yes,"The CSIRT, Roles, and Communication"
+14.8,14.7,yes,"Triage, Severity, Containment, and Recovery in Depth"
+14.9,14.25,yes,"Postmortem, Metrics, and Exercises"
+14.10,14.11,yes,"Playbooks, Ransomware Negotiation, and Executive Communication"
+14.11,14.14,yes,"A Ransomware Incident, Hour by Hour"
+14.12,14.12,,Writing and Running Playbooks
+14.13,14.13,,Evidence Handling and Communication Templates
+14.14,14.27,yes,Tabletop Exercises and Purple Teaming
+14.15,14.9,yes,Threat Intelligence and Attribution in Response
+14.16,14.19,yes,Cloud and SaaS Incident Response
+14.17,14.15,yes,A Second Scenario: A Data-Breach Investigation
+14.18,14.26,yes,Metrics and Continuous Improvement
+14.19,14.20,yes,Incident Response for Operational Technology
+14.20,14.18,yes,Insider and Account-Compromise Incidents
+14.21,14.28,yes,Building the Response Program
+14.22,14.16,yes,Case Study: Business Email Compromise and Wire Fraud
+14.23,14.17,yes,"Coordinating with Law Enforcement, Insurers, and Regulators"
+14.24,14.21,yes,Communication Templates
+14.25,14.22,yes,A Ransomware Readiness Checklist
+14.26,14.23,yes,Breach Notification Quick Reference
+14.27,14.24,yes,"An Incident Report, Annotated"
+14.28,14.8,yes,Containment Decisions Under Uncertainty
+14.29,14.29,,"Incident Response at National Scale: Japan, October 2026"
+15.1,15.1,,Malware Taxonomy
+15.2,15.7,yes,Analysis Environment Setup
+15.3,15.10,yes,Static Analysis
+15.4,15.11,yes,Dynamic Analysis
+15.5,15.12,yes,Anti-Analysis and Evasion Techniques
+15.6,15.45,yes,Malware Analysis Report Structure
+15.7,15.47,yes,Antivirus and Antimalware Defenses
+15.8,15.2,yes,A Field Guide to Malware Types
+15.9,15.4,yes,The Malware Lifecycle and a Ransomware Deep Dive
+15.10,15.16,yes,Software Reverse Engineering in Depth
+15.11,15.39,yes,An End-to-End Analysis Walkthrough
+15.12,15.41,yes,Extracting Indicators of Compromise
+15.13,15.31,yes,Ransomware Internals and the Criminal Economy
+15.14,15.32,yes,"Rootkits, Bootkits, and Firmware Malware"
+15.15,15.33,yes,Mobile and Cross-Platform Malware
+15.16,15.34,yes,Fileless and Living-off-the-Land Malware
+15.17,15.35,yes,"Worms, Botnets, and Supply-Chain Malware"
+15.18,15.38,yes,Threat Intelligence and Malware Families
+15.19,15.40,yes,Case Study: Dissecting a Ransomware Sample
+15.20,15.43,yes,A YARA Rule Cookbook
+15.21,15.8,yes,Building and Operating an Analysis Lab
+15.22,15.17,yes,Reading x86-64 Disassembly
+15.23,15.18,yes,Windows Internals for Malware Analysts
+15.24,15.24,,"Obfuscation and Deobfuscation, Worked"
+15.25,15.27,yes,A Dynamic Analysis Session
+15.26,15.29,yes,Analyzing Script and .NET Malware
+15.27,15.30,yes,Linux and ELF Malware Analysis
+15.28,15.42,yes,Extracting Malware Configuration at Scale
+15.29,15.37,yes,Case Study: The WannaCry Worm
+15.30,15.26,yes,A Catalog of Anti-Analysis Techniques
+15.31,15.46,yes,Writing the Malware Analysis Report
+15.32,15.19,yes,Recognizing C++ in Disassembly
+15.33,15.25,yes,Covert and Stealthy Launching
+15.34,15.44,yes,Malware-Focused Network Signatures
+15.35,15.21,yes,"Debuggers, Disassemblers, and Kernel Debugging"
+15.36,15.28,yes,AI-Assisted Reverse Engineering
+15.37,15.23,yes,A Linux-Only Reverse Engineering Workflow
+15.38,15.5,yes,"From Source Code to Binary: Toolchains, Artifacts, and What Separates Malware from Software"
+15.39,15.6,yes,"Reverse Engineering as a Discipline: Software, Hardware, AI, Law, and Careers"
+15.40,15.20,yes,"The Disassembler Landscape: Ghidra, radare2, Cutter, IDA, and Binary Ninja"
+15.41,15.15,yes,"The User and Kernel Boundary, and What Crosses It"
+15.42,15.9,yes,"Tool Hygiene: Where the Data Goes, and Whether the Project Is Alive"
+15.43,15.13,yes,Number Representation for the Analyst
+15.44,15.22,yes,Launching Versus Attaching: How a Debugger Takes Control
+15.45,15.14,yes,Pointers and Process Memory for the Analyst
+15.46,15.36,yes,"How Fast a Worm Spreads, and What Slows It Down"
+15.47,15.3,yes,Payloads: What Malware Does After It Arrives
+15.48,15.48,,Prevention and Detection on the Endpoint
+16.1,16.1,,What Is a CTF?
+16.2,16.4,yes,Category Deep Dives
+16.3,16.10,yes,The National Cyber League (NCL)
+16.4,16.7,yes,CTF Platforms for Learning
+16.5,16.12,yes,CTF Skills and Professional Mapping
+16.6,16.2,yes,"Formats: Jeopardy, Attack-Defense, and King-of-the-Hill"
+16.7,16.3,yes,Why CTFs Build Real Skill
+16.8,16.13,yes,Hosting a CTF and Competition Etiquette
+16.9,16.11,yes,"Notable Competitions: picoCTF, CyberPatriot, and the Collegiate Cyber Defense Competition"
+16.10,16.6,yes,A CTF Toolkit by Category
+16.11,16.8,yes,Free Platforms and Cyber Ranges for Teaching
+16.12,16.5,yes,"The Reverse Engineering Category, End to End"
+16.13,16.9,yes,The Teaching and Research Toolkit: Cost and License
+16.14,16.14,,A Two-Part Workshop: From CyberChef Challenges to a Case Briefing
+17.1,17.1,,Post-Quantum Cryptography
+17.2,17.2,,AI-Enabled Attacks and Defenses
+17.3,17.3,,"Pattern Matching, Machine Learning, and Deep Learning in Security"
+17.4,17.4,,Privacy-Preserving and Collaborative Machine Learning
+17.5,17.6,yes,Anomaly Detection Across Domains
+17.6,17.7,yes,"Modeling, Simulation, and Control for Security"
+17.7,17.5,yes,Probability Distributions in Security
+17.8,17.11,yes,Supply Chain Attacks
+17.9,17.12,yes,Cloud Security
+17.10,17.14,yes,Internet of Things Security
+17.11,17.15,yes,Zero-Day Markets and Disclosure
+17.12,17.8,yes,"Securing AI Systems: Agentic AI, Red Teaming, and the Model Supply Chain"
+17.13,17.9,yes,"Securing AI in Practice: Governance, Data, Identity, and Operations"
+17.14,17.13,yes,Big Data Security and Access Control
+17.15,17.10,yes,"Sandbox and Virtual-Machine Escape, and What ""AI Escaped the Sandbox"" Really Means"
+17.16,17.16,,Election Security and Electronic Voting
+17.17,17.17,,A Map of Open Research Problems
+18.1,18.1,,Foundational Privacy Principles
+18.2,18.2,,GDPR
+18.3,18.3,,US Privacy Law
+18.4,18.4,,PCI DSS
+18.5,18.6,yes,Privacy by Design
+18.6,18.8,yes,The Fourth Amendment and the Reasonable Expectation of Privacy
+18.7,18.10,yes,Entrapment versus Enticement in Investigations
+18.8,18.11,yes,"Computer-Crime Law: CFAA, DMCA, and the Ethical Hacker"
+18.9,18.5,yes,The Global Privacy Landscape and Breach Notification
+18.10,18.12,yes,"Cryptography, Lawful Access, and Privacy-Enhancing Technologies"
+18.11,18.13,yes,Anonymity Networks and Privacy-Focused Operating Systems
+18.12,18.9,yes,Mass Surveillance and the Reasonable Expectation of Privacy: Automated License Plate Readers
+18.13,18.7,yes,Case Study: An AI Scribe Across Germany and the United States
+18.14,18.14,,"Export Controls on AI Chips, Cloud Compute, and Models (2026)"
+19.1,19.1,,What Security Governance Is
+19.2,19.2,,The CISO Role
+19.3,19.6,yes,The Policy Hierarchy
+19.4,19.16,yes,Board-Level Security Reporting
+19.5,19.22,yes,Security Culture
+19.6,19.9,yes,Common Compliance Frameworks
+19.7,19.10,yes,NIST Cybersecurity Framework 2.0 and the Govern Function
+19.8,19.11,yes,Cybersecurity Governance at the Municipal Level
+19.9,19.12,yes,"Governance, Risk, and Compliance (GRC) as an Integrated Discipline"
+19.10,19.13,yes,"Audits, Assurance, and Security Maturity"
+19.11,19.20,yes,Third-Party Risk and the Human Layer of Governance
+19.12,19.15,yes,"What a Security Program Costs, and How It Gets Funded"
+19.13,19.14,yes,"Risk Appetite and Tolerance, Written So a Board Can Act on Them"
+19.14,19.5,yes,"The Three Lines Model, and the Criticisms of It"
+19.15,19.7,yes,"One Control at Four Levels, and the Metadata That Makes It Auditable"
+19.16,19.8,yes,"Exceptions and Risk Acceptance, Where Governance Usually Fails"
+19.17,19.17,,Metrics That Survive an Executive Audience
+19.18,19.4,yes,"Committees, Decision Rights, and Who Actually Decides"
+19.19,19.21,yes,Third-Party and Supply-Chain Governance
+19.20,19.3,yes,"The CISO Reporting Line, and What the Evidence Actually Says"
+19.21,19.19,yes,Duties That Reach Officers Personally
+19.22,19.18,yes,Tabletop Exercises at Board Level
+19.23,19.23,,Measuring Culture Instead of Asserting It
+19.24,19.24,,Security Across the Four Stages of Employment
+19.25,19.25,,E-Mail and Internet Use Policies
+20.1,20.1,,IT Versus OT: A Fundamental Difference in Priorities
+20.2,20.2,,ICS Components
+20.3,20.3,,The Purdue Model and Network Segmentation
+20.4,20.5,yes,OT-Specific Security Challenges
+20.5,20.8,yes,ICS Malware Case Studies
+20.6,20.10,yes,IEC 62443 and NIST SP 800-82
+20.7,20.13,yes,OT Defense-in-Depth
+20.8,20.16,yes,"OT Incident Response, Safety, and Resilience"
+20.9,20.4,yes,Why OT Networks Stay Flat
+20.10,20.6,yes,"The Protocols, and Why the Old Ones Cannot Authenticate Anything"
+20.11,20.7,yes,"Safety Instrumented Systems, and Where Safety and Security Collide"
+20.12,20.11,yes,"IEC 62443 in Practice: Zones, Conduits, and Security Levels"
+20.13,20.12,yes,NERC CIP: What Happens When OT Security Is Mandatory
+20.14,20.9,yes,The Incidents That Changed Practice
+20.15,20.14,yes,"Why Active Scanning Is Dangerous, and What Passive Monitoring Buys"
+20.16,20.15,yes,"Patching You Cannot Do, Access You Cannot Refuse, Response You Cannot Rush"

@@ -2,7 +2,7 @@
 
 This page reports the size of each chapter and of each section within it, measured in markdown words (the prose; code and figures are additional and reported separately per chapter). It is generated automatically from the book source. Approximate pages assume about 500 words per page.
 
-Last generated: 2026-12-22.
+Last generated: 2026-12-23.
 
 ## Summary by Chapter
 
@@ -13,38 +13,38 @@ Last generated: 2026-12-22.
 
 | Chapter | Markdown words | Code words | Approx. pages |
 |---|---:|---:|---:|
-| Introduction | 2,682 | 0 | 5.4 |
+| Introduction | 2,707 | 0 | 5.4 |
 | Preface | 486 | 0 | 1.0 |
-| Chapter 1: Introduction to Cybersecurity | 36,154 | 3,057 | 72.3 |
-| Chapter 2: Cryptography | 117,414 | 24,779 | 234.8 |
-| Chapter 3: Networking and Network Attacks | 28,785 | 1,268 | 57.6 |
-| Chapter 4: Social Engineering and the Human Element | 24,987 | 4,228 | 50.0 |
-| Chapter 5: Risk Management | 29,461 | 2,463 | 58.9 |
+| Chapter 1: Introduction to Cybersecurity | 36,153 | 3,057 | 72.3 |
+| Chapter 2: Cryptography | 117,427 | 24,779 | 234.9 |
+| Chapter 3: Networking and Network Attacks | 28,796 | 1,268 | 57.6 |
+| Chapter 4: Social Engineering and the Human Element | 24,989 | 4,228 | 50.0 |
+| Chapter 5: Risk Management | 29,460 | 2,463 | 58.9 |
 | Chapter 6: Penetration Testing Methodology | 13,128 | 549 | 26.3 |
 | Chapter 7: Reconnaissance and Open-Source Intelligence | 8,566 | 464 | 17.1 |
 | Chapter 8: Scanning and Enumeration | 17,268 | 3,008 | 34.5 |
-| Chapter 9: Exploitation and Post-Exploitation | 41,033 | 3,663 | 82.1 |
-| Chapter 10: Web Application Security | 35,757 | 6,335 | 71.5 |
-| Chapter 11: Network Defense and Hardening | 65,414 | 6,430 | 130.8 |
-| Chapter 12: Intrusion Detection and Prevention Systems | 24,037 | 2,393 | 48.1 |
-| Chapter 13: Digital Forensics | 12,579 | 875 | 25.2 |
-| Chapter 14: Incident Response | 16,811 | 2,657 | 33.6 |
-| Chapter 15: Malware Analysis | 65,184 | 2,480 | 130.4 |
-| Chapter 16: Capture the Flag and Competitive Security | 14,717 | 818 | 29.4 |
-| Chapter 17: Emerging Threats and Future Challenges | 294,301 | 61,103 | 588.6 |
-| Chapter 18: Privacy, Law, and Information Governance | 26,577 | 2,983 | 53.2 |
-| Chapter 19: Security Governance, Policy, and Culture | 25,742 | 1,545 | 51.5 |
-| Chapter 20: Industrial Control Systems and OT Security | 15,940 | 445 | 31.9 |
+| Chapter 9: Exploitation and Post-Exploitation | 41,325 | 3,663 | 82.7 |
+| Chapter 10: Web Application Security | 79,793 | 7,914 | 159.6 |
+| Chapter 11: Network Defense and Hardening | 65,440 | 6,430 | 130.9 |
+| Chapter 12: Intrusion Detection and Prevention Systems | 24,167 | 2,393 | 48.3 |
+| Chapter 13: Digital Forensics | 12,583 | 875 | 25.2 |
+| Chapter 14: Incident Response | 16,820 | 2,657 | 33.6 |
+| Chapter 15: Malware Analysis | 81,475 | 2,480 | 162.9 |
+| Chapter 16: Capture the Flag and Competitive Security | 14,721 | 818 | 29.4 |
+| Chapter 17: Emerging Threats and Future Challenges | 294,310 | 61,103 | 588.6 |
+| Chapter 18: Privacy, Law, and Information Governance | 26,575 | 2,983 | 53.1 |
+| Chapter 19: Security Governance, Policy, and Culture | 25,750 | 1,545 | 51.5 |
+| Chapter 20: Industrial Control Systems and OT Security | 15,941 | 445 | 31.9 |
 | Appendix A: Security Command Reference | 2,022 | 0 | 4.0 |
-| Appendix B: Glossary | 7,189 | 0 | 14.4 |
-| Appendix C: Certification Mapping | 7,291 | 0 | 14.6 |
+| Appendix B: Glossary | 7,194 | 0 | 14.4 |
+| Appendix C: Certification Mapping | 7,292 | 0 | 14.6 |
 | Appendix D: ABET Outcomes, Bloom's Taxonomy, and Career Readiness Mapping | 1,998 | 0 | 4.0 |
 | Appendix E: Selected Works by the Author | 1,942 | 0 | 3.9 |
-| Appendix F: Companion Code and Repositories | 1,361 | 0 | 2.7 |
+| Appendix F: Companion Code and Repositories | 1,362 | 0 | 2.7 |
 | Appendix H: Capstone and Group Project Ideas | 3,000 | 0 | 6.0 |
 | Appendix I: Protocol Security Reference | 4,838 | 0 | 9.7 |
 | Appendix J: Course Materials and Sample Assignments | 2,590 | 0 | 5.2 |
-| **TOTAL** | **949,254** | **131,543** | **1899** |
+| **TOTAL** | **1,010,118** | **133,122** | **2020** |
 ```
 
 ## Detailed Word Count by Section
@@ -54,7 +54,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Introduction
 
-*2,682 markdown words (5.4 pages); 0 code words.* {ref}`Table G.2 <tbl-appg-2>` breaks the prose down by section.
+*2,707 markdown words (5.4 pages); 0 code words.* {ref}`Table G.2 <tbl-appg-2>` breaks the prose down by section.
 
 ```{table} Table G.2: Words by section, Introduction
 :name: tbl-appg-2
@@ -62,7 +62,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Section | Words |
 |---|---:|
 | Course Mapping | 598 |
-|     Adapting the Reading Load | 1,060 |
+|     Adapting the Reading Load | 1,085 |
 | What Every Chapter Contains | 64 |
 | Companion Book: Generative AI with Amazon Bedrock | 260 |
 | How to Cite This Book | 181 |
@@ -90,7 +90,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 1: Introduction to Cybersecurity
 
-*36,154 markdown words (72.3 pages); 3,057 code words.* {ref}`Table G.4 <tbl-appg-4>` breaks the prose down by section.
+*36,153 markdown words (72.3 pages); 3,057 code words.* {ref}`Table G.4 <tbl-appg-4>` breaks the prose down by section.
 
 ```{table} Table G.4: Words by section, Chapter 1: Introduction to Cybersecurity
 :name: tbl-appg-4
@@ -105,9 +105,16 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Authentication Without Authorization, and Authorization Without Authentication | 927 |
 | 1.3 The Anatomy of an Attack | 987 |
 |     A Concept Map of the Core Terms | 145 |
-| 1.4 Threat Actors and the Adversary Model | 849 |
-| 1.5 Defense in Depth and Security Controls | 655 |
-| 1.6 Hardware Foundations: Rings, Modes, and the Trusted Computing Base | 1,400 |
+| 1.4 Attacks Classified: Active, Passive, Inside, and Outside | 67 |
+|     Active and Passive Attacks | 301 |
+|     Inside and Outside Attacks | 156 |
+| 1.5 Threat Actors and the Adversary Model | 849 |
+| 1.6 Defense in Depth and Security Controls | 655 |
+| 1.7 Security Strategy: Policy, Mechanism, and Assurance | 40 |
+|     Policy: What Should Happen | 94 |
+|     Mechanism: How It Happens | 56 |
+|     Assurance and Evaluation: Whether It Works | 192 |
+| 1.8 Hardware Foundations: Rings, Modes, and the Trusted Computing Base | 1,399 |
 |     What Runs at Each Level | 700 |
 |     Why Rings 1 and 2 Were Meant for Device Drivers | 936 |
 |     Beneath Ring 0: The Hypervisor, System Management Mode, and the Security Processor | 755 |
@@ -117,12 +124,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     The Memory Hierarchy: Where Data Lives, and What Each Level Leaks | 1,773 |
 |     Trusted Execution Environments: Enclaves, Secure Worlds, and Confidential Virtual Machines | 978 |
 |     The Trusted Computing Base and the Reference Monitor | 170 |
-| 1.7 The NIST Cybersecurity Framework | 522 |
-| 1.8 Quantifying Risk in Monetary Terms | 837 |
-| 1.9 The Saltzer and Schroeder Design Principles | 641 |
+| 1.9 The NIST Cybersecurity Framework | 522 |
+| 1.10 Quantifying Risk in Monetary Terms | 837 |
+| 1.11 The Saltzer and Schroeder Design Principles | 641 |
 |     The Principle of Least Privilege (PoLP) | 249 |
-| 1.10 The Security Mindset, Ethics, and the Law | 369 |
-| 1.11 A Taxonomy of Threats and a Roadmap to This Book | 547 |
 | 1.12 Classic Security Models | 96 |
 |     Confidentiality: Bell-LaPadula | 230 |
 |     Integrity: Biba and Clark-Wilson | 485 |
@@ -130,15 +135,10 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Foundational System Models | 239 |
 |     Security Models versus Cryptographic Security Definitions | 224 |
 | 1.13 Security versus Resilience | 362 |
-| 1.14 Learning by Doing: The Practice Loop | 1,202 |
+| 1.14 The Security Mindset, Ethics, and the Law | 369 |
+| 1.15 A Taxonomy of Threats and a Roadmap to This Book | 547 |
+| 1.16 Learning by Doing: The Practice Loop | 1,202 |
 |     Showing the Skills: NACE Career Readiness Competencies | 895 |
-| 1.15 Attacks Classified: Active, Passive, Inside, and Outside | 67 |
-|     Active and Passive Attacks | 301 |
-|     Inside and Outside Attacks | 156 |
-| 1.16 Security Strategy: Policy, Mechanism, and Assurance | 40 |
-|     Policy: What Should Happen | 94 |
-|     Mechanism: How It Happens | 56 |
-|     Assurance and Evaluation: Whether It Works | 192 |
 | Chapter Summary | 396 |
 | Why This Matters | 133 |
 | News in Focus: The Colonial Pipeline Ransomware Incident (2021) | 215 |
@@ -160,7 +160,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 2: Cryptography
 
-*117,414 markdown words (234.8 pages); 24,779 code words.* {ref}`Table G.5 <tbl-appg-5>` breaks the prose down by section.
+*117,427 markdown words (234.9 pages); 24,779 code words.* {ref}`Table G.5 <tbl-appg-5>` breaks the prose down by section.
 
 ```{table} Table G.5: Words by section, Chapter 2: Cryptography
 :name: tbl-appg-5
@@ -216,25 +216,43 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Authenticated Encryption in Practice: Encrypt-then-MAC | 190 |
 | 2.9 Key Derivation and Password Storage | 816 |
 |     Where Windows Keeps Password Hashes: The SAM Database and SYSKEY | 410 |
-| 2.10 Public-Key Cryptography and RSA | 1,079 |
+| 2.10 Counting Keys: Why Large Groups Need Public-Key Cryptography | 46 |
+|     The Formula and a Worked Example | 149 |
+|     What Real Systems Do | 146 |
+| 2.11 Public-Key Cryptography and RSA | 1,079 |
 |     One-Way Functions, Trapdoor Functions, and the RSA Story | 859 |
 |     Digital Envelopes: How Public-Key Encryption Is Used in Practice | 251 |
 |     Inside RSA: Key Generation, CRT Decryption, OAEP, PSS, and Faults | 1,542 |
-| 2.11 Diffie-Hellman Key Exchange | 798 |
+| 2.12 Diffie-Hellman Key Exchange | 798 |
 |     ElGamal Encryption | 469 |
 |     ElGamal in Code | 266 |
-| 2.12 Elliptic-Curve Cryptography | 495 |
+| 2.13 Elliptic-Curve Cryptography | 495 |
 |     Elliptic Curves Up Close: Group Law, the ECDLP, and the Curve Zoo | 777 |
 |     Inside Elliptic Curves: Point Arithmetic, ECDH, ECDSA, and the Reused Nonce | 1,523 |
 |     P-256 in 2026: Where Its Seed Came From, and What Still Breaks It | 1,246 |
 |     Hybrid Encryption the KEM/DEM Way: HPKE, ML-KEM, and Hybrid Key Exchange | 1,097 |
-| 2.13 Digital Signatures, Certificates, and PKI | 955 |
+| 2.14 Digital Signatures, Certificates, and PKI | 955 |
 |     Generating a Digital Signature in Code | 146 |
 |     The Digital Signature Standard, Certificate Authorities, and PGP | 429 |
 |     Merkle Trees, Authenticated Data Structures, and Certificate Transparency | 1,661 |
-| 2.14 Putting It Together: The TLS Handshake | 770 |
+| 2.15 Putting It Together: The TLS Handshake | 770 |
 |     TLS 1.2 and TLS 1.3 Side by Side: Round Trips, Removed Parts, Early Data, and Who Can Still Inspect | 1,634 |
-| 2.15 Advanced and Emerging Cryptography | 841 |
+| 2.16 Applied Cryptographic Systems | 400 |
+|     Operating-System Cryptography APIs: CryptoAPI and CNG | 203 |
+| 2.17 Key Management | 780 |
+|     Key Management Services and Key Escrow | 348 |
+|     The Clipper Chip and Skipjack: Key Escrow Built into Hardware | 300 |
+|     Inside Envelope Encryption: Data Keys, Encryption Context, the KMS Key Hierarchy, and HSMs | 1,523 |
+|     Key Words That Trip People Up: Private Key, Symmetric Key, and Pre-Shared Key | 468 |
+|     Security Strength in Bits: Why Key Length Is Not Security | 1,252 |
+| 2.18 Protecting Data in All Three States | 355 |
+| 2.19 Encrypting Stored Data: Disk, Volume, and File | 66 |
+|     Three Levels of Storage Encryption | 245 |
+|     Protecting the Key | 89 |
+|     A Short Decision Guide | 85 |
+| 2.20 Tamper-Evident and Tamper-Proof Mechanisms | 207 |
+| 2.21 A Taxonomy of Cryptographic Attacks | 344 |
+| 2.22 Advanced and Emerging Cryptography | 841 |
 |     Computing Paradigms: Mainframes, Classical, DNA, and Quantum | 395 |
 |     Searchable, Deniable, and Functional Encryption | 341 |
 |     The Algebra Beneath Cryptography: Finite Fields, Abelian and Non-Abelian Groups | 470 |
@@ -245,23 +263,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     The Mathematics of Lattices | 315 |
 |     Three Families by Underlying Structure: Abelian, Non-Abelian, and Lattice | 299 |
 |     Inside CKKS: Encode, Encrypt, Multiply, Relinearize, Rescale, and Bootstrap | 1,181 |
-| 2.15a Privacy-Preserving Cryptography and the Wider Toolbox | 116 |
+| 2.23 Privacy-Preserving Cryptography and the Wider Toolbox | 116 |
 |     Anonymous Credentials and Selective Disclosure | 1,535 |
 |     The Signature Zoo: Variants Beyond Sign-and-Verify | 706 |
 |     Primitives Beyond Encryption and Signatures | 952 |
-| 2.16 Key Management | 780 |
-|     Key Management Services and Key Escrow | 348 |
-|     The Clipper Chip and Skipjack: Key Escrow Built into Hardware | 300 |
-|     Inside Envelope Encryption: Data Keys, Encryption Context, the KMS Key Hierarchy, and HSMs | 1,523 |
-|     Key Words That Trip People Up: Private Key, Symmetric Key, and Pre-Shared Key | 468 |
-|     Security Strength in Bits: Why Key Length Is Not Security | 1,252 |
-| 2.17 A Taxonomy of Cryptographic Attacks | 348 |
-| 2.18 Applied Cryptographic Systems | 400 |
-|     Operating-System Cryptography APIs: CryptoAPI and CNG | 203 |
-| 2.19 Practical Guidance: Choosing and Using Cryptography | 412 |
-| 2.19a Protecting Data in All Three States | 355 |
-| 2.19b Tamper-Evident and Tamper-Proof Mechanisms | 207 |
-| 2.20 Formal Security Analysis and Provable Security | 222 |
+| 2.24 Post-Quantum Standards and the Migration Timeline | 378 |
+|     Worked Example: Toy Ring-LWE Encryption | 221 |
+|     When a Break Is Announced: AI-Found Lattice Results and the CIRG Review (November 2026) | 1,404 |
+|     Walking on Ramanujan Graphs: Isogeny Cryptography from the CGL Hash to SQIsign | 1,661 |
+| 2.25 Formal Security Analysis and Provable Security | 221 |
 |     The Anatomy of a Security Definition | 362 |
 |     Hardness Assumptions and the Random Oracle Model | 234 |
 |     The Diffie-Hellman Family: DLP, CDH, DDH, and the Variants That Newer Schemes Rely On | 1,491 |
@@ -272,18 +282,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Proof Assistants: Lean, Rocq, Isabelle, and F* | 1,444 |
 |     A Taxonomy of Security Properties | 326 |
 |     Writing a Security Analysis: Proof Sketches and Experimental Evaluation | 374 |
-| 2.21 Post-Quantum Standards and the Migration Timeline | 378 |
-|     Worked Example: Toy Ring-LWE Encryption | 221 |
-|     When a Break Is Announced: AI-Found Lattice Results and the CIRG Review (November 2026) | 1,404 |
-|     Walking on Ramanujan Graphs: Isogeny Cryptography from the CGL Hash to SQIsign | 1,661 |
-| 2.22 Counting Keys: Why Large Groups Need Public-Key Cryptography | 46 |
-|     The Formula and a Worked Example | 149 |
-|     What Real Systems Do | 146 |
-| 2.23 Encrypting Stored Data: Disk, Volume, and File | 66 |
-|     Three Levels of Storage Encryption | 245 |
-|     Protecting the Key | 89 |
-|     A Short Decision Guide | 85 |
-| Chapter Summary | 509 |
+| 2.26 Practical Guidance: Choosing and Using Cryptography | 412 |
+| Chapter Summary | 519 |
 | Why This Matters | 161 |
 | News in Focus: Heartbleed (2014) | 202 |
 | Review Questions (MCQ) | 6,656 |
@@ -302,7 +302,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 3: Networking and Network Attacks
 
-*28,785 markdown words (57.6 pages); 1,268 code words.* {ref}`Table G.6 <tbl-appg-6>` breaks the prose down by section.
+*28,796 markdown words (57.6 pages); 1,268 code words.* {ref}`Table G.6 <tbl-appg-6>` breaks the prose down by section.
 
 ```{table} Table G.6: Words by section, Chapter 3: Networking and Network Attacks
 :name: tbl-appg-6
@@ -329,34 +329,34 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 3.6 The Core Protocols: TCP, UDP, ICMP, and Their Headers | 888 |
 |     Sockets: Programming the Transport Layer | 216 |
 |     Sockets in Code: A TCP Server, Client, and a Tiny Web Server | 586 |
-| 3.7 ARP and DHCP: Convenience and Its Abuse | 866 |
+| 3.7 QUIC, HTTP/3, and Encrypted Client Hello | 454 |
+| 3.8 The Access Link: How a Network Connects to the Internet | 754 |
+|     Exercises | 116 |
+|     Answer Key | 183 |
+| 3.9 Premises Wireless: Wi-Fi Generations, Extenders, and Mesh | 806 |
+|     Exercises | 102 |
+|     Answer Key | 176 |
+| 3.10 ARP and DHCP: Convenience and Its Abuse | 867 |
 |     The Domain Name System (DNS) | 847 |
-| 3.8 Sniffing: Listening on the Wire | 745 |
+| 3.11 Sniffing: Listening on the Wire | 745 |
 |     Wireless Networking Fundamentals | 250 |
 |     Traffic Analysis and Network Monitoring | 158 |
 |     Syslog and Centralized Logging | 358 |
-| 3.9 Spoofing, Man-in-the-Middle, and Session Hijacking | 613 |
+| 3.12 Spoofing, Man-in-the-Middle, and Session Hijacking | 613 |
 |     Packet Capture, On-Path Attacks, and SSL Stripping | 315 |
 |     Hands-On: Capturing a Plaintext Password, Then Encrypting It | 501 |
-| 3.10 Denial-of-Service and Distributed Denial-of-Service Attacks | 1,535 |
+| 3.13 Denial-of-Service and Distributed Denial-of-Service Attacks | 1,535 |
 |     How the Classic Attacks Work: SYN Cookies, Fragment Checks, Echo Loops, and the Dyn Floods | 1,697 |
 |     Access Control Lists, NACLs, and Security Groups | 558 |
-| 3.11 Securing the Network: A Preview | 173 |
+| 3.14 Application-Layer Floods: HTTP, Slowloris, and Voice Calls | 718 |
+| 3.15 Backscatter: Seeing an Attack You Are Not Part Of | 399 |
+| 3.16 Sizing an Attack and Sizing a Defense | 386 |
+| 3.17 Responding to a Denial-of-Service Attack | 564 |
+| 3.18 Securing the Network: A Preview | 173 |
 |     Secure Network Protocols | 203 |
 |     Going Deeper: Routing Security and BGP Hijacking | 234 |
 |     Network Access Control | 276 |
-| 3.12 QUIC, HTTP/3, and Encrypted Client Hello | 454 |
-| 3.13 The Access Link: How a Network Connects to the Internet | 754 |
-|     Exercises | 116 |
-|     Answer Key | 183 |
-| 3.14 Premises Wireless: Wi-Fi Generations, Extenders, and Mesh | 802 |
-|     Exercises | 102 |
-|     Answer Key | 176 |
-| 3.15 Application-Layer Floods: HTTP, Slowloris, and Voice Calls | 718 |
-| 3.16 Backscatter: Seeing an Attack You Are Not Part Of | 399 |
-| 3.17 Sizing an Attack and Sizing a Defense | 386 |
-| 3.18 Responding to a Denial-of-Service Attack | 564 |
-| Chapter Summary | 305 |
+| Chapter Summary | 304 |
 | Why This Matters | 153 |
 | News in Focus: The Mirai Botnet and the Dyn Attack (2016) | 332 |
 | Review Questions (MCQ) | 748 |
@@ -375,7 +375,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 4: Social Engineering and the Human Element
 
-*24,987 markdown words (50.0 pages); 4,228 code words.* {ref}`Table G.7 <tbl-appg-7>` breaks the prose down by section.
+*24,989 markdown words (50.0 pages); 4,228 code words.* {ref}`Table G.7 <tbl-appg-7>` breaks the prose down by section.
 
 ```{table} Table G.7: Words by section, Chapter 4: Social Engineering and the Human Element
 :name: tbl-appg-7
@@ -394,17 +394,17 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Case Study: The Free MyChart Medicare Kit Email | 3,305 |
 |     Case Study: An Amazon Sign-In Alert Written in Look-Alike and Invisible Characters | 1,929 |
 |     Verify, Do Not Judge: Amazon's 2026 Scam Guidance and Out-of-Band Verification | 1,157 |
-| 4.7 Physical Security as Social Engineering's Partner | 523 |
+| 4.7 Spam and Malspam: Phishing at Industrial Scale | 560 |
+| 4.8 Physical Security as Social Engineering's Partner | 523 |
 |     Tailgating versus Piggybacking | 1,226 |
 |     Environmental and Availability Threats | 338 |
 |     Gas Fire Suppression: Alarms, Delays, Sealed Rooms, and Early Detection | 1,407 |
-| 4.8 Authentication Factors | 614 |
-| 4.9 Defending Against Social Engineering | 315 |
+| 4.9 Social Engineering in the Age of Artificial Intelligence | 636 |
+| 4.10 Deepfakes, Voice Cloning, and Synthetic Identities | 239 |
+| 4.11 Authentication Factors | 614 |
+| 4.12 Defending Against Social Engineering | 315 |
 |     Technical Controls That Reinforce the Human Defenses | 233 |
 |     Measuring and Sustaining the Human Firewall | 359 |
-| 4.10 Social Engineering in the Age of Artificial Intelligence | 636 |
-| 4.11 Deepfakes, Voice Cloning, and Synthetic Identities | 239 |
-| 4.12 Spam and Malspam: Phishing at Industrial Scale | 560 |
 | Chapter Summary | 382 |
 | Why This Matters | 169 |
 | News in Focus: The 2020 Twitter Account Takeover | 185 |
@@ -417,7 +417,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 5: Risk Management
 
-*29,461 markdown words (58.9 pages); 2,463 code words.* {ref}`Table G.8 <tbl-appg-8>` breaks the prose down by section.
+*29,460 markdown words (58.9 pages); 2,463 code words.* {ref}`Table G.8 <tbl-appg-8>` breaks the prose down by section.
 
 ```{table} Table G.8: Words by section, Chapter 5: Risk Management
 :name: tbl-appg-8
@@ -445,25 +445,25 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     The NIST RMF Steps in Detail | 171 |
 |     One System Through the RMF: Categorize, Select, Inherit, Authorize | 664 |
 |     CSF Tiers and Profiles, and ISO/IEC 27001:2022 | 458 |
-| 5.10 The Security Program: Policies, Standards, and Controls | 306 |
+| 5.10 Comparing FAIR, NIST RMF, and ISO/IEC 27005 | 273 |
+|     The FAIR Model Step by Step: Factors, Forms of Loss, and a Simulated Year | 778 |
+| 5.11 The Security Program: Policies, Standards, and Controls | 306 |
 |     Control Catalogs and Foundational Control Principles | 509 |
 |     Layers in Numbers: What a Second Control Adds, and When It Adds Nothing | 254 |
-| 5.11 Business Continuity and Disaster Recovery | 960 |
+| 5.12 Security Roles, Responsibilities, and Accountability | 608 |
+| 5.13 Business Continuity and Disaster Recovery | 960 |
 |     Resilience Engineering: Backups, Redundancy, and Plan Testing | 590 |
 |     Redundancy Engineering: RAID, Replication, and the Difference From Backup | 490 |
-| 5.12 Third-Party and Supply-Chain Risk | 646 |
+| 5.14 Third-Party and Supply-Chain Risk | 646 |
 |     Fourth-Party Risk: Your Vendors' Suppliers | 1,092 |
-| 5.13 Assurance Evaluation | 337 |
-| 5.14 Security Roles, Responsibilities, and Accountability | 608 |
-| 5.15 Measuring Risk: Metrics, Key Performance Indicators, and Key Risk Indicators | 236 |
+| 5.15 Insider Risk and Human Factors | 279 |
 | 5.16 Managing Risk Across the System Lifecycle | 244 |
 | 5.17 Compliance as a Risk Driver | 303 |
-| 5.18 Insider Risk and Human Factors | 279 |
-| 5.19 Emerging Risks: AI, Quantum, and the Expanding Attack Surface | 293 |
-| 5.20 Bringing It Together: An End-to-End Risk Scenario | 431 |
-| 5.21 Common Pitfalls in Risk Management | 274 |
-| 5.22 Comparing FAIR, NIST RMF, and ISO/IEC 27005 | 273 |
-|     The FAIR Model Step by Step: Factors, Forms of Loss, and a Simulated Year | 778 |
+| 5.18 Assurance Evaluation | 336 |
+| 5.19 Measuring Risk: Metrics, Key Performance Indicators, and Key Risk Indicators | 236 |
+| 5.20 Emerging Risks: AI, Quantum, and the Expanding Attack Surface | 293 |
+| 5.21 Bringing It Together: An End-to-End Risk Scenario | 431 |
+| 5.22 Common Pitfalls in Risk Management | 274 |
 | Chapter Summary | 320 |
 | Why This Matters | 164 |
 | News in Focus: Repeat Breaches at Neiman Marcus | 682 |
@@ -502,9 +502,9 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 6.13 Post-Exploitation, Pivoting, and Operational Discipline | 675 |
 | 6.14 Compliance-Driven and Standards-Based Testing | 232 |
 | 6.15 Reporting | 530 |
-| 6.16 Professional Certifications for Penetration Testers | 209 |
-| 6.17 An End-to-End Engagement, Start to Finish | 354 |
-| 6.18 Limitations, Pitfalls, and Misconceptions | 307 |
+| 6.16 An End-to-End Engagement, Start to Finish | 354 |
+| 6.17 Limitations, Pitfalls, and Misconceptions | 307 |
+| 6.18 Professional Certifications for Penetration Testers | 209 |
 | Chapter Summary | 227 |
 | Why This Matters | 156 |
 | Review Questions (MCQ) | 541 |
@@ -532,13 +532,13 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 7.6 DNS Reconnaissance | 694 |
 | 7.7 Email Harvesting, Metadata, and Social-Media Profiling | 211 |
 | 7.8 Reconnaissance of Cloud and Modern Infrastructure | 525 |
-| 7.9 The Intelligence Cycle and Organizing Findings | 500 |
+| 7.9 Passive Fingerprinting | 265 |
 | 7.10 Reconnaissance Tools | 512 |
-| 7.11 Passive Fingerprinting | 265 |
-| 7.12 Defending Against Reconnaissance | 485 |
-| 7.13 AI-Assisted Reconnaissance and Modern WHOIS | 232 |
+| 7.11 Network Analysis Tools, and Reading a Tool's License | 279 |
+| 7.12 AI-Assisted Reconnaissance and Modern WHOIS | 232 |
 |     Lab: Reading Exposure Data the Way Shodan and Censys Present It | 72 |
-| 7.14 Network Analysis Tools, and Reading a Tool's License | 279 |
+| 7.13 The Intelligence Cycle and Organizing Findings | 500 |
+| 7.14 Defending Against Reconnaissance | 485 |
 | Chapter Summary | 232 |
 | Why This Matters | 132 |
 | News in Focus: Mass Scraping of Public Profiles (2021) | 215 |
@@ -601,7 +601,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 9: Exploitation and Post-Exploitation
 
-*41,033 markdown words (82.1 pages); 3,663 code words.* {ref}`Table G.12 <tbl-appg-12>` breaks the prose down by section.
+*41,325 markdown words (82.7 pages); 3,663 code words.* {ref}`Table G.12 <tbl-appg-12>` breaks the prose down by section.
 
 ```{table} Table G.12: Words by section, Chapter 9: Exploitation and Post-Exploitation
 :name: tbl-appg-12
@@ -615,102 +615,102 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Ethical Boundaries | 64 |
 | 9.2 Common Vulnerability Classes | 46 |
 |     Injection Vulnerabilities | 123 |
-|     Memory Corruption | 161 |
+|     Memory Corruption | 196 |
 |     Authentication and Session Vulnerabilities | 33 |
-| 9.3 From Source to Machine Code: The Compilation Pipeline | 398 |
-| 9.4 Memory Corruption: The Stack, the Heap, and Buffer Overflows | 815 |
-|     Stack Exhaustion and Heap Problems | 249 |
-|     CWE-120: Copying Input Without Checking Its Size | 1,813 |
-| 9.5 From Stack Smashing to Return-Oriented Programming | 736 |
-| 9.6 Programming Survival Skills for Exploitation | 302 |
-| 9.7 Shellcode and Shellcode Strategies | 277 |
-| 9.8 The Exploit-Development Workflow | 414 |
-|     Inside the Metasploit Framework | 281 |
-| 9.9 Passive and Static Analysis: Reverse Engineering for Exploitation | 215 |
-|     Privilege Escalation in Depth | 196 |
-|     Post-Exploitation, Lateral Movement, and Defense Evasion | 391 |
-|     Software Design Patterns and Security | 402 |
-| 9.10 Metasploit Framework | 43 |
-|     Structure | 51 |
-|     Responsible Use | 46 |
-| 9.11 Privilege Escalation | 45 |
-|     Linux Privilege Escalation | 142 |
-|     Windows Privilege Escalation | 129 |
-| 9.12 Lateral Movement | 43 |
-|     Pass-the-Hash | 233 |
-|     Pass-the-Ticket | 62 |
-| 9.13 Persistence | 35 |
-|     Common Persistence Mechanisms and Their Detection Signatures | 157 |
-| 9.14 Privilege Escalation Paths: Windows, Linux, and Active Directory | 303 |
-| 9.15 A Worked Stack Buffer Overflow, Start to Finish | 388 |
-| 9.16 Format-String and Heap Vulnerabilities | 186 |
-| 9.17 Defeating Mitigations: Return-Oriented Programming | 258 |
-|     Exercises | 124 |
-|     Answer Key | 162 |
-| 9.18 Linux Privilege Escalation in Depth | 267 |
-| 9.19 Windows Exploitation Specifics | 143 |
-| 9.20 Command-and-Control and Post-Exploitation Frameworks | 343 |
-|     Exercises | 129 |
-|     Answer Key | 132 |
-| 9.21 Finding Vulnerabilities: Fuzzing in Depth | 360 |
-|     Four Kinds of Testing: Regression, Fuzzing, Spike, and Soak | 1,396 |
-| 9.22 From Crash to Exploit: Reliability and Weaponization | 208 |
-|     Exercises | 121 |
-|     Answer Key | 164 |
-| 9.23 Case Study: Chaining Vulnerabilities into a Full Compromise | 341 |
-| 9.24 Defending Against Exploitation | 248 |
-|     Exercises | 130 |
-|     Answer Key | 173 |
-| 9.25 Shellcode in Practice | 270 |
-| 9.26 The Metasploit Workflow, End to End | 226 |
-|     Exercises | 98 |
-|     Answer Key | 139 |
-| 9.27 The Machine Underneath: Registers, the Stack, and Calling Conventions | 854 |
+| 9.3 Nonmalicious Programming Flaws | 328 |
+| 9.4 A Field Guide to Bug Classes | 517 |
+|     Exercises | 111 |
+|     Answer Key | 159 |
+| 9.5 Landmark Bugs, from the Morris Worm to the Year 2038 | 1,067 |
+|     Y2K and the Year 2038, Worked | 128 |
+|     Scheduled Date Limits, and Why a 64-Bit Processor Is Not the Whole Fix | 2,014 |
+| 9.6 From Source to Machine Code: The Compilation Pipeline | 398 |
+| 9.7 Programming Survival Skills for Exploitation | 303 |
+| 9.8 The Machine Underneath: Registers, the Stack, and Calling Conventions | 856 |
 |     The Prologue and Epilogue, Instruction by Instruction | 1,282 |
 |     Worked Examples: Registers and the Stack, Step by Step | 1,984 |
 |     Exercises | 296 |
 |     Answer Key | 439 |
-| 9.28 A Debugger Session, Step by Step | 510 |
+| 9.9 Memory Corruption: The Stack, the Heap, and Buffer Overflows | 815 |
+|     Stack Exhaustion and Heap Problems | 249 |
+|     CWE-120: Copying Input Without Checking Its Size | 1,813 |
+| 9.10 From Stack Smashing to Return-Oriented Programming | 736 |
+| 9.11 A Worked Stack Buffer Overflow, Start to Finish | 389 |
+| 9.12 A Debugger Session, Step by Step | 510 |
 |     Exercises | 114 |
 |     Answer Key | 154 |
-| 9.29 Return-Oriented Programming, Worked | 445 |
-|     Exercises | 107 |
-|     Answer Key | 154 |
-| 9.30 Heap Exploitation Internals | 648 |
+| 9.13 Format-String and Heap Vulnerabilities | 186 |
+| 9.14 Heap Exploitation Internals | 648 |
 |     Exercises | 100 |
 |     Answer Key | 177 |
-| 9.31 Defeating Modern Mitigations: Information Leaks and Canary Bypasses | 456 |
-|     Exercises | 101 |
-|     Answer Key | 174 |
-| 9.32 Windows Exploitation: Structured Exception Handler Overwrites | 383 |
-|     Exercises | 95 |
-|     Answer Key | 145 |
-| 9.33 Patch Diffing and N-Day Exploitation | 420 |
-|     Exercises | 94 |
-|     Answer Key | 159 |
-| 9.34 Toward Automated Vulnerability Discovery: Symbolic Execution | 383 |
-|     Exercises | 83 |
-|     Answer Key | 169 |
-| 9.35 A Field Guide to Bug Classes | 514 |
-|     Exercises | 111 |
-|     Answer Key | 159 |
-| 9.36 Password Cracking and Credential Attacks | 587 |
-|     Exercises | 93 |
-|     Answer Key | 152 |
-| 9.37 Lab: Memory-Corruption Bugs in C | 585 |
+| 9.15 Spatial and Temporal Memory Safety | 717 |
+| 9.16 Working with the Operating System Safely | 331 |
+| 9.17 Lab: Memory-Corruption Bugs in C | 585 |
 |     Exercises | 107 |
 |     Answer Key | 167 |
-| 9.38 How Kerberos Works, and Where Each Attack Breaks In | 45 |
+| 9.18 Shellcode and Shellcode Strategies | 278 |
+| 9.19 Shellcode in Practice | 270 |
+| 9.20 Defeating Mitigations: Return-Oriented Programming | 258 |
+|     Exercises | 125 |
+|     Answer Key | 162 |
+| 9.21 Return-Oriented Programming, Worked | 445 |
+|     Exercises | 107 |
+|     Answer Key | 154 |
+| 9.22 Defeating Modern Mitigations: Information Leaks and Canary Bypasses | 456 |
+|     Exercises | 101 |
+|     Answer Key | 174 |
+| 9.23 Windows Exploitation Specifics | 143 |
+| 9.24 Windows Exploitation: Structured Exception Handler Overwrites | 383 |
+|     Exercises | 95 |
+|     Answer Key | 145 |
+| 9.25 Passive and Static Analysis: Reverse Engineering for Exploitation | 215 |
+|     Privilege Escalation in Depth | 196 |
+|     Post-Exploitation, Lateral Movement, and Defense Evasion | 391 |
+|     Software Design Patterns and Security | 402 |
+| 9.26 Finding Vulnerabilities: Fuzzing in Depth | 360 |
+|     Four Kinds of Testing: Regression, Fuzzing, Spike, and Soak | 1,396 |
+| 9.27 Toward Automated Vulnerability Discovery: Symbolic Execution | 383 |
+|     Exercises | 83 |
+|     Answer Key | 169 |
+| 9.28 Patch Diffing and N-Day Exploitation | 420 |
+|     Exercises | 94 |
+|     Answer Key | 159 |
+| 9.29 The Exploit-Development Workflow | 414 |
+|     Inside the Metasploit Framework | 281 |
+| 9.30 From Crash to Exploit: Reliability and Weaponization | 208 |
+|     Exercises | 121 |
+|     Answer Key | 164 |
+| 9.31 Metasploit Framework | 43 |
+|     Structure | 51 |
+|     Responsible Use | 46 |
+| 9.32 The Metasploit Workflow, End to End | 229 |
+|     Exercises | 98 |
+|     Answer Key | 139 |
+| 9.33 Privilege Escalation | 45 |
+|     Linux Privilege Escalation | 142 |
+|     Windows Privilege Escalation | 129 |
+| 9.34 Privilege Escalation Paths: Windows, Linux, and Active Directory | 303 |
+| 9.35 Linux Privilege Escalation in Depth | 267 |
+| 9.36 Password Cracking and Credential Attacks | 820 |
+|     Exercises | 93 |
+|     Answer Key | 152 |
+| 9.37 How Kerberos Works, and Where Each Attack Breaks In | 45 |
 |     The problem single sign-on solves | 184 |
-|     The three exchanges | 466 |
+|     The three exchanges | 468 |
 |     Where each attack breaks in | 467 |
-| 9.39 Landmark Bugs, from the Morris Worm to the Year 2038 | 1,067 |
-|     Y2K and the Year 2038, Worked | 128 |
-|     Scheduled Date Limits, and Why a 64-Bit Processor Is Not the Whole Fix | 2,014 |
-| 9.40 Nonmalicious Programming Flaws | 328 |
-| 9.41 Spatial and Temporal Memory Safety | 717 |
-| 9.42 Working with the Operating System Safely | 331 |
-| Chapter Summary | 289 |
+| 9.38 Lateral Movement | 43 |
+|     Pass-the-Hash | 233 |
+|     Pass-the-Ticket | 62 |
+| 9.39 Persistence | 35 |
+|     Common Persistence Mechanisms and Their Detection Signatures | 157 |
+| 9.40 Command-and-Control and Post-Exploitation Frameworks | 345 |
+|     Exercises | 130 |
+|     Answer Key | 132 |
+| 9.41 Case Study: Chaining Vulnerabilities into a Full Compromise | 342 |
+| 9.42 Defending Against Exploitation | 248 |
+|     Exercises | 130 |
+|     Answer Key | 173 |
+| Chapter Summary | 288 |
 | Why This Matters | 62 |
 | News in Focus: The Ransomware Post-Exploitation Playbook | 78 |
 | Review Questions (MCQ) | 993 |
@@ -728,7 +728,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 10: Web Application Security
 
-*35,757 markdown words (71.5 pages); 6,335 code words.* {ref}`Table G.13 <tbl-appg-13>` breaks the prose down by section.
+*79,793 markdown words (159.6 pages); 7,914 code words.* {ref}`Table G.13 <tbl-appg-13>` breaks the prose down by section.
 
 ```{table} Table G.13: Words by section, Chapter 10: Web Application Security
 :name: tbl-appg-13
@@ -741,34 +741,40 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Status Codes Through a Security Lens: 200, 401, 403, and 404 | 1,258 |
 |     201 Created and 401 Unauthorized in Depth: Location, Retries, Challenges, and Protected Resource Metadata | 1,569 |
 |     Browsers, Engines, and the User-Agent String | 1,524 |
-| 10.2 The OWASP Top 10 | 62 |
+| 10.2 HTTP Methods: What May Be Repeated, and What Must Be Authorized | 411 |
+| 10.3 What the Same-Origin Policy Allows, and How a Server Opens It | 351 |
+|     Planned Openings | 181 |
+|     How CORS Works | 452 |
+| 10.4 The OWASP Top 10 | 62 |
 |     Broken Access Control | 169 |
 |     The OWASP Top 10:2025 | 513 |
-| 10.3 Injection Attacks | 51 |
+| 10.5 Input at a Trust Boundary: Canonicalize, Then Validate | 342 |
+| 10.6 Injection Attacks | 51 |
 |     Introducing SQL Injection | 179 |
 |     Cross-Site Scripting | 154 |
 |     Cross-Site Request Forgery | 99 |
 |     Server-Side Request Forgery | 65 |
-| 10.4 SQL Injection in Depth | 51 |
+| 10.7 SQL Injection in Depth | 51 |
 |     Database Models: Traditional and Modern | 972 |
 |     Finding SQL Injection with Tools: Taint Analysis, Bandit, Pixy, sqlmap, and Practice Targets | 1,365 |
-| 10.5 Cross-Site Scripting (XSS) | 559 |
-| 10.6 Broken Access Control, CSRF, SSRF, and Other High-Impact Flaws | 546 |
-|     Insecure Direct Object References in Depth | 1,195 |
-| 10.7 Authentication and Session Management | 49 |
+| 10.8 SQL Injection Without Quotes, Inside Procedures, and Out of Storage | 425 |
+| 10.9 Cross-Site Scripting (XSS) | 559 |
+| 10.10 Encoding for the Place Where Data Lands | 368 |
+| 10.11 Authentication and Session Management | 49 |
 |     Broken Authentication | 165 |
 |     Authentication, Sessions, and the Insufficient-Session-Expiration Flaw | 145 |
-| 10.8 Security Misconfigurations | 51 |
+| 10.12 The Login Built Into HTTP: Basic and Digest | 264 |
+| 10.13 Six Ways to Take Over a Session | 477 |
+| 10.14 Broken Access Control, CSRF, SSRF, and Other High-Impact Flaws | 546 |
+|     Insecure Direct Object References in Depth | 1,195 |
+| 10.15 Attacks on the Browser and on the Person Using It | 645 |
+| 10.16 Security Misconfigurations | 51 |
 |     Security Headers | 124 |
 |     Error Messages That Leak: CWE-209 and OWASP A10:2025 | 615 |
-| 10.9 The Web-Application Testing Toolkit | 355 |
-| 10.10 Application Security Testing: Static, Dynamic, Interactive, and DevSecOps | 433 |
-|     Linters: The First and Cheapest Static Check | 1,215 |
-| 10.11 Web Application Firewalls and Their Limits | 40 |
-|     WAF Bypass Techniques | 218 |
-| 10.12 The OWASP API Security Top 10 | 366 |
+| 10.17 A Strict Content Security Policy | 308 |
+| 10.18 The OWASP API Security Top 10 | 366 |
 |     Rate Limiting and HTTP 429 Too Many Requests | 3,042 |
-| 10.13 Database Systems in Depth: Engines, Replication, and Security | 41 |
+| 10.19 Database Systems in Depth: Engines, Replication, and Security | 41 |
 |     Relational Database Management Systems | 247 |
 |     Non-Relational, In-Memory, and Graph Databases | 197 |
 |     Schemas: Schema-on-Write versus Schema-on-Read | 137 |
@@ -778,16 +784,26 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Cloud Database Instance Classes | 561 |
 |     Attacks and Defenses | 264 |
 |     Checks That Hold: Complete Mediation, TOCTOU, Two-Phase Updates, and Inference | 1,664 |
-| 10.14 Two Server-Side Bugs from One Week in October 2026: PHP2Shell and a GitLab Regex | 345 |
+| 10.20 Keys and Constraints: The Rules a Database Enforces | 328 |
+| 10.21 Deciding Who May Do What Inside a Database | 524 |
+| 10.22 Averages That Tell on One Person | 273 |
+| 10.23 Encryption and the Building Around the Database | 417 |
+| 10.24 Two Server-Side Bugs from One Week in October 2026: PHP2Shell and a GitLab Regex | 345 |
 |     PHP2Shell | 440 |
 |     A GitLab Bug Reachable Since 2014 | 347 |
-| 10.15 NemesIIS and the December 10 Out-of-Band IIS Update | 507 |
+| 10.25 NemesIIS and the December 10 Out-of-Band IIS Update | 507 |
 |     How One Request Becomes Code | 357 |
 |     Seven Days from Report to Mass Exploitation | 243 |
 |     Patching Does Not Evict an Attacker | 512 |
-| 10.16 Input at a Trust Boundary: Canonicalize, Then Validate | 342 |
-| 10.17 Encoding for the Place Where Data Lands | 368 |
-| Chapter Summary | 284 |
+| 10.26 The Web-Application Testing Toolkit | 358 |
+| 10.27 Application Security Testing: Static, Dynamic, Interactive, and DevSecOps | 433 |
+|     Linters: The First and Cheapest Static Check | 1,215 |
+| 10.28 Web Application Firewalls and Their Limits | 40 |
+|     WAF Bypass Techniques | 218 |
+| 10.29 Security in Every Step of Development | 419 |
+| 10.30 Four Tasks That Catch Different Flaws | 548 |
+| 10.31 Four Secure Development Models | 644 |
+| Chapter Summary | 505 |
 | Why This Matters | 79 |
 | News in Focus: SQL Injection Breaches That Persist | 78 |
 | Review Questions (MCQ) | 2,435 |
@@ -800,12 +816,71 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Part 3: Score the flaw with CVSS | 520 |
 |     Part 4: Wrap up | 199 |
 |     Part 5: On Your Own | 788 |
-| References | 1,906 |
+| Practice Questions: Web and Browser Security | 3,085 |
+| Guided Lab 2: Tampering an Object Reference and Pricing a Password Crack | 29 |
+|     Part 0: Set up | 109 |
+|     Part 1: Read the application flaws | 572 |
+|     Part 2: Tamper it, then close it | 846 |
+|     Part 3: Price the password crack | 491 |
+|     Part 4: Wrap up | 208 |
+|     Part 5: On Your Own | 663 |
+| Guided Lab 3: Inspecting a Certificate, Watching a TLS Handshake, and Sizing a Token | 27 |
+|     Part 0: Set up | 106 |
+|     Part 1: Read the session and transport flaws | 482 |
+|     Part 2: Build it, negotiate it, read it back | 732 |
+|     Part 3: Size the session token | 576 |
+|     Part 4: Wrap up | 206 |
+|     Part 5: On Your Own | 717 |
+| Guided Lab 4: Reflecting a Payload, Forging a Request, and Pricing the Encoding Fix | 36 |
+|     Part 0: Set up | 105 |
+|     Part 1: Read the browser attacks | 627 |
+|     Part 2: Trigger it, then close it | 902 |
+|     Part 3: Price the encoding fix against a WAF | 447 |
+|     Part 4: Wrap up | 184 |
+|     Part 5: On Your Own | 593 |
+| Guided Lab 5: Serving Security Headers, Validating a CSP, and Stopping SSRF with an Allow-List | 28 |
+|     Part 0: Set up | 88 |
+|     Part 1: Decide what the browser will allow | 785 |
+|     Part 2: Audit and fix a response | 1,536 |
+|     Part 3: Price the layers | 637 |
+|     Part 4: Wrap up | 278 |
+|     Part 5: On Your Own | 1,030 |
+| Practice Questions: Database Security | 2,010 |
+| Guided Lab 6: Building a Least-Privilege Grant Model Over a Real Database File | 38 |
+|     Part 0: Set up | 132 |
+|     Part 1: Right-size the privileges | 828 |
+|     Part 2: Build the model | 1,811 |
+|     Part 3: Count the grant statements | 647 |
+|     Part 4: Wrap up | 304 |
+|     Part 5: On Your Own | 1,320 |
+| Guided Lab 7: Turning a SQL Injection On and Off With One Line of Code | 32 |
+|     Part 0: Set up | 114 |
+|     Part 1: Read the injection | 693 |
+|     Part 2: Break it, then fix it | 1,419 |
+|     Part 3: Size the blast radius | 473 |
+|     Part 4: Wrap up | 244 |
+|     Part 5: On Your Own | 905 |
+| Practice Questions: Secure Development | 1,985 |
+| Guided Lab 8: Threat Modeling, a Mini SAST Scan, and the Economics of Shifting Left | 51 |
+|     Part 0: Set up | 164 |
+|     Part 1: Threat-model the service | 678 |
+|     Part 2: Scan the code, then confirm it runs | 1,374 |
+|     Part 3: The economics of shifting left | 495 |
+|     Part 4: Wrap up | 235 |
+|     Part 5: On Your Own | 960 |
+| Guided Lab 9: Scoring a Maturity Model and Building a Secure File-Upload Check | 29 |
+|     Part 0: Set up | 147 |
+|     Part 1: Match the model to the need | 675 |
+|     Part 2: Measure it, then build a control | 1,224 |
+|     Part 3: Plan the roadmap | 555 |
+|     Part 4: Wrap up | 212 |
+|     Part 5: On Your Own | 1,087 |
+| References | 2,084 |
 ```
 
 ### Chapter 11: Network Defense and Hardening
 
-*65,414 markdown words (130.8 pages); 6,430 code words.* {ref}`Table G.14 <tbl-appg-14>` breaks the prose down by section.
+*65,440 markdown words (130.9 pages); 6,430 code words.* {ref}`Table G.14 <tbl-appg-14>` breaks the prose down by section.
 
 ```{table} Table G.14: Words by section, Chapter 11: Network Defense and Hardening
 :name: tbl-appg-14
@@ -820,63 +895,14 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 11.2 Firewall Types and Topologies | 502 |
 |     Physical and Virtual Firewalls | 174 |
 |     Stateless and Stateful Packet Filtering | 514 |
-| 11.3 Network Segmentation | 49 |
-|     DMZ Architecture | 200 |
-|     VLAN and Micro-Segmentation | 198 |
-| 11.4 Zero-Trust Architecture | 50 |
-|     The Zero-Trust Principle | 713 |
-|     Service-to-Service Authentication: Scoped Identities, Mutual TLS, and Why Network Trust Fails | 1,558 |
-| 11.5 DNS Security | 20 |
-|     DNSSEC | 44 |
-|     DNS over HTTPS and DNS over TLS | 53 |
-|     DNS Sinkholing | 57 |
-|     NXDOMAIN and the DNS_PROBE_FINISHED_NXDOMAIN Error | 252 |
-|     Inside DNSSEC: Forged Answers, Signed Records, and Proofs That a Name Does Not Exist | 1,951 |
-| 11.6 VPNs and Remote Access | 140 |
-|     IPsec and WireGuard | 57 |
-|     Split Tunneling and Its Risks | 213 |
-| 11.7 Proxies, VPNs, and Tor | 459 |
-| 11.8 Network Access Control and 802.1X | 49 |
-|     802.1X Operation | 210 |
-|     The Decision Before the Port Opens: 802.1X, MAC Bypass, Posture, and Guests | 803 |
-|     RADIUS and TACACS+: Getting On the Network and Getting Into the Router | 789 |
-| 11.9 DDoS and Mitigation | 46 |
-|     DDoS Attack Categories | 127 |
-|     DDoS Mitigation | 60 |
-|     The First Ten Minutes: Time to Divert, and Why Per-Source Limits Miss a Flood | 311 |
-| 11.10 Authentication, Identity, and Access | 355 |
-|     Biometrics and the Reality of False Positives and Negatives | 440 |
-|     How Sure Are You? Identity Proofing and the Three Assurance Scales | 643 |
-|     Identity Providers, Identity Management, and Who Does What | 2,904 |
-|     What a Login Proves: Identification, the Trusted Path, One-Time Codes, and 1:n Matching | 3,318 |
-|     Inside OAuth 2.0 and OpenID Connect: PKCE, ID Tokens, and the Rules of RFC 9700 | 1,574 |
-|     Inside a SAML Assertion: What the Service Provider Must Check, and Where SAML, OpenID Connect, and SCIM Each Fit | 1,160 |
-| 11.11 Network Monitoring and Visibility | 365 |
-| 11.12 Deception: Honeypots, Honeynets, and Honeytokens | 321 |
-| 11.13 Network Forensics in Defense | 159 |
-| 11.14 CVE Case Study: When the Firewall Is the Door (CVE-2024-3400) | 345 |
-| 11.15 Operating System and Host Hardening | 437 |
-|     From Checklist to Proof: Testing a Hardening Baseline | 1,044 |
-|     Which Programs May Run: Allowlisting, and Knowing That Every Host Is Watched | 504 |
-|     Mobile Devices, Bring Your Own Device (BYOD), and the Hardware Root of Trust | 479 |
-|     A Lost Phone, Step by Step: Ownership Decides the Wipe | 626 |
-| 11.16 Network Device Hardening: Switches and Routers | 327 |
-| 11.17 Software-Defined Networking, Virtualization, and Clustering | 333 |
-|     Inside SDN: Planes, Interfaces, and the Controller as the Prize | 719 |
-|     Network Functions Virtualization: Firewalls as Software | 165 |
-|     Clusters That Survive Failure: Balancing, Failover, Quorum, and the Math | 760 |
-| 11.18 Asset, Configuration, Change, and Patch Management | 658 |
-|     Change Control in Detail: Classes, Impact Analysis, Freezes, and Drift | 583 |
-|     Releasing Changes Safely: Staging, Canary, and Staged Rollouts | 2,402 |
-| 11.19 Capstone and Group Project Ideas (Network Defense) | 269 |
-| 11.20 How a Firewall Decides, and the Four Ways a Ruleset Lies | 78 |
+| 11.3 How a Firewall Decides, and the Four Ways a Ruleset Lies | 78 |
 |     The evaluation model is not universal, and the default is the part people get wrong | 320 |
 |     A ruleset with three defects | 422 |
 |     The four anomalies, named | 181 |
 |     Why this is a tool problem | 163 |
 |     Exercises | 189 |
 |     Answer Key | 237 |
-| 11.21 What Connection State Costs | 104 |
+| 11.4 What Connection State Costs | 104 |
 |     How big the table is | 149 |
 |     How long an entry lives | 166 |
 |     How fast an attacker fills it | 188 |
@@ -884,11 +910,14 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     What state buys, and the honest trade | 264 |
 |     Exercises | 163 |
 |     Answer Key | 248 |
-| 11.22 Network Address Translation, and the Security It Does Not Provide | 128 |
+| 11.5 Network Address Translation, and the Security It Does Not Provide | 128 |
 |     What the standard actually says | 433 |
 |     A column-by-column answer | 271 |
 |     Carrier-grade NAT, and the arithmetic that broke attribution | 227 |
-| 11.23 A Worked Segmentation of a Small Enterprise | 69 |
+| 11.6 Network Segmentation | 49 |
+|     DMZ Architecture | 200 |
+|     VLAN and Micro-Segmentation | 198 |
+| 11.7 A Worked Segmentation of a Small Enterprise | 69 |
 |     Step one: inventory, grouped by who owns the risk | 97 |
 |     Step two: addresses and VLANs | 201 |
 |     Step three: the decision count, which is the real cost | 103 |
@@ -896,7 +925,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Step five: micro-segmentation, and why it is a different kind of problem | 115 |
 |     Exercises | 127 |
 |     Answer Key | 187 |
-| 11.24 The 802.1Q Tag, and the Two Ways Out of a VLAN | 78 |
+| 11.8 Network Device Hardening: Switches and Routers | 331 |
+| 11.9 The 802.1Q Tag, and the Two Ways Out of a VLAN | 78 |
 |     What a VLAN is, on the wire | 647 |
 |     The native VLAN, which is the exception that the attacks live in | 76 |
 |     Way out one: become a trunk | 101 |
@@ -904,10 +934,69 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     The configuration that closes both | 280 |
 |     Exercises | 128 |
 |     Answer Key | 233 |
-| 11.25 Egress Filtering, and the Price of Seeing Inside TLS | 118 |
+| 11.10 Software-Defined Networking, Virtualization, and Clustering | 333 |
+|     Inside SDN: Planes, Interfaces, and the Controller as the Prize | 719 |
+|     Network Functions Virtualization: Firewalls as Software | 165 |
+|     Clusters That Survive Failure: Balancing, Failover, Quorum, and the Math | 760 |
+| 11.11 Zero-Trust Architecture | 50 |
+|     The Zero-Trust Principle | 713 |
+|     Service-to-Service Authentication: Scoped Identities, Mutual TLS, and Why Network Trust Fails | 1,558 |
+| 11.12 DNS Security | 20 |
+|     DNSSEC | 44 |
+|     DNS over HTTPS and DNS over TLS | 53 |
+|     DNS Sinkholing | 57 |
+|     NXDOMAIN and the DNS_PROBE_FINISHED_NXDOMAIN Error | 252 |
+|     Inside DNSSEC: Forged Answers, Signed Records, and Proofs That a Name Does Not Exist | 1,951 |
+| 11.13 VPNs and Remote Access | 140 |
+|     IPsec and WireGuard | 57 |
+|     Split Tunneling and Its Risks | 213 |
+| 11.14 Proxies, VPNs, and Tor | 459 |
+| 11.15 Egress Filtering, and the Price of Seeing Inside TLS | 118 |
 |     Restrict the destinations | 201 |
 |     Or inspect the contents, and pay for it | 367 |
-| 11.26 SMB File Sharing on Windows and macOS, and How to Secure It | 200 |
+| 11.16 Case Study: What a Cash Machine Sends in the Clear | 55 |
+|     What the Auditors Found | 73 |
+|     The Two Risks | 45 |
+|     The Fixes, and the General Lesson | 86 |
+| 11.17 DDoS and Mitigation | 46 |
+|     DDoS Attack Categories | 127 |
+|     DDoS Mitigation | 60 |
+|     The First Ten Minutes: Time to Divert, and Why Per-Source Limits Miss a Flood | 311 |
+| 11.18 Network Access Control and 802.1X | 49 |
+|     802.1X Operation | 210 |
+|     The Decision Before the Port Opens: 802.1X, MAC Bypass, Posture, and Guests | 803 |
+|     RADIUS and TACACS+: Getting On the Network and Getting Into the Router | 789 |
+| 11.19 Authentication, Identity, and Access | 355 |
+|     Biometrics and the Reality of False Positives and Negatives | 440 |
+|     How Sure Are You? Identity Proofing and the Three Assurance Scales | 643 |
+|     Identity Providers, Identity Management, and Who Does What | 2,904 |
+|     What a Login Proves: Identification, the Trusted Path, One-Time Codes, and 1:n Matching | 3,318 |
+|     Inside OAuth 2.0 and OpenID Connect: PKCE, ID Tokens, and the Rules of RFC 9700 | 1,574 |
+|     Inside a SAML Assertion: What the Service Provider Must Check, and Where SAML, OpenID Connect, and SCIM Each Fit | 1,160 |
+| 11.20 Biometrics at Scale: Verification, Identification, and the Size of the List | 56 |
+|     Why the List Size Multiplies the Errors | 168 |
+|     Choosing a Threshold From the Purpose | 115 |
+| 11.21 Authorization Models: Who Decides, and on What Basis | 50 |
+|     The Access-Control Matrix | 149 |
+|     Four Models | 269 |
+|     Counting the Administration | 89 |
+| 11.22 Case Study: Role-Based Access Control in a Large Bank | 41 |
+|     How the Roles Were Built | 70 |
+|     How Rights and Changes Were Controlled | 70 |
+|     What to Learn From It | 67 |
+| 11.23 Identity as a Program: Proofing, Credentials, Access, and Trust | 39 |
+|     The Three Parts | 99 |
+|     Trust Frameworks | 117 |
+|     The Joiner, Mover, and Leaver Test | 79 |
+| 11.24 Operating System and Host Hardening | 440 |
+|     From Checklist to Proof: Testing a Hardening Baseline | 1,044 |
+|     Which Programs May Run: Allowlisting, and Knowing That Every Host Is Watched | 522 |
+|     Mobile Devices, Bring Your Own Device (BYOD), and the Hardware Root of Trust | 479 |
+|     A Lost Phone, Step by Step: Ownership Decides the Wipe | 626 |
+| 11.25 Planning a Server Before Installing It | 299 |
+| 11.26 Reading and Setting Unix Permission Bits | 615 |
+| 11.27 Securing the Applications on a Host | 259 |
+| 11.28 SMB File Sharing on Windows and macOS, and How to Secure It | 200 |
 |     How SMB works | 468 |
 |     Turning sharing on in Windows | 356 |
 |     Turning sharing on in macOS | 216 |
@@ -917,29 +1006,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Hardening macOS | 320 |
 |     Exercises | 266 |
 |     Answer Key | 490 |
-| 11.27 Authorization Models: Who Decides, and on What Basis | 50 |
-|     The Access-Control Matrix | 149 |
-|     Four Models | 267 |
-|     Counting the Administration | 89 |
-| 11.28 Case Study: Role-Based Access Control in a Large Bank | 41 |
-|     How the Roles Were Built | 70 |
-|     How Rights and Changes Were Controlled | 70 |
-|     What to Learn From It | 67 |
-| 11.29 Case Study: What a Cash Machine Sends in the Clear | 55 |
-|     What the Auditors Found | 70 |
-|     The Two Risks | 45 |
-|     The Fixes, and the General Lesson | 86 |
-| 11.30 Biometrics at Scale: Verification, Identification, and the Size of the List | 56 |
-|     Why the List Size Multiplies the Errors | 168 |
-|     Choosing a Threshold From the Purpose | 115 |
-| 11.31 Identity as a Program: Proofing, Credentials, Access, and Trust | 39 |
-|     The Three Parts | 99 |
-|     Trust Frameworks | 117 |
-|     The Joiner, Mover, and Leaver Test | 79 |
-| 11.32 Planning a Server Before Installing It | 296 |
-| 11.33 Reading and Setting Unix Permission Bits | 615 |
-| 11.34 Securing the Applications on a Host | 259 |
-| Chapter Summary | 404 |
+| 11.29 Asset, Configuration, Change, and Patch Management | 658 |
+|     Change Control in Detail: Classes, Impact Analysis, Freezes, and Drift | 583 |
+|     Releasing Changes Safely: Staging, Canary, and Staged Rollouts | 2,402 |
+| 11.30 Network Monitoring and Visibility | 365 |
+| 11.31 Deception: Honeypots, Honeynets, and Honeytokens | 321 |
+| 11.32 Network Forensics in Defense | 159 |
+| 11.33 CVE Case Study: When the Firewall Is the Door (CVE-2024-3400) | 345 |
+| 11.34 Capstone and Group Project Ideas (Network Defense) | 269 |
+| Chapter Summary | 403 |
 | Why This Matters | 72 |
 | News in Focus: Flat Networks and Nation-State Lateral Movement | 64 |
 | Review Questions (MCQ) | 2,348 |
@@ -965,7 +1040,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 12: Intrusion Detection and Prevention Systems
 
-*24,037 markdown words (48.1 pages); 2,393 code words.* {ref}`Table G.15 <tbl-appg-15>` breaks the prose down by section.
+*24,167 markdown words (48.3 pages); 2,393 code words.* {ref}`Table G.15 <tbl-appg-15>` breaks the prose down by section.
 
 ```{table} Table G.15: Words by section, Chapter 12: Intrusion Detection and Prevention Systems
 :name: tbl-appg-15
@@ -984,50 +1059,37 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Anomaly-Based Detection | 173 |
 |     Stateful Protocol Analysis | 50 |
 |     Detection Methods: Signature, Heuristic, and Anomaly | 548 |
-| 12.3 SIEM and Log Aggregation | 123 |
+| 12.3 The Base-Rate Fallacy: Why a Good Detector Produces Bad Alerts | 465 |
+| 12.4 Distributed and Hybrid Intrusion Detection | 499 |
+| 12.5 The Cyber Kill Chain and MITRE ATT&CK | 708 |
+| 12.6 SIEM and Log Aggregation | 123 |
 |     SIEM Architecture | 292 |
 |     SIEM Challenges | 59 |
 |     SIEM, SOAR, XDR, and EDR: The Detection Stack | 300 |
-| 12.4 UEBA and Threat Hunting | 54 |
+| 12.7 Log Sources, Normalization, and the SOC Workflow | 115 |
+|     Log Management: Retention, Integrity, and the Questions Logs Must Survive | 677 |
+|     Planning the Numbers: Storage, Retention Tiers, and Analyst Time | 465 |
+| 12.8 A Common Language for Alerts | 254 |
+| 12.9 Modern SOC Operations: EDR, XDR, SOAR, and Detection Engineering | 393 |
+| 12.10 Writing Detection Rules: Snort, YARA, and Sigma | 586 |
+| 12.11 SIEM Correlation and Tuning | 190 |
+|     Exercises | 147 |
+|     Answer Key | 149 |
+| 12.12 Network Security Monitoring | 349 |
+|     Passive, Active, and Real-Time Monitoring, and What Each One Misses | 403 |
+| 12.13 Packet Analysis for Detection | 423 |
+|     Exercises | 101 |
+|     Answer Key | 146 |
+| 12.14 Host Telemetry and EDR Internals | 164 |
+| 12.15 UEBA and Threat Hunting | 54 |
 |     User and Entity Behavior Analytics | 1,091 |
 |     Threat Hunting | 168 |
 |     Detection Engineering, Threat Hunting, and Deception | 350 |
-| 12.5 The Cyber Kill Chain and MITRE ATT&CK | 708 |
-| 12.6 Modern SOC Operations: EDR, XDR, SOAR, and Detection Engineering | 393 |
-| 12.7 Writing Detection Rules: Snort, YARA, and Sigma | 457 |
-| 12.8 SIEM Correlation and Tuning | 190 |
-|     Exercises | 147 |
-|     Answer Key | 149 |
-| 12.9 Network Security Monitoring | 349 |
-|     Passive, Active, and Real-Time Monitoring, and What Each One Misses | 403 |
-| 12.10 Host Telemetry and EDR Internals | 164 |
-| 12.11 Threat Hunting | 179 |
+| 12.16 Threat Hunting | 179 |
 |     Hunting in DNS: Generated Names, Tunnels, and a Resolver That Says No | 282 |
 |     Exercises | 126 |
 |     Answer Key | 150 |
-| 12.12 Deception: Honeypots and Honeytokens | 190 |
-| 12.13 Log Sources, Normalization, and the SOC Workflow | 115 |
-|     Log Management: Retention, Integrity, and the Questions Logs Must Survive | 677 |
-|     Planning the Numbers: Storage, Retention Tiers, and Analyst Time | 465 |
-| 12.14 Evading Detection | 159 |
-|     Exercises | 131 |
-|     Answer Key | 158 |
-| 12.15 Case Study: Detecting an Intrusion Across the Kill Chain | 279 |
-| 12.16 Measuring and Maturing Detection | 182 |
-|     Continuous Monitoring as a Program | 280 |
-|     Exercises | 143 |
-|     Answer Key | 164 |
-| 12.17 A Detection Content Library | 323 |
-| 12.18 Lab: A Mini Detection Pipeline | 63 |
-|     Exercises | 122 |
-|     Answer Key | 159 |
-| 12.19 Packet Analysis for Detection | 423 |
-|     Exercises | 101 |
-|     Answer Key | 146 |
-| 12.20 Building and Tuning a Detection, End to End | 363 |
-|     Exercises | 86 |
-|     Answer Key | 143 |
-| 12.21 Threat Hunting with the Logs You Already Have | 241 |
+| 12.17 Threat Hunting with the Logs You Already Have | 241 |
 |     Hunt 1: the noisiest source of failed logins | 107 |
 |     Hunt 2: a success after many failures from the same address | 258 |
 |     Hunt 3: scanner user agents in the web logs | 234 |
@@ -1038,10 +1100,23 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     A hunt is a habit, not a tool | 137 |
 |     Exercises | 184 |
 |     Answer Key | 288 |
-| 12.22 The Base-Rate Fallacy: Why a Good Detector Produces Bad Alerts | 465 |
-| 12.23 Distributed and Hybrid Intrusion Detection | 499 |
-| 12.24 A Common Language for Alerts | 254 |
-| Chapter Summary | 201 |
+| 12.18 Deception: Honeypots and Honeytokens | 191 |
+| 12.19 Evading Detection | 159 |
+|     Exercises | 132 |
+|     Answer Key | 158 |
+| 12.20 Case Study: Detecting an Intrusion Across the Kill Chain | 279 |
+| 12.21 Measuring and Maturing Detection | 182 |
+|     Continuous Monitoring as a Program | 280 |
+|     Exercises | 143 |
+|     Answer Key | 164 |
+| 12.22 Building and Tuning a Detection, End to End | 363 |
+|     Exercises | 86 |
+|     Answer Key | 143 |
+| 12.23 A Detection Content Library | 323 |
+| 12.24 Lab: A Mini Detection Pipeline | 63 |
+|     Exercises | 122 |
+|     Answer Key | 159 |
+| Chapter Summary | 200 |
 | Why This Matters | 85 |
 | News in Focus: Breaches That Were Detectable but Missed | 220 |
 | Review Questions (MCQ) | 434 |
@@ -1059,7 +1134,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 13: Digital Forensics
 
-*12,579 markdown words (25.2 pages); 875 code words.* {ref}`Table G.16 <tbl-appg-16>` breaks the prose down by section.
+*12,583 markdown words (25.2 pages); 875 code words.* {ref}`Table G.16 <tbl-appg-16>` breaks the prose down by section.
 
 ```{table} Table G.16: Words by section, Chapter 13: Digital Forensics
 :name: tbl-appg-16
@@ -1076,55 +1151,55 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Write Blockers | 64 |
 |     Forensic Imaging | 107 |
 |     Hash Verification | 244 |
-| 13.3 File System Forensics | 62 |
+| 13.3 Acquisition in Practice: Live versus Dead, and Verification | 221 |
+| 13.4 Disk Imaging and File Carving in Practice | 455 |
+| 13.5 File System Forensics | 62 |
 |     NTFS Artefacts | 174 |
 |     Deleted Files and Unallocated Space | 60 |
 |     Disk, Memory, and Mobile Forensics in Practice | 289 |
-| 13.4 Memory Forensics | 58 |
+| 13.6 File System Internals for Investigators | 299 |
+| 13.7 A Disk Forensics Walkthrough with The Sleuth Kit | 403 |
+|     Exercises | 105 |
+|     Answer Key | 127 |
+| 13.8 Windows Forensic Artifacts | 270 |
+| 13.9 Windows Registry Forensics in Depth | 482 |
+|     Exercises | 97 |
+|     Answer Key | 146 |
+| 13.10 Windows Event Log Reference for Investigators | 383 |
+| 13.11 Lab: Parsing Artifacts at Scale | 50 |
+|     Exercises | 135 |
+|     Answer Key | 168 |
+| 13.12 Memory Forensics | 58 |
 |     Why Memory Matters | 54 |
 |     Acquiring Memory | 56 |
 |     Analyzing Memory with Volatility | 113 |
-| 13.5 Network Forensics | 45 |
-|     PCAP Analysis | 143 |
-| 13.6 Anti-Forensics | 85 |
-|     Countermeasures | 55 |
-| 13.7 Artificial Intelligence in Digital Evidence Triage | 224 |
-| 13.8 IoT Forensics and Explainable AI | 244 |
-| 13.9 AI-Driven Cybercrime Analytics and Attribution | 374 |
-| 13.10 Legal Admissibility and Reporting | 285 |
-| 13.11 Cloud Forensics | 389 |
-| 13.12 Disk Imaging and File Carving in Practice | 455 |
 | 13.13 Memory Forensics with Volatility | 289 |
-| 13.14 Timeline Analysis | 337 |
-| 13.15 Windows Forensic Artifacts | 270 |
-| 13.16 File System Internals for Investigators | 299 |
+| 13.14 Network Forensics | 45 |
+|     PCAP Analysis | 143 |
+| 13.15 Email, Log, and Cloud-Account Forensics | 183 |
+| 13.16 Cloud Forensics | 389 |
 | 13.17 Mobile Device Forensics | 201 |
-| 13.18 Email, Log, and Cloud-Account Forensics | 183 |
-| 13.19 The Forensic Report and Expert Testimony | 139 |
-|     Exercises | 146 |
-|     Answer Key | 171 |
-| 13.20 Acquisition in Practice: Live versus Dead, and Verification | 221 |
+| 13.18 IoT Forensics and Explainable AI | 244 |
+| 13.19 Timeline Analysis | 337 |
+| 13.20 Anti-Forensics | 85 |
+|     Countermeasures | 55 |
 | 13.21 Anti-Forensics in Depth | 234 |
-| 13.22 From Artifact to Narrative | 259 |
-|     Exercises | 139 |
-|     Answer Key | 148 |
-| 13.23 Case Study: Reconstructing an Intrusion | 359 |
-| 13.24 The Forensic Toolkit | 270 |
-|     Exercises | 120 |
-|     Answer Key | 165 |
-| 13.25 Windows Event Log Reference for Investigators | 383 |
-| 13.26 Lab: Parsing Artifacts at Scale | 50 |
-|     Exercises | 135 |
-|     Answer Key | 168 |
-| 13.27 A Disk Forensics Walkthrough with The Sleuth Kit | 403 |
-|     Exercises | 105 |
-|     Answer Key | 127 |
-| 13.28 Windows Registry Forensics in Depth | 482 |
-|     Exercises | 97 |
-|     Answer Key | 146 |
-| 13.29 Artificial Intelligence in Digital Forensics | 401 |
+| 13.22 Artificial Intelligence in Digital Evidence Triage | 224 |
+| 13.23 Artificial Intelligence in Digital Forensics | 401 |
 |     Exercises | 95 |
 |     Answer Key | 158 |
+| 13.24 AI-Driven Cybercrime Analytics and Attribution | 374 |
+| 13.25 From Artifact to Narrative | 263 |
+|     Exercises | 139 |
+|     Answer Key | 148 |
+| 13.26 Case Study: Reconstructing an Intrusion | 359 |
+| 13.27 The Forensic Toolkit | 270 |
+|     Exercises | 120 |
+|     Answer Key | 165 |
+| 13.28 Legal Admissibility and Reporting | 285 |
+| 13.29 The Forensic Report and Expert Testimony | 139 |
+|     Exercises | 145 |
+|     Answer Key | 171 |
 | Chapter Summary | 96 |
 | Why This Matters | 76 |
 | News in Focus: When Digital Forensic Evidence Decides a Case | 70 |
@@ -1135,7 +1210,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 14: Incident Response
 
-*16,811 markdown words (33.6 pages); 2,657 code words.* {ref}`Table G.17 <tbl-appg-17>` breaks the prose down by section.
+*16,820 markdown words (33.6 pages); 2,657 code words.* {ref}`Table G.17 <tbl-appg-17>` breaks the prose down by section.
 
 ```{table} Table G.17: Words by section, Chapter 14: Incident Response
 :name: tbl-appg-17
@@ -1146,7 +1221,8 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Key Terms | 481 |
 | 14.1 Incidents Versus Events | 63 |
 |     Incident Severity Classification | 157 |
-| 14.2 The NIST SP 800-61 Lifecycle | 13 |
+| 14.2 The Assume-Breach Mindset | 133 |
+| 14.3 The NIST SP 800-61 Lifecycle | 13 |
 |     Preparation | 123 |
 |     Detection and Analysis | 209 |
 |     Containment | 107 |
@@ -1154,51 +1230,50 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Recovery | 87 |
 |     Post-Incident Activity | 164 |
 |     NIST SP 800-61 Rev. 3 and the CSF 2.0 Framing | 139 |
-| 14.3 Legal and Regulatory Obligations | 49 |
+| 14.4 Before, During, and After: An Operational IR Playbook | 482 |
+| 14.5 Case Study: The Locky Ransomware Incident | 452 |
+| 14.6 The CSIRT, Roles, and Communication | 297 |
+| 14.7 Triage, Severity, Containment, and Recovery in Depth | 289 |
+| 14.8 Containment Decisions Under Uncertainty | 361 |
+|     Exercises | 89 |
+|     Answer Key | 146 |
+| 14.9 Threat Intelligence and Attribution in Response | 206 |
+|     Sharing Intelligence by Machine: STIX 2.1 and TAXII 2.1 | 1,079 |
+| 14.10 Legal and Regulatory Obligations | 49 |
 |     Breach Notification Laws | 60 |
 |     Law Enforcement and Evidence Preservation | 68 |
-| 14.4 The Assume-Breach Mindset | 133 |
-| 14.5 Before, During, and After: An Operational IR Playbook | 482 |
-| 14.6 Case Study: The Locky Ransomware Incident | 452 |
-| 14.7 The CSIRT, Roles, and Communication | 297 |
-| 14.8 Triage, Severity, Containment, and Recovery in Depth | 289 |
-| 14.9 Postmortem, Metrics, and Exercises | 200 |
-|     Five Whys and Fishbone Diagrams: Finding Causes, Not Culprits | 908 |
-| 14.10 Playbooks, Ransomware Negotiation, and Executive Communication | 229 |
-| 14.11 A Ransomware Incident, Hour by Hour | 587 |
+| 14.11 Playbooks, Ransomware Negotiation, and Executive Communication | 229 |
 | 14.12 Writing and Running Playbooks | 58 |
 | 14.13 Evidence Handling and Communication Templates | 225 |
-| 14.14 Tabletop Exercises and Purple Teaming | 119 |
+| 14.14 A Ransomware Incident, Hour by Hour | 587 |
+| 14.15 A Second Scenario: A Data-Breach Investigation | 253 |
+| 14.16 Case Study: Business Email Compromise and Wire Fraud | 632 |
+| 14.17 Coordinating with Law Enforcement, Insurers, and Regulators | 210 |
+|     Exercises | 117 |
+|     Answer Key | 157 |
+| 14.18 Insider and Account-Compromise Incidents | 196 |
+| 14.19 Cloud and SaaS Incident Response | 189 |
+| 14.20 Incident Response for Operational Technology | 181 |
+| 14.21 Communication Templates | 240 |
+| 14.22 A Ransomware Readiness Checklist | 208 |
+| 14.23 Breach Notification Quick Reference | 253 |
+|     Exercises | 123 |
+|     Answer Key | 152 |
+| 14.24 An Incident Report, Annotated | 447 |
+|     Exercises | 93 |
+|     Answer Key | 138 |
+| 14.25 Postmortem, Metrics, and Exercises | 200 |
+|     Five Whys and Fishbone Diagrams: Finding Causes, Not Culprits | 908 |
+| 14.26 Metrics and Continuous Improvement | 144 |
+|     Exercises | 163 |
+|     Answer Key | 193 |
+| 14.27 Tabletop Exercises and Purple Teaming | 119 |
 |     Playbooks as Data, and Tabletop Exercises That Measure Something | 924 |
 |     Exercises | 152 |
 |     Answer Key | 197 |
-| 14.15 Threat Intelligence and Attribution in Response | 206 |
-|     Sharing Intelligence by Machine: STIX 2.1 and TAXII 2.1 | 1,079 |
-| 14.16 Cloud and SaaS Incident Response | 189 |
-| 14.17 A Second Scenario: A Data-Breach Investigation | 253 |
-| 14.18 Metrics and Continuous Improvement | 144 |
-|     Exercises | 163 |
-|     Answer Key | 193 |
-| 14.19 Incident Response for Operational Technology | 181 |
-| 14.20 Insider and Account-Compromise Incidents | 196 |
-| 14.21 Building the Response Program | 199 |
+| 14.28 Building the Response Program | 199 |
 |     Exercises | 136 |
 |     Answer Key | 144 |
-| 14.22 Case Study: Business Email Compromise and Wire Fraud | 632 |
-| 14.23 Coordinating with Law Enforcement, Insurers, and Regulators | 210 |
-|     Exercises | 117 |
-|     Answer Key | 157 |
-| 14.24 Communication Templates | 240 |
-| 14.25 A Ransomware Readiness Checklist | 205 |
-| 14.26 Breach Notification Quick Reference | 253 |
-|     Exercises | 123 |
-|     Answer Key | 152 |
-| 14.27 An Incident Report, Annotated | 447 |
-|     Exercises | 93 |
-|     Answer Key | 138 |
-| 14.28 Containment Decisions Under Uncertainty | 361 |
-|     Exercises | 89 |
-|     Answer Key | 146 |
 | 14.29 Incident Response at National Scale: Japan, October 2026 | 868 |
 | Chapter Summary | 133 |
 | Why This Matters | 75 |
@@ -1210,7 +1285,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 15: Malware Analysis
 
-*65,184 markdown words (130.4 pages); 2,480 code words.* {ref}`Table G.18 <tbl-appg-18>` breaks the prose down by section.
+*81,475 markdown words (162.9 pages); 2,480 code words.* {ref}`Table G.18 <tbl-appg-18>` breaks the prose down by section.
 
 ```{table} Table G.18: Words by section, Chapter 15: Malware Analysis
 :name: tbl-appg-18
@@ -1218,162 +1293,202 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Section | Words |
 |---|---:|
 | Learning Objectives | 295 |
-| Key Terms | 967 |
+| Key Terms | 1,444 |
 | 15.1 Malware Taxonomy | 52 |
 |     Viruses and Worms | 81 |
 |     Trojans and RATs | 53 |
 |     Ransomware | 157 |
 |     Rootkits | 65 |
 |     Botnets and Command and Control | 233 |
-| 15.2 Analysis Environment Setup | 123 |
-|     Safe Lab Requirements | 101 |
-|     REMnux and FlareVM | 209 |
-| 15.3 Static Analysis | 55 |
-|     File Identification | 86 |
-|     PE Analysis | 93 |
-|     YARA Rules | 76 |
-|     Reverse Engineering Malware with Ghidra | 480 |
-| 15.4 Dynamic Analysis | 40 |
-|     Behavioral Monitoring Tools | 75 |
-|     Common Malware Behaviors to Watch | 156 |
-| 15.5 Anti-Analysis and Evasion Techniques | 45 |
-|     VM and Sandbox Detection | 201 |
-|     Packers and Obfuscators | 55 |
-|     Fileless Malware | 44 |
-| 15.6 Malware Analysis Report Structure | 73 |
-| 15.7 Antivirus and Antimalware Defenses | 387 |
-|     The Anti-* Family: Beyond Antivirus | 326 |
-| 15.8 A Field Guide to Malware Types | 262 |
-| 15.9 The Malware Lifecycle and a Ransomware Deep Dive | 372 |
+| 15.2 A Field Guide to Malware Types | 262 |
+|     Telling Similar Types Apart by Evidence | 253 |
+| 15.3 Payloads: What Malware Does After It Arrives | 386 |
+| 15.4 The Malware Lifecycle and a Ransomware Deep Dive | 372 |
 |     Notable Ransomware Strains: LockBit 3.0 and Rorschach | 214 |
 |     Free Recovery: The No More Ransom Project | 141 |
-| 15.10 Software Reverse Engineering in Depth | 171 |
-|     The Reverse-Engineering Workflow | 111 |
-|     An x86 and x86-64 Assembly Primer | 394 |
-|     The PE Format and the Windows API | 148 |
-|     Disassemblers, Decompilers, and Debuggers | 115 |
-|     Code Injection: DLL Injection and Process Injection | 199 |
-|     Obfuscation and Deobfuscation | 156 |
-|     Anti-Analysis: Anti-Disassembly, Anti-Debugging, and Anti-VM | 246 |
-|     Packing and Unpacking | 145 |
-|     Shellcode, Buffer Overflows, and Network Attacks | 381 |
-|     Exercises | 169 |
-|     Answer Key | 243 |
-| 15.11 An End-to-End Analysis Walkthrough | 320 |
-| 15.12 Extracting Indicators of Compromise | 196 |
-|     Exercises | 127 |
-|     Answer Key | 154 |
-| 15.13 Ransomware Internals and the Criminal Economy | 258 |
-| 15.14 Rootkits, Bootkits, and Firmware Malware | 487 |
-| 15.15 Mobile and Cross-Platform Malware | 142 |
-|     Exercises | 125 |
-|     Answer Key | 184 |
-| 15.16 Fileless and Living-off-the-Land Malware | 177 |
-| 15.17 Worms, Botnets, and Supply-Chain Malware | 368 |
-| 15.18 Threat Intelligence and Malware Families | 169 |
-|     Exercises | 118 |
-|     Answer Key | 453 |
-| 15.19 Case Study: Dissecting a Ransomware Sample | 450 |
-|     Exercises | 132 |
-|     Answer Key | 169 |
-| 15.20 A YARA Rule Cookbook | 457 |
-| 15.21 Building and Operating an Analysis Lab | 231 |
-|     Exercises | 114 |
-|     Answer Key | 163 |
-| 15.22 Reading x86-64 Disassembly | 492 |
-|     How cmp and a Conditional Jump Build a Branch | 1,638 |
-|     Exercises | 225 |
-|     Answer Key | 318 |
-| 15.23 Windows Internals for Malware Analysts | 770 |
-|     Exercises | 94 |
-|     Answer Key | 152 |
-| 15.24 Obfuscation and Deobfuscation, Worked | 425 |
-|     Exercises | 93 |
-|     Answer Key | 147 |
-| 15.25 A Dynamic Analysis Session | 369 |
-|     Exercises | 104 |
-|     Answer Key | 145 |
-| 15.26 Analyzing Script and .NET Malware | 458 |
-|     Exercises | 110 |
-|     Answer Key | 167 |
-| 15.27 Linux and ELF Malware Analysis | 612 |
-|     Exercises | 94 |
-|     Answer Key | 118 |
-| 15.28 Extracting Malware Configuration at Scale | 406 |
-|     Exercises | 87 |
-|     Answer Key | 137 |
-| 15.29 Case Study: The WannaCry Worm | 450 |
-|     Inside EternalBlue: A 32-Bit Size Written as 16 Bits, the Check That Finds It, and SMBv1 Today | 1,085 |
-|     Exercises | 100 |
-|     Answer Key | 158 |
-| 15.30 A Catalog of Anti-Analysis Techniques | 574 |
-|     Exercises | 90 |
-|     Answer Key | 175 |
-| 15.31 Writing the Malware Analysis Report | 363 |
-|     From Observation to Finding | 292 |
-|     Exercises | 129 |
-|     Answer Key | 207 |
-| 15.32 Recognizing C++ in Disassembly | 674 |
-|     Demangling Names with c++filt | 977 |
-|     PE Versus the Microsoft C++ ABI: The Container and the Compiler's Rules | 1,278 |
-|     Exercises | 148 |
-|     Answer Key | 231 |
-| 15.33 Covert and Stealthy Launching | 431 |
-|     Exercises | 84 |
-|     Answer Key | 189 |
-| 15.34 Malware-Focused Network Signatures | 352 |
-|     From Two Captures to One Rule | 528 |
-|     Exercises | 127 |
-|     Answer Key | 225 |
-| 15.35 Debuggers, Disassemblers, and Kernel Debugging | 439 |
-|     Exercises | 90 |
-|     Answer Key | 169 |
-| 15.36 AI-Assisted Reverse Engineering | 1,376 |
-|     Agent Harnesses for Reverse Engineering: REA (2026) | 1,109 |
-|     Exercises | 208 |
-|     Answer Key | 454 |
-| 15.37 A Linux-Only Reverse Engineering Workflow | 1,200 |
-|     Translating an Address, Worked | 306 |
-|     Exercises | 173 |
-|     Answer Key | 417 |
-| 15.38 From Source Code to Binary: Toolchains, Artifacts, and What Separates Malware from Software | 1,531 |
+| 15.5 From Source Code to Binary: Toolchains, Artifacts, and What Separates Malware from Software | 1,534 |
 |     Exercises | 274 |
 |     Answer Key | 652 |
-| 15.39 Reverse Engineering as a Discipline: Software, Hardware, AI, Law, and Careers | 775 |
+| 15.6 Reverse Engineering as a Discipline: Software, Hardware, AI, Law, and Careers | 775 |
 |     What Reverse Engineering Is, and Why It Is Done | 580 |
-|     Is It Reverse Engineering? Four Questions and Twelve Cases | 1,260 |
+|     Is It Reverse Engineering? Four Questions and Twelve Cases | 1,258 |
 |     Three Domains | 457 |
 |     Reverse Engineering in Cybersecurity | 225 |
 |     Law and Ethics | 532 |
 |     A Case Worth Knowing | 200 |
 |     Learning It, and Being Paid For It | 216 |
+|     Six Words That Are Often Mixed Up | 223 |
 |     Exercises | 491 |
 |     Answer Key | 820 |
-| 15.40 The Disassembler Landscape: Ghidra, radare2, Cutter, IDA, and Binary Ninja | 848 |
-| 15.41 The User and Kernel Boundary, and What Crosses It | 464 |
-|     15.41.1 Before the boundary exists: the initramfs and the boot chain | 686 |
-| 15.42 Tool Hygiene: Where the Data Goes, and Whether the Project Is Alive | 622 |
-| 15.43 Number Representation for the Analyst | 76 |
+| 15.7 Analysis Environment Setup | 123 |
+|     Safe Lab Requirements | 101 |
+|     REMnux and FlareVM | 209 |
+| 15.8 Building and Operating an Analysis Lab | 231 |
+|     Building the Lab, Setting by Setting | 957 |
+|     Exercises | 52 |
+|     Answer Key | 74 |
+| 15.9 Tool Hygiene: Where the Data Goes, and Whether the Project Is Alive | 622 |
+| 15.10 Static Analysis | 55 |
+|     File Identification | 86 |
+|     Which Hash Answers Which Question | 286 |
+|     PE Analysis | 93 |
+|     Strings: Two Encodings and Two Traps | 205 |
+|     YARA Rules | 76 |
+|     Reverse Engineering Malware with Ghidra | 479 |
+|     Settings That Improve a Ghidra Listing | 205 |
+| 15.11 Dynamic Analysis | 40 |
+|     Behavioral Monitoring Tools | 75 |
+|     Common Malware Behaviors to Watch | 155 |
+|     Tracing on Linux: System Calls and Library Calls | 356 |
+|     One Run Proves Little | 154 |
+|     Looking at a Running Process | 316 |
+| 15.12 Anti-Analysis and Evasion Techniques | 45 |
+|     VM and Sandbox Detection | 201 |
+|     Packers and Obfuscators | 55 |
+|     Fileless Malware | 43 |
+|     Reading Packing Indicators Without Overclaiming | 508 |
+| 15.13 Number Representation for the Analyst | 70 |
 |     Two's complement | 562 |
 |     Endianness | 368 |
 |     Reading a memory operand | 263 |
 |     Exercises | 117 |
 |     Answer Key | 142 |
-| 15.44 Launching Versus Attaching: How a Debugger Takes Control | 136 |
-|     15.44.1 The two control paths | 957 |
-|     15.44.2 Linux: ptrace and the one-tracer rule | 507 |
-|     15.44.3 Windows: DebugActiveProcess, kill on exit, and privilege | 316 |
-|     15.44.4 macOS: task ports, entitlements, and System Integrity Protection | 126 |
-|     15.44.5 IDEs and language runtimes: the cooperative attach | 333 |
-|     15.44.6 Remote hosts and containers | 443 |
-|     15.44.7 Why the distinction matters for analysis and security | 564 |
-|     Exercises | 315 |
-|     Answer Key | 656 |
-| 15.45 Pointers and Process Memory for the Analyst | 512 |
+| 15.14 Pointers and Process Memory for the Analyst | 512 |
 |     Exercises | 120 |
 |     Answer Key | 169 |
-| 15.46 How Fast a Worm Spreads, and What Slows It Down | 410 |
-| 15.47 Payloads: What Malware Does After It Arrives | 386 |
+| 15.15 The User and Kernel Boundary, and What Crosses It | 464 |
+|     15.15.1 Before the boundary exists: the initramfs and the boot chain | 686 |
+| 15.16 Software Reverse Engineering in Depth | 171 |
+|     The Reverse-Engineering Workflow | 111 |
+|     An x86 and x86-64 Assembly Primer | 394 |
+|     The PE Format and the Windows API | 1,410 |
+|     Disassemblers, Decompilers, and Debuggers | 112 |
+|     Code Injection: DLL Injection and Process Injection | 199 |
+|     Obfuscation and Deobfuscation | 156 |
+|     Anti-Analysis: Anti-Disassembly, Anti-Debugging, and Anti-VM | 246 |
+|     Packing and Unpacking | 145 |
+|     Shellcode, Buffer Overflows, and Network Attacks | 381 |
+|     Reading Shellcode Without Running It | 204 |
+|     Exercises | 169 |
+|     Answer Key | 243 |
+| 15.17 Reading x86-64 Disassembly | 492 |
+|     How cmp and a Conditional Jump Build a Branch | 1,638 |
+|     More C Patterns: Pointers, Arithmetic, switch, and Structures | 611 |
+|     Five More Shapes to Know | 384 |
+|     What Changes in 64-Bit Code | 578 |
+|     Exercises | 225 |
+|     Answer Key | 318 |
+| 15.18 Windows Internals for Malware Analysts | 770 |
+|     Reading Windows API Calls | 633 |
+|     Windows Persistence and Its Evidence | 341 |
+|     Page Permissions and Common Calls | 371 |
+|     Exercises | 94 |
+|     Answer Key | 152 |
+| 15.19 Recognizing C++ in Disassembly | 969 |
+|     Demangling Names with c++filt | 938 |
+|     C++ Features That Add Code You Did Not Expect | 665 |
+|     PE Versus the Microsoft C++ ABI: The Container and the Compiler's Rules | 1,281 |
+|     Exercises | 148 |
+|     Answer Key | 231 |
+| 15.20 The Disassembler Landscape: Ghidra, radare2, Cutter, IDA, and Binary Ninja | 848 |
+| 15.21 Debuggers, Disassemblers, and Kernel Debugging | 439 |
+|     Three Kinds of Breakpoint | 506 |
+|     Breaking on a Library Function | 333 |
+|     Where a Program Really Starts | 161 |
+|     Exercises | 90 |
+|     Answer Key | 169 |
+| 15.22 Launching Versus Attaching: How a Debugger Takes Control | 136 |
+|     15.22.1 The two control paths | 957 |
+|     15.22.2 Linux: ptrace and the one-tracer rule | 507 |
+|     15.22.3 Windows: DebugActiveProcess, kill on exit, and privilege | 316 |
+|     15.22.4 macOS: task ports, entitlements, and System Integrity Protection | 126 |
+|     15.22.5 IDEs and language runtimes: the cooperative attach | 333 |
+|     15.22.6 Remote hosts and containers | 443 |
+|     15.22.7 Why the distinction matters for analysis and security | 564 |
+|     Exercises | 315 |
+|     Answer Key | 656 |
+| 15.23 A Linux-Only Reverse Engineering Workflow | 1,325 |
+|     Translating an Address, Worked | 306 |
+|     The Command Line You Need First | 197 |
+|     Exercises | 173 |
+|     Answer Key | 417 |
+| 15.24 Obfuscation and Deobfuscation, Worked | 425 |
+|     Recognizing Encodings and Ciphers | 643 |
+|     Exercises | 93 |
+|     Answer Key | 147 |
+| 15.25 Covert and Stealthy Launching | 755 |
+|     Exercises | 84 |
+|     Answer Key | 189 |
+| 15.26 A Catalog of Anti-Analysis Techniques | 574 |
+|     Recognizing Environment Checks and Reporting Them | 598 |
+|     Exercises | 90 |
+|     Answer Key | 175 |
+| 15.27 A Dynamic Analysis Session | 369 |
+|     Before and After: The Baseline Comparison | 246 |
+|     Exercises | 104 |
+|     Answer Key | 145 |
+| 15.28 AI-Assisted Reverse Engineering | 1,373 |
+|     Two Kinds of Assistant, Two Kinds of Mistake | 256 |
+|     Agent Harnesses for Reverse Engineering: REA (2026) | 1,109 |
+|     Exercises | 208 |
+|     Answer Key | 454 |
+| 15.29 Analyzing Script and .NET Malware | 456 |
+|     Managed and Packaged Programs: .NET, Java, and Python | 579 |
+|     Reading a .NET Program in More Detail | 331 |
+|     Case Study: Agent Tesla | 156 |
+|     Exercises | 110 |
+|     Answer Key | 167 |
+| 15.30 Linux and ELF Malware Analysis | 846 |
+|     Exercises | 94 |
+|     Answer Key | 118 |
+| 15.31 Ransomware Internals and the Criminal Economy | 258 |
+| 15.32 Rootkits, Bootkits, and Firmware Malware | 487 |
+|     Below the Operating System: Five Known Cases | 296 |
+|     Why Kernel Rootkits Became Less Common | 144 |
+| 15.33 Mobile and Cross-Platform Malware | 142 |
+|     Reading an Android Package | 210 |
+|     Programs Written in Go and Rust | 245 |
+|     Exercises | 125 |
+|     Answer Key | 184 |
+| 15.34 Fileless and Living-off-the-Land Malware | 177 |
+| 15.35 Worms, Botnets, and Supply-Chain Malware | 368 |
+|     Case Study: Conficker and the Cost of a Rotating Domain List | 204 |
+| 15.36 How Fast a Worm Spreads, and What Slows It Down | 410 |
+| 15.37 Case Study: The WannaCry Worm | 450 |
+|     Inside EternalBlue: A 32-Bit Size Written as 16 Bits, the Check That Finds It, and SMBv1 Today | 1,085 |
+|     Exercises | 100 |
+|     Answer Key | 158 |
+| 15.38 Threat Intelligence and Malware Families | 169 |
+|     Case Study: Zeus and the Leaked Source Code | 109 |
+|     Exercises | 118 |
+|     Answer Key | 453 |
+| 15.39 An End-to-End Analysis Walkthrough | 318 |
+| 15.40 Case Study: Dissecting a Ransomware Sample | 450 |
+|     Exercises | 132 |
+|     Answer Key | 169 |
+| 15.41 Extracting Indicators of Compromise | 196 |
+|     Exercises | 127 |
+|     Answer Key | 154 |
+| 15.42 Extracting Malware Configuration at Scale | 406 |
+|     Exercises | 87 |
+|     Answer Key | 137 |
+| 15.43 A YARA Rule Cookbook | 457 |
+|     The Parts of a YARA Rule | 261 |
+|     Exercises | 59 |
+|     Answer Key | 104 |
+| 15.44 Malware-Focused Network Signatures | 352 |
+|     From Two Captures to One Rule | 528 |
+|     What Encrypted Traffic Still Shows | 249 |
+|     Reading a Capture and Placing the Rule | 411 |
+|     Exercises | 127 |
+|     Answer Key | 225 |
+| 15.45 Malware Analysis Report Structure | 73 |
+| 15.46 Writing the Malware Analysis Report | 363 |
+|     From Observation to Finding | 292 |
+|     Exercises | 129 |
+|     Answer Key | 207 |
+| 15.47 Antivirus and Antimalware Defenses | 387 |
+|     The Anti-* Family: Beyond Antivirus | 326 |
 | 15.48 Prevention and Detection on the Endpoint | 397 |
 | Chapter Summary | 250 |
 | Why This Matters | 61 |
@@ -1396,12 +1511,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Part 3: Put a number on the outage | 428 |
 |     Part 4: Wrap up | 196 |
 |     Part 5: On Your Own | 758 |
-| References | 2,032 |
+| References | 2,262 |
 ```
 
 ### Chapter 16: Capture the Flag and Competitive Security
 
-*14,717 markdown words (29.4 pages); 818 code words.* {ref}`Table G.19 <tbl-appg-19>` breaks the prose down by section.
+*14,721 markdown words (29.4 pages); 818 code words.* {ref}`Table G.19 <tbl-appg-19>` breaks the prose down by section.
 
 ```{table} Table G.19: Words by section, Chapter 16: Capture the Flag and Competitive Security
 :name: tbl-appg-19
@@ -1412,28 +1527,16 @@ Each chapter below has its own table that breaks the prose word count down by se
 | Key Terms | 264 |
 | 16.1 What Is a CTF? | 46 |
 |     Jeopardy Format | 174 |
-| 16.2 Category Deep Dives | 57 |
+| 16.2 Formats: Jeopardy, Attack-Defense, and King-of-the-Hill | 443 |
+| 16.3 Why CTFs Build Real Skill | 280 |
+| 16.4 Category Deep Dives | 57 |
 |     Web Challenges | 213 |
 |     Forensics Challenges | 188 |
 |     Cryptography Challenges | 204 |
 |     Binary Exploitation (Pwn) | 140 |
 |     Reverse Engineering | 118 |
 |     Tooling, Chapter Mapping, and Workflow | 183 |
-| 16.3 The National Cyber League (NCL) | 81 |
-|     Structure of a Season | 146 |
-|     Challenge Categories | 78 |
-|     Scoring and the NICE Framework | 175 |
-|     How to Prepare and Compete Well | 175 |
-| 16.4 CTF Platforms for Learning | 141 |
-| 16.5 CTF Skills and Professional Mapping | 136 |
-| 16.6 Formats: Jeopardy, Attack-Defense, and King-of-the-Hill | 440 |
-| 16.7 Why CTFs Build Real Skill | 280 |
-| 16.8 Hosting a CTF and Competition Etiquette | 294 |
-| 16.9 Notable Competitions: picoCTF, CyberPatriot, and the Collegiate Cyber Defense Competition | 250 |
-|     Case Study Competitions: When the Deliverable Is a Recommendation | 362 |
-| 16.10 A CTF Toolkit by Category | 550 |
-| 16.11 Free Platforms and Cyber Ranges for Teaching | 400 |
-| 16.12 The Reverse Engineering Category, End to End | 332 |
+| 16.5 The Reverse Engineering Category, End to End | 332 |
 |     Eight Archetypes | 291 |
 |     The Solve Loop | 324 |
 |     A Worked Example | 414 |
@@ -1441,14 +1544,26 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Tooling, and One Constraint Worth Knowing | 157 |
 |     Exercises | 246 |
 |     Answer Key | 373 |
-| 16.13 The Teaching and Research Toolkit: Cost and License | 595 |
+| 16.6 A CTF Toolkit by Category | 550 |
+| 16.7 CTF Platforms for Learning | 141 |
+| 16.8 Free Platforms and Cyber Ranges for Teaching | 400 |
+| 16.9 The Teaching and Research Toolkit: Cost and License | 595 |
+| 16.10 The National Cyber League (NCL) | 81 |
+|     Structure of a Season | 146 |
+|     Challenge Categories | 78 |
+|     Scoring and the NICE Framework | 175 |
+|     How to Prepare and Compete Well | 175 |
+| 16.11 Notable Competitions: picoCTF, CyberPatriot, and the Collegiate Cyber Defense Competition | 249 |
+|     Case Study Competitions: When the Deliverable Is a Recommendation | 362 |
+| 16.12 CTF Skills and Professional Mapping | 136 |
+| 16.13 Hosting a CTF and Competition Etiquette | 294 |
 | 16.14 A Two-Part Workshop: From CyberChef Challenges to a Case Briefing | 360 |
 |     Telling the Three Families Apart | 498 |
 |     Part 1: Five Challenges | 1,031 |
 |     Part 2: Crack the Case | 1,265 |
 |     Running the Workshop | 452 |
 |     News in Focus: The Workshop's Mistakes in Recent Incidents | 1,344 |
-| Chapter Summary | 164 |
+| Chapter Summary | 163 |
 | Why This Matters | 62 |
 | News in Focus: Government-Sponsored CTF Competitions | 58 |
 | Review Questions (MCQ) | 354 |
@@ -1458,7 +1573,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 17: Emerging Threats and Future Challenges
 
-*294,301 markdown words (588.6 pages); 61,103 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
+*294,310 markdown words (588.6 pages); 61,103 code words.* {ref}`Table G.20 <tbl-appg-20>` breaks the prose down by section.
 
 ```{table} Table G.20: Words by section, Chapter 17: Emerging Threats and Future Challenges
 :name: tbl-appg-20
@@ -1492,9 +1607,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Adversary Models for Collaborative Protocols: Behavior and Corruption | 2,011 |
 |     Case Study: A Privacy-Preserving ML Research Program (SigML, SplitML, Fairis) | 6,555 |
 |     Applied Privacy and Trust Systems | 858 |
-| 17.5 Anomaly Detection Across Domains | 271 |
-| 17.6 Modeling, Simulation, and Control for Security | 275 |
-| 17.7 Probability Distributions in Security | 198 |
+| 17.5 Probability Distributions in Security | 198 |
 |     Four Distributions from Everyday Life | 3,541 |
 |     The Laplace Distribution: A Sharp Peak, Heavier Tails, and Privacy Noise | 1,311 |
 |     Other Symmetric Distributions: Peaks, Tails, and Kurtosis | 1,750 |
@@ -1502,50 +1615,15 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     A Specialized Case: Soliton Distributions in Fountain Codes | 291 |
 |     Exercises | 484 |
 |     Answer Key | 777 |
-| 17.8 Supply Chain Attacks | 95 |
-|     Why Supply Chain Is a High-Value Target | 32 |
-|     Notable Supply Chain Attack Patterns | 157 |
-|     SBOM and Dependency Management | 1,446 |
-|     Build Provenance with in-toto and SLSA | 2,165 |
-|     Case Study: The LiteLLM 1.107.0 Release (October 2026) | 1,036 |
-| 17.9 Cloud Security | 64 |
-|     The Shared Responsibility Model | 270 |
-|     Cloud-Native Threats | 34 |
-|     Control Plane and Data Plane | 159 |
-|     Static and Dynamic Stability | 165 |
-|     Availability and Durability Risk | 205 |
-|     Cloud Compute Audit and Security | 181 |
-|     VPC and Cloud Network Isolation | 376 |
-|     Service Models and Deployment Models: Who Runs Which Layer | 286 |
-|     Cloud Compute Models: VMs, Containers, Serverless, and Edge | 347 |
-|     Infrastructure as Code, Containers, and Monitoring: Terraform, Docker Compose, and Prometheus | 1,543 |
-|     Closing the Metadata Path: What IMDSv2 Changes | 181 |
-|     Cloud Service Scope, Resiliency, and Data Protection | 304 |
-|     Reliability Properties: Availability, Resiliency, Reliability, Scalability, Elasticity, Durability | 293 |
-|     Cloud Storage Models: Object, Block, and File | 894 |
-|     Storage Media: Solid-State versus Hard Disk Drives | 1,233 |
-|     Cryptographic Erase: Destroy the Key, Not the Data | 1,289 |
-|     Tag Naming Conventions, and Why a Tag Is a Security Decision | 1,315 |
-|     Load Balancers, Hypervisors, and Content Delivery | 274 |
-|     Type 1 and Type 2 Hypervisors: Where the Line Blurs and Where Escapes Happen | 1,146 |
-|     Running Virtual Machines Safely: Hyperjacking, Snapshots, Sprawl, and Hidden Traffic | 387 |
-|     Cloud Security Services and the Cost of DDoS | 230 |
-|     Event-Driven Architecture: Queues, Pub/Sub, and Event Buses | 226 |
-|     AI for Security and Security for AI | 269 |
-| 17.10 Internet of Things Security | 57 |
-|     The IoT Attack Surface | 51 |
-|     Consequences | 268 |
-|     Smart-Home Energy Data and Privacy-Preserving Forecasting | 234 |
-| 17.11 Zero-Day Markets and Disclosure | 46 |
-|     The Zero-Day Economy | 54 |
-|     Responsible Disclosure and Bug Bounties | 48 |
-| 17.12 Securing AI Systems: Agentic AI, Red Teaming, and the Model Supply Chain | 497 |
+| 17.6 Anomaly Detection Across Domains | 271 |
+| 17.7 Modeling, Simulation, and Control for Security | 275 |
+| 17.8 Securing AI Systems: Agentic AI, Red Teaming, and the Model Supply Chain | 497 |
 |     Lab: Crafting an Adversarial Example | 83 |
 |     Lattice Cryptography Meets Large Language Models: A Systems View | 406 |
 |     Lab: Recognizing Prompt Injection | 104 |
 |     Gandalf: Learning Prompt Injection Level by Level | 1,915 |
 |     Case Study: AI Agents Inside Bank Accounts (October 2026) | 842 |
-| 17.13 Securing AI in Practice: Governance, Data, Identity, and Operations | 192 |
+| 17.9 Securing AI in Practice: Governance, Data, Identity, and Operations | 192 |
 |     AI Building Blocks That Shape the Attack Surface | 1,242 |
 |     Evaluating Models Under Class Imbalance: Beyond Accuracy | 1,024 |
 |     Four Ways Models Go Off Track: Concept Drift, Label Drift, Behavioral Drift, and Model Collapse | 2,643 |
@@ -1626,7 +1704,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Measuring a Redaction or DLP Control: Seeded Records, Misses, and False Hits | 925 |
 |     Retrieval Telemetry: Which Documents Came Back, for Whom, and Under What Filter | 1,366 |
 |     Hijacked AI Compute: ShadowRay, LLMjacking, and Signals That Disagree | 1,126 |
-|     Runaway Agent Loops: Abnormal Consumption per Task | 1,494 |
+|     Runaway Agent Loops: Abnormal Consumption per Task | 1,500 |
 |     Controls You Can Use During an Incident: Feature Flags, Run Limits, and Oversight That Can Act | 1,335 |
 |     Sampling Temperature and Decoding: A Security View | 3,175 |
 |     A Chatbot's Word Is the Company's Word: Liability, Enforced Limits, and Expected Variation | 1,041 |
@@ -1645,18 +1723,55 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Benchmark Contamination and Private Held-Out Sets | 994 |
 |     Invariance, Directional, and Metamorphic Tests, and How They Differ from Robustness, Regression, and Calibration Tests | 1,100 |
 |     Assurance That Holds Up: Seeded Cases Against Automation Bias, Verification at Load Time, a Living Threat Model, and Resold Model Access | 1,084 |
-| 17.14 Big Data Security and Access Control | 576 |
-|     Governing a Data Warehouse: Grants, Row Policies, Masking, and Watching the Queries | 925 |
-| 17.15 Sandbox and Virtual-Machine Escape, and What "AI Escaped the Sandbox" Really Means | 1,171 |
+| 17.10 Sandbox and Virtual-Machine Escape, and What "AI Escaped the Sandbox" Really Means | 1,171 |
 |     What a Container Separates: Namespaces and Control Groups | 289 |
 |     Seccomp Profiles: Filtering System Calls | 1,745 |
 |     gVisor, Kata Containers, and MicroVMs: A Second Kernel Between the Workload and the Host | 1,894 |
 |     QEMU: Three Uses, One Security Promise, and QEMU in a Browser | 1,032 |
 |     Exercises | 177 |
 |     Answer Key | 306 |
+| 17.11 Supply Chain Attacks | 95 |
+|     Why Supply Chain Is a High-Value Target | 32 |
+|     Notable Supply Chain Attack Patterns | 157 |
+|     SBOM and Dependency Management | 1,446 |
+|     Build Provenance with in-toto and SLSA | 2,165 |
+|     Case Study: The LiteLLM 1.107.0 Release (October 2026) | 1,036 |
+| 17.12 Cloud Security | 64 |
+|     The Shared Responsibility Model | 270 |
+|     Cloud-Native Threats | 34 |
+|     Control Plane and Data Plane | 159 |
+|     Static and Dynamic Stability | 165 |
+|     Availability and Durability Risk | 205 |
+|     Cloud Compute Audit and Security | 181 |
+|     VPC and Cloud Network Isolation | 376 |
+|     Service Models and Deployment Models: Who Runs Which Layer | 286 |
+|     Cloud Compute Models: VMs, Containers, Serverless, and Edge | 347 |
+|     Infrastructure as Code, Containers, and Monitoring: Terraform, Docker Compose, and Prometheus | 1,543 |
+|     Closing the Metadata Path: What IMDSv2 Changes | 181 |
+|     Cloud Service Scope, Resiliency, and Data Protection | 304 |
+|     Reliability Properties: Availability, Resiliency, Reliability, Scalability, Elasticity, Durability | 293 |
+|     Cloud Storage Models: Object, Block, and File | 894 |
+|     Storage Media: Solid-State versus Hard Disk Drives | 1,233 |
+|     Cryptographic Erase: Destroy the Key, Not the Data | 1,289 |
+|     Tag Naming Conventions, and Why a Tag Is a Security Decision | 1,315 |
+|     Load Balancers, Hypervisors, and Content Delivery | 274 |
+|     Type 1 and Type 2 Hypervisors: Where the Line Blurs and Where Escapes Happen | 1,146 |
+|     Running Virtual Machines Safely: Hyperjacking, Snapshots, Sprawl, and Hidden Traffic | 387 |
+|     Cloud Security Services and the Cost of DDoS | 230 |
+|     Event-Driven Architecture: Queues, Pub/Sub, and Event Buses | 226 |
+|     AI for Security and Security for AI | 269 |
+| 17.13 Big Data Security and Access Control | 576 |
+|     Governing a Data Warehouse: Grants, Row Policies, Masking, and Watching the Queries | 925 |
+| 17.14 Internet of Things Security | 57 |
+|     The IoT Attack Surface | 51 |
+|     Consequences | 268 |
+|     Smart-Home Energy Data and Privacy-Preserving Forecasting | 234 |
+| 17.15 Zero-Day Markets and Disclosure | 46 |
+|     The Zero-Day Economy | 54 |
+|     Responsible Disclosure and Bug Bounties | 48 |
 | 17.16 Election Security and Electronic Voting | 665 |
 |     Risk-Limiting Audits Up Close: Why a Few Hundred Ballots Can Confirm Millions | 1,221 |
-| 17.17 A Map of Open Research Problems | 517 |
+| 17.17 A Map of Open Research Problems | 519 |
 | Chapter Summary | 981 |
 | Why This Matters | 71 |
 | News in Focus: The Post-Quantum Migration Begins | 225 |
@@ -1667,7 +1782,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 18: Privacy, Law, and Information Governance
 
-*26,577 markdown words (53.2 pages); 2,983 code words.* {ref}`Table G.21 <tbl-appg-21>` breaks the prose down by section.
+*26,575 markdown words (53.1 pages); 2,983 code words.* {ref}`Table G.21 <tbl-appg-21>` breaks the prose down by section.
 
 ```{table} Table G.21: Words by section, Chapter 18: Privacy, Law, and Information Governance
 :name: tbl-appg-21
@@ -1695,32 +1810,32 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Scope and Requirements | 73 |
 |     Scoping and Cardholder Data Environment | 249 |
 |     Card Data in Call Recordings | 283 |
-| 18.5 Privacy by Design | 68 |
+| 18.5 The Global Privacy Landscape and Breach Notification | 222 |
+| 18.6 Privacy by Design | 68 |
 |     The Seven Foundational Principles | 60 |
 |     Data Protection Impact Assessments | 515 |
-| 18.6 The Fourth Amendment and the Reasonable Expectation of Privacy | 54 |
+| 18.7 Case Study: An AI Scribe Across Germany and the United States | 452 |
+|     The Four Controls | 364 |
+|     Why the Shortcuts Fail | 184 |
+| 18.8 The Fourth Amendment and the Reasonable Expectation of Privacy | 54 |
 |     The Katz Reasonable-Expectation-of-Privacy Test | 314 |
 |     The Third-Party Doctrine and Its Erosion | 147 |
 |     Current Issue: Geofence Warrants and Chatrie v. United States | 375 |
 |     What the Chatrie Oral Argument Signaled, and How the Court Ruled | 661 |
-| 18.7 Entrapment versus Enticement in Investigations | 496 |
-| 18.8 Computer-Crime Law: CFAA, DMCA, and the Ethical Hacker | 232 |
-| 18.9 The Global Privacy Landscape and Breach Notification | 222 |
-| 18.10 Cryptography, Lawful Access, and Privacy-Enhancing Technologies | 318 |
-|     The Crypto Wars, 1993 to 2026: Export Limits, Their Long Tail, and Access Systems as Targets | 1,147 |
-|     Hashing Is Not Anonymization: Keyed Hashes, Tokens, and What Differential Privacy Adds | 1,399 |
-|     Delete, Archive, Encrypt, or Tag: What Each Does to Exposure, and Where Compelled Decryption Applies | 1,158 |
-| 18.11 Anonymity Networks and Privacy-Focused Operating Systems | 898 |
-|     Exercises | 124 |
-|     Answer Key | 187 |
-| 18.12 Mass Surveillance and the Reasonable Expectation of Privacy: Automated License Plate Readers | 575 |
+| 18.9 Mass Surveillance and the Reasonable Expectation of Privacy: Automated License Plate Readers | 574 |
 |     Exercises | 119 |
 |     Answer Key | 218 |
-| 18.13 Case Study: An AI Scribe Across Germany and the United States | 452 |
-|     The Four Controls | 364 |
-|     Why the Shortcuts Fail | 185 |
+| 18.10 Entrapment versus Enticement in Investigations | 496 |
+| 18.11 Computer-Crime Law: CFAA, DMCA, and the Ethical Hacker | 232 |
+| 18.12 Cryptography, Lawful Access, and Privacy-Enhancing Technologies | 318 |
+|     The Crypto Wars, 1993 to 2026: Export Limits, Their Long Tail, and Access Systems as Targets | 1,147 |
+|     Hashing Is Not Anonymization: Keyed Hashes, Tokens, and What Differential Privacy Adds | 1,399 |
+|     Delete, Archive, Encrypt, or Tag: What Each Does to Exposure, and Where Compelled Decryption Applies | 1,157 |
+| 18.13 Anonymity Networks and Privacy-Focused Operating Systems | 898 |
+|     Exercises | 124 |
+|     Answer Key | 188 |
 | 18.14 Export Controls on AI Chips, Cloud Compute, and Models (2026) | 1,707 |
-| Chapter Summary | 253 |
+| Chapter Summary | 250 |
 | Why This Matters | 50 |
 | News in Focus: Billion-Euro GDPR Enforcement | 76 |
 | Review Questions (MCQ) | 2,085 |
@@ -1730,7 +1845,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 19: Security Governance, Policy, and Culture
 
-*25,742 markdown words (51.5 pages); 1,545 code words.* {ref}`Table G.22 <tbl-appg-22>` breaks the prose down by section.
+*25,750 markdown words (51.5 pages); 1,545 code words.* {ref}`Table G.22 <tbl-appg-22>` breaks the prose down by section.
 
 ```{table} Table G.22: Words by section, Chapter 19: Security Governance, Policy, and Culture
 :name: tbl-appg-22
@@ -1745,74 +1860,74 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Strategic Responsibilities | 44 |
 |     Organizational Models | 146 |
 |     Reporting Lines and Independence | 102 |
-| 19.3 The Policy Hierarchy | 62 |
+| 19.3 The CISO Reporting Line, and What the Evidence Actually Says | 135 |
+|     What the data shows, and what it does not | 323 |
+| 19.4 Committees, Decision Rights, and Who Actually Decides | 175 |
+|     Decision rights on one real decision | 401 |
+| 19.5 The Three Lines Model, and the Criticisms of It | 361 |
+|     Where it breaks, and what its critics say | 186 |
+| 19.6 The Policy Hierarchy | 62 |
 |     Policy | 92 |
 |     Standard | 47 |
 |     Process | 157 |
 |     Procedure | 54 |
 |     Guideline | 217 |
 |     A Worked Example: When Claude Ends an Abusive Chat | 1,918 |
-| 19.4 Board-Level Security Reporting | 52 |
-|     Communicating Risk in Business Language | 227 |
-|     Key Metrics for Board Reporting | 137 |
-|     Key Risk Indicators | 47 |
-| 19.5 Security Culture | 63 |
-|     What Culture Is and Why It Matters | 89 |
-|     Tone at the Top | 66 |
-|     Building a Positive Security Culture | 183 |
-| 19.6 Common Compliance Frameworks | 262 |
+| 19.7 One Control at Four Levels, and the Metadata That Makes It Auditable | 258 |
+|     The verb decides everything, and the header block proves it | 179 |
+| 19.8 Exceptions and Risk Acceptance, Where Governance Usually Fails | 363 |
+|     The arithmetic that decides whether the register survives | 187 |
+| 19.9 Common Compliance Frameworks | 262 |
 |     Frameworks, Methodologies, and Tools | 117 |
 |     NIST CSF, the Risk Management Framework (RMF), ISO/IEC 27001, and the RMF Compared | 222 |
 |     FISMA in Depth | 275 |
 |     NIST SP 800-53 in Depth | 316 |
 |     FedRAMP in Depth | 449 |
-| 19.7 NIST Cybersecurity Framework 2.0 and the Govern Function | 343 |
+| 19.10 NIST Cybersecurity Framework 2.0 and the Govern Function | 343 |
 |     The NIST AI Risk Management Framework (AI RMF 1.0) | 343 |
 |     The SI RMF 2.0 Draft (December 2026) | 312 |
 |     CSF 2.0 versus AI RMF 1.0 | 261 |
-| 19.8 Cybersecurity Governance at the Municipal Level | 135 |
+| 19.11 Cybersecurity Governance at the Municipal Level | 135 |
 |     Benchmarking Readiness with Automated Policy Analytics | 350 |
 |     Governance and Supply-Chain Gaps | 349 |
 |     When a State Portal Goes Dark: Maryland's BEACON Outage, December 2026 | 2,013 |
 |     Compliance Reports, Certifications, and Agreements | 471 |
-| 19.9 Governance, Risk, and Compliance (GRC) as an Integrated Discipline | 229 |
-| 19.10 Audits, Assurance, and Security Maturity | 259 |
+| 19.12 Governance, Risk, and Compliance (GRC) as an Integrated Discipline | 229 |
+| 19.13 Audits, Assurance, and Security Maturity | 259 |
 |     Writing a Finding That Gets Fixed | 519 |
-| 19.11 Third-Party Risk and the Human Layer of Governance | 344 |
-| 19.12 What a Security Program Costs, and How It Gets Funded | 100 |
+| 19.14 Risk Appetite and Tolerance, Written So a Board Can Act on Them | 145 |
+|     Writing appetite in numbers | 256 |
+| 19.15 What a Security Program Costs, and How It Gets Funded | 100 |
 |     A build-up, with numbers | 228 |
 |     Sticker price is not cost | 151 |
 |     Exercises | 103 |
 |     Answer Key | 88 |
 |     The Security Poverty Line: Who Cannot Buy the Program Above, and How They Cope | 1,081 |
-| 19.13 Risk Appetite and Tolerance, Written So a Board Can Act on Them | 145 |
-|     Writing appetite in numbers | 256 |
-| 19.14 The Three Lines Model, and the Criticisms of It | 361 |
-|     Where it breaks, and what its critics say | 186 |
-| 19.15 One Control at Four Levels, and the Metadata That Makes It Auditable | 258 |
-|     The verb decides everything, and the header block proves it | 179 |
-| 19.16 Exceptions and Risk Acceptance, Where Governance Usually Fails | 363 |
-|     The arithmetic that decides whether the register survives | 187 |
+| 19.16 Board-Level Security Reporting | 52 |
+|     Communicating Risk in Business Language | 227 |
+|     Key Metrics for Board Reporting | 137 |
+|     Key Risk Indicators | 47 |
 | 19.17 Metrics That Survive an Executive Audience | 62 |
 |     Why the mean misleads, worked | 192 |
 |     The vanity metric this field cannot let go of | 243 |
 |     Exercises | 94 |
 |     Answer Key | 117 |
-| 19.18 Committees, Decision Rights, and Who Actually Decides | 175 |
-|     Decision rights on one real decision | 401 |
-| 19.19 Third-Party and Supply-Chain Governance | 236 |
-|     What the artifacts prove, and which clauses work | 212 |
-| 19.20 The CISO Reporting Line, and What the Evidence Actually Says | 135 |
-|     What the data shows, and what it does not | 323 |
-| 19.21 Duties That Reach Officers Personally | 46 |
+| 19.18 Tabletop Exercises at Board Level | 155 |
+|     A worked inject | 225 |
+| 19.19 Duties That Reach Officers Personally | 46 |
 |     The SEC cybersecurity disclosure rules | 316 |
 |     SolarWinds, and what it established | 140 |
 |     New York's Part 500, where governance produces a signature | 182 |
 |     One conviction, and two duties abroad | 260 |
 |     Exercises | 123 |
 |     Answer Key | 142 |
-| 19.22 Tabletop Exercises at Board Level | 155 |
-|     A worked inject | 225 |
+| 19.20 Third-Party Risk and the Human Layer of Governance | 344 |
+| 19.21 Third-Party and Supply-Chain Governance | 236 |
+|     What the artifacts prove, and which clauses work | 212 |
+| 19.22 Security Culture | 63 |
+|     What Culture Is and Why It Matters | 89 |
+|     Tone at the Top | 66 |
+|     Building a Positive Security Culture | 183 |
 | 19.23 Measuring Culture Instead of Asserting It | 270 |
 |     What the evidence says about the standard intervention | 166 |
 |     Exercises | 111 |
@@ -1830,7 +1945,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Chapter 20: Industrial Control Systems and OT Security
 
-*15,940 markdown words (31.9 pages); 445 code words.* {ref}`Table G.23 <tbl-appg-23>` breaks the prose down by section.
+*15,941 markdown words (31.9 pages); 445 code words.* {ref}`Table G.23 <tbl-appg-23>` breaks the prose down by section.
 
 ```{table} Table G.23: Words by section, Chapter 20: Industrial Control Systems and OT Security
 :name: tbl-appg-23
@@ -1848,59 +1963,59 @@ Each chapter below has its own table that breaks the prose word count down by se
 | 20.3 The Purdue Model and Network Segmentation | 555 |
 |     The Industrial DMZ | 57 |
 |     Air Gaps and Their Limitations | 66 |
-| 20.4 OT-Specific Security Challenges | 54 |
-|     Legacy Equipment and Long Lifecycles | 69 |
-|     Availability Requirements | 51 |
-|     Protocol Insecurity | 65 |
-| 20.5 ICS Malware Case Studies | 52 |
-|     Stuxnet (2010) | 197 |
-|     Industroyer/CRASHOVERRIDE (2016) | 93 |
-|     TRITON/TRISIS (2017) | 56 |
-| 20.6 IEC 62443 and NIST SP 800-82 | 47 |
-|     IEC 62443 | 49 |
-|     NIST SP 800-82 | 41 |
-| 20.7 OT Defense-in-Depth | 277 |
-| 20.8 OT Incident Response, Safety, and Resilience | 557 |
-| 20.9 Why OT Networks Stay Flat | 97 |
+| 20.4 Why OT Networks Stay Flat | 97 |
 |     Four reasons the flatness is load bearing | 362 |
 |     What the Purdue model assumes, and what breaks it | 231 |
 |     Where to start when you cannot re-architect | 77 |
-| 20.10 The Protocols, and Why the Old Ones Cannot Authenticate Anything | 65 |
+| 20.5 OT-Specific Security Challenges | 54 |
+|     Legacy Equipment and Long Lifecycles | 69 |
+|     Availability Requirements | 51 |
+|     Protocol Insecurity | 65 |
+| 20.6 The Protocols, and Why the Old Ones Cannot Authenticate Anything | 65 |
 |     Modbus, byte by byte | 646 |
 |     The rest of the family | 507 |
 |     Why the old designs cannot simply be fixed | 160 |
 |     Exercises | 138 |
 |     Answer Key | 210 |
-| 20.11 Safety Instrumented Systems, and Where Safety and Security Collide | 59 |
+| 20.7 Safety Instrumented Systems, and Where Safety and Security Collide | 59 |
 |     The problem an independent layer solves | 436 |
 |     The arithmetic, with real numbers | 516 |
 |     Five places the two disciplines actually collide | 375 |
 |     Exercises | 169 |
 |     Answer Key | 189 |
-| 20.12 IEC 62443 in Practice: Zones, Conduits, and Security Levels | 67 |
+| 20.8 ICS Malware Case Studies | 52 |
+|     Stuxnet (2010) | 197 |
+|     Industroyer/CRASHOVERRIDE (2016) | 93 |
+|     TRITON/TRISIS (2017) | 56 |
+| 20.9 The Incidents That Changed Practice | 1,193 |
+|     Cyber Warfare, Cyber Operations, and the Law of Armed Conflict | 491 |
+| 20.10 IEC 62443 and NIST SP 800-82 | 47 |
+|     IEC 62443 | 49 |
+|     NIST SP 800-82 | 41 |
+| 20.11 IEC 62443 in Practice: Zones, Conduits, and Security Levels | 67 |
 |     Which part answers which question | 214 |
 |     The seven foundational requirements | 118 |
 |     Three different security levels, and why people confuse them | 178 |
 |     The method: seven steps to a zone and conduit model | 500 |
 |     A worked partition | 225 |
-| 20.13 NERC CIP: What Happens When OT Security Is Mandatory | 228 |
+| 20.12 NERC CIP: What Happens When OT Security Is Mandatory | 228 |
 |     The patch clock, worked | 200 |
 |     The reporting clock | 109 |
 |     What was added most recently | 128 |
 |     Exercises | 137 |
 |     Answer Key | 171 |
-| 20.14 The Incidents That Changed Practice | 1,193 |
-|     Cyber Warfare, Cyber Operations, and the Law of Armed Conflict | 491 |
-| 20.15 Why Active Scanning Is Dangerous, and What Passive Monitoring Buys | 45 |
+| 20.13 OT Defense-in-Depth | 277 |
+| 20.14 Why Active Scanning Is Dangerous, and What Passive Monitoring Buys | 45 |
 |     The mechanism of harm | 363 |
 |     What passive monitoring sees, and what it misses | 436 |
 |     Where active discovery is still appropriate | 78 |
-| 20.16 Patching You Cannot Do, Access You Cannot Refuse, Response You Cannot Rush | 43 |
+| 20.15 Patching You Cannot Do, Access You Cannot Refuse, Response You Cannot Rush | 43 |
 |     Vulnerability management without patching | 371 |
 |     Remote access, which you cannot simply forbid | 308 |
 |     Response you cannot rush | 300 |
 |     Exercises | 136 |
 |     Answer Key | 183 |
+| 20.16 OT Incident Response, Safety, and Resilience | 557 |
 | Chapter Summary | 176 |
 | Why This Matters | 79 |
 | News in Focus: Attacks on Water-Treatment Facilities | 423 |
@@ -1950,7 +2065,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Appendix B: Glossary
 
-*7,189 markdown words (14.4 pages); 0 code words.* {ref}`Table G.25 <tbl-appg-25>` breaks the prose down by section.
+*7,194 markdown words (14.4 pages); 0 code words.* {ref}`Table G.25 <tbl-appg-25>` breaks the prose down by section.
 
 ```{table} Table G.25: Words by section, Appendix B: Glossary
 :name: tbl-appg-25
@@ -1967,12 +2082,12 @@ Each chapter below has its own table that breaks the prose word count down by se
 |     Tools and projects | 289 |
 |     Standards, law and certification | 157 |
 |     Notation that is not an acronym | 102 |
-| Cryptography Terms from the FOLDOC Category | 1,269 |
+| Cryptography Terms from the FOLDOC Category | 1,274 |
 ```
 
 ### Appendix C: Certification Mapping
 
-*7,291 markdown words (14.6 pages); 0 code words.* {ref}`Table G.26 <tbl-appg-26>` breaks the prose down by section.
+*7,292 markdown words (14.6 pages); 0 code words.* {ref}`Table G.26 <tbl-appg-26>` breaks the prose down by section.
 
 ```{table} Table G.26: Words by section, Appendix C: Certification Mapping
 :name: tbl-appg-26
@@ -1987,7 +2102,7 @@ Each chapter below has its own table that breaks the prose word count down by se
 | C.6 (ISC)2 SSCP - 7 Domains | 162 |
 | C.7 (ISC)2 Certified in Cybersecurity (CC) - 5 Domains | 179 |
 | C.8 GIAC GREM (Reverse Engineering Malware) - Topic Areas | 175 |
-| C.9 ISC2 AI Security Certification (Pilot) - 6 Domains | 1,659 |
+| C.9 ISC2 AI Security Certification (Pilot) - 6 Domains | 1,660 |
 | C.10 CompTIA SecAI+ (CY0-001) - 4 Domains | 1,095 |
 | C.11 ISACA AAISM - 3 Domains | 972 |
 | C.12 Chapter-to-Certification Coverage Matrix | 441 |
@@ -2031,14 +2146,14 @@ Each chapter below has its own table that breaks the prose word count down by se
 
 ### Appendix F: Companion Code and Repositories
 
-*1,361 markdown words (2.7 pages); 0 code words.* {ref}`Table G.29 <tbl-appg-29>` breaks the prose down by section.
+*1,362 markdown words (2.7 pages); 0 code words.* {ref}`Table G.29 <tbl-appg-29>` breaks the prose down by section.
 
 ```{table} Table G.29: Words by section, Appendix F: Companion Code and Repositories
 :name: tbl-appg-29
 
 | Section | Words |
 |---|---:|
-| Worked Code Examples in This Book | 450 |
+| Worked Code Examples in This Book | 451 |
 | Author Repositories (github.com/devharsh) | 246 |
 | Computer Tips Organization (github.com/com-puter-tips) | 241 |
 | Companion Blog Tutorials (com.puter.tips) | 350 |

@@ -14,7 +14,7 @@ LABELS = {
         "a_q": "price comes back", "a_bad": "Trusting server charges $0.20",
         "a_good": "Mediating server recomputes $200.00 from its catalog",
         "a_res": ["Complete mediation checks every access against the server's own",
-                  "data, every time. IDOR (Section 10.6) is the same mistake."],
+                  "data, every time. IDOR (Section 10.14) is the same mistake."],
         "b_title": "Time of check to time of use",
         "b_rows": [(["Check", "owner is alice"], ["Swap", "link to root's file"], ["Use", "reads root's file"],
                     "Fix: open once, check the handle with fstat, use the handle."),

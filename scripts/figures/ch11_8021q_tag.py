@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate assets/figures/ch11_8021q_tag.png for Chapter 11, Section 11.24.
+"""Generate assets/figures/ch11_8021q_tag.png for Chapter 11, Section 11.9.
 
 The IEEE 802.1Q VLAN tag, drawn in the house style of ch20_modbus_frame.png: a row of
 field boxes holding the wire values, a bracket above naming each byte group, field names
@@ -13,7 +13,7 @@ Three bands, top to bottom:
      tag control information, which splits into a 3-bit priority code point, a 1-bit
      drop eligible indicator, and a 12-bit VLAN identifier.
 
-The worked value is the one Section 11.24 uses in its prose and its exercises: a frame
+The worked value is the one Section 11.9 uses in its prose and its exercises: a frame
 in VLAN 100 at priority 1, whose tag bytes are 81 00 20 64.  0x2064 is
 0010 0000 0110 0100, so the top three bits are 001 (priority 1), the next bit is 0, and
 the bottom twelve bits are 0000 0110 0100, which is 0x064, decimal 100.

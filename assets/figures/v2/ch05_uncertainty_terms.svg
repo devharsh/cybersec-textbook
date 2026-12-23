@@ -127,7 +127,7 @@
 <g class="st s4"><text x="1037.0" y="355.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#52606d" font-weight="normal" text-anchor="middle">The schedule can be regular or not</text></g>
 <g class="st s4"><rect x="912.0" y="406.0" width="250.0" height="66.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.5"/></g>
 <g class="st s4"><text x="1037.0" y="432.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#2e7d32" font-weight="bold" text-anchor="middle">Beacons that sleep</text></g>
-<g class="st s4"><text x="1037.0" y="453.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#2e7d32" font-weight="bold" text-anchor="middle">and wake (Section 12.9)</text></g>
+<g class="st s4"><text x="1037.0" y="453.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#2e7d32" font-weight="bold" text-anchor="middle">and wake (Section 12.12)</text></g>
 <g class="st s4"><use href="#i-clock" x="1015.0" y="90.0" width="44" height="44"/></g>
 <g class="st s4"><text x="920.0" y="176.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="start">regular: on a schedule</text></g>
 <g class="st s4"><polyline points="920.0,202.0 931.7,202.0 931.7,180.0 959.8,180.0 959.8,202.0 990.2,202.0 990.2,180.0 1018.3,180.0 1018.3,202.0 1048.7,202.0 1048.7,180.0 1076.8,180.0 1076.8,202.0 1107.2,202.0 1107.2,180.0 1135.3,180.0 1135.3,202.0 1154.0,202.0" fill="none" stroke="#2e7d32" stroke-width="2.6"/></g>

@@ -44,7 +44,7 @@ t.arrow([(846, 240), (154, 290)], "SYN-ACK, seq = y, ack = x + 1", BLUE, step=2,
 t.arrow([(154, 310), (846, 360)], "ACK, ack = y + 1", BLUE, step=3, size=15, width=2.6); t.badge(3, 154, 310, step=3)
 t.rect(380, 378, 240, 34, "#e8f5e9", GREEN, 1.6, rx=6, step=4); t.text(500, 400, "ESTABLISHED: data flows", 14, GREEN, "bold", step=4)
 t.badge(4, 380, 378, step=4)
-t.text(500, 424, "A SYN flood sends step 1 again and again and never completes step 3 (Section 3.10).", 12, MUTED, italic=True)
+t.text(500, 424, "A SYN flood sends step 1 again and again and never completes step 3 (Section 3.13).", 12, MUTED, italic=True)
 t.save(OUT + "ch03_tcp_handshake")
 
 # 3. ARP spoofing

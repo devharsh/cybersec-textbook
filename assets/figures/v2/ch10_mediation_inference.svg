@@ -70,7 +70,7 @@
 <g class="st s2"><use href="#i-check" x="39.0" y="263.0" width="26" height="26"/></g>
 <g class="st s2"><text x="74.0" y="281.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2e7d32" font-weight="bold" text-anchor="start">Mediating server recomputes $200.00 from its catalog</text></g>
 <g class="st s2"><text x="36.0" y="352.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">Complete mediation checks every access against the server&#x27;s own</text></g>
-<g class="st s2"><text x="36.0" y="370.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">data, every time. IDOR (Section 10.6) is the same mistake.</text></g>
+<g class="st s2"><text x="36.0" y="370.0" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="start">data, every time. IDOR (Section 10.14) is the same mistake.</text></g>
 <rect x="608.0" y="52.0" width="554.0" height="336" rx="12" fill="#ffffff" fill-opacity="1" stroke="#1f2933" stroke-width="2"/>
 <text x="626.0" y="80.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Time of check to time of use</text>
 <g class="st s3"><rect x="626.0" y="98.0" width="150" height="52" rx="6" fill="url(#g-box)" stroke="#4a6fa5" stroke-width="1.6" filter="url(#f-drop)"/><text x="701.0" y="120.6" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="bold" text-anchor="middle">Check</text><text x="701.0" y="136.1" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">owner is alice</text></g>

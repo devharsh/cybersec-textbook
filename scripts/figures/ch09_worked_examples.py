@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the three worked-example figures for Chapter 9, Section 9.27, from the gdb traces in
+"""Generate the three worked-example figures for Chapter 9, Section 9.8, from the gdb traces in
 scripts/figures/data: assets/figures/ch09_example1_sp_tos_bp.png, ch09_example2_bp_chain.png and
 ch09_example3_red_zone.png. The trace tables printed by --tables are the ones the section quotes.
 

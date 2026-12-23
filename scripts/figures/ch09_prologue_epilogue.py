@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate assets/figures/ch09_prologue_epilogue.png for Chapter 9, Section 9.27.
+"""Generate assets/figures/ch09_prologue_epilogue.png for Chapter 9, Section 9.8.
 
 The prologue and epilogue of a 32-bit cdecl function, one instruction at a time: nine snapshots of
 the same nine stack slots, from the moment before the call to the moment after the caller removes

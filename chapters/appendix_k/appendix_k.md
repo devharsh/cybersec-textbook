@@ -49,7 +49,7 @@ Language (SAML), System for Cross-domain Identity Management (SCIM), Unified Ext
 | Incident response: before, during, and after the attack; "attacks are inevitable" | 14 |
 | Virtualization and its security | 17 |
 | Capture-the-flag competitions: platforms and tooling | 16 |
-| Formal adversary and threat models | Sections 2.20 and 17.4 |
+| Formal adversary and threat models | Sections 2.25 and 17.4 |
 | Companion source code (cryptography, networking, exploitation) | Appendix F, `code/` |
 ```
 
@@ -67,26 +67,26 @@ coverage check for the reverse-engineering track (Chapters 9 and 15, with networ
 
 | Weekly topic (typical SRE sequence) | Book section(s) |
 |---|---|
-| What reverse engineering is: discipline, domains, law, and careers | 15.39 |
-| How software is built; toolchains, artifacts, and malware versus software | 15.38, 15.1 |
-| Basic static techniques | 15.3, 15.4 |
-| Malware analysis in virtual machines (safe lab) | 15.21, 15.2 |
-| Basic dynamic analysis | 15.25, 15.4 |
-| x86 assembly and IDA Pro | 9.27, 15.22, 15.35 |
-| C code in assembly; malicious Windows programs | 15.22, 15.23 |
-| Debugging and OllyDbg/x64dbg | 9.28, 15.25, 15.35 |
-| Malware behavior | 15.13 to 15.17 |
-| Covert launching and data encoding | 15.33, 15.24 |
-| Network signatures and anti-disassembly | 15.34, 15.30 |
-| Anti-debugging | 15.30, 15.35 |
-| Anti-virtual-machine techniques | 15.30 |
-| Packers and unpacking; shellcode analysis | 15.5, 15.25, 9.25 |
-| C++ analysis | 15.32 |
-| 64-bit malware | 15.22, 15.27 |
-| Linux-only analysis workflow (pev, gdb, edb, crackmes) | 15.37, 15.27 |
-| AI-assisted reverse engineering | 15.36 |
-| Competitive practice: the CTF reverse engineering category | 16.12, 16.2 |
-| Final project: analyze real-world malware | 15.11, 15.19, 15.29, 15.31 |
+| What reverse engineering is: discipline, domains, law, and careers | 15.6 |
+| How software is built; toolchains, artifacts, and malware versus software | 15.5, 15.1 |
+| Basic static techniques | 15.10, 15.11 |
+| Malware analysis in virtual machines (safe lab) | 15.8, 15.7 |
+| Basic dynamic analysis | 15.27, 15.11 |
+| x86 assembly and IDA Pro | 9.8, 15.17, 15.21 |
+| C code in assembly; malicious Windows programs | 15.17, 15.18 |
+| Debugging and OllyDbg/x64dbg | 9.12, 15.27, 15.21 |
+| Malware behavior | 15.31 through 15.35 |
+| Covert launching and data encoding | 15.25, 15.24 |
+| Network signatures and anti-disassembly | 15.44, 15.26 |
+| Anti-debugging | 15.26, 15.21 |
+| Anti-virtual-machine techniques | 15.26 |
+| Packers and unpacking; shellcode analysis | 15.12, 15.27, 9.19 |
+| C++ analysis | 15.19 |
+| 64-bit malware | 15.17, 15.30 |
+| Linux-only analysis workflow (pev, gdb, edb, crackmes) | 15.23, 15.30 |
+| AI-assisted reverse engineering | 15.28 |
+| Competitive practice: the CTF reverse engineering category | 16.5, 16.4 |
+| Final project: analyze real-world malware | 15.39, 15.40, 15.37, 15.46 |
 ```
 
 The standard reference for such a course is Sikorski and Honig's *Practical Malware Analysis* (No Starch Press,
@@ -150,18 +150,18 @@ project.
 
 | Weekly lecture | Book chapter(s) | Sections to start with |
 |---|---|---|
-| Access controls and the identity-management life cycle | 11 | 11.8, 11.10 |
-| Security concepts and asset management | 1, 5 | 1.2, 1.5, 5.4 (data lifecycle and sanitization) |
-| Documenting and operating controls; change and patch management | 19, 11 | 19.3, 19.10 (audit findings), 11.18 |
-| Risk management | 5 | 5.5 to 5.7, 5.9 (one system through the RMF), 5.10 (layers in numbers) |
+| Access controls and the identity-management life cycle | 11 | 11.18, 11.19 |
+| Security concepts and asset management | 1, 5 | 1.2, 1.6, 5.4 (data lifecycle and sanitization) |
+| Documenting and operating controls; change and patch management | 19, 11 | 19.6, 19.13 (audit findings), 11.29 |
+| Risk management | 5 | 5.5 through 5.7, 5.9 (one system through the RMF), 5.11 (layers in numbers) |
 | Security assessment activities | 6, 8 | 8.3, 8.11 (credentialed scans), 8.15 |
-| Monitoring systems and security analytics | 12 | 12.3, 12.9, 12.11, 12.13 (SIEM sizing), 12.16 |
-| Cryptography and key management | 2 | 2.16 (key management) |
-| Network and communications security | 3, 11 | 3.5 (converged communications), 11.2, 11.3, 11.8 |
-| Endpoint device security: host-based intrusion detection systems (HIDS), TPM, and mobile device management | 11, 15 | 11.15 |
-| Cloud security | 17, 18 | 17.9, 18.2 (jurisdiction and contracts) |
-| Data-warehouse and big-data security | 10, 17 | 10.13, 17.14 |
-| Software-defined networks, clustering, and virtualization | 17, 11 | 11.17, 17.9, 17.15 |
+| Monitoring systems and security analytics | 12 | 12.6, 12.12, 12.16, 12.7 (SIEM sizing), 12.21 |
+| Cryptography and key management | 2 | 2.17 (key management) |
+| Network and communications security | 3, 11 | 3.5 (converged communications), 11.2, 11.6, 11.18 |
+| Endpoint device security: host-based intrusion detection systems (HIDS), TPM, and mobile device management | 11, 15 | 11.24 |
+| Cloud security | 17, 18 | 17.12, 18.2 (jurisdiction and contracts) |
+| Data-warehouse and big-data security | 10, 17 | 10.19, 17.13 |
+| Software-defined networks, clustering, and virtualization | 17, 11 | 11.10, 17.12, 17.10 |
 ```
 
 ## J.2 Sample Lecture Modules

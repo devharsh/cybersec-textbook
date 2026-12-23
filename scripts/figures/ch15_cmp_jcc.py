@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate assets/figures/ch15_cmp_jcc.png for Chapter 15, Section 15.22.
+"""Generate assets/figures/ch15_cmp_jcc.png for Chapter 15, Section 15.17.
 
 How cmp and a conditional jump build a branch, traced on the worked example that compares 45 with
 72. Left half: what the processor does. cmp subtracts, keeps no result, and leaves four decisive

@@ -12,7 +12,7 @@ LABELS = {
         "use": [("Keys need uniform,", "independent bits"),
                 ("Monte Carlo loss", "simulation (Section 5.6)"),
                 ("Breach count: aleatoric;", "your click rate: epistemic"),
-                ("Beacons that sleep", "and wake (Section 12.9)")]},
+                ("Beacons that sleep", "and wake (Section 12.12)")]},
     "bk_uncertainty_terms": {
         "title": "Four words for unpredictability in a Bedrock application",
         "use": [("Next-token sampling draws", "from a distribution"),

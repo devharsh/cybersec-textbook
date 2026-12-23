@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate assets/figures/ch11_segmentation_zones.png for Chapter 11, Section 11.23.
+"""Generate assets/figures/ch11_segmentation_zones.png for Chapter 11, Section 11.7.
 
 The worked segmentation of the 250-person engineering firm, drawn in the house style of
 ch20_zones_conduits.png: one box per zone, one arrow per permitted flow, each arrow
@@ -7,7 +7,7 @@ labeled with what it carries, and a line underneath giving the arithmetic that t
 section argues is the real cost of the project.
 
 Every zone, VLAN number, address range, and permitted flow below is taken from the
-tables in Section 11.23. Nothing is added. The eight zones give 8 x 7 = 56 directed
+tables in Section 11.7. Nothing is added. The eight zones give 8 x 7 = 56 directed
 zone-to-zone pairs, and each zone has an outbound and an inbound internet path, so
 56 + 8 + 8 = 72 directions need a decision. Ten are permitted, so 62 are denied.
 

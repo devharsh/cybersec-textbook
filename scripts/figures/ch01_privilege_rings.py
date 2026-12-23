@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the two privilege-level figures for Chapter 1, Section 1.6.
+"""Generate the two privilege-level figures for Chapter 1, Section 1.8.
 
 assets/figures/ch01_privilege_rings_x86.png
     The x86 protection rings as concentric disks, innermost most privileged: ring 3 (user
@@ -19,7 +19,7 @@ assets/figures/ch01_privilege_rings_arm.png
     secure world (right), with EL3, the secure monitor, at the center as the most privileged
     level and the gatekeeper between the worlds.
 
-Sources for every label are cited in Section 1.6 and its reference list: Tereshkin and
+Sources for every label are cited in Section 1.8 and its reference list: Tereshkin and
 Wojtczuk (2009) and Domas (2015) for the negative rings; Intel (2022) for PTT in the CSME;
 Buhren and Eichner (2020) for the AMD Secure Processor and its firmware TPM; Costan and
 Devadas (2016) for SGX; Cheng et al. (2023) for TDX and SEAM; Arm's AArch64 Exception Model guide,

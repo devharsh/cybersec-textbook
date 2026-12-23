@@ -997,3 +997,19 @@ lock (15.23), changed Base64 alphabets (15.24), .NET tokens and the Agent Tesla 
 (15.30), exceptions, strings, vectors, and class diagrams in C++ (15.32), capture reading and rule placement (15.34),
 library breakpoints and the memory map (15.35), the AI Cyber Challenge results (15.36), Control Flow Guard (9.2), and
 Windows credential protection (9.36). Sources 108 to 113 were added to Chapter 15.
+
+## 2026-12-23: the sections of every chapter in logical order
+
+The sections inside each chapter were put in teaching order: basics before details, an attack before its defense, and
+case studies, reports, and practice material last. No section was removed and no chapter was added. The order changed in
+every chapter except Chapter 8, and 342 of 464 sections have a new number. scripts/section_map_2026-12-23.csv lists the old and the new number of
+each one. Page anchors are built from titles, so old links to a heading still work.
+
+All references in the chapters, appendices, Introduction, companion notebooks, and figure sources were converted, and the
+figures and tables were renumbered. Chapter openings, summaries, and sentences such as "the next section" were corrected
+where the order they described had changed. The reading guide in scripts/gen_wordcounts.py was rewritten for the new
+layout of Chapters 2, 15, and 17. Thirteen abbreviations are now spelled out at their new first use. In Chapter 15, the two
+YARA exercises moved from the lab section to the YARA section (15.43).
+
+Checks: the build has no warnings, all 10,710 internal links resolve, and every heading of the previous version is
+present.
