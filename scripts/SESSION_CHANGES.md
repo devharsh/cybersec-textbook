@@ -1074,3 +1074,11 @@ lists the sections to start with for each week of the introductory course.
 
 Checks: all references from the new course material to other sections (91) point to the right section after the reordering of
 the chapters. Each of the 33 exam topics has a section that explains it.
+
+## 2026-12-23: thirteen older review questions rewritten
+
+Thirteen older questions in Chapters 1, 2, 4, 12, and 15 had nearly the wording of exam questions. Each one now tests the same idea
+with a new situation. The letters of the correct options are unchanged, so the answer keys stay valid. Three written answers were adapted.
+
+Changed: Chapter 1 Q1; Chapter 2 Q3, Q8, Q11; Chapter 4 Q2, Q3, Q5, and one knowledge check; Chapter 12 Q2, Q6, and one knowledge
+check; Chapter 15 Q6 and one knowledge check.
