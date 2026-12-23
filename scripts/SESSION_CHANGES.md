@@ -1056,3 +1056,12 @@ points to consider. Twenty-two short questions were added to the practice sets. 
 
 Checks: every calculation was computed again; two answers were corrected (strncpy adds no null byte for long input, and fuzz
 testing belongs to verification while the final review belongs to release).
+
+## 2026-12-23: computer security course materials, report assignments in ten chapters
+
+The graded assignments of the course were added as Report Assignments, each with its program or commands, real output, and the
+report questions with answers: Chapters 2, 3, 4, 5, 9, 10, 11, 12, 15, and 17. In Chapters 10 and 11 they stand with the practice
+material of the same topic. Personal tokens, screenshots, submission steps, and grading rules were left out.
+
+Checks: every program and command was run on December 23, 2026, the same-origin experiment in a real Chromium browser; the current
+version of SAMM (2.2.0) and its license were read on the project page.
