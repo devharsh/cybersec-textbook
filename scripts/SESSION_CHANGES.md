@@ -1065,3 +1065,12 @@ material of the same topic. Personal tokens, screenshots, submission steps, and 
 
 Checks: every program and command was run on December 23, 2026, the same-origin experiment in a real Chromium browser; the current
 version of SAMM (2.2.0) and its license were read on the project page.
+
+## 2026-12-23: computer security course materials, final review
+
+The lab questions now ask the reader to record a result, not to paste it. One question in Chapter 12 that was close to an exam
+question has been rewritten. Section 11.21 now points to the Bell-LaPadula model of Section 1.12. In Appendix J, Table J.3
+lists the sections to start with for each week of the introductory course.
+
+Checks: all references from the new course material to other sections (91) point to the right section after the reordering of
+the chapters. Each of the 33 exam topics has a section that explains it.

@@ -106,20 +106,20 @@ project.
 ```{table} Table J.3: Introductory Computer Security mapped to chapters
 :name: tbl-appk-intro-security
 
-| Weekly lecture | Book chapter(s) |
-|---|---|
-| Security overview and cryptographic tools | 1, 2 |
-| User authentication and access control | 11, 1 |
-| Denial-of-service attacks, intrusion detection, and honeypots | 3, 12 |
-| Malicious software and countermeasures | 15, 4 |
-| Software security: buffer overflows and safe coding | 9, 10 |
-| Operating-system security and human-resources security | 11, 19 |
-| Application security: OWASP Top 10, sessions, TLS, SSH | 10, 2 |
-| Browser attacks and web security principles | 10 |
-| Database security and SQL injection | 10, 19 |
-| Security development methodologies: the Security Development Lifecycle (SDL), the Comprehensive, Lightweight Application Security Process (CLASP), the Software Assurance Maturity Model (SAMM), and the Building Security In Maturity Model (BSIMM) | 10, 19 |
-| IT security management and risk assessment | 5, 19 |
-| Cloud security, IoT, electronic voting, and cyber warfare | 17, 20, 18 |
+| Weekly lecture | Book chapter(s) | Sections to start with |
+|---|---|---|
+| Security overview and cryptographic tools | 1, 2 | 1.2 through 1.4, 2.5 through 2.8, 2.10 (counting keys), 2.11, 2.14 |
+| User authentication and access control | 11, 1, 2 | 11.19, 11.21 (authorization models), 1.12, 2.9 (salted password storage) |
+| Denial-of-service attacks, intrusion detection, and honeypots | 3, 12 | 3.13 through 3.17, 12.1 through 12.4, 12.18 |
+| Malicious software and countermeasures | 15, 4 | 15.1 through 15.4, 15.48, 4.7 (spam and malspam) |
+| Software security: buffer overflows and safe coding | 9, 10 | 9.2, 9.9, 9.11, 9.15, 9.16, 10.5 (input at a trust boundary) |
+| Operating-system security and human-resources security | 11, 19 | 11.24 through 11.27, 19.24, 19.25 |
+| Application security: OWASP Top 10, sessions, TLS, SSH | 10, 2 | 10.4, 10.11 through 10.14, 2.15 |
+| Browser attacks and web security principles | 10 | 10.1 through 10.3, 10.9, 10.10, 10.15 through 10.17 |
+| Database security and SQL injection | 10, 19 | 10.7, 10.8, 10.19 through 10.23 |
+| Security development methodologies: the Security Development Lifecycle (SDL), the Comprehensive, Lightweight Application Security Process (CLASP), the Software Assurance Maturity Model (SAMM), and the Building Security In Maturity Model (BSIMM) | 10, 19 | 10.29 through 10.31 |
+| IT security management and risk assessment | 5, 19 | 5.3, 5.5 through 5.8, 5.11, 19.8 |
+| Cloud security, IoT, electronic voting, and cyber warfare | 17, 20, 18 | 17.12, 17.14, 17.16, 20.9 |
 ```
 
 {ref}`Table J.4 <tbl-appk-network-security>` gives the map for Advanced Network Security, oriented to CompTIA Security+.
@@ -219,6 +219,10 @@ A module on the security-monitoring stack and where each component fits.
    respective strengths and blind spots, plus trap-and-trace and deception (honeypots).
 
 ## J.3 Sample Assignments and Group Projects
+
+The main chapters of the introductory course end with practice material in the order of their topics: practice questions,
+worked exercises, guided labs, and, in ten chapters, report assignments. These parts have answers, and an answer stays hidden
+until the reader opens it.
 
 The projects below are build-oriented and suit teams of two to four students over several weeks. They
 deliberately span offense and defense and map to specific chapters; Appendix H offers additional capstone ideas.
