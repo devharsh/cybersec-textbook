@@ -151,18 +151,18 @@ project.
 
 | Weekly lecture | Book chapter(s) | Sections to start with |
 |---|---|---|
-| Access controls and the identity-management life cycle | 11 | 11.17, 11.18 |
+| Access controls and the identity-management life cycle | 11 | 11.17, 11.18, 11.20 through 11.22 |
 | Security concepts and asset management | 1, 5 | 1.2, 1.6, 5.4 (data lifecycle and sanitization) |
-| Documenting and operating controls; change and patch management | 19, 11 | 19.6, 19.13 (audit findings), 11.29 |
-| Risk management | 5 | 5.5 through 5.7, 5.9 (one system through the Risk Management Framework (RMF)), 5.11 (layers in numbers) |
+| Documenting and operating controls; change and patch management | 19, 11 | 19.6, 19.13 (audit findings), 11.29 (asset life cycle, change requests, and patch delays) |
+| Risk management | 5 | 5.5 through 5.7, 5.9 (one system through the Risk Management Framework (RMF), and how an assessor checks a control), 5.11 (layers in numbers) |
 | Security assessment activities | 6, 8 | 8.3, 8.11 (credentialed scans), 8.15 |
-| Monitoring systems and security analytics | 12 | 12.6, 12.12, 12.16, 12.7 (SIEM sizing), 12.21 |
-| Cryptography and key management | 2 | 2.17 (key management) |
-| Network and communications security | 3, 11 | 3.5 (converged communications), 11.2, 11.6, 11.17 |
-| Endpoint device security: host-based intrusion detection systems (HIDS), TPM, and mobile device management | 11, 15 | 11.24 |
-| Cloud security | 17, 18 | 17.12, 18.2 (jurisdiction and contracts) |
-| Data-warehouse and big-data security | 10, 17 | 10.19, 17.13 |
-| Software-defined networks, clustering, and virtualization | 17, 11 | 11.10, 17.12, 17.10 |
+| Monitoring systems and security analytics | 12 | 12.6, 12.7 (a central log server and SIEM sizing), 12.12 (flow records), 12.16, 12.21 |
+| Cryptography and key management | 2 | 2.17 (key management and the states of a key), 2.26 (what the rules ask of cryptography) |
+| Network and communications security | 3, 11 | 3.5 (converged communications), 11.2, 11.6, 11.17, 11.30 (fail open and fail closed) |
+| Endpoint device security: host-based intrusion detection systems (HIDS), TPM, and mobile device management | 11, 15 | 11.24, 15.31 (isolation against encryption speed) |
+| Cloud security | 17, 18 | 17.12 (configuration and permissions), 18.2 (jurisdiction and contracts) |
+| Data-warehouse and big-data security | 10, 17 | 10.18 (authorization in an API), 10.19, 17.13 |
+| Software-defined networks, clustering, and virtualization | 11, 17 | 11.10 (flow tables and failover), 17.10, 17.12 |
 ```
 
 ## J.2 Sample Lecture Modules

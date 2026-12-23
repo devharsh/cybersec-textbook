@@ -1118,3 +1118,36 @@ previous version was lost. No question matches the wording of the 74 examination
 ### Still left for you
 
 - The answers are public. Change the data or numbers before you reuse a lab, an assignment, or a quiz question for a grade.
+
+## 2026-12-23: Advanced Systems Security, second pass: 17 additions, and subsections put in their logical order
+
+The author asked for a second check of the Advanced Systems Security topics: that every topic of the course is covered, that nothing was lost in the
+merges since December 22, and that the sections inside each chapter follow a logical order. All topics merged on December 22 are still present.
+
+What was added, always inside the section that covers the topic:
+
+- 2.17: the states of a key and cryptoperiods. 2.26: what the rules ask of cryptography, and what users must know.
+- 5.9: how an assessor examines, interviews, and tests, with the sample size computed.
+- 10.18: the function check and the object check in code.
+- 11.10: one packet through a flow table, overlays, and a failover pair that was configured and timed. 11.18: token introspection. 11.20: rule-based
+  control, separation of duties, and role mining. 11.22: trust between domains, and the extranet. 11.24: the life of a managed device. 11.29: the life of an
+  asset, the configuration management plan, the change request, and where the days go in patching. 11.30: fail open and fail closed.
+- 12.7: a central log server. 12.12: four questions answered with flow records.
+- 15.31: the race between encryption and isolation. 17.12: the permission to change permissions.
+- Three figures (`flows`, `trust`, and `patchdays` in `scripts/figures/v2/net_defense_topics.py`), 13 references, glossary terms, and learning objectives.
+- Appendix J: Table J.5 names the new places to start.
+
+Order (no section was added, removed, or given a new number):
+
+- Chapter 1: the drawing of the seven rings moved from 1.10 to 1.6. Chapter 2: strength in bits comes before key management systems, and each demonstration
+  follows the text that names it.
+- Chapter 3: Wireless Networking Fundamentals moved from 3.11 to 3.9, before the generations of Wi-Fi. The encapsulation drawing moved from 3.18 to 3.3.
+  Section 3.10 is now named ARP, DHCP, and DNS: Convenience and Its Abuse, and the old link still works.
+- Chapter 7: the exposure lab moved from 7.12 to 7.10. Chapter 8: the pentester's toolkit from 8.14 to 8.5. Chapter 9: inside the Metasploit Framework from
+  9.29 to 9.31. Chapter 10: CSRF and SSRF from the injection section, 10.6, to 10.14.
+- Chapters 12, 15, and 17: code cells moved to the text that introduces them, and the lattice and language model subsection from 17.8 to 17.4.
+- About 30 pointers that named their own section, or a section on the wrong side, were corrected in 12 chapters.
+
+Checks: every new program was run. The tool output comes from Open vSwitch 3.3.9, keepalived 2.2.8, rsyslog 8.2312, nfdump 1.7.3, and apt on Ubuntu 24.04.
+Facts were checked against the cited standards and vendor pages. A line-by-line comparison shows that only reworded lines differ from the previous version. No sentence of the new text
+comes from the course's own questions; only two lines of tool syntax are the same. The build has no warnings, and the figures, tables, formulas, acronyms, and dollar signs are clean.

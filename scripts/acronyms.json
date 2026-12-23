@@ -260,6 +260,7 @@
     "ASIC": "application-specific integrated circuit",
     "ASVS": "Application Security Verification Standard",
     "BLP": "Bell-LaPadula",
+    "BFLA": "broken function level authorization",
     "BOLA": "broken object level authorization",
     "BPF": "Berkeley Packet Filter",
     "CAASM": "cyber asset attack surface management",

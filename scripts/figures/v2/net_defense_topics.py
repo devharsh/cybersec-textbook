@@ -10,6 +10,9 @@ LABELS = {
     "ch11_lost_phone": "A lost phone: server-side steps work at once, device commands wait for the phone",
     "ch11_sdn_planes": "Software-defined networking: one controller decides, many switches carry it out",
     "ch11_cluster_quorum": "A cluster that survives failure: health checks, quorum, and fencing",
+    "ch11_flow_table": "Three packets, one flow table: the highest priority that matches wins",
+    "ch11_trust_direction": "Trust points at the users, and access points at the files",
+    "ch11_patch_days": "Where the days go: four waits between a patch and a patched machine",
 }
 
 
@@ -129,6 +132,81 @@ def quorum(name):
     p.save(OUT + name)
 
 
+def flows(name):
+    alt = ("A switch with a flow table of three rules, checked from the highest priority down. Step 1, three packets arrive. Step 2, staff "
+           "traffic to port 443 matches priority 200 and goes to the records server. Step 3, staff traffic to port 22 matches priority 100 and "
+           "goes to the inspection tool. Step 4, a packet from an unknown address reaches the table-miss rule with priority 0 and is dropped. "
+           "Step 5, in red above the others, a rule with priority 300 that an attacker added copies the web traffic to a second port.")
+    p = Fig(1180, 640, LABELS[name], alt)
+    p.zone(14, 48, 262, 520, "Packets that arrive", BLUE, "#f4f7fc", step=1); p.badge(1, 252, 70, step=1)
+    for y, ic, a, b in ((196, "laptop", "staff, port 443", "10.0.1.10"), (330, "laptop", "staff, port 22", "10.0.1.10"), (464, "attacker", "unknown, port 443", "10.0.9.9")):
+        p.icon(ic, 145, y, 72, a, b, step=1, label_size=14)
+    p.zone(330, 48, 480, 520, "Flow table of the switch: read from the top", PURPLE, "#f7f3fb", step=1)
+    rows = ((156, 2, "priority 200", "staff to server, TCP 443", "output: port 2", GREEN, "ok"), (290, 3, "priority 100", "staff to server, any other", "output: port 3", ORANGE, "note"),
+            (424, 4, "priority 0 (table-miss)", "matches everything", "drop", MUTED, "plain"))
+    for y, st, a, b, c, col, kind in rows:
+        p.box(352, y, 436, 80, "", step=st, kind=kind); p.text(372, y + 32, a, 15.5, INK, "bold", anchor="start", step=st)
+        p.text(372, y + 58, b, 14, INK, anchor="start", step=st); p.text(770, y + 46, c, 15, col if col != MUTED else RED, "bold", anchor="end", step=st)
+    p.box(352, 78, 436, 62, "", step=5, kind="danger"); p.icon("devil", 378, 109, 32, step=5)
+    p.text(402, 104, "priority 300, added by an intruder", 15, RED, "bold", anchor="start", step=5); p.text(402, 126, "anyone to server, TCP 443: ports 2 AND 3", 13.5, INK, anchor="start", step=5)
+    p.badge(5, 800, 78, step=5, color=RED)
+    for y, st, col in ((196, 2, GREEN), (330, 3, ORANGE), (464, 4, RED)): p.arrow([(212, y), (346, y)], color=col, step=st); p.badge(st, 304, y - 24, step=st, color=col)
+    p.icon("database", 1010, 190, 84, "records server", "port 2", step=2); p.arrow([(794, 196), (952, 196)], "web traffic", GREEN, step=2)
+    p.icon("search", 1010, 330, 72, "inspection tool", "port 3", step=3); p.arrow([(794, 330), (952, 330)], "to be examined", ORANGE, step=3)
+    p.icon("trash", 1010, 460, 64, "dropped", step=4); p.arrow([(794, 464), (952, 464)], "no rule wanted it", RED, step=4)
+    p.text(590, 606, "The service still works after step 5, so nobody complains. Only a comparison with the approved list shows the extra rule.", 15.5, INK, "bold", step=5)
+    p.save(OUT + name)
+
+
+def trust(name):
+    alt = ("Two panels. Left, step 1: the hospital domain, which owns files, trusts the university domain, which owns users; the trust arrow "
+           "points from hospital to university. Step 2: access runs the other way, from university staff to hospital files, and hospital staff get "
+           "nothing at the university. Right, step 3: forest A trusts forest B and forest B trusts forest C, but A does not trust C. Step 4: a "
+           "direct trust between A and C, added to solve one ticket, closes the gap.")
+    p = Fig(1180, 600, LABELS[name], alt)
+    p.zone(14, 48, 566, 480, "Direction: a one-way trust", BLUE, "#f4f7fc", step=1)
+    p.icon("database", 118, 230, 92, "hospital domain", "owns the files", step=1); p.icon("group", 474, 230, 92, "university domain", "owns the users", step=1)
+    p.arrow([(182, 200), (410, 200)], "trusts", PURPLE, step=1, width=3.2, size=16); p.badge(1, 210, 172, step=1, color=PURPLE)
+    p.arrow([(410, 256), (182, 256)], "may open files", GREEN, step=2, width=3.2, size=16, label_dy=24); p.badge(2, 382, 284, step=2, color=GREEN)
+    p.box(40, 372, 514, 130, "Access runs against the trust.\nUniversity staff can use hospital files.\nHospital staff get nothing at the university.\nA two-way trust is two one-way trusts.", step=2, kind="note", size=15.5)
+    p.zone(600, 48, 566, 480, "Reach: trust between forests does not chain", ORANGE, "#fdf7ef", step=3)
+    for x, y, t in ((680, 190, "forest A"), (884, 190, "forest B"), (1088, 190, "forest C")): p.icon("nodes", x, y, 84, t, step=3)
+    p.arrow([(730, 190), (834, 190)], "trusts", PURPLE, step=3, width=3, size=15); p.arrow([(934, 190), (1038, 190)], "trusts", PURPLE, step=3, width=3, size=15)
+    p.badge(3, 1140, 78, step=3, color=ORANGE)
+    p.icon("cross", 884, 316, 42, step=3); p.text(884, 356, "A does not trust C", 16, RED, "bold", step=3)
+    p.arrow([(690, 392), (1078, 392)], "a direct trust, added for one ticket", RED, step=4, dash=True, width=3, size=15); p.badge(4, 640, 392, step=4, color=RED)
+    p.text(884, 440, "Now every weak account in C", 15.5, INK, "bold", step=4); p.text(884, 462, "is a possible door into A.", 15.5, INK, "bold", step=4)
+    p.text(590, 566, "Before you create a trust: one-way if possible, named groups only, and a date on which it ends.", 16, INK, "bold", step=4)
+    p.save(OUT + name)
+
+
+def patchdays(name):
+    alt = ("Two timelines in days from the publication of a patch. Today: step 1, about 3.5 days until the weekly scan; step 2, 6 days for "
+           "approval; step 3, about 14 days until the monthly window; step 4, a tail of 28 more days for the machines that missed the window. "
+           "Step 5, attack code appears on day 5, before the approval. Below, step 6: with a daily scan, approval in advance, and a weekly window, "
+           "the average machine is patched around day 5, and an emergency path finishes within two days.")
+    p = Fig(1180, 560, LABELS[name], alt)
+    x0, k = 92, 20.4; X = lambda d: x0 + d * k
+    p.icon("document", 44, 170, 58, "patch", "day 0", step=1, label_size=14)
+    def bar(y, a, b, t, col, st, fill, dash=False):
+        p.rect(X(a), y, (b - a) * k, 62, fill, col, 2, rx=6, step=st, dash=dash)
+        if t: p.text((X(a) + X(b)) / 2, y + 37, t, 14.5, INK, "bold", step=st)
+    p.text(X(0), 74, "Today: weekly scan, a board, a monthly window (average wait of each step)", 16, INK, "bold", anchor="start", step=1)
+    bar(140, 0, 3.5, "scan", BLUE, 1, "#dbe8f8"); p.badge(1, X(1.75), 124, step=1)
+    bar(140, 3.5, 9.5, "", PURPLE, 2, "#e9dff3"); p.text(X(7.4), 177, "approval", 14.5, INK, "bold", step=2); p.badge(2, X(6.5), 124, step=2, color=PURPLE)
+    bar(140, 9.5, 23.5, "waiting for the monthly window", ORANGE, 3, "#fde9cf"); p.badge(3, X(16.5), 124, step=3, color=ORANGE)
+    bar(140, 23.5, 51.5, "1 machine in 10 missed the window: 28 more days", MUTED, 4, "#eceff1", dash=True); p.badge(4, X(37.5), 124, step=4, color=MUTED)
+    p.text(X(0), 306, "After three changes: daily scan, approval in advance, weekly window", 16, INK, "bold", anchor="start", step=6)
+    bar(340, 0, 0.5, "", BLUE, 6, "#dbe8f8"); bar(340, 0.5, 4.0, "window", ORANGE, 6, "#fde9cf"); bar(340, 4.0, 11, "", MUTED, 6, "#eceff1", dash=True); p.badge(6, X(12), 371, step=6, color=GREEN, pin=True)
+    p.text(X(12.9), 365, "half a day for the scan, half a week for the window", 14.5, INK, "bold", anchor="start", step=6); p.text(X(12.9), 385, "machines that missed it wait 7 days more", 14, INK, anchor="start", step=6)
+    bar(440, 0, 1.6, "", RED, 6, "#fdecea"); p.text(X(5.9), 476, "emergency path: within two days, for flaws under attack", 14.5, INK, "bold", anchor="start", step=6)
+    p.poly([(X(5), 100), (X(5), 282)], stroke=RED, width=3, step=5, dash=True); p.poly([(X(5), 322), (X(5), 512)], stroke=RED, width=3, step=5, dash=True)
+    p.icon("bug", X(5), 534, 40, step=5); p.text(X(5) + 34, 540, "day 5: working attack code", 15.5, RED, "bold", anchor="start", step=5); p.badge(5, X(5) + 26, 258, step=5, color=RED)
+    for d in (0, 10, 20, 30, 40, 50): p.text(X(d), 226, f"day {d}", 13, MUTED, step=1)
+    p.save(OUT + name)
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
-    aaa("ch11_aaa_paths"); phone("ch11_lost_phone"); sdn("ch11_sdn_planes"); quorum("ch11_cluster_quorum"); print("ok")
+    aaa("ch11_aaa_paths"); phone("ch11_lost_phone"); sdn("ch11_sdn_planes"); quorum("ch11_cluster_quorum")
+    flows("ch11_flow_table"); trust("ch11_trust_direction"); patchdays("ch11_patch_days"); print("ok")
