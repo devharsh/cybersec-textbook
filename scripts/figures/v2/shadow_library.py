@@ -35,7 +35,7 @@ def ch18(name):
                     (842, ("Hosts: stop hosting, keep evidence", "No servers, no data, no site", "*Not replaced without a tested copy"))):
         lines(p, x, 212, rows, 1, size=13, gap=21)
     # ---- 2: the arithmetic
-    panel(p, 14, 288, 566, 210, "What the two judgments counted", PURPLE, "#f6f2fb", 2)
+    panel(p, 14, 288, 566, 210, "What the two money judgments counted", PURPLE, "#f6f2fb", 2)
     for k, (t, v, w, c) in enumerate((("148 works x $150,000", "$22.2 million, copying", 22.2, PURPLE),
                                       ("120,000 files x $2,500", "$300 million, breaking the lock", 300, RED),
                                       ("130 works x $150,000", "$19.5 million, copying", 19.5, PURPLE))):

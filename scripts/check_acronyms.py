@@ -979,6 +979,7 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q133"): "question label",
     ("17_emerging", "Q134"): "question label",
     ("17_emerging", "Q135"): "question label",
+    ("18_privacy_law", "OCLC"): "an organization's legal name (OCLC, Inc.), described in the text",
     ("18_privacy_law", "MUSO"): "a company name (piracy measurement)",
     ("18_privacy_law", "LibGen"): "the short name of Library Genesis, given with the full name in the comparison table",
     ("18_privacy_law", "ROSS"): "a company name (ROSS Intelligence)",
