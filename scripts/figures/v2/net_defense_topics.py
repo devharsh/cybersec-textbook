@@ -13,6 +13,8 @@ LABELS = {
     "ch11_flow_table": "Three packets, one flow table: the highest priority that matches wins",
     "ch11_trust_direction": "Trust points at the users, and access points at the files",
     "ch11_patch_days": "Where the days go: four waits between a patch and a patched machine",
+    "ch11_access_review": "An access review: two lists that come from different places, and what the difference shows",
+    "ch12_spike_hides": "A burst that hides itself: the same ten hours under two rules",
 }
 
 
@@ -206,7 +208,59 @@ def patchdays(name):
     p.save(OUT + name)
 
 
+def review(name):
+    alt = ("Six numbered steps from left to right. Step 1, the personnel list says who should be here. Step 2, the directory says which accounts can sign in. "
+           "Step 3, a program compares the two lists. Step 4, it finds an account of a person who has left, an account with no owner, and two duties that "
+           "one person must not hold together. Step 5, each finding becomes a command, and somebody tries whether it worked. Step 6, before the lists go to "
+           "the managers, ten wrong permissions are added, and the number that comes back marked shows whether anybody is reading.")
+    p = Fig(1180, 560, LABELS[name], alt)
+    p.icon("document", 100, 130, 84, "personnel list", "who should be here", step=1); p.badge(1, 44, 84, step=1)
+    p.icon("database", 100, 330, 84, "directory", "who can sign in", step=2); p.badge(2, 44, 284, step=2)
+    p.icon("search", 330, 230, 92, "compare", step=3); p.badge(3, 330, 158, step=3, color=PURPLE)
+    p.arrow([(170, 160), (282, 208)], None, INK, step=3, width=2.8); p.arrow([(170, 316), (282, 256)], None, INK, step=3, width=2.8)
+    rows = [("user", "Omar has left", "and can still sign in", "let the account expire,", "then try the old SSH key"),
+            ("server", "svc-old has no owner", "not used for 540 days", "find the owner first,", "then disable and watch"),
+            ("group", "Ruth holds two duties", "creates and approves payments", "move the approval", "to another person")]
+    p.zone(446, 48, 344, 384, "Findings", RED, "#fdf3f2", step=4); p.zone(850, 48, 316, 384, "A change that somebody else could make", GREEN, "#f2f9f3", step=5)
+    p.arrow([(384, 230), (442, 230)], None, INK, step=4, width=2.8)
+    for i, (ic, a, b, c, d) in enumerate(rows):
+        y = 124 + i * 122
+        p.icon(ic, 496, y, 62, step=4); p.text(540, y - 4, a, 16, INK, "bold", anchor="start", step=4); p.text(540, y + 18, b, 14.5, INK, anchor="start", step=4)
+        p.arrow([(794, y), (846, y)], None, GREEN, step=5, width=2.8)
+        p.text(1008, y - 4, c, 15.5, INK, "bold", step=5); p.text(1008, y + 18, d, 15.5, INK, "bold", step=5)
+    p.badge(4, 764, 76, step=4, color=RED); p.badge(5, 1140, 404, step=5, color=GREEN, pin=True)
+    p.box(150, 462, 1016, 66, "Is anybody reading? Put ten wrong permissions into the list before it goes to the managers,\nand count how many come back marked.", step=6, kind="note", size=16)
+    p.badge(6, 118, 495, step=6, color=ORANGE, pin=True)
+    p.save(OUT + name)
+
+
+def spike(name):
+    alt = ("Two bar charts of the same ten hours of failed logins: about 20 an hour, and one hour with 95. Step 1, the quiet hours. Step 2, the burst. "
+           "Step 3, left, the limit of mean plus three standard deviations is 25.0 without the burst and 95.1 with it, just above the burst, so there is no alert. "
+           "Step 4, right, the limit built on the median is 27.7, and the burst is far above it, so there is an alert.")
+    data = [21, 19, 22, 20, 18, 23, 95, 21, 19, 22]
+    p = Fig(1180, 560, LABELS[name], alt)
+    base, k = 456, 3.3; Y = lambda v: base - v * k
+    for side, (x0, head, col, fill) in enumerate(((14, "Rule 1: mean plus 3 standard deviations", RED, "#fdf6f5"), (600, "Rule 2: median plus 3 scaled median deviations", GREEN, "#f4faf5"))):
+        st = 3 + side
+        p.zone(x0, 48, 566, 460, head, col, fill, step=1)
+        for i, v in enumerate(data):
+            burst = v > 50; x = x0 + 62 + i * 48
+            p.rect(x, Y(v), 34, v * k, "#f3b6ae" if burst else "#cfe0f3", RED if burst else BLUE, 1.6, rx=3, step=2 if burst else 1)
+            p.text(x + 17, base + 20, str(v), 13.5, INK, "bold" if burst else "normal", step=2 if burst else 1)
+        p.text(x0 + 283, base + 42, "failed logins in each hour", 13.5, MUTED, step=1)
+    p.badge(1, 46, 430, step=1, pin=True); p.badge(2, 418, 168, step=2, color=RED)
+    p.poly([(60, Y(95.1)), (556, Y(95.1))], stroke=RED, width=3, step=3, dash=True); p.text(70, Y(95.1) - 12, "limit 95.1, moved up by the burst itself", 15.5, RED, "bold", anchor="start", step=3)
+    p.poly([(60, Y(25.0)), (556, Y(25.0))], stroke=MUTED, width=2, step=3, dash=True); p.text(70, Y(25.0) - 10, "25.0 without the burst", 14.5, MUTED, "bold", anchor="start", step=3)
+    p.text(190, 250, "no alert", 24, RED, "bold", step=3); p.badge(3, 116, 243, step=3, color=RED)
+    p.poly([(646, Y(27.7)), (1142, Y(27.7))], stroke=GREEN, width=3, step=4, dash=True); p.text(656, Y(27.7) - 10, "limit 27.7", 15.5, GREEN, "bold", anchor="start", step=4)
+    p.text(776, 250, "alert", 24, GREEN, "bold", step=4); p.badge(4, 716, 243, step=4, color=GREEN)
+    p.text(590, 540, "One extreme hour changes the mean and the deviation. It hardly moves the middle of a sorted list.", 16, INK, "bold", step=4)
+    p.save(OUT + name)
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     aaa("ch11_aaa_paths"); phone("ch11_lost_phone"); sdn("ch11_sdn_planes"); quorum("ch11_cluster_quorum")
-    flows("ch11_flow_table"); trust("ch11_trust_direction"); patchdays("ch11_patch_days"); print("ok")
+    flows("ch11_flow_table"); trust("ch11_trust_direction"); patchdays("ch11_patch_days")
+    review("ch11_access_review"); spike("ch12_spike_hides"); print("ok")

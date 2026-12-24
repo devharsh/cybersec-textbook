@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 560" width="1180" height="560" role="img" aria-labelledby="t d"><title id="t">A burst that hides itself: the same ten hours under two rules</title><desc id="d">Two bar charts of the same ten hours of failed logins: about 20 an hour, and one hour with 95. Step 1, the quiet hours. Step 2, the burst. Step 3, left, the limit of mean plus three standard deviations is 25.0 without the burst and 95.1 with it, just above the burst, so there is no alert. Step 4, right, the limit built on the median is 27.7, and the burst is far above it, so there is an alert.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter>
+
+<linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5361"/><stop offset=".5" stop-color="#2b313a"/><stop offset="1" stop-color="#1c2027"/></linearGradient>
+<linearGradient id="g-steel-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#4a5361"/></linearGradient>
+<linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#b9c0c9"/></linearGradient>
+<linearGradient id="g-silver-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8dde3"/><stop offset="1" stop-color="#9aa3ae"/></linearGradient>
+<linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc3ff"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient>
+<linearGradient id="g-router" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6e8"/><stop offset="1" stop-color="#1f5f99"/></linearGradient>
+<linearGradient id="g-router-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4fc"/><stop offset="1" stop-color="#a9cdea"/></linearGradient>
+<linearGradient id="g-db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e99a6"/><stop offset=".45" stop-color="#e3e7eb"/><stop offset="1" stop-color="#7b8693"/></linearGradient>
+<linearGradient id="g-brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2774f"/><stop offset="1" stop-color="#b2472a"/></linearGradient>
+<linearGradient id="g-cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b8dcf5"/></linearGradient>
+<linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#e2b394"/></linearGradient>
+<linearGradient id="g-suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#1f2733"/></linearGradient>
+<linearGradient id="g-suit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5ea7"/><stop offset="1" stop-color="#46336b"/></linearGradient>
+<linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient>
+<linearGradient id="g-robot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef5"/><stop offset="1" stop-color="#9fb0c3"/></linearGradient>
+<linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d49a1f"/></linearGradient>
+<linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9ef"/></linearGradient>
+<linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd38b"/><stop offset="1" stop-color="#2e8b45"/></linearGradient>
+<linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+<radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-suit3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e86c1"/><stop offset="1" stop-color="#1b4f72"/></linearGradient>
+</defs>
+<rect width="1180" height="560" fill="#ffffff"/>
+<text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">A burst that hides itself: the same ten hours under two rules</text>
+<g class="st s1"><rect x="14" y="48" width="566" height="460" rx="14" fill="#fdf6f5" stroke="#c0392b" stroke-width="2"/><text x="28.0" y="70.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="start">Rule 1: mean plus 3 standard deviations</text></g>
+<g class="st s1"><rect x="76.0" y="386.7" width="34.0" height="69.3" rx="3" fill="#cfe0f3" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="93.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">21</text></g>
+<g class="st s1"><rect x="124.0" y="393.3" width="34.0" height="62.7" rx="3" fill="#cfe0f3" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="141.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">19</text></g>
+<g class="st s1"><rect x="172.0" y="383.4" width="34.0" height="72.6" rx="3" fill="#cfe0f3" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="189.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">22</text></g>
+<g class="st s1"><rect x="220.0" y="390.0" width="34.0" height="66.0" rx="3" fill="#cfe0f3" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="237.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">20</text></g>
+<g class="st s1"><rect x="268.0" y="396.6" width="34.0" height="59.4" rx="3" fill="#cfe0f3" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="285.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">18</text></g>
+<g class="st s1"><rect x="316.0" y="380.1" width="34.0" height="75.9" rx="3" fill="#cfe0f3" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="333.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">23</text></g>
+<g class="st s2"><rect x="364.0" y="142.5" width="34.0" height="313.5" rx="3" fill="#f3b6ae" fill-opacity="1" stroke="#c0392b" stroke-width="1.6"/></g>
+<g class="st s2"><text x="381.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">95</text></g>
+<g class="st s1"><rect x="412.0" y="386.7" width="34.0" height="69.3" rx="3" fill="#cfe0f3" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="429.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">21</text></g>
+<g class="st s1"><rect x="460.0" y="393.3" width="34.0" height="62.7" rx="3" fill="#cfe0f3" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="477.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">19</text></g>
+<g class="st s1"><rect x="508.0" y="383.4" width="34.0" height="72.6" rx="3" fill="#cfe0f3" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="525.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">22</text></g>
+<g class="st s1"><text x="297.0" y="498.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#52606d" font-weight="normal" text-anchor="middle">failed logins in each hour</text></g>
+<g class="st s1"><rect x="600" y="48" width="566" height="460" rx="14" fill="#f4faf5" stroke="#2e7d32" stroke-width="2"/><text x="614.0" y="70.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#2e7d32" font-weight="bold" text-anchor="start">Rule 2: median plus 3 scaled median deviations</text></g>
+<g class="st s1"><rect x="662.0" y="386.7" width="34.0" height="69.3" rx="3" fill="#cfe0f3" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="679.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">21</text></g>
+<g class="st s1"><rect x="710.0" y="393.3" width="34.0" height="62.7" rx="3" fill="#cfe0f3" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="727.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">19</text></g>
+<g class="st s1"><rect x="758.0" y="383.4" width="34.0" height="72.6" rx="3" fill="#cfe0f3" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="775.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">22</text></g>
+<g class="st s1"><rect x="806.0" y="390.0" width="34.0" height="66.0" rx="3" fill="#cfe0f3" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="823.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">20</text></g>
+<g class="st s1"><rect x="854.0" y="396.6" width="34.0" height="59.4" rx="3" fill="#cfe0f3" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="871.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">18</text></g>
+<g class="st s1"><rect x="902.0" y="380.1" width="34.0" height="75.9" rx="3" fill="#cfe0f3" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="919.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">23</text></g>
+<g class="st s2"><rect x="950.0" y="142.5" width="34.0" height="313.5" rx="3" fill="#f3b6ae" fill-opacity="1" stroke="#c0392b" stroke-width="1.6"/></g>
+<g class="st s2"><text x="967.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">95</text></g>
+<g class="st s1"><rect x="998.0" y="386.7" width="34.0" height="69.3" rx="3" fill="#cfe0f3" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="1015.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">21</text></g>
+<g class="st s1"><rect x="1046.0" y="393.3" width="34.0" height="62.7" rx="3" fill="#cfe0f3" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="1063.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">19</text></g>
+<g class="st s1"><rect x="1094.0" y="383.4" width="34.0" height="72.6" rx="3" fill="#cfe0f3" fill-opacity="1" stroke="#1f4e9c" stroke-width="1.6"/></g>
+<g class="st s1"><text x="1111.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">22</text></g>
+<g class="st s1"><text x="883.0" y="498.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#52606d" font-weight="normal" text-anchor="middle">failed logins in each hour</text></g>
+<g class="st s3"><polygon points="60.0,142.2 556.0,142.2" fill="none" stroke="#c0392b" stroke-width="3" fill-opacity="1" stroke-dasharray="7 5"/></g>
+<g class="st s3"><text x="70.0" y="130.2" font-family="Helvetica, Arial, sans-serif" font-size="15.5" fill="#c0392b" font-weight="bold" text-anchor="start">limit 95.1, moved up by the burst itself</text></g>
+<g class="st s3"><polygon points="60.0,373.5 556.0,373.5" fill="none" stroke="#52606d" stroke-width="2" fill-opacity="1" stroke-dasharray="7 5"/></g>
+<g class="st s3"><text x="70.0" y="363.5" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#52606d" font-weight="bold" text-anchor="start">25.0 without the burst</text></g>
+<g class="st s3"><text x="190.0" y="250.0" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#c0392b" font-weight="bold" text-anchor="middle">no alert</text></g>
+<g class="st s4"><polygon points="646.0,364.6 1142.0,364.6" fill="none" stroke="#2e7d32" stroke-width="3" fill-opacity="1" stroke-dasharray="7 5"/></g>
+<g class="st s4"><text x="656.0" y="354.6" font-family="Helvetica, Arial, sans-serif" font-size="15.5" fill="#2e7d32" font-weight="bold" text-anchor="start">limit 27.7</text></g>
+<g class="st s4"><text x="776.0" y="250.0" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#2e7d32" font-weight="bold" text-anchor="middle">alert</text></g>
+<g class="st s4"><text x="590.0" y="540.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1f2933" font-weight="bold" text-anchor="middle">One extreme hour changes the mean and the deviation. It hardly moves the middle of a sorted list.</text></g>
+<g class="st s1"><circle cx="46" cy="430" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="46.0" y="434.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="418" cy="168" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="418.0" y="172.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="116" cy="243" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="116.0" y="247.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="716" cy="243" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="716.0" y="247.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+</svg>

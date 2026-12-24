@@ -139,7 +139,7 @@ project.
 | Virtual private networks | 11, 2 | 11.12, 2.15 |
 | Zero trust, network access control, and enterprise wireless | 11, 3 | 11.23, 11.17, 3.12 |
 | Securing network devices and file-server security | 3, 11 | 11.8, 11.9, 11.17, 11.28 |
-| Web application attacks, browsers, and wireless security | 10, 3 | 10.4, 10.7, 10.9, 10.15, 3.11, 3.12 |
+| Web application attacks, browsers, and wireless security | 10, 3 | 10.4, 10.7, 10.9, 10.15, 3.9, 3.12 |
 | Data defenses: redundancy, backup, and file encryption | 5, 2, 11 | 5.13, 2.18, 2.19 |
 | Assessment and audit techniques, penetration testing, and log management | 6, 8, 12 | 6.5, 6.7, 6.15, 8.11, 12.7, 19.13 |
 ```
@@ -151,13 +151,13 @@ project.
 
 | Weekly lecture | Book chapter(s) | Sections to start with |
 |---|---|---|
-| Access controls and the identity-management life cycle | 11 | 11.17, 11.18, 11.20 through 11.22 |
+| Access controls and the identity-management life cycle | 11 | 11.17, 11.18, 11.20 through 11.22 (roles, trust, and an access review) |
 | Security concepts and asset management | 1, 5 | 1.2, 1.6, 5.4 (data lifecycle and sanitization) |
 | Documenting and operating controls; change and patch management | 19, 11 | 19.6, 19.13 (audit findings), 11.29 (asset life cycle, change requests, and patch delays) |
-| Risk management | 5 | 5.5 through 5.7, 5.9 (one system through the Risk Management Framework (RMF), and how an assessor checks a control), 5.11 (layers in numbers) |
-| Security assessment activities | 6, 8 | 8.3, 8.11 (credentialed scans), 8.15 |
-| Monitoring systems and security analytics | 12 | 12.6, 12.7 (a central log server and SIEM sizing), 12.12 (flow records), 12.16, 12.21 |
-| Cryptography and key management | 2 | 2.17 (key management and the states of a key), 2.26 (what the rules ask of cryptography) |
+| Risk management | 5 | 5.5 through 5.7 (with the break-even point in 5.6), 5.9 (one system through the Risk Management Framework (RMF), and how an assessor checks a control), 5.11 (layers in numbers, and what each control is worth) |
+| Security assessment activities | 6, 8 | 8.3, 8.10 (looked up or asked), 8.11 (credentialed scans), 8.15 |
+| Monitoring systems and security analytics | 12 | 12.2 (thresholds), 12.6, 12.7 (a central log server and SIEM sizing), 12.10 and 12.11 (scores and rules in order), 12.12 (flow records), 12.16, 12.21 |
+| Cryptography and key management | 2 | 2.9 (the cost of a password hash), 2.17 (key management, the states of a key, and rotation), 2.26 (what the rules ask of cryptography) |
 | Network and communications security | 3, 11 | 3.5 (converged communications), 11.2, 11.6, 11.17, 11.30 (fail open and fail closed) |
 | Endpoint device security: host-based intrusion detection systems (HIDS), TPM, and mobile device management | 11, 15 | 11.24, 15.31 (isolation against encryption speed) |
 | Cloud security | 17, 18 | 17.12 (configuration and permissions), 18.2 (jurisdiction and contracts) |

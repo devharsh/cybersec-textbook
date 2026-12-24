@@ -1151,3 +1151,26 @@ Order (no section was added, removed, or given a new number):
 Checks: every new program was run. The tool output comes from Open vSwitch 3.3.9, keepalived 2.2.8, rsyslog 8.2312, nfdump 1.7.3, and apt on Ubuntu 24.04.
 Facts were checked against the cited standards and vendor pages. A line-by-line comparison shows that only reworded lines differ from the previous version. No sentence of the new text
 comes from the course's own questions; only two lines of tool syntax are the same. The build has no warnings, and the figures, tables, formulas, acronyms, and dollar signs are clean.
+
+## 2026-12-24: Advanced Systems Security, third pass: the lab programs and handouts, compared with the book
+
+The first two passes compared the book with the slides, exercises, quizzes, and lab documents of the course. This pass read the material that they did
+not cover: the lab programs and notebooks, the session handouts, the classroom labs, a lecture transcript, and the older versions of the tests. Most
+topics were already in the book. Twelve additions, always inside the section that covers the topic:
+
+- 2.9: choosing the cost of a password hash from a measurement and the login peak. 2.17: rotating the outer key, the inner key, and destroying a key last.
+- 5.6: the break-even point of an uncertain estimate. 5.11: what each control is worth, in place, planned, or taken away.
+- 8.10: how Nmap decided what a service is, looked up or asked.
+- 11.19: people who cannot use a biometric reader. 11.22: an access review, from two lists to a fix. 11.24: proving the effect of a firewall and not its
+  presence. 11.29: the states of a change ticket.
+- 12.2: a spike that hides itself from the mean. 12.10: a score for a new process. 12.11: rules based on volume, presence, and order.
+- Two figures (`review` and `spike` in `scripts/figures/v2/net_defense_topics.py`), one reference, glossary terms, and learning objectives.
+
+Order and structure:
+
+- Chapter 18: Records of Processing moved from the end of the cloud subsection to its place after the rights of data subjects and before breach notification.
+- Eight headings in Chapters 2, 4, 8, 11, 12, 14, and 19 had no opening sentence and now have one.
+- Appendix J: Table J.5 names the new places to start, and Table J.4 points to 3.9 for wireless security, which moved there on December 23.
+
+Checks: every new program was run. The tool output comes from Nmap 7.94, nftables, and OpenSSH 9.6 on Ubuntu 24.04. The settings for password hashing, the
+baselines of the named controls, and the rule on biometrics were checked against OWASP, NIST SP 800-53B, and NIST SP 800-63B-4. The build has no warnings.
