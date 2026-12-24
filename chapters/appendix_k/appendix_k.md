@@ -153,16 +153,16 @@ project.
 |---|---|---|
 | Access controls and the identity-management life cycle | 11 | 11.17, 11.18, 11.20 through 11.22 (roles, trust, and an access review) |
 | Security concepts and asset management | 1, 5 | 1.2, 1.6, 5.4 (data lifecycle and sanitization) |
-| Documenting and operating controls; change and patch management | 19, 11 | 19.6, 19.13 (audit findings), 11.29 (asset life cycle, change requests, and patch delays) |
-| Risk management | 5 | 5.5 through 5.7 (with the break-even point in 5.6), 5.9 (one system through the Risk Management Framework (RMF), and how an assessor checks a control), 5.11 (layers in numbers, and what each control is worth) |
-| Security assessment activities | 6, 8 | 8.3, 8.10 (looked up or asked), 8.11 (credentialed scans), 8.15 |
-| Monitoring systems and security analytics | 12 | 12.2 (thresholds), 12.6, 12.7 (a central log server and SIEM sizing), 12.10 and 12.11 (scores and rules in order), 12.12 (flow records), 12.16, 12.21 |
-| Cryptography and key management | 2 | 2.9 (the cost of a password hash), 2.17 (key management, the states of a key, and rotation), 2.26 (what the rules ask of cryptography) |
-| Network and communications security | 3, 11 | 3.5 (converged communications), 11.2, 11.6, 11.17, 11.30 (fail open and fail closed) |
+| Documenting and operating controls; change and patch management | 19, 11 | 19.6, 19.13 (audit findings and a maturity score), 11.29 (asset life cycle, change requests, and patch delays) |
+| Risk management | 5 | 5.5 through 5.7 (with the break-even point in 5.6), 5.9 (one system through the Risk Management Framework (RMF), and how an assessor checks a control), 5.11 (layers in numbers, and what each control is worth), 5.13 (recovery objectives and disk parity), 5.14 (service levels) |
+| Security assessment activities | 6, 8 | 8.3, 8.10 (looked up or asked), 8.11 (credentialed scans), 8.15 (exposure in machine-days) |
+| Monitoring systems and security analytics | 12 | 12.2 (thresholds), 12.6, 12.7 (a central log server and SIEM sizing), 12.10 and 12.11 (scores, rules in order, and two logs compared), 12.12 (flow records and sampling), 12.16, 12.21 (coverage) |
+| Cryptography and key management | 2 | 2.9 (the cost of a password hash, and what an encrypted file stores), 2.17 (key management, the states of a key, and rotation), 2.26 (what the rules ask of cryptography) |
+| Network and communications security | 3, 9, 11 | 3.5 (converged communications), 9.37 (Kerberos and the life of a ticket), 11.2, 11.6, 11.17, 11.30 (fail open and fail closed) |
 | Endpoint device security: host-based intrusion detection systems (HIDS), TPM, and mobile device management | 11, 15 | 11.24, 15.31 (isolation against encryption speed) |
 | Cloud security | 17, 18 | 17.12 (configuration and permissions), 18.2 (jurisdiction and contracts) |
-| Data-warehouse and big-data security | 10, 17 | 10.18 (authorization in an API), 10.19, 17.13 |
-| Software-defined networks, clustering, and virtualization | 11, 17 | 11.10 (flow tables and failover), 17.10, 17.12 |
+| Data-warehouse and big-data security | 10, 17 | 10.8 (injection in SQL, LDAP, and XPath), 10.18 (authorization in an API), 10.19, 17.13 |
+| Software-defined networks, clustering, and virtualization | 11, 17 | 11.10 (flow tables, rule counts, failover, and spare capacity), 17.10, 17.12 (running virtual machines) |
 ```
 
 ## J.2 Sample Lecture Modules

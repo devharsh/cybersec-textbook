@@ -1,4 +1,4 @@
-"""Chapter 11: RADIUS and TACACS+ paths, a lost phone, the planes of a software-defined network, and cluster quorum."""
+"""Chapters 5, 9, 11, and 12: RADIUS and TACACS+ paths, a lost phone, the planes of a software-defined network, and cluster quorum."""
 import os
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -15,6 +15,8 @@ LABELS = {
     "ch11_patch_days": "Where the days go: four waits between a patch and a patched machine",
     "ch11_access_review": "An access review: two lists that come from different places, and what the difference shows",
     "ch12_spike_hides": "A burst that hides itself: the same ten hours under two rules",
+    "ch05_raid_parity": "One parity disk: it can replace a missing block, and it cannot name a wrong one",
+    "ch09_ticket_life": "The life of a ticket after the account is locked",
 }
 
 
@@ -259,8 +261,64 @@ def spike(name):
     p.save(OUT + name)
 
 
+def parity(name):
+    alt = ("Two rows of four data disks and a parity disk that hold one stripe. Top row, step 1: the parity block is the XOR of the four data blocks. "
+           "Step 2, disk 3 fails, and the array knows which block is missing. Step 3, the XOR of the other four blocks gives the missing block, plum cake 18. "
+           "Bottom row, step 4: disk 2 returns 925 where it stored 125 and reports no error. Step 5, the parity check says that the stripe is wrong and "
+           "not which block. Step 6, a checksum for each block names disk 2, and the XOR of the others repairs it.")
+    p = Fig(1180, 620, LABELS[name], alt)
+    good = ["rye bread 40", "oat rolls 125", "plum cake 18", "flat bread 60", "XOR of the four"]
+    X = lambda i: 104 + i * 136
+    for row, (y0, head, col, fill) in enumerate(((48, "A disk that is dead", BLUE, "#f4f7fc"), (326, "A disk that is wrong and does not say so", ORANGE, "#fff8ee"))):
+        st = 1 if row == 0 else 4
+        p.zone(14, y0, 1152, 262, head, col, fill, step=st)
+        for i, b in enumerate(good):
+            hurt = i == (2 if row == 0 else 1); s2 = 2 if row == 0 else 4
+            p.icon("database", X(i), y0 + 96, 76, step=st)
+            p.text(X(i), y0 + 158, "parity" if i == 4 else f"disk {i + 1}", 14.5, INK, "bold", step=st)
+            label = ("no answer" if row == 0 else "oat rolls 925") if hurt else b
+            p.text(X(i), y0 + 180, label, 14, RED if hurt else INK, "bold" if hurt else "normal", step=s2 if hurt else st)
+            if hurt: p.raw(f'<rect x="{X(i) - 62}" y="{y0 + 48}" width="124" height="144" rx="10" fill="none" stroke="{RED}" stroke-width="3" stroke-dasharray="7 5"/>', step=s2)
+    p.badge(1, 648, 88, step=1, pin=True); p.badge(2, 376, 88, step=2, color=RED, pin=True)
+    p.arrow([(722, 146), (784, 146)], None, GREEN, step=3, width=2.8)
+    p.box(790, 100, 360, 92, "XOR of the other four blocks\n= plum cake 18\nThe block is back.", step=3, kind="ok", size=15.5); p.badge(3, 790, 100, step=3, color=GREEN)
+    p.text(590, 286, "The array knows which block is missing, so one XOR is enough.", 15.5, INK, "bold", step=3)
+    p.badge(4, 240, 366, step=4, color=RED, pin=True)
+    p.arrow([(722, 402), (784, 402)], None, ORANGE, step=5, width=2.8)
+    p.box(790, 362, 360, 78, "Parity check: this stripe is wrong.\nWhich block? No answer.", step=5, kind="note", size=15.5); p.badge(5, 790, 362, step=5, color=ORANGE)
+    p.box(790, 460, 360, 78, "Checksum for each block: disk 2.\nRepair it from the other four.", step=6, kind="ok", size=15.5); p.badge(6, 790, 460, step=6, color=GREEN)
+    p.arrow([(970, 442), (970, 458)], None, GREEN, step=6, width=2.8)
+    p.text(590, 568, "Rewriting the parity instead would make the stripe consistent and keep the wrong number.", 15.5, INK, "bold", step=6)
+    p.save(OUT + name)
+
+
+def ticket(name):
+    alt = ("A timeline of seven days. Step 1, a user signs in with a password and receives a ticket that is good for 10 hours, which her computer renews. Step 2, the ticket is copied by a thief. "
+           "Step 3, the account is locked, and a new sign-in with the password is refused. Step 4, the copied ticket is still renewed without a password, "
+           "10 hours at a time. Step 5, after 7 days no renewal is possible, and the ticket ends. Below, two repairs. Step 6, shorter lifetimes for important accounts: "
+           "4 hours and no longer. Step 7, end the sessions and the tickets themselves, and test what still works.")
+    p = Fig(1180, 560, LABELS[name], alt)
+    x0, k = 110, 144; X = lambda d: x0 + d * k
+    p.poly([(X(0), 300), (X(7) + 30, 300)], stroke=INK, width=2.4, step=1)
+    for d in range(8): p.text(X(d), 326, "sign-in" if d == 0 else f"day {d}", 14, MUTED, step=1)
+    h = 7 / 18
+    p.text(590, 70, "Measured on MIT Kerberos 1.20 with the limits that Active Directory uses by default: 10 hours, renewable for 7 days", 14.5, MUTED, step=1)
+    for i in range(18):                                    # before the theft the renewals are her own computer's
+        mine = i < 3; p.rect(X(i * h) + 2, 236, h * k - 4, 50, "#dbe8f8" if mine else "#fdecea", BLUE if mine else RED, 1.6, rx=5, step=1 if mine else 4 if i > 5 else 2)
+    p.icon("user", X(0) + 6, 118, 58, "Ana signs in", "her computer renews", step=1, label_size=14.5); p.badge(1, X(0) - 42, 100, step=1)
+    p.icon("attacker", X(1) + 38, 118, 58, "the ticket is copied", "from memory", step=2, label_size=14.5); p.badge(2, X(1) - 6, 100, step=2, color=RED)
+    p.icon("lock", X(2) + 86, 118, 56, "the account is locked", "new sign-in refused", step=3, label_size=14.5); p.badge(3, X(2) + 42, 100, step=3, color=PURPLE)
+    p.text(X(5) - 16, 128, "The old ticket is renewed, 10 hours at a time.", 15.5, RED, "bold", step=4); p.text(X(5) - 16, 152, "Nobody asks for a password.", 15.5, RED, "bold", step=4); p.badge(4, X(5) - 16, 90, step=4, color=RED)
+    p.poly([(X(7), 180), (X(7), 306)], stroke=GREEN, width=3.4, step=5); p.text(X(7) - 12, 206, "last renewal: day 7", 15, GREEN, "bold", anchor="end", step=5); p.badge(5, X(7) + 24, 206, step=5, color=GREEN, pin=True)
+    p.zone(14, 356, 1152, 186, "What shortens this", GREEN, "#f2f9f3", step=6)
+    p.box(60, 404, 510, 112, "Shorter lifetimes for important accounts:\n4 hours, and no renewal after that\n(Protected Users in Active Directory)", step=6, kind="ok", size=16); p.badge(6, 60, 404, step=6, color=GREEN)
+    p.box(610, 404, 510, 112, "Lock the account, end its sessions,\nand then try the old ticket yourself.\nWrite down how long it still worked.", step=7, kind="note", size=16); p.badge(7, 610, 404, step=7, color=ORANGE)
+    p.save(OUT + name)
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     aaa("ch11_aaa_paths"); phone("ch11_lost_phone"); sdn("ch11_sdn_planes"); quorum("ch11_cluster_quorum")
     flows("ch11_flow_table"); trust("ch11_trust_direction"); patchdays("ch11_patch_days")
-    review("ch11_access_review"); spike("ch12_spike_hides"); print("ok")
+    review("ch11_access_review"); spike("ch12_spike_hides")
+    parity("ch05_raid_parity"); ticket("ch09_ticket_life"); print("ok")

@@ -1174,3 +1174,21 @@ Order and structure:
 
 Checks: every new program was run. The tool output comes from Nmap 7.94, nftables, and OpenSSH 9.6 on Ubuntu 24.04. The settings for password hashing, the
 baselines of the named controls, and the rule on biometrics were checked against OWASP, NIST SP 800-53B, and NIST SP 800-63B-4. The build has no warnings.
+
+## 2026-12-24: Advanced Systems Security, fourth pass: every topic traced to the section that explains it
+
+This pass took each topic of the course one by one and looked for the section of the book that explains it. Most were found. Fifteen additions, always
+inside the section that covers the topic:
+
+- 2.9: what `openssl enc` stores in a file and what it leaves out.
+- 5.13: how parity brings a block back and why it cannot name a wrong one; the time between restored and working. 5.14: the numbers in a service level
+  agreement. The key term for RTO said maximum tolerable downtime, which is a different measure. It is corrected here and in Appendix B.
+- 8.15: exposure counted in machine-days, with the wait for detection. 9.37: how long a ticket lives, and what a disabled account can still do.
+- 10.8: the same injection mistake in LDAP filters and XPath.
+- 11.10: how many rules microsegmentation needs; moved sessions and spare capacity when a node leaves. 11.20: the names object-based and subject-based.
+- 12.11: a door log compared with a console log. 12.12: how good a sampled number is. 12.21: coverage by data, and detectors that fail together.
+- 17.12: leaks between guests without an escape, and noisy neighbors. 19.13: one maturity number and what it hides.
+- Two figures (`parity` and `ticket` in `scripts/figures/v2/net_defense_topics.py`), three tables, twelve references, glossary terms.
+
+Checks: every new program was run. The tool output comes from OpenSSL 3.0.13, MIT Kerberos 1.20.1, OpenLDAP 2.6.10, and xmllint on Ubuntu 24.04. The
+renewals of the ticket over seven days were run with a moved clock. Facts were checked against the cited standards and vendor pages.
