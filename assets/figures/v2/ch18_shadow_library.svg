@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 730" width="1180" height="730" role="img" aria-labelledby="t d"><title id="t">A site disappears: what the orders reach, what was counted, and which message to believe</title><desc id="d">Five numbered panels. Step 1, a reader reaches a site through a domain name, a proxy, and the origin servers; court orders name the registries, registrars, name servers, proxies, and hosts, and three of ten listed names were still live in December 2026. Step 2, the judgments: 148 works at 150,000 dollars is 22.2 million, 120,000 files at 2,500 dollars is 300 million, and 130 works at 150,000 dollars is 19.5 million. Step 3, December 16, the operators lose the servers, the data, and most donations, and nobody has claimed the action. Step 4, a clone registered in May sells lifetime memberships, and four hijacked Wikipedia accounts make 94 edits in 28 articles. Step 5, check a message with a key saved before the event, and check that the signed text names the site.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}.s5{animation-delay:3.60s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter><marker id="a-1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2933"/></marker>
+
+<linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5361"/><stop offset=".5" stop-color="#2b313a"/><stop offset="1" stop-color="#1c2027"/></linearGradient>
+<linearGradient id="g-steel-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#4a5361"/></linearGradient>
+<linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#b9c0c9"/></linearGradient>
+<linearGradient id="g-silver-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8dde3"/><stop offset="1" stop-color="#9aa3ae"/></linearGradient>
+<linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc3ff"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient>
+<linearGradient id="g-router" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6e8"/><stop offset="1" stop-color="#1f5f99"/></linearGradient>
+<linearGradient id="g-router-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4fc"/><stop offset="1" stop-color="#a9cdea"/></linearGradient>
+<linearGradient id="g-db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e99a6"/><stop offset=".45" stop-color="#e3e7eb"/><stop offset="1" stop-color="#7b8693"/></linearGradient>
+<linearGradient id="g-brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2774f"/><stop offset="1" stop-color="#b2472a"/></linearGradient>
+<linearGradient id="g-cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b8dcf5"/></linearGradient>
+<linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#e2b394"/></linearGradient>
+<linearGradient id="g-suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#1f2733"/></linearGradient>
+<linearGradient id="g-suit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5ea7"/><stop offset="1" stop-color="#46336b"/></linearGradient>
+<linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient>
+<linearGradient id="g-robot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef5"/><stop offset="1" stop-color="#9fb0c3"/></linearGradient>
+<linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d49a1f"/></linearGradient>
+<linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9ef"/></linearGradient>
+<linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd38b"/><stop offset="1" stop-color="#2e8b45"/></linearGradient>
+<linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+<radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-suit3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e86c1"/><stop offset="1" stop-color="#1b4f72"/></linearGradient>
+<symbol id="i-laptop" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="20" y="22" width="60" height="42" rx="3" fill="#2f353d" stroke="#14181d" stroke-width="1.2"/>
+<rect x="24" y="26" width="52" height="34" rx="1" fill="url(#g-screen)"/>
+<path d="M24 26 h52 v12 Q50 31 24 41 Z" fill="#fff" opacity=".18"/>
+<path d="M12 70 L20 64 H80 L88 70 Z" fill="url(#g-silver)" stroke="#5b6570" stroke-width="1"/>
+<rect x="12" y="70" width="76" height="5" rx="2" fill="#9aa3ae" stroke="#5b6570" stroke-width=".8"/>
+<rect x="42" y="66" width="16" height="2.4" rx="1" fill="#8892a0"/>
+</symbol>
+<symbol id="i-logbook" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="22" y="12" width="58" height="78" rx="3" fill="#8d6e63" stroke="#4e342e" stroke-width="1.4"/>
+<rect x="28" y="16" width="50" height="70" rx="2" fill="url(#g-paper)"/>
+<line x1="34" y1="26" x2="72" y2="26" stroke="#9aa6b3" stroke-width="2.2"/><line x1="34" y1="35" x2="72" y2="35" stroke="#9aa6b3" stroke-width="2.2"/><line x1="34" y1="44" x2="72" y2="44" stroke="#9aa6b3" stroke-width="2.2"/><line x1="34" y1="53" x2="72" y2="53" stroke="#9aa6b3" stroke-width="2.2"/><line x1="34" y1="62" x2="72" y2="62" stroke="#9aa6b3" stroke-width="2.2"/><line x1="34" y1="71" x2="72" y2="71" stroke="#9aa6b3" stroke-width="2.2"/><line x1="34" y1="80" x2="72" y2="80" stroke="#9aa6b3" stroke-width="2.2"/>
+<g fill="#6b7785" font-family="Courier, monospace" font-size="6"><text x="34" y="24">09:14</text><text x="34" y="33">09:15</text></g>
+</symbol>
+<symbol id="i-cloud" viewBox="0 0 100 100">
+<path d="M22 74 C8 74 4 56 18 50 C16 34 36 26 46 36 C52 20 78 22 80 42 C96 42 98 72 80 74 Z"
+ fill="url(#g-cloud)" stroke="#5b9bd5" stroke-width="2"/>
+<path d="M26 66 C20 66 18 60 22 58" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+</symbol>
+<symbol id="i-server" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M28 16 L40 8 L72 8 L60 16 Z" fill="url(#g-steel-top)" stroke="#14181d" stroke-width="1"/>
+<path d="M60 16 L72 8 L72 82 L60 91 Z" fill="#1b1f25" stroke="#14181d" stroke-width="1"/>
+<rect x="28" y="16" width="32" height="75" rx="1.5" fill="url(#g-steel)" stroke="#14181d" stroke-width="1"/>
+<g fill="#59626f" stroke="#14181d" stroke-width=".6">
+<rect x="32" y="21" width="24" height="5" rx="1"/><rect x="32" y="28" width="24" height="5" rx="1"/>
+<rect x="32" y="35" width="24" height="5" rx="1"/><rect x="32" y="42" width="24" height="5" rx="1"/></g>
+<g fill="#8fd16a"><circle cx="53" cy="23.5" r="1"/><circle cx="53" cy="30.5" r="1"/><circle cx="53" cy="37.5" r="1"/></g>
+<g stroke="#3d4450" stroke-width="1"><line x1="32" y1="56" x2="56" y2="56"/><line x1="32" y1="60" x2="56" y2="60"/><line x1="32" y1="64" x2="56" y2="64"/></g>
+<circle cx="44" cy="80" r="3" fill="#2196f3" stroke="#0d47a1" stroke-width=".8"/>
+</symbol>
+<symbol id="i-attacker" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M16 94 C16 64 30 54 50 54 C70 54 84 64 84 94 Z" fill="url(#g-hood)" stroke="#000" stroke-width="1"/>
+<path d="M28 52 C26 22 40 10 50 10 C60 10 74 22 72 52 C66 60 34 60 28 52 Z" fill="url(#g-hood)" stroke="#000" stroke-width="1"/>
+<ellipse cx="50" cy="40" rx="15" ry="16" fill="#0a0c0f"/>
+<path d="M40 38 l7 2.5 -7 2 Z M60 38 l-7 2.5 7 2 Z" fill="#ff3b30"/>
+<path d="M30 74 L70 74 L74 92 L26 92 Z" fill="#3a414b" stroke="#000" stroke-width=".8"/>
+<rect x="33" y="77" width="34" height="12" fill="#b71c1c" opacity=".85"/>
+<path d="M46 80 a4 4 0 0 1 8 0 v1 h-8 Z M45 81 h10 v6 h-10 Z" fill="#ffcdd2"/>
+</symbol>
+<symbol id="i-key" viewBox="0 0 100 100">
+<circle cx="32" cy="50" r="18" fill="url(#g-gold)" stroke="#a5760e" stroke-width="2"/>
+<circle cx="28" cy="50" r="6" fill="#fff8e1" stroke="#a5760e" stroke-width="1.5"/>
+<path d="M48 45 H90 V55 H84 V64 H76 V55 H70 V62 H62 V55 H48 Z" fill="url(#g-gold)" stroke="#a5760e" stroke-width="2"/>
+</symbol>
+</defs>
+<rect width="1180" height="730" fill="#ffffff"/>
+<text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">A site disappears: what the orders reach, what was counted, and which message to believe</text>
+<g class="st s1"><rect x="14.0" y="48.0" width="1152.0" height="226.0" rx="12" fill="#f4f7fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s1"><text x="30.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="start">What keeps a site reachable, and what the April 2026 order told each part to do</text></g>
+<g class="st s1"><use href="#i-laptop" x="62.0" y="94.0" width="60" height="60"/><text x="92.0" y="169.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Reader</text></g>
+<g class="st s1"><use href="#i-logbook" x="320.0" y="94.0" width="60" height="60"/><text x="350.0" y="169.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Name</text></g>
+<g class="st s1"><use href="#i-cloud" x="610.0" y="94.0" width="60" height="60"/><text x="640.0" y="169.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Proxy</text></g>
+<g class="st s1"><use href="#i-server" x="910.0" y="94.0" width="60" height="60"/><text x="940.0" y="169.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Origin servers</text></g>
+<g class="st s1"><path d="M140.0 118.0 L300.0 118.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/><text data-al="0" x="220.0" y="110.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">looks up</text></g>
+<g class="st s1"><path d="M398.0 118.0 L590.0 118.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/><text data-al="1" x="494.0" y="110.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">points to</text></g>
+<g class="st s1"><path d="M688.0 118.0 L890.0 118.0" fill="none" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a-1f2933)" stroke-linejoin="round"/><text data-al="2" x="789.0" y="110.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">fetches from</text></g>
+<g class="st s1"><text x="254.0" y="212.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Registries, registrars: disable the name</text></g>
+<g class="st s1"><text x="254.0" y="233.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Ten names listed, 3 live in December</text></g>
+<g class="st s1"><text x="254.0" y="254.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Replaced in a day</text></g>
+<g class="st s1"><text x="548.0" y="212.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Name servers, proxies: stop serving</text></g>
+<g class="st s1"><text x="548.0" y="233.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">One left, the site hired another</text></g>
+<g class="st s1"><text x="548.0" y="254.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Replaced in a day</text></g>
+<g class="st s1"><text x="842.0" y="212.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Hosts: stop hosting, keep evidence</text></g>
+<g class="st s1"><text x="842.0" y="233.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">No servers, no data, no site</text></g>
+<g class="st s1"><text x="842.0" y="254.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="start">Not replaced without a tested copy</text></g>
+<g class="st s2"><rect x="14.0" y="288.0" width="566.0" height="200" rx="12" fill="#f6f2fb" fill-opacity="1" stroke="#6a3d9a" stroke-width="2"/></g>
+<g class="st s2"><text x="30.0" y="315.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#6a3d9a" font-weight="bold" text-anchor="start">What the two judgments counted</text></g>
+<g class="st s2"><text x="30.0" y="351.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">148 works x $150,000</text></g>
+<g class="st s2"><rect x="200.0" y="334.0" width="9.6" height="24.0" rx="3" fill="#6a3d9a" fill-opacity="1" stroke="#6a3d9a" stroke-width="1"/></g>
+<g class="st s2"><text x="217.6" y="351.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">$22.2 million, copying</text></g>
+<g class="st s2"><text x="30.0" y="391.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">120,000 files x $2,500</text></g>
+<g class="st s2"><rect x="200.0" y="374.0" width="130.0" height="24.0" rx="3" fill="#c0392b" fill-opacity="1" stroke="#c0392b" stroke-width="1"/></g>
+<g class="st s2"><text x="338.0" y="391.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">$300 million, breaking the lock</text></g>
+<g class="st s2"><text x="30.0" y="431.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">130 works x $150,000</text></g>
+<g class="st s2"><rect x="200.0" y="414.0" width="8.4" height="24.0" rx="3" fill="#6a3d9a" fill-opacity="1" stroke="#6a3d9a" stroke-width="1"/></g>
+<g class="st s2"><text x="216.4" y="431.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">$19.5 million, copying</text></g>
+<g class="st s2"><text x="30.0" y="470.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">Total: $341.7 million, by default, because nobody answered</text></g>
+<g class="st s3"><rect x="594.0" y="288.0" width="572.0" height="200" rx="12" fill="#fdf3f2" fill-opacity="1" stroke="#c0392b" stroke-width="2"/></g>
+<g class="st s3"><text x="610.0" y="315.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-weight="bold" text-anchor="start">December 16, 2026: the servers are lost</text></g>
+<g class="st s3"><use href="#i-server" x="616.0" y="340.0" width="64" height="64"/><text x="648.0" y="419.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">locked out</text></g>
+<g class="st s3"><text x="712.0" y="344.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">Claimed by the operators:</text></g>
+<g class="st s3"><text x="712.0" y="366.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">an enforcement action, servers and most</text></g>
+<g class="st s3"><text x="712.0" y="388.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">donations gone, copies held by others</text></g>
+<g class="st s3"><text x="712.0" y="424.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">Confirmed by others:</text></g>
+<g class="st s3"><text x="712.0" y="446.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">the site is down, and nobody has said</text></g>
+<g class="st s3"><text x="712.0" y="468.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">who did it</text></g>
+<g class="st s4"><rect transform="translate(0 -10)" x="14.0" y="512.0" width="566.0" height="214.0" rx="12" fill="#fdf7ef" fill-opacity="1" stroke="#d9822b" stroke-width="2"/></g>
+<g class="st s4"><text transform="translate(0 -10)" x="30.0" y="539.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d9822b" font-weight="bold" text-anchor="start">The clone was ready</text></g>
+<g class="st s4"><use transform="translate(0 -10)" href="#i-attacker" x="36.0" y="566.0" width="60" height="60"/><text transform="translate(0 -10)" x="66.0" y="641.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">clone</text></g>
+<g class="st s4"><rect transform="translate(0 -10)" x="124.0" y="556.0" width="84.0" height="28.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="1.5"/></g>
+<g class="st s4"><text transform="translate(0 -10)" x="166.0" y="575.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">May</text></g>
+<g class="st s4"><text transform="translate(0 -10)" x="220.0" y="575.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">The clone registers its name</text></g>
+<g class="st s4"><rect transform="translate(0 -10)" x="124.0" y="596.0" width="84.0" height="28.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="1.5"/></g>
+<g class="st s4"><text transform="translate(0 -10)" x="166.0" y="615.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">Dec 16</text></g>
+<g class="st s4"><text transform="translate(0 -10)" x="220.0" y="615.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">Listed as official on Wikipedia for 22 minutes</text></g>
+<g class="st s4"><rect transform="translate(0 -10)" x="124.0" y="636.0" width="84.0" height="28.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="1.5"/></g>
+<g class="st s4"><text transform="translate(0 -10)" x="166.0" y="655.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">Next week</text></g>
+<g class="st s4"><text transform="translate(0 -10)" x="220.0" y="655.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">4 hijacked accounts, 94 edits, 28 articles</text></g>
+<g class="st s4"><rect transform="translate(0 -10)" x="124.0" y="676.0" width="84.0" height="28.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="1.5"/></g>
+<g class="st s4"><text transform="translate(0 -10)" x="166.0" y="695.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="bold" text-anchor="middle">The offer</text></g>
+<g class="st s4"><text transform="translate(0 -10)" x="220.0" y="695.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">A lifetime membership, then a second payment</text></g>
+<g class="st s5"><rect transform="translate(0 -10)" x="594.0" y="512.0" width="572.0" height="214.0" rx="12" fill="#f1f8f1" fill-opacity="1" stroke="#2e7d32" stroke-width="2"/></g>
+<g class="st s5"><text transform="translate(0 -10)" x="610.0" y="539.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e7d32" font-weight="bold" text-anchor="start">Before you believe a new address</text></g>
+<g class="st s5"><use transform="translate(0 -10)" href="#i-key" x="615.0" y="565.0" width="50" height="50"/><text transform="translate(0 -10)" x="640.0" y="630.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">saved key</text></g>
+<g class="st s5"><rect transform="translate(0 -10)" x="706.0" y="556.0" width="300.0" height="28.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.5"/></g>
+<g class="st s5"><text transform="translate(0 -10)" x="716.0" y="575.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Key copied from the page itself</text></g>
+<g class="st s5"><text transform="translate(0 -10)" x="1018.0" y="575.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#c0392b" font-weight="bold" text-anchor="start">proves nothing</text></g>
+<g class="st s5"><rect transform="translate(0 -10)" x="706.0" y="596.0" width="300.0" height="28.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.5"/></g>
+<g class="st s5"><text transform="translate(0 -10)" x="716.0" y="615.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Key saved before, signature fails</text></g>
+<g class="st s5"><text transform="translate(0 -10)" x="1018.0" y="615.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#c0392b" font-weight="bold" text-anchor="start">reject</text></g>
+<g class="st s5"><rect transform="translate(0 -10)" x="706.0" y="636.0" width="300.0" height="28.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#7b8794" stroke-width="1.5"/></g>
+<g class="st s5"><text transform="translate(0 -10)" x="716.0" y="655.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Real signature, text names another site</text></g>
+<g class="st s5"><text transform="translate(0 -10)" x="1018.0" y="655.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#c0392b" font-weight="bold" text-anchor="start">reject</text></g>
+<g class="st s5"><rect transform="translate(0 -10)" x="706.0" y="676.0" width="300.0" height="28.0" rx="6" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.5"/></g>
+<g class="st s5"><text transform="translate(0 -10)" x="716.0" y="695.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="start">Real signature, text names this site</text></g>
+<g class="st s5"><text transform="translate(0 -10)" x="1018.0" y="695.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#2e7d32" font-weight="bold" text-anchor="start">accept</text></g>
+<g class="st s1"><circle cx="1144" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1144.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="558" cy="310" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="558.0" y="314.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="1144" cy="310" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="1144.0" y="314.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle transform="translate(0 -10)" cx="558" cy="534" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text transform="translate(0 -10)" x="558.0" y="538.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+<g class="st s5"><circle transform="translate(0 -10)" cx="1144" cy="534" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text transform="translate(0 -10)" x="1144.0" y="538.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text></g>
+</svg>

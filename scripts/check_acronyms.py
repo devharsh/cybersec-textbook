@@ -979,6 +979,7 @@ CHAPTER_LITERAL = {
     ("17_emerging", "Q133"): "question label",
     ("17_emerging", "Q134"): "question label",
     ("17_emerging", "Q135"): "question label",
+    ("18_privacy_law", "PubMed"): "a product name (the National Library of Medicine's PubMed Central)",
     ("17_emerging", "GHSA"): "the prefix of a GitHub Security Advisory identifier in a citation",
     ("17_emerging", "OpenVEX"): "the name of a VEX document format",
     ("11_network_defense", "Q23"): "question label",
