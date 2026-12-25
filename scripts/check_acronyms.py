@@ -1365,6 +1365,7 @@ CHAPTER_LITERAL = {
     ("17_emerging", "RSE"): "part of a magazine name, RSE Magazine",
     ("17_emerging", "RTGS"): "part of an article title about the Central Bank of India",
     ("17_emerging", "IB"): "part of the company name Group-IB",
+    ("18_privacy_law", "NBC"): "name of a news organization in a reference",
     ("05_risk", "BBK"): "German agency name, expanded beside it in a reference",
     ("05_risk", "CTV"): "a Canadian broadcaster's name in a reference",
     ("05_risk", "MCF"): "Swedish agency name, expanded beside it in a reference",
