@@ -24,24 +24,24 @@ counted.
 
 | Course | Recommended Chapters | Approx. Pages |
 |---|---|---|
-| Introduction to IT Security | 1, 2, 3, 4, 5, 19 | 695 |
-| Computer Security (survey) | 1, 4, 5, 9, 10, 11, 12, 15, 17 | 1630 |
-| Ethical Hacking | 1, 6, 7, 8, 9, 10, 16 | 525 |
-| Software Reverse Engineering | 9, 15 (+ 3) | 255 |
-| Computer and Network Security | 2, 3, 5, 11, 12, 17 | 1380 |
-| Advanced Network Security (Security+ aligned) | 1, 2, 3, 11, 12, 15, 19 | 965 |
-| Advanced Systems Security | 5, 6, 8, 11, 12, 17 | 1135 |
-| Fundamentals of Cryptography | 2, 3, 11, 17 | 1200 |
-| Incident Response and Digital Forensics | 12, 13, 14, 15 | 340 |
-| Cybersecurity and Society | 1, 4, 5, 17, 18, 19, 20 | 1055 |
-| Capstone or Certification Prep | All chapters | 2396 (about 2469 with appendices) |
+| Introduction to IT Security | 1, 2, 3, 4, 5, 19 | 710 |
+| Computer Security (survey) | 1, 4, 5, 9, 10, 11, 12, 15, 17 | 1675 |
+| Ethical Hacking | 1, 6, 7, 8, 9, 10, 16 | 530 |
+| Software Reverse Engineering | 9, 15 (+ 3) | 260 |
+| Computer and Network Security | 2, 3, 5, 11, 12, 17 | 1425 |
+| Advanced Network Security (Security+ aligned) | 1, 2, 3, 11, 12, 15, 19 | 995 |
+| Advanced Systems Security | 5, 6, 8, 11, 12, 17 | 1175 |
+| Fundamentals of Cryptography | 2, 3, 11, 17 | 1230 |
+| Incident Response and Digital Forensics | 12, 13, 14, 15 | 345 |
+| Cybersecurity and Society | 1, 4, 5, 17, 18, 19, 20 | 1090 |
+| Capstone or Certification Prep | All chapters | 2466 (about 2540 with appendices) |
 ```
 
 <!-- END generated:course-pages -->
 
 <!-- BEGIN generated:page-basis. Written by scripts/gen_wordcounts.py; edit the wording in that script. -->
 
-The page counts are estimates at about 500 words of prose per page, the same measure Appendix G uses, and they count only the listed chapters, not the appendices. Code listings, figures, and tables are not counted, so a typeset copy will run to a different length. These figures, like Appendix G, are regenerated from the book source whenever the book is rebuilt. They are a planning aid for gauging reading load per course: on the same measure the 20 chapters come to about 2396 pages, and the whole book, with its front matter and appendices, to about 2469. Several courses now exceed a single term's reading if every listed chapter is covered in full, so the guidance under *Adapting the Reading Load* below on trimming the encyclopedic back sections of the longer chapters applies directly.
+The page counts are estimates at about 500 words of prose per page, the same measure Appendix G uses, and they count only the listed chapters, not the appendices. Code listings, figures, and tables are not counted, so a typeset copy will run to a different length. These figures, like Appendix G, are regenerated from the book source whenever the book is rebuilt. They are a planning aid for gauging reading load per course: on the same measure the 20 chapters come to about 2466 pages, and the whole book, with its front matter and appendices, to about 2540. Several courses now exceed a single term's reading if every listed chapter is covered in full, so the guidance under *Adapting the Reading Load* below on trimming the encyclopedic back sections of the longer chapters applies directly.
 
 <!-- END generated:page-basis -->
 
@@ -70,13 +70,13 @@ means a chapter can be truncated rather than dropped when a term runs short. Two
 
 <!-- BEGIN generated:outliers. Written by scripts/gen_wordcounts.py; edit the wording in that script. -->
 
-**Chapters 2 and 17 are the outliers.** At about 256 and 634 pages, they are roughly 1.3 and 3.1 times the length of the next-longest chapter, Chapter 11 (about 202 pages), and more than three times the median chapter (about 80 pages), so either one dominates any course that includes it.
+**Chapters 2 and 17 are the outliers.** At about 261 and 641 pages, they are roughly 1.2 and 2.9 times the length of the next-longest chapter, Chapter 11 (about 220 pages), and more than three times the median chapter (about 83 pages), so either one dominates any course that includes it.
 
 For Chapter 2 in a certification-oriented or introductory course, Sections 2.1 through 2.21 (from classical ciphers through the TLS handshake, applied systems, key management, protecting data in its three states, tamper-evident mechanisms, and the attack taxonomy) and Section 2.26 (practical guidance) carry the examinable material. Sections 2.22 and 2.23 (advanced and emerging cryptography, including homomorphic encryption and lattices, and privacy-preserving constructions such as zero-knowledge proofs) and Section 2.25 (formal security analysis and provable security) are graduate-level and can be assigned as optional reading; Section 2.24 (post-quantum standards) repays a single lecture even in an introductory course, because the migration deadlines are now concrete.
 
 For Chapter 15, Sections 15.1 through 15.12 and 15.31 through 15.48 (about 59 pages) carry the malware-analysis material: what malware is, the lab, first static and dynamic analysis, the families, indicators, rules, reports, and defenses. Sections 15.13 through 15.30 (about 77 pages) go deeper into reverse engineering, beginning with number representation and memory and the overview in Section 15.16, then disassembly, Windows internals, debuggers, and obfuscation. The *Software Reverse Engineering* course draws on them, and other courses can assign them as optional reading.
 
-**A reading path through Chapter 17.** Few courses need all of it. The *core path*, about 43 pages, gives every course the frontier in outline: Sections 17.1 and 17.2; in Section 17.3 the subsections on pattern matching, machine learning, deep learning, and adversarial machine learning; Sections 17.6 and 17.7; Section 17.11 through its subsection on software bills of materials and dependency management; Section 17.12 from *The Shared Responsibility Model* through *Cloud Compute Models*; Sections 17.8, 17.14, and 17.15 in full; the opening of Section 17.9 with *AI Building Blocks That Shape the Attack Surface*; Sections 17.13, 17.16, and 17.17; and the chapter summary, *Why This Matters*, *News in Focus*, and the lab assignment.
+**A reading path through Chapter 17.** Few courses need all of it. The *core path*, about 47 pages, gives every course the frontier in outline: Sections 17.1 and 17.2; in Section 17.3 the subsections on pattern matching, machine learning, deep learning, and adversarial machine learning; Sections 17.6 and 17.7; Section 17.11 through its subsection on software bills of materials and dependency management; Section 17.12 from *The Shared Responsibility Model* through *Cloud Compute Models*; Sections 17.8, 17.14, and 17.15 in full; the opening of Section 17.9 with *AI Building Blocks That Shape the Attack Surface*; Sections 17.13, 17.16, and 17.17; and the chapter summary, *Why This Matters*, *News in Focus*, and the lab assignment.
 
 Section 17.9 then divides into six tracks, each a run of consecutive subsections (the operations track is two runs), and a course adds the one or two that fit it:
 
@@ -87,7 +87,7 @@ Section 17.9 then divides into six tracks, each a run of consecutive subsections
 - *Operations, monitoring, and testing* (about 102 pages): from *Evaluating Models Under Class Imbalance* through *Measure, Then Manage*, then from *Building and Running AI Platforms Securely* through *Benchmark Contamination*, covering class imbalance and drift, platform operations, prompt baselines and chaos testing, incident response, jailbreaks and robustness, and how to test and report results.
 - *Building with models* (about 12 pages): from *Choosing Between RAG and Fine-Tuning* through *Vector Databases*.
 
-For the courses in Table I.1 that list the chapter, *Cybersecurity and Society* adds the governance track; *Advanced Systems Security* adds the operations track, with Sections 17.10 and 17.12 in full; *Fundamentals of Cryptography* adds Section 17.4 and the data and privacy track; and the *Computer Security* survey and *Computer and Network Security* read the core path, adding the attacks and model integrity track when time allows. A course on securing AI, or preparation for the ISC2 AI security certification, reads Sections 17.8 and 17.9 in full. The rest of the chapter, about 80 pages (the remaining subsections of Sections 17.3, 17.11, and 17.12, and Sections 17.4, 17.5, and 17.10), is optional depth. The learning objectives, key terms, review questions, and references, about 152 pages, are for reference rather than reading.
+For the courses in Table I.1 that list the chapter, *Cybersecurity and Society* adds the governance track; *Advanced Systems Security* adds the operations track, with Sections 17.10 and 17.12 in full; *Fundamentals of Cryptography* adds Section 17.4 and the data and privacy track; and the *Computer Security* survey and *Computer and Network Security* read the core path, adding the attacks and model integrity track when time allows. A course on securing AI, or preparation for the ISC2 AI security certification, reads Sections 17.8 and 17.9 in full. The rest of the chapter, about 81 pages (the remaining subsections of Sections 17.3, 17.11, and 17.12, and Sections 17.4, 17.5, and 17.10), is optional depth. The learning objectives, key terms, review questions, and references, about 154 pages, are for reference rather than reading.
 
 <!-- END generated:outliers -->
 

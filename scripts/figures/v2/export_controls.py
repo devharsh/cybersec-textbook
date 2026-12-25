@@ -1,5 +1,5 @@
 import os
-"""AI chip export controls in December 2026: what the Senate passed, and what it means for security work.
+"""AI chip export controls in December 2026: what Congress passed, and what it means for security work.
 One figure for the textbook, one for the Bedrock book. Facts come from the cited reports and the demos."""
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -15,20 +15,21 @@ DESC = {
         "November 23, 2026, after a diversion investigation that began in 2024, and Nvidia's chief executive was "
         "questioned at a December 3 hearing; the diversion claims are allegations, not findings. Step 2, S.6088 passed "
         "the Senate on December 20 by unanimous consent with no recorded vote, carrying the AI OVERWATCH, Chip Security, "
-        "and MATCH Acts, the BLADE Act, higher penalties, and remote access rules; the House vote on December 21 needs "
-        "two thirds. Step 3, chips and cloud access: licenses for covered chips to entities in or owned from countries "
+        "and MATCH Acts, the BLADE Act, higher penalties, and remote access rules; the House passed it on December 21 by "
+        "331 to 0. Step 3, chips and cloud access: licenses for covered chips to entities in or owned from countries "
         "of concern, denial for the top chips, at a total processing performance of 21,000 or more, and licensing of "
         "cloud access within 60 days; the parent company decides. Step 4, tools and penalties: MATCH covers immersion "
         "DUV lithography, etching, and packaging, licenses servicing, and gives Commerce 150 days; the civil penalty "
         "rises from 300,000 to 1.2 million dollars, with a 10-year limitations period, and allies are asked to match. "
         "Step 5, verifying chips and models: the Chip Security Act uses audits, attestations, and software checks and "
         "requires no kill switch, and the BLADE Act lists model extraction attackers and account networks. Step 6, next "
-        "steps: the same text must pass both chambers and be signed, China vows countermeasures if it is enacted, and "
-        "toolmakers such as ASML and Tokyo Electron are exposed; the status is as of December 21, 2026."),
+        "steps: both chambers have passed the same text and it awaits the President, who said on December 24 that he would "
+        "sign it, China vows countermeasures if it is enacted, and toolmakers such as ASML and Tokyo Electron are "
+        "exposed; the status is as of December 25, 2026."),
     "bk_export_controls": (
-        "Six numbered cards. Step 1, what passed: S.6088 passed the Senate on December 20, 2026, with a House vote on "
-        "December 21, covering chips, cloud access, chipmaking tools, model extraction, and penalties; it is not law "
-        "until both chambers pass the same text and it is signed. Step 2, models can vanish: on June 12, 2026 an export "
+        "Six numbered cards. Step 1, what passed: S.6088 passed the Senate on December 20 and the House on December 21, "
+        "2026, covering chips, cloud access, chipmaking tools, model extraction, and penalties; as of December 25 it "
+        "awaited the President's signature. Step 2, models can vanish: on June 12, 2026 an export "
         "control directive made Anthropic disable Fable 5 and Mythos 5 for all customers until the controls were "
         "lifted, so plan a fallback model. Step 3, cloud access is export: the bill gives BIS 60 days after enactment to "
         "license access to covered chips by persons in or owned from countries of concern, so know each customer's "
@@ -43,9 +44,9 @@ CARDS = {
         (BLUE, "document", "The trigger", ["Megaspeed and six affiliates", "on the Entity List (Nov 23);",
          "a diversion probe since 2024;", "Nvidia's CEO questioned at", "a Dec 3 Senate hearing",
          "*Allegations, not findings"]),
-        (BLUE, "checklist", "S.6088 in the Senate", ["Dec 20: unanimous consent,", "no recorded vote; carries",
-         "AI OVERWATCH, Chip Security,", "MATCH, BLADE, penalties,", "remote access rules",
-         "*House vote Dec 21 needs 2/3"]),
+        (BLUE, "checklist", "S.6088 in Congress", ["Senate Dec 20, by unanimous", "consent; House Dec 21, 331-0",
+         "Carries AI OVERWATCH, Chip", "Security, MATCH, BLADE,", "penalties, remote access rules",
+         "*Both passed the same text"]),
         (RED, "server", "Chips and cloud access", ["Licenses for covered chips to", "entities in or owned from",
          "countries of concern; deny top", "chips (TPP 21,000 or more);", "cloud access licensed in 60 days",
          "*The parent company decides"]),
@@ -55,13 +56,13 @@ CARDS = {
         (GREEN, "key", "Verify chips and models", ["Chip Security: audits,", "attestations, software checks;",
          "no kill switch required", "BLADE: list model extraction", "attackers and account networks",
          "*Security work, not only law"]),
-        (BLUE, "eye", "Watch the next steps", ["Same text must pass both", "chambers, then be signed",
+        (BLUE, "eye", "Watch the next steps", ["It awaits the President, who", "said Dec 24 he will sign",
          "China vows countermeasures", "if enacted; ASML and Tokyo", "Electron exposed",
-         "*Status as of Dec 21, 2026"]),
+         "*Status as of Dec 25, 2026"]),
     ],
     "bk_export_controls": [
-        (BLUE, "document", "What passed", ["S.6088 passed the Senate", "Dec 20; House vote Dec 21",
-         "Chips, cloud access, tools,", "model extraction, penalties", "", "*Not law until both pass"]),
+        (BLUE, "document", "What passed", ["S.6088 passed the Senate", "Dec 20 and the House Dec 21",
+         "Chips, cloud access, tools,", "model extraction, penalties", "", "*Unsigned as of Dec 25, 2026"]),
         (RED, "warning", "Models can vanish", ["June 12, 2026: an export", "control directive made",
          "Anthropic disable Fable 5 and", "Mythos 5 for all customers", "until the controls lifted",
          "*Plan a fallback model"]),
