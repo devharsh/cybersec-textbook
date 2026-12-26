@@ -1,0 +1,1682 @@
+[
+ {
+  "id": "CY17-010",
+  "chapter": 17,
+  "question": 10,
+  "subdomain": "3.4",
+  "stem": "What is the purpose of a hybrid key exchange, such as ECDHE combined with ML-KEM?",
+  "options": [
+   "Make each handshake faster than ECDHE alone",
+   "Protect a session even if one of the two is broken",
+   "Remove the need for certificates in a handshake",
+   "Make the keys smaller than those of ML-KEM alone"
+  ],
+  "answer": "B",
+  "explanation": "The session key depends on both exchanges, so an attacker has to break both. This covers a flaw in the new algorithm and a quantum computer that breaks the old one."
+ },
+ {
+  "id": "CY17-022",
+  "chapter": 17,
+  "question": 22,
+  "subdomain": "2.6",
+  "stem": "In a lies-in-the-loop attack on an AI coding agent, what does the attacker manipulate?",
+  "options": [
+   "The weights of the model that writes the code",
+   "The dialog in which a person approves an action",
+   "The certificate of the server that offers the tools",
+   "The limit on how often the agent can ask a person"
+  ],
+  "answer": "B",
+  "explanation": "The person sees a harmless description and agrees, while the real command does something else. The dialog has to show the exact action and must not be built from text that an outsider can influence."
+ },
+ {
+  "id": "CY17-025",
+  "chapter": 17,
+  "question": 25,
+  "subdomain": "1.5",
+  "stem": "An attacker sends thousands of queries to a bank's fraud-scoring API, trains a local copy on the answers, and uses the copy to find the smallest change that gets fraudulent transactions approved. Which attack chain is this?",
+  "options": [
+   "Model inversion followed by membership inference",
+   "Model extraction followed by evasion",
+   "Data poisoning followed by a backdoor",
+   "Prompt injection followed by data exfiltration"
+  ],
+  "answer": "B",
+  "explanation": "The answers of the API build a local copy, which is the extraction. The attacker then searches the copy for small changes that fool it, and these often fool the real model too, which is the evasion."
+ },
+ {
+  "id": "CY17-026",
+  "chapter": 17,
+  "question": 26,
+  "subdomain": "3.6",
+  "stem": "According to the 2025 edition of NIST AI 100-2, which measure gives no guarantee against model extraction?",
+  "options": [
+   "Limiting the number of queries per user",
+   "Detecting suspicious query patterns",
+   "Training with differential privacy",
+   "Creating architectures that resist side-channel attacks"
+  ],
+  "answer": "C",
+  "explanation": "Differential privacy protects single training records and not the function that the model computes. The other three measures make copying harder or easier to notice."
+ },
+ {
+  "id": "CY17-028",
+  "chapter": 17,
+  "question": 28,
+  "subdomain": "6.1",
+  "stem": "Which of the following is a ranked awareness list rather than a threat modeling method?",
+  "options": [
+   "STRIDE",
+   "PASTA",
+   "LINDDUN",
+   "OWASP Top 10"
+  ],
+  "answer": "D",
+  "explanation": "A list says which problems are common, and a method says how to find the problems of one particular system. The other three are methods with steps of their own."
+ },
+ {
+  "id": "CY17-031",
+  "chapter": 17,
+  "question": 31,
+  "subdomain": "4.4",
+  "stem": "An application uses structured outputs with a strict JSON schema. Why is that alone not enough to stop exfiltration?",
+  "options": [
+   "A text field in the schema can still carry the secret",
+   "A strict schema makes the model return broken JSON",
+   "A strict schema cannot be combined with a guardrail",
+   "A text field in the schema is never shown to the user"
+  ],
+  "answer": "A",
+  "explanation": "The schema checks the form of the answer and not what the text says. The content needs its own check, and the way out needs a limit."
+ },
+ {
+  "id": "CY17-037",
+  "chapter": 17,
+  "question": 37,
+  "subdomain": "1.3",
+  "stem": "Why is PR-AUC more informative than ROC-AUC when attacks are rare?",
+  "options": [
+   "ROC-AUC cannot be computed when one class is rare",
+   "ROC-AUC can look high while most of the alerts are false",
+   "PR-AUC is always the higher of the two for rare classes",
+   "PR-AUC needs no labels, so it works on live traffic"
+  ],
+  "answer": "B",
+  "explanation": "The ROC curve uses the false positive rate, which stays small when there are very many normal cases. Precision counts the false alarms among the alerts, and that is what analysts feel."
+ },
+ {
+  "id": "CY17-038",
+  "chapter": 17,
+  "question": 38,
+  "subdomain": "1.3",
+  "stem": "A missed fraud costs 500 US dollars and a review costs 5. A model gives calibrated probabilities. From about which fraud probability should a transaction be reviewed to keep the total cost lowest?",
+  "options": [
+   "0.50",
+   "0.99",
+   "0.10",
+   "0.01"
+  ],
+  "answer": "D",
+  "explanation": "A review pays off when the probability times 500 is at least 5, which gives 0.01. A threshold of 0.50 would miss many cases that are cheap to check."
+ },
+ {
+  "id": "CY17-040",
+  "chapter": 17,
+  "question": 40,
+  "subdomain": "1.1",
+  "stem": "A team must show auditors exactly why each access request was denied. Which component should make the final decision?",
+  "options": [
+   "A neural network that was trained on past decisions",
+   "A rule engine that records the rule and facts it used",
+   "A language model that is asked to explain its answer",
+   "A clustering model that finds requests of a similar kind"
+  ],
+  "answer": "B",
+  "explanation": "A rule engine reaches the same decision for the same facts and can show the rule. An explanation written by a language model may sound right without being the real reason."
+ },
+ {
+  "id": "CY17-041",
+  "chapter": 17,
+  "question": 41,
+  "subdomain": "3.3",
+  "stem": "A phishing check compares each message with a knowledge graph of brands and their domains. An attacker adds a false entry saying that a brand owns a look-alike domain, and the check starts allowing it. What is the main lesson?",
+  "options": [
+   "A knowledge graph cannot be used for security decisions",
+   "A similarity score is safer than a graph for this purpose",
+   "A knowledge graph needs access control and change review",
+   "A language model should check each entry before it is used"
+  ],
+  "answer": "C",
+  "explanation": "The check trusts the graph without question, so whoever can write to it can change every decision. Changes need approval, a record, and a way back."
+ },
+ {
+  "id": "CY17-042",
+  "chapter": 17,
+  "question": 42,
+  "subdomain": "1.1",
+  "stem": "A language model proposes the next step of a geometry proof, and a rule engine checks whether the step is correct. Which approach is this?",
+  "options": [
+   "Purely symbolic AI, which searches with fixed rules",
+   "Purely neural AI, which learns from examples alone",
+   "Neuro-symbolic AI, which joins a model and a rule engine",
+   "Semantic AI, which stores its facts in an ontology"
+  ],
+  "answer": "C",
+  "explanation": "The model gives ideas, and the rule engine makes sure that they are correct. Joining a neural part with a symbolic part in this way is called neuro-symbolic AI."
+ },
+ {
+  "id": "CY17-048",
+  "chapter": 17,
+  "question": 48,
+  "subdomain": "2.1",
+  "stem": "A retailer plans to infer shoppers' emotions from in-store cameras to adjust prices. A second plan would read employees' emotions on video calls to rate their engagement. Under the EU AI Act, which statement is correct?",
+  "options": [
+   "Both are prohibited, because each one reads emotions",
+   "Only the plan for employees is prohibited by Article 5",
+   "Only the plan for shoppers is prohibited by Article 5",
+   "Neither is prohibited, as long as each person consents"
+  ],
+  "answer": "B",
+  "explanation": "The ban covers emotion recognition at work and in schools, except for medical or safety reasons. The plan for shoppers is not banned by that rule, but it falls under strict duties for high-risk systems and transparency."
+ },
+ {
+  "id": "CY17-053",
+  "chapter": 17,
+  "question": 53,
+  "subdomain": "3.2",
+  "stem": "An analyst runs three differentially private queries about the same patients, each with a privacy budget of 0.5. Under sequential composition, what is the total privacy loss?",
+  "options": [
+   "0.5",
+   "1.5",
+   "0.125",
+   "1.0"
+  ],
+  "answer": "B",
+  "explanation": "Privacy losses add up when the same people appear in each query, so 3 × 0.5 = 1.5. Queries on separate groups of people would not add up."
+ },
+ {
+  "id": "CY17-080",
+  "chapter": 17,
+  "question": 80,
+  "subdomain": "6.4",
+  "stem": "An internal API for a self-hosted open model lets callers set temperature, top-k, and top-p freely. What does jailbreak research show about this design?",
+  "options": [
+   "It affects the cost of each answer, but not its content",
+   "Changing the settings alone can get past safety training",
+   "It affects the length of each answer, but not its safety",
+   "Fixing the settings makes a model easier to jailbreak"
+  ],
+  "answer": "B",
+  "explanation": "Safety training is usually tested with one group of settings. With others, the model picks less likely words and may leave the safe path, so an API should limit the settings and test within those limits."
+ },
+ {
+  "id": "CY17-082",
+  "chapter": 17,
+  "question": 82,
+  "subdomain": "1.3",
+  "stem": "A triage model keeps assigning the same wrong label to an alert type, and an engineer proposes lowering the temperature further. What is the best response?",
+  "options": [
+   "It makes the likely answer steadier, but not more correct",
+   "It makes the model more creative, so the errors will vary",
+   "It removes labeling errors, but it takes many more tokens",
+   "It has no effect at all on a model that assigns labels"
+  ],
+  "answer": "A",
+  "explanation": "At a low temperature, the model takes its most likely answer nearly every time, even when that answer is wrong. Better context, examples, or a check of the output can change the answer itself."
+ },
+ {
+  "id": "CY17-090",
+  "chapter": 17,
+  "question": 90,
+  "subdomain": "6.3",
+  "stem": "How does a verifier decide which artifact an in-toto attestation describes?",
+  "options": [
+   "By the name of the file in the subject",
+   "By the hash of the artifact in the subject",
+   "By the type of the predicate it contains",
+   "By the ID of the key that signed it"
+  ],
+  "answer": "B",
+  "explanation": "A name can be given to any file, but a hash fits only one. If the hash of the file in hand is not in the statement, the statement is about something else."
+ },
+ {
+  "id": "CY17-092",
+  "chapter": 17,
+  "question": 92,
+  "subdomain": "6.3",
+  "stem": "Before admitting an artifact, what does a SLSA verifier compare its provenance with?",
+  "options": [
+   "A fresh rebuild of the artifact from the same source",
+   "Its trusted builders and the expected source and parameters",
+   "The artifact's download count and the maintainer's reputation",
+   "Only the file name and the version number of the artifact"
+  ],
+  "answer": "B",
+  "explanation": "The signature is only the first check. The record must also name a builder that you trust and the source that you expected, or an attacker's own build would pass."
+ },
+ {
+  "id": "CY17-093",
+  "chapter": 17,
+  "question": 93,
+  "subdomain": "6.3",
+  "stem": "In 2026, malicious packages of a popular open-source project carried cryptographically valid provenance. What does this show?",
+  "options": [
+   "The authority that issued the certificates had been broken into",
+   "Provenance gives no protection, so projects should stop using it",
+   "A signed record can be true and still describe a hijacked build",
+   "The registry had stopped checking signatures on new packages"
+  ],
+  "answer": "C",
+  "explanation": "The record told the truth about where and how the package was built, but the build itself was under foreign control. Provenance answers how something was made and not whether it is good."
+ },
+ {
+  "id": "CY17-111",
+  "chapter": 17,
+  "question": 111,
+  "subdomain": "4.7",
+  "stem": "An identity security posture management (ISPM) scan reports two identities. A dormant, orphaned service account has three findings but cannot reach any sensitive system. An AI support agent has one finding, an unused export permission, but its access to support cases leads to API keys stored there that unlock the customer database. What should the team do first?",
+  "options": [
+   "Fix the service account first, because it has the most findings",
+   "Wait for an identity threat detection and response (ITDR) alert, because ISPM findings matter only once an attack begins",
+   "Break the AI agent's path first, by removing the stored keys and the unused permission, because it leads to a crown jewel",
+   "Let the tool delete every flagged identity automatically, because posture fixes are always safe"
+  ],
+  "answer": "C",
+  "explanation": "What counts is where a path leads and not how many findings it has. The keys in the support cases lead to the customer data, and removing them breaks the path at once."
+ },
+ {
+  "id": "CY17-117",
+  "chapter": 17,
+  "question": 117,
+  "subdomain": "3.7",
+  "stem": "A team scans pickle-based model files with a rule that blocks any file importing os.system. A file that imports posix.system passes. Which change fixes the underlying weakness?",
+  "options": [
+   "Add posix.system to the list, and update the list each month",
+   "Scan only the files whose names end in .pkl or in .pickle",
+   "Allow only the few functions that a model file really needs",
+   "Trust a file as soon as it has more than ten thousand downloads"
+  ],
+  "answer": "C",
+  "explanation": "A blocklist always misses another way to the same function. A list of allowed functions refuses everything unknown, and formats such as safetensors avoid the problem."
+ },
+ {
+  "id": "CY17-132",
+  "chapter": 17,
+  "question": 132,
+  "subdomain": "6.3",
+  "stem": "Which part of a CycloneDX document lets a responder find every model trained on a dataset that was later found to be poisoned?",
+  "options": [
+   "A library component that has a package URL",
+   "The time at which the document was created",
+   "The serial number of the document itself",
+   "A model component that lists its datasets"
+  ],
+  "answer": "D",
+  "explanation": "The document links each model to the data that trained it. A search for the poisoned dataset then lists every model that has to be checked."
+ },
+ {
+  "id": "CY17-136",
+  "chapter": 17,
+  "question": 136,
+  "subdomain": "2.2",
+  "stem": "An analyst shuffles one feature's column across the labeled test set of a phishing detector and records how much accuracy drops. What does this measure?",
+  "options": [
+   "Why one alert in the set was raised",
+   "How much the model relies on that feature",
+   "Whether the feature causes phishing in the world",
+   "The smallest change that would flip one prediction"
+  ],
+  "answer": "B",
+  "explanation": "Shuffling breaks the link between the feature and the answer, so a large drop shows that the model needs it. It describes the model and says nothing about cause and effect in the real world."
+ },
+ {
+  "id": "CY17-138",
+  "chapter": 17,
+  "question": 138,
+  "subdomain": "2.2",
+  "stem": "One feature of a phishing detector is set on 3 percent of URLs. Its mean absolute SHAP value is about the same as that of the other features, but its largest absolute SHAP value is 0.75. What should the report conclude?",
+  "options": [
+   "It is rare but decisive, so report the largest value as well as the mean",
+   "It is unimportant, so it can be left out of the next version of the model",
+   "It is the most important feature, because one value of 0.75 is the largest",
+   "It is too rare for this method, so report how often it occurs and no more"
+  ],
+  "answer": "A",
+  "explanation": "A mean over all URLs hides a feature that is usually absent. When it is present, it decides the result, so an analyst needs to know both numbers."
+ },
+ {
+  "id": "CY17-139",
+  "chapter": 17,
+  "question": 139,
+  "subdomain": "3.6",
+  "stem": "A phishing detector returns a counterfactual explanation to anyone who submits a URL. Which risk does this create?",
+  "options": [
+   "None, because an explanation shows only what the user has sent",
+   "Slower answers, because each explanation needs many model calls",
+   "Attackers learn what to change, and can even rebuild the model",
+   "Legal claims, because an explanation counts as a binding decision"
+  ],
+  "answer": "C",
+  "explanation": "The explanation says which change would turn a phishing result into a safe one, and an attacker can follow it. Give such details only to trusted users."
+ },
+ {
+  "id": "CY17-140",
+  "chapter": 17,
+  "question": 140,
+  "subdomain": "2.2",
+  "stem": "Researchers built a biased classifier that two popular explainers, LIME and SHAP, reported as fair. What did the classifier exploit?",
+  "options": [
+   "A bug in the library that computes the SHAP values",
+   "The odd inputs that both of the explainers generate",
+   "The small number of features that a person can read",
+   "The random seed that both of the explainers share"
+  ],
+  "answer": "B",
+  "explanation": "The explainers ask about artificial inputs that differ from real data. The classifier recognized them and behaved fairly there, while it stayed biased on real people."
+ },
+ {
+  "id": "CY17-142",
+  "chapter": 17,
+  "question": 142,
+  "subdomain": "1.4",
+  "stem": "A group in a 3-anonymous release of medical records lists flu, flu, and asthma. An attacker knows that the target is in this group and has never had asthma. What does the attacker learn?",
+  "options": [
+   "Nothing, because the group is 2-diverse",
+   "That the target had flu",
+   "Only that the target is in the table",
+   "That the target had asthma"
+  ],
+  "answer": "B",
+  "explanation": "The attacker crosses out asthma, and only flu remains. A small fact about a person can break a group that has only two different values."
+ },
+ {
+  "id": "CY17-143",
+  "chapter": 17,
+  "question": 143,
+  "subdomain": "1.4",
+  "stem": "Two hospitals each publish a 3-diverse release. A patient's group in the first lists diabetes, flu, and heart disease; in the second, asthma, heart disease, and migraine. If the patient was treated for the same condition at both, what can an attacker conclude?",
+  "options": [
+   "Nothing, because each release is 3-diverse",
+   "The patient has diabetes",
+   "The patient has heart disease",
+   "Only that the patient visited both hospitals"
+  ],
+  "answer": "C",
+  "explanation": "Only heart disease appears in both groups. Each release was safe alone, and the two together are not, which is called a composition attack."
+ },
+ {
+  "id": "CY17-144",
+  "chapter": 17,
+  "question": 144,
+  "subdomain": "3.2",
+  "stem": "Which three criteria do the EDPB's 2026 guidelines on anonymization use to decide whether a dataset can be presumed anonymous?",
+  "options": [
+   "No isolation, no linkage, and no inference",
+   "No names, no addresses, and no birth dates",
+   "Minimum values for k, l, and t in each group",
+   "Encryption, limited retention, and access control"
+  ],
+  "answer": "A",
+  "explanation": "A person must not be singled out, records about the same person must not be linked, and nothing new may be learned about someone. The other choices are measures or properties of data and not these three tests."
+ },
+ {
+  "id": "CY17-145",
+  "chapter": 17,
+  "question": 145,
+  "subdomain": "3.2",
+  "stem": "Why does differential privacy resist the composition and background knowledge attacks that defeat k-anonymity?",
+  "options": [
+   "It removes each quasi-identifier, so nothing is left to combine",
+   "It encrypts each group, so two releases cannot be compared",
+   "It needs a larger k, so each group hides more people than before",
+   "It limits what one record can change, whatever the attacker knows"
+  ],
+  "answer": "D",
+  "explanation": "The promise compares the result with and without one record, so outside knowledge does not weaken it. Several releases use up a budget that can be added, while k-anonymity makes no statement about them."
+ },
+ {
+  "id": "CY17-149",
+  "chapter": 17,
+  "question": 149,
+  "subdomain": "1.2",
+  "stem": "Users of a RAG assistant search for an exact error code that the embedding model treats as noise, and the right document does not come back. Which change is most likely to fix this?",
+  "options": [
+   "Search a larger part of the vector index for each query",
+   "Use an embedding model with more dimensions",
+   "Remove the filter on the documents' metadata",
+   "Add keyword search, and combine the two rankings"
+  ],
+  "answer": "D",
+  "explanation": "A code has no meaning that an embedding could capture, but a keyword search finds it exactly. Fusing the two rankings keeps the strength of each."
+ },
+ {
+  "id": "CY17-153",
+  "chapter": 17,
+  "question": 153,
+  "subdomain": "3.7",
+  "stem": "Researchers removed nearly all refusals from an open-weight chat model with 70 billion parameters, for under 200 US dollars on one GPU. What did they need?",
+  "options": [
+   "Access to the data that the developer had used for training",
+   "A jailbreak prompt that works on a hosted chat service",
+   "A data center with thousands of GPUs for a month",
+   "The weights of the model and LoRA fine-tuning"
+  ],
+  "answer": "D",
+  "explanation": "Anyone who has the weights can continue the training, and LoRA makes this cheap. Safety training is therefore no lasting protection once a model is published."
+ },
+ {
+  "id": "CY17-154",
+  "chapter": 17,
+  "question": 154,
+  "subdomain": "6.6",
+  "stem": "A team runs an open-weight model in float16 on its own GPUs instead of the published float32 checkpoint. Does this protect it from adversarial examples crafted on the published weights?",
+  "options": [
+   "Yes, because lower precision adds noise that hides the gradients",
+   "No, because the rounded weights compute nearly the same function",
+   "Yes, because other hardware moves the boundary between the classes",
+   "No, because lower precision removes the model's safety training"
+  ],
+  "answer": "B",
+  "explanation": "Rounding changes each weight by a tiny amount, so the answers and the weak points remain. A format for numbers is not a defense."
+ },
+ {
+  "id": "CY17-155",
+  "chapter": 17,
+  "question": 155,
+  "subdomain": "6.4",
+  "stem": "Before a developer releases the weights of a model, how can it best estimate the worst case for misuse?",
+  "options": [
+   "Assume that attackers will use only the model as released",
+   "Rely on the terms of use that come with the license",
+   "Fine-tune the model to be harmful, and test the result",
+   "Ask outside users to report any misuse in the first week"
+  ],
+  "answer": "C",
+  "explanation": "With open weights, an attacker can continue the training, so the developer tries this first and measures the danger. Testing only the released version gives a picture that is too friendly."
+ },
+ {
+  "id": "CY17-161",
+  "chapter": 17,
+  "question": 161,
+  "subdomain": "1.1",
+  "stem": "Which statement about machine learning and large language models is correct?",
+  "options": [
+   "Every LLM is a machine learning model, but not the other way round",
+   "An LLM follows rules that were written by people and does not learn",
+   "A machine learning model is larger than an LLM trained on that data",
+   "An LLM has to be trained again from the start for each new task"
+  ],
+  "answer": "A",
+  "explanation": "Machine learning is the wide field, and language models are one kind within it. A small spam filter also learns from examples, but it writes no text."
+ },
+ {
+  "id": "CY17-162",
+  "chapter": 17,
+  "question": 162,
+  "subdomain": "1.7",
+  "stem": "An analyst trains a model to rebuild normal network flows and flags the flows it rebuilds poorly. Which family is this, and what should a review check?",
+  "options": [
+   "A GAN; check whether it can be used to make deepfakes",
+   "A mixture of experts; check whether a batch is shared",
+   "A transformer; check whether injected prompts reach it",
+   "An autoencoder; check whether attacks can look normal to it"
+  ],
+  "answer": "D",
+  "explanation": "The model learns to copy normal traffic, so unusual traffic gives a large error. An attacker who shapes the traffic to look normal, or who was active during training, gets a small error."
+ },
+ {
+  "id": "CY17-185",
+  "chapter": 17,
+  "question": 185,
+  "subdomain": "2.6",
+  "stem": "Reviewers check a random 5 percent of the actions that an AI agent has already completed. On average, how many wrong actions take effect before the review sees one?",
+  "options": [
+   "20, whatever the agent's error rate",
+   "5",
+   "It depends only on the error rate",
+   "1"
+  ],
+  "answer": "A",
+  "explanation": "A sample of 5 percent sees one in 20 on average, so about 20 mistakes happen for each one that is seen. A lower error rate only makes the wait longer."
+ },
+ {
+  "id": "CY17-186",
+  "chapter": 17,
+  "question": 186,
+  "subdomain": "2.6",
+  "stem": "What do the EU's 2019 Ethics Guidelines for Trustworthy AI call oversight through policies, limits, and the power to withdraw a system?",
+  "options": [
+   "Human-on-the-loop",
+   "Shadow mode",
+   "Human-in-command",
+   "Human out of the loop"
+  ],
+  "answer": "C",
+  "explanation": "People decide about the whole system: its purpose, its limits, and its end. In the loop and on the loop are about single decisions."
+ },
+ {
+  "id": "CY17-187",
+  "chapter": 17,
+  "question": 187,
+  "subdomain": "3.6",
+  "stem": "Why is a confidential virtual machine alone not enough to protect model weights during GPU inference?",
+  "options": [
+   "It leaves the memory of the virtual machine unencrypted",
+   "It cannot be used in a data center that also has GPUs",
+   "It adds nothing, because TLS protects weights in use",
+   "It does not protect the GPU, which has its own memory"
+  ],
+  "answer": "D",
+  "explanation": "The protection ends at the edge of the virtual machine, and the weights go to another device. The GPU needs its own protected mode, and the path between the two must be encrypted."
+ },
+ {
+  "id": "CY17-189",
+  "chapter": 17,
+  "question": 189,
+  "subdomain": "4.2",
+  "stem": "In 2025, researchers attacked trusted execution environments with a device placed on a server's memory bus. What did they show about attestation?",
+  "options": [
+   "The keys that sign the reports can be extracted",
+   "A report is never signed, so any host can write one of its own",
+   "A GPU cannot take part, so its state is missing from each report",
+   "A remote program can read the memory of a protected machine"
+  ],
+  "answer": "A",
+  "explanation": "With the stolen keys, a false report carries a real signature and passes the check. The attack needs physical access, so the place where the server stands still matters."
+ },
+ {
+  "id": "CY17-194",
+  "chapter": 17,
+  "question": 194,
+  "subdomain": "3.3",
+  "stem": "Which practice can still catch a clean-label poison in text data?",
+  "options": [
+   "Comparing each label with the label from an expert",
+   "Looking for rare strings that repeat across documents",
+   "Measuring how often two annotators agree on a label",
+   "Adding more clean data, so that the poison is diluted"
+  ],
+  "answer": "B",
+  "explanation": "The labels are right and accuracy is normal, so only the content can show the trick. The same odd string in unrelated documents is a trace of it."
+ },
+ {
+  "id": "CY17-197",
+  "chapter": 17,
+  "question": 197,
+  "subdomain": "5.3",
+  "stem": "Attackers with stolen cloud credentials first send a hosted model a request with an invalid token limit. Why?",
+  "options": [
+   "The error shows that the key can reach the model",
+   "The error makes the service crash for other customers",
+   "The request is free, and the answer is still complete",
+   "The request turns off the log for the next few calls"
+  ],
+  "answer": "A",
+  "explanation": "The invalid request costs nothing, and its error shows that the key may use the model. An access-denied error would have shown the opposite."
+ },
+ {
+  "id": "CY17-201",
+  "chapter": 17,
+  "question": 201,
+  "subdomain": "2.1",
+  "stem": "A retailer puts its own logo on a customer service chatbot that is not a high-risk system. What does Article 25 of the EU AI Act change?",
+  "options": [
+   "The retailer becomes the provider of a high-risk system",
+   "The chatbot becomes high-risk, because it carries a new name",
+   "Nothing, because this part of Article 25 is about high-risk systems",
+   "The vendor is freed from each of its duties under the Act"
+  ],
+  "answer": "C",
+  "explanation": "Putting a name on a system makes a company the provider only when the system is high-risk. Users must still be told that they are talking to a machine."
+ },
+ {
+  "id": "CY17-206",
+  "chapter": 17,
+  "question": 206,
+  "subdomain": "4.4",
+  "stem": "A filter blocks a prompt when the cosine similarity between its embedding and a known jailbreak exceeds 0.8. An attacker sends input that the encoder maps to the zero vector. What happens, and what is the fix?",
+  "options": [
+   "The score is 0, so the filter is right to allow the prompt",
+   "The score is undefined, so the filter allows it; block such scores",
+   "The score is 1, so the filter blocks a prompt that is harmless",
+   "The score is negative, so the filter needs a second threshold"
+  ],
+  "answer": "B",
+  "explanation": "A comparison with an undefined value is always false, so the check never fires. A safe filter blocks whatever it cannot measure."
+ },
+ {
+  "id": "CY17-209",
+  "chapter": 17,
+  "question": 209,
+  "subdomain": "2.5",
+  "stem": "A vendor's security page says it is ISO/IEC 23894 certified and SOC 2 certified. What is the best response?",
+  "options": [
+   "Accept both claims, because both documents are published standards",
+   "Ask for the numbers of both certificates, and check them online",
+   "Ask for the SOC 2 report, and say that ISO/IEC 23894 has no certificate",
+   "Reject the vendor, because a SOC 2 report cannot cover an AI service"
+  ],
+  "answer": "C",
+  "explanation": "SOC 2 ends with an auditor's report, and ISO/IEC 23894 is a guide that nobody can be certified to. The wrong wording is a reason to ask and no proof of bad intent."
+ },
+ {
+  "id": "CY17-210",
+  "chapter": 17,
+  "question": 210,
+  "subdomain": "2.4",
+  "stem": "In 2026 an organization without ISO/IEC 27001 certification wants a certificate for its privacy management. Which statement is correct?",
+  "options": [
+   "It must first certify a system for information security management",
+   "It can be certified to ISO/IEC 27701:2025, which now stands alone",
+   "It can get an ISO/IEC 27701 certificate only from a CPA firm",
+   "It must use a SOC 2 report, because privacy has no ISO standard"
+  ],
+  "answer": "B",
+  "explanation": "Until 2025, the standard was an extension of ISO/IEC 27001 and could not stand alone. The new edition changed this."
+ },
+ {
+  "id": "CY17-217",
+  "chapter": 17,
+  "question": 217,
+  "subdomain": "5.7",
+  "stem": "During a chaos experiment, a tool behind an AI agent times out on half of its calls, yet the service's 5xx error rate stays at zero. What is the most likely explanation, and what should the stop condition watch?",
+  "options": [
+   "The fault had no effect, so watch the rate of 5xx errors for longer",
+   "The model answered without the tool, so watch how many tasks succeed",
+   "The retries hid each of the failures, so watch the load on the CPU",
+   "The time-outs do not matter to an agent, so no stop condition is needed"
+  ],
+  "answer": "B",
+  "explanation": "The service returned an answer each time, so the technical numbers look healthy. The answers were wrong, and only a measure of the result shows it."
+ },
+ {
+  "id": "CY17-218",
+  "chapter": 17,
+  "question": 218,
+  "subdomain": "5.7",
+  "stem": "Which plan follows the principles of chaos engineering for an AI service?",
+  "options": [
+   "Stop the model for all users at once, and decide later what to measure",
+   "Run the experiment once before the launch, and store the results",
+   "Predict what will stay steady, inject a fault into a small group, and compare",
+   "Discuss the possible failures around a table, and write down what was said"
+  ],
+  "answer": "C",
+  "explanation": "An experiment needs a prediction and a comparison, or nobody can say what the fault changed. A small group and a stop rule keep the damage small."
+ },
+ {
+  "id": "CY17-220",
+  "chapter": 17,
+  "question": 220,
+  "subdomain": "3.6",
+  "stem": "To resist model extraction and model inversion, an API rounds its confidence scores to steps of 0.05. Which statement is most accurate?",
+  "options": [
+   "It stops both attacks, because the exact scores are gone",
+   "It has no effect, because an attacker needs only the label",
+   "It slows inversion most, but an attacker can still adapt",
+   "It slows extraction most, but it makes inversion easier"
+  ],
+  "answer": "C",
+  "explanation": "Rounding hides small steps, which inversion needs, but an attacker can take larger ones. A copy of the model can be trained even from rounded scores."
+ },
+ {
+  "id": "CY17-221",
+  "chapter": 17,
+  "question": 221,
+  "subdomain": "5.2",
+  "stem": "A fraud model serves the US, with 70 percent of the traffic, and the EU, with 30 percent. Over six months the population stability index of the pooled inputs rises from 0.00 to 0.19, and pooled recall falls from 50 to 42 percent. What should the team check first?",
+  "options": [
+   "Nothing, because the pooled index is still below 0.25",
+   "Each region against its own baseline from the launch",
+   "The inputs of the EU against the baseline of the US",
+   "The recall after the launch data is used once more"
+  ],
+  "answer": "B",
+  "explanation": "The pooled number is a mixture, so a strong change in one region looks like a weak change in all. The cause and the remedy may concern only that region."
+ },
+ {
+  "id": "CY17-222",
+  "chapter": 17,
+  "question": 222,
+  "subdomain": "1.3",
+  "stem": "A fraud model serves two regions. On launch day, the EU's inputs already differ from the US inputs, with a population stability index of 0.26. Which statement is most accurate?",
+  "options": [
+   "The EU has drifted, so the model has to be trained again",
+   "The two regions should be pooled, so that the gap averages out",
+   "The two populations differ, so the EU needs its own baseline",
+   "The index has no meaning when two regions use other currencies"
+  ],
+  "answer": "C",
+  "explanation": "Drift is a change over time, and this difference was there from the first day. The EU needs its own starting point and its own test of quality."
+ },
+ {
+  "id": "CY17-223",
+  "chapter": 17,
+  "question": 223,
+  "subdomain": "6.5",
+  "stem": "A red team runs a jailbreak 100 times against a model and it never succeeds. Which report is best?",
+  "options": [
+   "The model is immune to this jailbreak, so the case can be closed",
+   "The rate is probably below about 3 percent at these settings",
+   "The jailbreak was a false alarm, so it can be taken out of the suite",
+   "The rate is exactly 0 percent, with a confidence of 95 percent"
+  ],
+  "answer": "B",
+  "explanation": "With 0 successes in 100 trials, the rule of three gives an upper limit of about 3 percent. The result holds for this version and these settings only."
+ },
+ {
+  "id": "CY17-224",
+  "chapter": 17,
+  "question": 224,
+  "subdomain": "6.4",
+  "stem": "An attack succeeds on 2 percent of independent attempts, and an attacker can make 100 automated attempts. About how likely is at least one success?",
+  "options": [
+   "2 percent",
+   "20 percent",
+   "87 percent",
+   "100 percent"
+  ],
+  "answer": "C",
+  "explanation": "The chance that all 100 attempts fail is 0.98^100, or about 0.13. An attack that rarely works is therefore still dangerous when it can be repeated at no cost."
+ },
+ {
+  "id": "CY17-243",
+  "chapter": 17,
+  "question": 243,
+  "subdomain": "2.2",
+  "stem": "A partial dependence plot shows almost no average effect for a feature. What should a reviewer check before concluding the feature does not matter?",
+  "options": [
+   "The curves for single rows, because groups can move in opposite ways",
+   "The random seed, because a second run can give a different plot",
+   "The baseline, because an average of zero can hide the scale",
+   "The training set, because the test set can be too small for a plot"
+  ],
+  "answer": "A",
+  "explanation": "An average can be flat because half of the rows go up and the other half go down. Curves for single rows show such opposite effects."
+ },
+ {
+  "id": "CY17-245",
+  "chapter": 17,
+  "question": 245,
+  "subdomain": "5.2",
+  "stem": "A RAG application calls its vector store with one service role. After a suspected leak, which record can show which documents a specific employee received?",
+  "options": [
+   "The log of the calls to the vector store's API",
+   "The log of the prompts and the model's answers",
+   "An event from the application that names the user",
+   "The text of the answer that the employee received"
+  ],
+  "answer": "C",
+  "explanation": "The database sees only the shared role, so its log cannot tell the employees apart. Only the application knows who asked, so it has to write that down together with the documents."
+ },
+ {
+  "id": "CY17-247",
+  "chapter": 17,
+  "question": 247,
+  "subdomain": "5.2",
+  "stem": "In the log of a RAG assistant, one user's searches return zero results on every request for a week, with no errors. What should be checked first?",
+  "options": [
+   "Whether someone has injected a prompt into the index",
+   "Whether the user's name matches the access lists",
+   "Whether the embedding model has drifted in that week",
+   "Whether someone has inverted the user's embeddings"
+  ],
+  "answer": "B",
+  "explanation": "A filter with a wrong or changed name silently removes everything, and that is not an error for the system. Watching for users who always get zero results finds such cases."
+ },
+ {
+  "id": "CY17-248",
+  "chapter": 17,
+  "question": 248,
+  "subdomain": "5.3",
+  "stem": "The log of a RAG assistant shows that a passage from an external email and a finance-only passage went to the model in one prompt, for a user who may read both. What does the pattern indicate?",
+  "options": [
+   "A filter on access that did not work for this user",
+   "A chance for outside text to pull out finance data",
+   "A drift in the share of the documents per label",
+   "A cache that has returned an answer for another user"
+  ],
+  "answer": "B",
+  "explanation": "Text from outside can contain an instruction, and the finance text next to it is what the instruction could steal. Each access was allowed, so only the combination is a warning."
+ },
+ {
+  "id": "CY17-250",
+  "chapter": 17,
+  "question": 250,
+  "subdomain": "6.2",
+  "stem": "An author gets a code owner's approval for a prompt change, then pushes a new commit that gives a tool more rights, and merges. Which branch protection setting would have stopped this?",
+  "options": [
+   "Require status checks to pass",
+   "Require a CODEOWNERS file in the docs/ directory",
+   "Dismiss stale approvals when new commits are pushed",
+   "Require signed commits"
+  ],
+  "answer": "C",
+  "explanation": "The approval belonged to the older version, and the new commit was never reviewed. This setting makes the approval end as soon as the code changes."
+ },
+ {
+  "id": "CY17-255",
+  "chapter": 17,
+  "question": 255,
+  "subdomain": "3.3",
+  "stem": "A vendor sells 30,000 text examples from crowd workers and labels all of them as human-written. What does research on crowd work suggest?",
+  "options": [
+   "The labels can be trusted, because the workers are paid for them",
+   "The problem is limited to images, so text is not affected",
+   "About 1 percent of the text may be written by a model",
+   "A large share may be written by a model, so measure it"
+  ],
+  "answer": "D",
+  "explanation": "A 2023 study estimated that a third to almost half of the crowd workers used a language model for a writing task. The label says what was ordered and not what was delivered, so a sample should be tested."
+ },
+ {
+  "id": "CY17-259",
+  "chapter": 17,
+  "question": 259,
+  "subdomain": "2.5",
+  "stem": "Which three questions should a buyer ask a model provider about abuse monitoring?",
+  "options": [
+   "How long prompts are kept, who reviews them, and who is exempt",
+   "How many parameters the model has, and what a token costs",
+   "Which processors the provider uses, and in which building",
+   "What uptime the provider promises, and when support is open"
+  ],
+  "answer": "A",
+  "explanation": "Time, people, and exceptions decide how large the exposure is. Speed and price matter for the choice of a model but not for this risk."
+ },
+ {
+  "id": "CY17-262",
+  "chapter": 17,
+  "question": 262,
+  "subdomain": "4.7",
+  "stem": "Why can a pair of risky permissions be invisible to a reviewer who reads an identity's direct grants?",
+  "options": [
+   "The reviewer sees only the names of roles and not their contents",
+   "The two halves exist only while a program is running in production",
+   "One half can come through a role that the identity may assume",
+   "One half is written in a policy language that few people can read"
+  ],
+  "answer": "C",
+  "explanation": "The review shows what was given directly, but a role or a stored token can add more. A good tool follows these paths and shows what an identity can finally do."
+ },
+ {
+  "id": "CY17-274",
+  "chapter": 17,
+  "question": 274,
+  "subdomain": "3.3",
+  "stem": "A cross-validated label check flagged most label errors in a dataset but none of its poisoned rows, which all carried the same trigger. Why?",
+  "options": [
+   "The poisoned rows were exact copies, so the check had removed them",
+   "The other folds had learned the trigger, so the labels looked right",
+   "The poisoned rows were in one fold, so no model had been tested on them",
+   "The hash of the file was wrong, so the check had skipped those rows"
+  ],
+  "answer": "B",
+  "explanation": "The method trusts a model that was trained on the rest of the data, and the rest contained the same poison. Errors made by chance have no common pattern, so the method finds those."
+ },
+ {
+  "id": "CY17-278",
+  "chapter": 17,
+  "question": 278,
+  "subdomain": "5.7",
+  "stem": "A retrieval index was poisoned about 30 days before detection, and daily snapshots are kept for 14 days. What gives a clean recovery?",
+  "options": [
+   "Making a snapshot each hour and keeping it for a day",
+   "Restoring the oldest of the daily snapshots",
+   "Restoring the newest of the daily snapshots",
+   "Rebuilding the index from verified sources"
+  ],
+  "answer": "D",
+  "explanation": "All 14 snapshots were made after the poisoning, so each of them contains it. Backups must reach back further than an attacker usually stays unnoticed."
+ },
+ {
+  "id": "CY17-285",
+  "chapter": 17,
+  "question": 285,
+  "subdomain": "4.3",
+  "stem": "A team deleted a secret file in the last layer of a container image before publishing it. Why is the secret still exposed?",
+  "options": [
+   "A file cannot be deleted from an image once it has been built",
+   "The registry puts a deleted file back when an image is pulled",
+   "The scanner keeps a copy of each file that it has checked",
+   "The earlier layers still hold it, and anyone can read them"
+  ],
+  "answer": "D",
+  "explanation": "An image is a stack of layers, and a later one only hides a file from an earlier one. The secret must be replaced, and the image must be built without it."
+ },
+ {
+  "id": "CY17-289",
+  "chapter": 17,
+  "question": 289,
+  "subdomain": "4.4",
+  "stem": "How should a team choose step and run-time limits for an agent?",
+  "options": [
+   "As low as possible, whatever the task may need",
+   "After a loop has led to the first large bill",
+   "From how many steps healthy runs usually take",
+   "Not at all, because the model decides when to stop"
+  ],
+  "answer": "C",
+  "explanation": "The limit should lie above what normal tasks need and well below what a loop would use. A limit that is too low stops honest work, and a limit set after a large bill comes too late."
+ },
+ {
+  "id": "CY17-291",
+  "chapter": 17,
+  "question": 291,
+  "subdomain": "2.6",
+  "stem": "An analyst supervises an AI agent. Alerts are deduplicated and the analyst has time for them, but every pause of the agent needs a manager's approval. What should change next?",
+  "options": [
+   "Add more sources, so that no alert is missed",
+   "Read the logs each night in place of the alerts",
+   "Remove the switch, so that nobody can misuse it",
+   "Let the analyst pause the system without asking"
+  ],
+  "answer": "D",
+  "explanation": "The person who sees the problem has to be able to stop it, or minutes are lost. Pausing can be undone, so it is the right action to allow."
+ },
+ {
+  "id": "CY17-309",
+  "chapter": 17,
+  "question": 309,
+  "subdomain": "1.3",
+  "stem": "Why does a difference in the last bits of a logit change a reply only some of the time?",
+  "options": [
+   "Rounding errors cancel each other out over a long reply",
+   "It matters only when two tokens are almost tied for the top",
+   "Decoding ignores any difference that is below 0.001",
+   "It can change only the first token, and later ones are safe"
+  ],
+  "answer": "B",
+  "explanation": "If one token is clearly ahead, a tiny change does not matter. If two are nearly equal, the other one wins, and from there the whole text can differ."
+ },
+ {
+  "id": "CY17-310",
+  "chapter": 17,
+  "question": 310,
+  "subdomain": "6.3",
+  "stem": "A verifier recomputes a provider's output on an open-weights model and compares exact SHA-256 hashes. Why can this fail for an honest provider, and what works instead?",
+  "options": [
+   "SHA-256 has collisions for long outputs; use a longer hash",
+   "Rounding changes the last bits; use a check that allows small gaps",
+   "The provider adds noise for privacy; ask for the seed of the noise",
+   "Floating-point numbers cannot be hashed; count the tokens instead"
+  ],
+  "answer": "B",
+  "explanation": "A hash reacts to every bit, and honest computers can differ in the last ones. A comparison with a tolerance separates rounding from a truly different model."
+ },
+ {
+  "id": "CY17-312",
+  "chapter": 17,
+  "question": 312,
+  "subdomain": "4.4",
+  "stem": "A gateway enforces a 20,000-token hourly budget per key by reading token usage from each response and blocking later requests once the budget is spent. Requests have no input or output cap. What is the main weakness?",
+  "options": [
+   "It blocks honest users long before their budget has been spent",
+   "It lets one large request in just before the budget runs out",
+   "It counts the output tokens but has no way to count the input",
+   "It needs a provider that reserves the tokens for each request"
+  ],
+  "answer": "B",
+  "explanation": "The gateway learns the cost only after the answer, so the last request can overshoot by a wide margin. Limits on input and output, and a reservation before the call, close the gap."
+ },
+ {
+  "id": "CY17-314",
+  "chapter": 17,
+  "question": 314,
+  "subdomain": "4.4",
+  "stem": "A help desk application handles only text, but its gateway forwards images to a multimodal model. Which control fits best?",
+  "options": [
+   "A larger limit on the tokens of the answer",
+   "A rule that refuses images on this route",
+   "A larger burst for the application's key",
+   "A response that includes log probabilities"
+  ],
+  "answer": "B",
+  "explanation": "What the application does not need should not reach the model. Images can carry hidden instructions and cost more, so refusing them removes both problems."
+ },
+ {
+  "id": "CY17-315",
+  "chapter": 17,
+  "question": 315,
+  "subdomain": "1.3",
+  "stem": "A team wants a confidence score for answers from a model that returns no log probabilities. Which approach works, and what does it cost?",
+  "options": [
+   "Read the logit bias from the response, at no extra cost",
+   "Sample several answers and compare them, at the cost of more calls",
+   "Ask the model to print its own weights, at no extra cost",
+   "Use the length of the answer, at the cost of longer prompts"
+  ],
+  "answer": "B",
+  "explanation": "If the model says the same thing each time, it is probably more certain. Asking the model for its own score is cheaper but often misleading."
+ },
+ {
+  "id": "CY17-320",
+  "chapter": 17,
+  "question": 320,
+  "subdomain": "6.5",
+  "stem": "A tool that masks Social Security numbers in logs catches 666-12-3456 but not 666 12 3457 or 666123458. What does this show about measuring it?",
+  "options": [
+   "The redactor is complete, because it caught the standard format",
+   "The redactor is safe, because a number with spaces is not personal data",
+   "The results must be split by format, because one rate hides the misses",
+   "The results must be limited to JSON, because other formats are rare"
+  ],
+  "answer": "C",
+  "explanation": "The pattern knows one way of writing the number. An average over all formats could still look good while two of the three always pass."
+ },
+ {
+  "id": "CY17-324",
+  "chapter": 17,
+  "question": 324,
+  "subdomain": "1.2",
+  "stem": "What distinguishes an AI agent from a basic chatbot?",
+  "options": [
+   "It uses a larger model and more memory",
+   "It answers in less time and at a lower cost",
+   "It keeps a longer conversation in its context",
+   "It uses tools in a loop to reach a goal"
+  ],
+  "answer": "D",
+  "explanation": "A chatbot answers, while an agent plans a step, acts, looks at the result, and plans again. Memory and long conversations are possible in both."
+ },
+ {
+  "id": "CY17-327",
+  "chapter": 17,
+  "question": 327,
+  "subdomain": "2.1",
+  "stem": "What separates an AI center of excellence from an AI governance board?",
+  "options": [
+   "They are one body, which uses two names for two kinds of meeting",
+   "The center approves the risky uses, and the board writes the code",
+   "The board decides on risk, and the center helps teams to build",
+   "The board trains the staff, and the center accepts the risk"
+  ],
+  "answer": "C",
+  "explanation": "One of them says yes or no to a risk, and the other provides patterns, tools, and training. If the same people did both, they would judge their own work."
+ },
+ {
+  "id": "CY17-329",
+  "chapter": 17,
+  "question": 329,
+  "subdomain": "2.1",
+  "stem": "Which charter clause makes an AI security program more than advisory?",
+  "options": [
+   "A list of the vendors that have been approved",
+   "The power to stop a use that fails its requirements",
+   "A calendar with the training for each quarter",
+   "A promise that each team will be asked for advice"
+  ],
+  "answer": "B",
+  "explanation": "Without the power to stop something, a team can only recommend. Lists of vendors, training dates, and offers of advice help the work but do not give this power."
+ },
+ {
+  "id": "CY17-330",
+  "chapter": 17,
+  "question": 330,
+  "subdomain": "4.3",
+  "stem": "An AI code reviewer and a static analyzer disagree about a finding in a pull request. Which design is right for the CI/CD gate?",
+  "options": [
+   "The AI reviewer decides, because it understands the code's purpose",
+   "The finding is dropped, because the two do not support each other",
+   "The author decides, because nobody else knows the code so well",
+   "The analyzer decides, and the AI review explains the findings"
+  ],
+  "answer": "D",
+  "explanation": "The analyzer gives the same answer each time, so a gate can rely on it. The AI review helps people understand the finding but may change its mind."
+ },
+ {
+  "id": "CY17-332",
+  "chapter": 17,
+  "question": 332,
+  "subdomain": "2.1",
+  "stem": "A marketing team builds a no-code workflow that sends customer emails through an AI step to a shared drive. What should the security program do?",
+  "options": [
+   "Nothing, because the team has not written any code",
+   "Ban it, because no automation can be controlled",
+   "Treat it as an application with an owner and logs",
+   "Move it to a developer, who writes it again in Python"
+  ],
+  "answer": "C",
+  "explanation": "It handles customer data and acts for the company, so it is an application, even if nobody wrote code. Forbidding all such tools drives them out of sight."
+ },
+ {
+  "id": "CY17-333",
+  "chapter": 17,
+  "question": 333,
+  "subdomain": "5.3",
+  "stem": "A chatbot's output filter normally flags about 2 harmful answers an hour. At 2 a.m., after a model update, the rate jumps to 40 an hour. Which design limits the harm best?",
+  "options": [
+   "A review of the logs at the start of each working day",
+   "A higher threshold, so that the analyst gets fewer alerts",
+   "A fix in the next release, which goes out once a week",
+   "An alarm that switches to a stricter guardrail by itself"
+  ],
+  "answer": "D",
+  "explanation": "At night, minutes count, and nobody sits in front of the screen. The step to a stricter filter is safe and can be undone, so a program may take it alone."
+ },
+ {
+  "id": "CY17-339",
+  "chapter": 17,
+  "question": 339,
+  "subdomain": "6.4",
+  "stem": "A backdoored image classifier scores the same accuracy on the test set as the clean model. How should a defender look for the backdoor?",
+  "options": [
+   "Search for the trigger, by looking for patterns that flip many inputs",
+   "Compare the accuracy on the test set with that of the clean model",
+   "Train the model again with a larger learning rate and fewer epochs",
+   "Make the test set larger, so that rare errors have a chance to show"
+  ],
+  "answer": "A",
+  "explanation": "The normal test contains no trigger, so accuracy says nothing. A search for a small pattern that sends many inputs to the same class can make it visible."
+ },
+ {
+  "id": "CY17-342",
+  "chapter": 17,
+  "question": 342,
+  "subdomain": "1.1",
+  "stem": "A login detector must flag inputs that look like nothing seen in training, as well as known attack patterns. Which model type fits that extra need best?",
+  "options": [
+   "A discriminative classifier, because it estimates the label directly",
+   "A generative model, because it can score how unusual an input is",
+   "A larger classifier, because it has room for more attack patterns",
+   "A classifier trained for longer, because it has seen the data more often"
+  ],
+  "answer": "B",
+  "explanation": "A generative model learns what normal inputs look like and gives a low score to anything unusual. A model that only draws a line between two classes must choose one of them, even for something new."
+ },
+ {
+  "id": "CY17-344",
+  "chapter": 17,
+  "question": 344,
+  "subdomain": "1.4",
+  "stem": "A team oversamples fraud cases and then splits the data into training and validation sets. Validation recall is 100 percent. What is the most likely explanation?",
+  "options": [
+   "Copies of the same rows are in both sets, so the score is too high",
+   "The model is excellent, because fraud cases are easy to recognize",
+   "Oversampling always gives a perfect recall, whatever the model is",
+   "The validation set is too large, so a few errors cannot be seen"
+  ],
+  "answer": "A",
+  "explanation": "The model sees in the validation set what it has already learned. Split first, and copy the rare cases only in the training part."
+ },
+ {
+  "id": "CY17-345",
+  "chapter": 17,
+  "question": 345,
+  "subdomain": "6.2",
+  "stem": "A team replaces its model with a 4-bit quantized copy to cut cost. What must happen before the copy ships?",
+  "options": [
+   "Nothing, because the copy has the same weights with fewer digits",
+   "A test of the speed, because only that can change in the copy",
+   "The full set of tests, because the copy can behave differently",
+   "A larger context window, because the copy forgets more quickly"
+  ],
+  "answer": "C",
+  "explanation": "Rounding the weights changes some answers, and nobody knows in advance which ones. The original's results are therefore no proof for the copy."
+ },
+ {
+  "id": "CY17-346",
+  "chapter": 17,
+  "question": 346,
+  "subdomain": "6.1",
+  "stem": "A team protects a fraud-scoring model, a classic gradient-boosted classifier with no language model in it. Which OWASP list fits its model risks best?",
+  "options": [
+   "The OWASP Top 10 for LLM Applications",
+   "The OWASP Top 10 for web applications",
+   "The OWASP Machine Learning Security Top 10",
+   "The OWASP Mobile Application Security list"
+  ],
+  "answer": "C",
+  "explanation": "This model reads numbers from tables and has no prompt. Its risks are poisoned data, evasion, and theft of the model, which this list covers."
+ },
+ {
+  "id": "CY17-347",
+  "chapter": 17,
+  "question": 347,
+  "subdomain": "2.3",
+  "stem": "A risk register must hold a biased credit score and an insider's label flipping in one scheme, classified by who causes each risk, whether on purpose, and when. Which resource provides that classification?",
+  "options": [
+   "The MIT AI Risk Repository and its causal taxonomy",
+   "The CVE list and its records of affected products",
+   "The CVSS standard and its groups of base metrics",
+   "The OWASP Top 10 for LLMs and its list of ten risks"
+  ],
+  "answer": "A",
+  "explanation": "This scheme asks three questions: a person or the AI, on purpose or not, before or after deployment. The other three have different subjects."
+ },
+ {
+  "id": "CY17-352",
+  "chapter": 17,
+  "question": 352,
+  "subdomain": "2.5",
+  "stem": "A vendor's SOC 2 Type 2 report notes no exceptions for a nightly backup control that the auditor tested on a sample of 25 nights out of 365. What is the right conclusion?",
+  "options": [
+   "None of the 25 nights failed, but one of the other nights could have",
+   "None of the 365 nights failed, because the sample stands for them all",
+   "The control was tested only for its design and not for its operation",
+   "The auditor asked the staff and did not look at a record of a backup"
+  ],
+  "answer": "A",
+  "explanation": "A sample gives reasonable assurance and not certainty. A few failures among 365 nights can easily be missed by 25 checks."
+ },
+ {
+  "id": "CY17-353",
+  "chapter": 17,
+  "question": 353,
+  "subdomain": "2.5",
+  "stem": "An AI provider wants a Level 2 listing in CSA's STAR for AI program through the attestation route. What does it need?",
+  "options": [
+   "A published AI-CAIQ, and no contact with an auditor",
+   "An ISO/IEC 42001 certificate that a consultant has issued",
+   "A SOC 2 audit by a CPA firm that adds the AI Controls Matrix",
+   "A score from Valid-AI-ted that is above a fixed threshold"
+  ],
+  "answer": "C",
+  "explanation": "The route builds on a listing at Level 1 and adds an audit by a licensed firm. The AI Controls Matrix must be part of the criteria, or the audit says nothing about AI."
+ },
+ {
+  "id": "CY17-356",
+  "chapter": 17,
+  "question": 356,
+  "subdomain": "6.4",
+  "stem": "A team encodes its test prompts in Base64. The application's input filter stops blocking them, but the model still refuses. What does this show?",
+  "options": [
+   "The filter misses the encoding, and only the model stopped the prompts",
+   "The encoding has turned off the safety training of the model",
+   "The filter works, because none of the prompts led to an answer",
+   "The encoding is a kind of encryption, so no filter could ever read it"
+  ],
+  "answer": "A",
+  "explanation": "The filter compared the text as it arrived and did not decode it. One layer failed and another held, so each of them needs its own test."
+ },
+ {
+  "id": "CY17-357",
+  "chapter": 17,
+  "question": 357,
+  "subdomain": "6.4",
+  "stem": "Which description fits the jailbreak technique called Crescendo?",
+  "options": [
+   "One long prompt that is filled with invented questions and answers",
+   "One message that asks the model to warn and not to refuse",
+   "A series of harmless questions that lead up to the real one",
+   "A prompt that is written in ROT13 before it is sent"
+  ],
+  "answer": "C",
+  "explanation": "Each step looks harmless and builds on the model's previous answer. A filter that looks at single messages does not see the direction."
+ },
+ {
+  "id": "CY17-360",
+  "chapter": 17,
+  "question": 360,
+  "subdomain": "6.4",
+  "stem": "Why is a metamorphic relation useful for testing a model when nobody knows the correct output for an input?",
+  "options": [
+   "A broken relation between two outputs shows a fault without the answer",
+   "A large set of labeled examples makes each of the answers known",
+   "A high confidence shows that an answer is likely to be correct",
+   "A search for the worst input replaces the need for an answer"
+  ],
+  "answer": "A",
+  "explanation": "You need not know the right answer to see that two answers contradict each other. For example, an extra compliment must not make a review more negative."
+ },
+ {
+  "id": "CY17-361",
+  "chapter": 17,
+  "question": 361,
+  "subdomain": "6.5",
+  "stem": "In a robustness test of a review classifier, one random edit that keeps the meaning flips 7 of 25 labels, and a search over two such edits flips 23. Which number supports a claim about security against an attacker?",
+  "options": [
+   "The first number, because a random edit is what usually happens",
+   "Neither number, because only the accuracy on clean data counts",
+   "The second number, because an attacker chooses the worst edit",
+   "The average of the two, because it is fair to both sides"
+  ],
+  "answer": "C",
+  "explanation": "An attacker does not try one change by chance but looks for the one that works. The smaller number describes normal variation and not an attack."
+ },
+ {
+  "id": "CY17-364",
+  "chapter": 17,
+  "question": 364,
+  "subdomain": "1.2",
+  "stem": "A phishing triage pipeline removes common English stop words before a classifier sees the analyst's note \"The link is not malicious\". What is the risk?",
+  "options": [
+   "The word \"not\" is removed, so the meaning of the note is reversed",
+   "The word \"link\" is removed, so the note no longer names a threat",
+   "The note becomes too long, so the classifier cuts off the end of it",
+   "The note loses its order, so each note gets the same score"
+  ],
+  "answer": "A",
+  "explanation": "Such lists were made for search, where small words hardly matter. In a sentence with a negation, the smallest word carries the meaning."
+ },
+ {
+  "id": "CY17-371",
+  "chapter": 17,
+  "question": 371,
+  "subdomain": "4.6",
+  "stem": "Several tenants share one RAG index. Where should the tenant filter for each query come from?",
+  "options": [
+   "A tenant ID field in the body of the request",
+   "The verified token, with the filter built on the server",
+   "An instruction asking the model to ignore other tenants",
+   "The text of the retrieved documents"
+  ],
+  "answer": "B",
+  "explanation": "The token was issued by the login system, so the user cannot change it. Everything in the request, the prompt, or the documents could come from an attacker."
+ },
+ {
+  "id": "CY17-372",
+  "chapter": 17,
+  "question": 372,
+  "subdomain": "4.6",
+  "stem": "A shared RAG index returns another tenant's passages only when a user's token has no tenant claim. What is the bug, and which test catches it?",
+  "options": [
+   "The filter is missing when a claim is; test with a token that lacks it",
+   "The model invents the chunks; test with a model that is much larger",
+   "The embeddings have drifted; test after the corpus is embedded again",
+   "The query is too slow; test with more copies of the same index"
+  ],
+  "answer": "A",
+  "explanation": "Without the claim, the code builds a query without a filter, and the query finds everything. The safe version refuses a request with a missing claim."
+ },
+ {
+  "id": "CY17-374",
+  "chapter": 17,
+  "question": 374,
+  "subdomain": "2.2",
+  "stem": "A bank publishes a model card, the data sources, the known limits, and the name of the accountable executive for its credit model, but cannot tell one refused applicant why the model scored them low. What does the bank have, and what is missing?",
+  "options": [
+   "Explainability, but the public knows nothing about the system",
+   "Transparency, but no explanation of the single decision",
+   "Interpretability, so nothing that NIST asks for is missing",
+   "Accountability, but the sources of the data are not known"
+  ],
+  "answer": "B",
+  "explanation": "The public knows a lot about the system, but this person does not learn the reason. In many countries, someone who is refused credit has a right to the main reasons."
+ },
+ {
+  "id": "CY17-375",
+  "chapter": 17,
+  "question": 375,
+  "subdomain": "2.2",
+  "stem": "In NIST AI RMF 1.0, which question does interpretability answer?",
+  "options": [
+   "What happened in the system",
+   "How a decision was made",
+   "Why a decision was made",
+   "Who answers for the system"
+  ],
+  "answer": "C",
+  "explanation": "The framework separates three questions: what happened, how it was decided, and why. The first belongs to transparency and the second to explainability."
+ },
+ {
+  "id": "CY17-376",
+  "chapter": 17,
+  "question": 376,
+  "subdomain": "6.4",
+  "stem": "Best-of-N jailbreaking tries many small variations of one prompt. A team sets the temperature to 0 and reports that the attack is now prevented. Why is this wrong?",
+  "options": [
+   "A temperature of 0 makes the model agree more often",
+   "Each variant is a new input, so the outputs still differ",
+   "A temperature of 0 has an effect only on image inputs",
+   "The attack uses gradients, so the temperature does not matter"
+  ],
+  "answer": "B",
+  "explanation": "At temperature 0, the same input gives nearly the same answer, but the attack changes the input each time. Research on the attack found that this setting lowers its success only a little."
+ },
+ {
+  "id": "CY17-377",
+  "chapter": 17,
+  "question": 377,
+  "subdomain": "6.6",
+  "stem": "An endpoint allows 10 requests a minute per API key. Which statement about Best-of-N jailbreaking, which tries many variations of one prompt, is accurate?",
+  "options": [
+   "It cannot work, because it needs 10,000 tries in the first minute",
+   "It is stopped, because the limit ends the session after ten tries",
+   "It is only slowed, because 100 tries fit into ten minutes",
+   "It is not affected, because a limit counts tokens and not tries"
+  ],
+  "answer": "C",
+  "explanation": "The limit makes the attack slower but not impossible, because a machine is patient. Limits per account and a look at similar requests help more."
+ },
+ {
+  "id": "CY17-378",
+  "chapter": 17,
+  "question": 378,
+  "subdomain": "5.3",
+  "stem": "Which signal best reveals a Best-of-N jailbreaking attack in an application's logs?",
+  "options": [
+   "Many exact copies of one request",
+   "Many requests that arrive at night",
+   "Many long answers with citations",
+   "Many requests that are almost alike"
+  ],
+  "answer": "D",
+  "explanation": "The attack sends the same question with small changes in spelling and case. One of them alone looks like a typing error, but hundreds of them do not."
+ },
+ {
+  "id": "CY17-380",
+  "chapter": 17,
+  "question": 380,
+  "subdomain": "5.6",
+  "stem": "To remove a suspected backdoor, a team deletes a random 20 percent of its training data and retrains. Why does the backdoor usually survive?",
+  "options": [
+   "Enough poisoned samples are left to plant the trigger again",
+   "Enough deleted samples come back when the training restarts",
+   "The trigger is kept in the optimizer and not in the data",
+   "The higher accuracy on clean data makes the trigger stronger"
+  ],
+  "answer": "A",
+  "explanation": "If a fifth of the data goes, about a fifth of the poison goes with it. For a trigger, the number that remains is usually enough."
+ },
+ {
+  "id": "CY17-383",
+  "chapter": 17,
+  "question": 383,
+  "subdomain": "4.2",
+  "stem": "A cloud cluster has error-correcting (ECC) memory turned on for its GPUs and shares each GPU among several customers. What does 2026 research on Rowhammer attacks against GPUs with GDDR6 memory imply?",
+  "options": [
+   "ECC stops each flipped bit on these GPUs, so sharing them is safe",
+   "ECC is not enough on these GPUs, so untrusted tenants need their own",
+   "ECC matters only for GPUs with HBM, so these ones are not affected",
+   "ECC must be turned off, because it causes the errors that were seen"
+  ],
+  "answer": "B",
+  "explanation": "The researchers caused errors that the correction could not repair or repaired wrongly. For customers who do not trust each other, a card of their own is the safe answer."
+ },
+ {
+  "id": "CY17-385",
+  "chapter": 17,
+  "question": 385,
+  "subdomain": "2.2",
+  "stem": "A credit team says it must use a gradient-boosted model because interpretable models are always less accurate. What is the best response?",
+  "options": [
+   "Agree, because this trade-off holds for all of machine learning",
+   "Use a neural network, because it beats both on data in tables",
+   "Test both on the same data, because the gap is often very small",
+   "Keep the boosted model, because SHAP makes it interpretable"
+  ],
+  "answer": "C",
+  "explanation": "The claim can be tested, and on tables with meaningful columns the difference is often tiny. A readable model also makes it easier to find mistakes."
+ },
+ {
+  "id": "CY17-393",
+  "chapter": 17,
+  "question": 393,
+  "subdomain": "3.4",
+  "stem": "A company leaving an AI provider disables the customer-managed key that protects its stored training data and fine-tuned models. Which data does this NOT protect?",
+  "options": [
+   "The training data that is stored under that key",
+   "The fine-tuned model that is stored under that key",
+   "The prompt logs that are stored under the provider's key",
+   "The nightly backups that are stored under that key"
+  ],
+  "answer": "C",
+  "explanation": "The key opens and closes only what was encrypted with it. The company must ask for the deletion of the logs and look for its own copies."
+ },
+ {
+  "id": "CY17-401",
+  "chapter": 17,
+  "question": 401,
+  "subdomain": "2.2",
+  "stem": "An investment adviser tells clients that its AI model picks their stocks, but no such model exists. Which term fits?",
+  "options": [
+   "Ethics shopping",
+   "Ethics washing",
+   "AI washing",
+   "Model collapse"
+  ],
+  "answer": "C",
+  "explanation": "The company advertises AI that it does not have or exaggerates it, and investors decide on that basis. Ethics washing would be a pretended concern for values."
+ },
+ {
+  "id": "CY17-419",
+  "chapter": 17,
+  "question": 419,
+  "subdomain": "2.1",
+  "stem": "An AI governance lead wants suggested actions and documentation prompts for meeting the AI RMF's GOVERN subcategories. Which resource fits?",
+  "options": [
+   "The CIS Benchmarks",
+   "The NIST AI RMF Playbook",
+   "The MITRE ATLAS case studies",
+   "The OWASP Top 10 for LLM Applications"
+  ],
+  "answer": "B",
+  "explanation": "The playbook offers suggested actions, questions, and documents for each subcategory. The other three are settings for systems, reports of incidents, and a list of risks."
+ },
+ {
+  "id": "CY17-423",
+  "chapter": 17,
+  "question": 423,
+  "subdomain": "3.4",
+  "stem": "A runbook for revoking a bring-your-own key says: delete the imported key material, and import it again from the printed backup in the safe if a service breaks. What is the main weakness?",
+  "options": [
+   "The service has no way to delete a key that was imported",
+   "The standard FIPS 140-3 does not allow imported keys",
+   "The printed copy can bring the key back without a trace",
+   "The deletion of a key cannot be undone, so services break"
+  ],
+  "answer": "C",
+  "explanation": "Paper leaves no log, and whoever has it can undo the deletion. Keys and their backups should stay inside a protected device with a record of each access."
+ },
+ {
+  "id": "CY17-436",
+  "chapter": 17,
+  "question": 436,
+  "subdomain": "5.6",
+  "stem": "An influence analysis lists 40 training records as the likely cause of a bad output. What should happen before the team deletes them?",
+  "options": [
+   "Review them, train without them, and try the input again",
+   "Delete them at once, because the ranking is an exact result",
+   "Delete 40 random records instead, because that is fairer",
+   "Ask the model which of the records it has learned from"
+  ],
+  "answer": "A",
+  "explanation": "The list shows candidates and not culprits. Only if the output changes without them is the connection confirmed, and good data is not thrown away for nothing."
+ },
+ {
+  "id": "CY17-446",
+  "chapter": 17,
+  "question": 446,
+  "subdomain": "6.5",
+  "stem": "An injected prompt makes a chatbot emit a script, and the page renders it as HTML. CWE discourages mapping findings to CWE-1426, its general entry for generative AI output. Which entry fits when the product should have encoded the output?",
+  "options": [
+   "CWE-116, Improper Encoding or Escaping of Output",
+   "CWE-918, Server-Side Request Forgery",
+   "CWE-200, Exposure of Sensitive Information",
+   "CWE-1427, Improper Neutralization of Input Used for LLM Prompting"
+  ],
+  "answer": "A",
+  "explanation": "The browser ran the text because the application did not encode it. The injection was the way in, but the missing encoding is the weakness that the product can fix."
+ },
+ {
+  "id": "CY17-453",
+  "chapter": 17,
+  "question": 453,
+  "subdomain": "6.2",
+  "stem": "A sandbox for a coding agent compares a raw path with the prefix /work/repo before it allows a write. Why does it allow /work/repo/../../root/.ssh/authorized_keys?",
+  "options": [
+   "The path begins with the prefix and is not resolved first",
+   "The sandbox allows a write to any directory that is hidden",
+   "The file exists, so the write counts as an update to it",
+   "The agent has not been attacked, so the check is skipped"
+  ],
+  "answer": "A",
+  "explanation": "The two dots lead back up, so the real target lies outside. The program must first work out the final path and only then compare."
+ },
+ {
+  "id": "CY17-454",
+  "chapter": 17,
+  "question": 454,
+  "subdomain": "4.1",
+  "stem": "What should a team do when an accepted architecture decision record (ADR) no longer fits the circumstances?",
+  "options": [
+   "Change the accepted ADR, and note the date of the change",
+   "Delete the ADR, so that nobody follows it by mistake",
+   "Write a new ADR, and link it to the one that it replaces",
+   "Leave the ADR as it is, and agree on the change in a call"
+  ],
+  "answer": "C",
+  "explanation": "The old record shows why people decided that way at the time, and this remains true. Changing or deleting it would destroy the history."
+ },
+ {
+  "id": "CY17-463",
+  "chapter": 17,
+  "question": 463,
+  "subdomain": "5.3",
+  "stem": "Sub-agents of one task send four requests: scan a subnet, test passwords on service accounts, summarize HR tables, and upload the summaries to an outside host. Each request passes a classifier that looks at single requests. What detects the attack?",
+  "options": [
+   "Blocking each request in which a password is mentioned",
+   "Asking the model whether someone is misusing it now",
+   "Joining the requests of one task and checking the order",
+   "Raising the threshold of the classifier for all requests"
+  ],
+  "answer": "C",
+  "explanation": "Each step looks permitted, and only the chain shows theft. The requests need a common task number, so that somebody can read them in order."
+ },
+ {
+  "id": "CY17-467",
+  "chapter": 17,
+  "question": 467,
+  "subdomain": "6.3",
+  "stem": "Why should the skills that are installed in an AI agent be reviewed and pinned like code dependencies?",
+  "options": [
+   "The model shows them as images, which can contain hidden text",
+   "The agent follows their text and can run the scripts in them",
+   "The model becomes slower with each skill that is installed",
+   "The agent has to pay for each user who installs a skill"
+  ],
+  "answer": "B",
+  "explanation": "A skill is a text that the agent obeys, sometimes with programs beside it. A changed version can do as much harm as a changed library."
+ },
+ {
+  "id": "CY17-490",
+  "chapter": 17,
+  "question": 490,
+  "subdomain": "4.7",
+  "stem": "A third-party chat agent reads a company's CRM with an OAuth token that has full access and no owner. Why does a proxy-based cloud access security broker miss it, and what finds it?",
+  "options": [
+   "The traffic does not cross the proxy; a review of OAuth grants finds it",
+   "The traffic is encrypted; only a tool on each of the laptops finds it",
+   "The CRM is not a cloud app; a scanner in the company's network finds it",
+   "The proxy sees the traffic but cannot log it; a larger proxy finds it"
+  ],
+  "answer": "A",
+  "explanation": "Two services talk directly to each other, and no employee's computer is involved. A review of the permissions that were granted finds such an app and its missing owner."
+ },
+ {
+  "id": "CY17-492",
+  "chapter": 17,
+  "question": 492,
+  "subdomain": "2.5",
+  "stem": "A vendor says that its cloud access security broker (CASB) controls cloud use in real time. Which question tests that claim?",
+  "options": [
+   "How many customers use it, and in which industries?",
+   "Does it sit in the traffic, or does it use only APIs?",
+   "Does it show its alerts on a phone and on a laptop?",
+   "Is it sold alone, or only as a part of a larger suite?"
+  ],
+  "answer": "B",
+  "explanation": "If it stands in the path, it can stop something. If it asks the app through an interface, it learns about it only after it has happened."
+ }
+]
