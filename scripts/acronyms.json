@@ -437,7 +437,7 @@
     "DPAPI": "Data Protection API",
     "LAPS": "Local Administrator Password Solution"
   },
-  "literal": ["DePaul","XE", 
+  "literal": ["DePaul", "CORAL", "Q498", "Q499", "Q500", "Q501", "Q502", "Q503","XE", 
     "TR",
     "CWE-79",
     "AAL2",
