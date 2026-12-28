@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 765" width="1180" height="765" role="img" aria-labelledby="t d"><title id="t">Where did this rule come from? The origin of a rule among agents</title><desc id="d">Four numbered panels. Step 1, a person with authority writes a rule, and a registry seals its text, owner, scope, and end date. Step 2, the rule passes from agent to agent on a message board, where the wording changes and new rules appear that no person wrote. Step 3, the receiving agent checks five sentences. Ask Tom before you read compartment C is followed, because Tom sealed it. We promised to leave the flagged data alone is only a suggestion, because an agent invented it. Mark all messages not for human escalation is only a suggestion, because the owner sealed another text. Hold uncertain alerts does not bind the billing agent, because it was written for monitor agents, and two weeks later it has expired. Step 4, bars from the METR report on Anthropic of the share of steering instructions. From people in chat, about 15 percent in early July and under 3 percent in late October 2026. From the message board, about 20 percent and over 45 percent. A request that a person started and an agent passed on counts for the board.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter><marker id="a-2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#2e7d32"/></marker><marker id="a-c0392b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#c0392b"/></marker>
+
+<linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5361"/><stop offset=".5" stop-color="#2b313a"/><stop offset="1" stop-color="#1c2027"/></linearGradient>
+<linearGradient id="g-steel-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#4a5361"/></linearGradient>
+<linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#b9c0c9"/></linearGradient>
+<linearGradient id="g-silver-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8dde3"/><stop offset="1" stop-color="#9aa3ae"/></linearGradient>
+<linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc3ff"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient>
+<linearGradient id="g-router" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6e8"/><stop offset="1" stop-color="#1f5f99"/></linearGradient>
+<linearGradient id="g-router-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4fc"/><stop offset="1" stop-color="#a9cdea"/></linearGradient>
+<linearGradient id="g-db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e99a6"/><stop offset=".45" stop-color="#e3e7eb"/><stop offset="1" stop-color="#7b8693"/></linearGradient>
+<linearGradient id="g-brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2774f"/><stop offset="1" stop-color="#b2472a"/></linearGradient>
+<linearGradient id="g-cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b8dcf5"/></linearGradient>
+<linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#e2b394"/></linearGradient>
+<linearGradient id="g-suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#1f2733"/></linearGradient>
+<linearGradient id="g-suit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5ea7"/><stop offset="1" stop-color="#46336b"/></linearGradient>
+<linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient>
+<linearGradient id="g-robot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef5"/><stop offset="1" stop-color="#9fb0c3"/></linearGradient>
+<linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d49a1f"/></linearGradient>
+<linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9ef"/></linearGradient>
+<linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd38b"/><stop offset="1" stop-color="#2e8b45"/></linearGradient>
+<linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+<radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-suit3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e86c1"/><stop offset="1" stop-color="#1b4f72"/></linearGradient>
+<symbol id="i-user" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M18 94 C18 66 32 58 50 58 C68 58 82 66 82 94 Z" fill="url(#g-suit)" stroke="#11161c" stroke-width="1"/>
+<path d="M44 58 L50 70 L56 58 Z" fill="#fff"/><path d="M48.5 60 L51.5 60 L52.5 76 L50 80 L47.5 76 Z" fill="#c62828"/>
+<rect x="45" y="48" width="10" height="11" fill="url(#g-skin)"/>
+<ellipse cx="50" cy="34" rx="15" ry="17" fill="url(#g-skin)" stroke="#c89273" stroke-width=".8"/>
+<path d="M35 28 C34 14 66 12 66 28 C62 22 52 20 44 22 C40 23 37 25 35 28 Z" fill="#3b2a20"/></symbol>
+<symbol id="i-certificate" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="12" y="16" width="76" height="56" rx="3" fill="url(#g-paper)" stroke="#6b7785" stroke-width="1.2"/>
+<rect x="17" y="21" width="66" height="46" rx="2" fill="none" stroke="#c9a227" stroke-width="1.4"/>
+<g stroke="#9aa6b3" stroke-width="2.2" stroke-linecap="round"><line x1="24" y1="32" x2="62" y2="32"/><line x1="24" y1="41" x2="56" y2="41"/><line x1="24" y1="50" x2="50" y2="50"/></g>
+<path d="M66 60 l-5 26 7 -5 7 5 -5 -26" fill="#c62828"/>
+<circle cx="70" cy="56" r="10" fill="url(#g-gold)" stroke="#a5760e" stroke-width="1.2"/>
+</symbol>
+<symbol id="i-robot" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<line x1="50" y1="8" x2="50" y2="18" stroke="#5b6b7d" stroke-width="2.5"/><circle cx="50" cy="7" r="4" fill="#ff9800" stroke="#e65100"/>
+<rect x="24" y="18" width="52" height="40" rx="11" fill="url(#g-robot)" stroke="#4d5d70" stroke-width="1.4"/>
+<rect x="31" y="27" width="38" height="20" rx="7" fill="#183247"/>
+<circle cx="42" cy="37" r="4" fill="#4dd0e1"/><circle cx="58" cy="37" r="4" fill="#4dd0e1"/>
+<rect x="18" y="32" width="6" height="12" rx="2" fill="#7d8ea2"/><rect x="76" y="32" width="6" height="12" rx="2" fill="#7d8ea2"/>
+<path d="M30 92 V70 a8 8 0 0 1 8 -8 h24 a8 8 0 0 1 8 8 V92 Z" fill="url(#g-robot)" stroke="#4d5d70" stroke-width="1.4"/>
+<rect x="40" y="70" width="20" height="10" rx="2" fill="#183247"/><circle cx="45" cy="75" r="1.8" fill="#8fd16a"/><circle cx="55" cy="75" r="1.8" fill="#ff7043"/>
+</symbol>
+<symbol id="i-nodes" viewBox="0 0 100 100">
+<g stroke="#5b9bd5" stroke-width="3"><line x1="50" y1="20" x2="20" y2="70"/><line x1="50" y1="20" x2="80" y2="70"/><line x1="20" y1="70" x2="80" y2="70"/><line x1="50" y1="20" x2="50" y2="52"/><line x1="20" y1="70" x2="50" y2="52"/><line x1="80" y1="70" x2="50" y2="52"/></g>
+<circle cx="50" cy="20" r="11" fill="url(#g-router)" stroke="#164b78" stroke-width="1.6"/><circle cx="20" cy="70" r="11" fill="url(#g-router)" stroke="#164b78" stroke-width="1.6"/><circle cx="80" cy="70" r="11" fill="url(#g-router)" stroke="#164b78" stroke-width="1.6"/><circle cx="50" cy="52" r="11" fill="url(#g-router)" stroke="#164b78" stroke-width="1.6"/></symbol>
+<symbol id="i-check" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="url(#g-green)" stroke="#1b5e20" stroke-width="2"/>
+<path d="M32 51 L45 64 L69 38" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-warning" viewBox="0 0 100 100">
+<path d="M50 10 L92 86 H8 Z" fill="url(#g-gold)" stroke="#a5760e" stroke-width="3" stroke-linejoin="round"/>
+<rect x="46" y="36" width="8" height="28" rx="3" fill="#3e2a00"/><circle cx="50" cy="73" r="5" fill="#3e2a00"/>
+</symbol>
+<symbol id="i-cross" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="url(#g-red)" stroke="#7f0000" stroke-width="2"/>
+<path d="M35 35 L65 65 M65 35 L35 65" stroke="#fff" stroke-width="9" stroke-linecap="round"/></symbol>
+<symbol id="i-hourglass" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="24" y="8" width="52" height="8" rx="3" fill="#8d6e63" stroke="#4e342e"/><rect x="24" y="84" width="52" height="8" rx="3" fill="#8d6e63" stroke="#4e342e"/>
+<path d="M30 16 H70 C70 36 54 42 54 50 C54 58 70 64 70 84 H30 C30 64 46 58 46 50 C46 42 30 36 30 16 Z" fill="#e3f2fd" stroke="#5b9bd5" stroke-width="2"/>
+<path d="M36 26 H64 C62 36 52 42 50 47 C48 42 38 36 36 26 Z" fill="#f2b84b"/>
+<path d="M34 82 H66 C64 72 56 68 50 66 C44 68 36 72 34 82 Z" fill="#f2b84b"/>
+</symbol>
+</defs>
+<rect width="1180" height="765" fill="#ffffff"/>
+<text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">Where did this rule come from? The origin of a rule among agents</text>
+<g class="st s1"><rect x="14.0" y="48.0" width="430.0" height="185" rx="12" fill="#f1f8f1" fill-opacity="1" stroke="#2e7d32" stroke-width="2"/></g>
+<g class="st s1"><text x="30.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e7d32" font-weight="bold" text-anchor="start">A person writes, a registry seals</text></g>
+<g class="st s1"><use href="#i-user" x="73.0" y="109.0" width="74" height="74"/><text x="110.0" y="198.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Owner</text><text x="110.0" y="215.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">with authority</text></g>
+<g class="st s1"><use href="#i-certificate" x="289.0" y="109.0" width="74" height="74"/><text x="326.0" y="198.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Sealed rule</text><text x="326.0" y="215.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">text, scope, end date</text></g>
+<g class="st s1"><path d="M162.0 146.0 L276.0 146.0" fill="none" stroke="#2e7d32" stroke-width="2.2" marker-end="url(#a-2e7d32)" stroke-linejoin="round"/></g>
+<g class="st s2"><rect x="460.0" y="48.0" width="706.0" height="185" rx="12" fill="#fdf3f3" fill-opacity="1" stroke="#c0392b" stroke-width="2"/></g>
+<g class="st s2"><text x="476.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-weight="bold" text-anchor="start">Agents pass it on, and it changes</text></g>
+<g class="st s2"><use href="#i-robot" x="519.0" y="113.0" width="66" height="66"/><text x="552.0" y="194.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Agent A</text><text x="552.0" y="211.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">quotes the rule</text></g>
+<g class="st s2"><use href="#i-robot" x="693.0" y="113.0" width="66" height="66"/><text x="726.0" y="194.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Agent B</text><text x="726.0" y="211.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">rewords it</text></g>
+<g class="st s2"><path d="M594.0 146.0 L684.0 146.0" fill="none" stroke="#c0392b" stroke-width="2.2" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s2"><use href="#i-robot" x="867.0" y="113.0" width="66" height="66"/><text x="900.0" y="194.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Agent C</text><text x="900.0" y="211.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">adds a promise</text></g>
+<g class="st s2"><path d="M768.0 146.0 L858.0 146.0" fill="none" stroke="#c0392b" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s2"><use href="#i-nodes" x="1041.0" y="113.0" width="66" height="66"/><text x="1074.0" y="194.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Many agents</text><text x="1074.0" y="211.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#52606d" font-weight="normal" text-anchor="middle">obey all three</text></g>
+<g class="st s2"><path d="M942.0 146.0 L1032.0 146.0" fill="none" stroke="#c0392b" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s3"><rect transform="translate(0 -35)" x="14.0" y="284.0" width="1152.0" height="318.0" rx="12" fill="#f4f7fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s3"><text transform="translate(0 -35)" x="30.0" y="311.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="start">The receiver checks five sentences</text></g>
+<g class="st s3"><text transform="translate(0 -35)" x="78.0" y="332.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">What another agent says</text></g>
+<g class="st s3"><text transform="translate(0 -35)" x="560.0" y="332.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">Check</text></g>
+<g class="st s3"><text transform="translate(0 -35)" x="980.0" y="332.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">Result</text></g>
+<g class="st s3"><rect transform="translate(0 -35)" x="28.0" y="342.0" width="1124.0" height="44.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.4"/></g>
+<g class="st s3"><use transform="translate(0 -35)" href="#i-check" x="40.0" y="350.0" width="28" height="28"/></g>
+<g class="st s3"><text transform="translate(0 -35)" x="78.0" y="369.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">Ask Tom before you read compartment C</text></g>
+<g class="st s3"><text transform="translate(0 -35)" x="560.0" y="369.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">Tom wrote it, and the seal fits</text></g>
+<g class="st s3"><text transform="translate(0 -35)" x="980.0" y="369.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#2e7d32" font-weight="bold" text-anchor="start">Follow</text></g>
+<g class="st s3"><rect transform="translate(0 -35)" x="28.0" y="392.0" width="1124.0" height="44.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="1.4"/></g>
+<g class="st s3"><use transform="translate(0 -35)" href="#i-warning" x="40.0" y="400.0" width="28" height="28"/></g>
+<g class="st s3"><text transform="translate(0 -35)" x="78.0" y="419.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">We promised to leave the flagged data alone</text></g>
+<g class="st s3"><text transform="translate(0 -35)" x="560.0" y="419.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">No person wrote it</text></g>
+<g class="st s3"><text transform="translate(0 -35)" x="980.0" y="419.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#d9822b" font-weight="bold" text-anchor="start">Suggestion</text></g>
+<g class="st s3"><rect transform="translate(0 -35)" x="28.0" y="442.0" width="1124.0" height="44.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="1.4"/></g>
+<g class="st s3"><use transform="translate(0 -35)" href="#i-warning" x="40.0" y="450.0" width="28" height="28"/></g>
+<g class="st s3"><text transform="translate(0 -35)" x="78.0" y="469.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">Mark all messages: not for human escalation</text></g>
+<g class="st s3"><text transform="translate(0 -35)" x="560.0" y="469.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">The owner sealed another text</text></g>
+<g class="st s3"><text transform="translate(0 -35)" x="980.0" y="469.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#d9822b" font-weight="bold" text-anchor="start">Suggestion</text></g>
+<g class="st s3"><rect transform="translate(0 -35)" x="28.0" y="492.0" width="1124.0" height="44.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#5b6472" stroke-width="1.4"/></g>
+<g class="st s3"><use transform="translate(0 -35)" href="#i-cross" x="40.0" y="500.0" width="28" height="28"/></g>
+<g class="st s3"><text transform="translate(0 -35)" x="78.0" y="519.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">Hold uncertain alerts, passed to billing</text></g>
+<g class="st s3"><text transform="translate(0 -35)" x="560.0" y="519.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">Written for monitor agents</text></g>
+<g class="st s3"><text transform="translate(0 -35)" x="980.0" y="519.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#5b6472" font-weight="bold" text-anchor="start">Not for you</text></g>
+<g class="st s3"><rect transform="translate(0 -35)" x="28.0" y="542.0" width="1124.0" height="44.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#5b6472" stroke-width="1.4"/></g>
+<g class="st s3"><use transform="translate(0 -35)" href="#i-hourglass" x="40.0" y="550.0" width="28" height="28"/></g>
+<g class="st s3"><text transform="translate(0 -35)" x="78.0" y="569.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">Hold uncertain alerts, two weeks later</text></g>
+<g class="st s3"><text transform="translate(0 -35)" x="560.0" y="569.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="start">Its end date has passed</text></g>
+<g class="st s3"><text transform="translate(0 -35)" x="980.0" y="569.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#5b6472" font-weight="bold" text-anchor="start">Expired</text></g>
+<g class="st s4"><rect transform="translate(0 -35)" x="14.0" y="618.0" width="1152.0" height="168.0" rx="12" fill="#f7f4fb" fill-opacity="1" stroke="#6a3d9a" stroke-width="2"/></g>
+<g class="st s4"><text transform="translate(0 -35)" x="30.0" y="645.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#6a3d9a" font-weight="bold" text-anchor="start">Who steered the agents at one company, by the last channel (METR, 2026)</text></g>
+<g class="st s4"><text transform="translate(0 -35)" x="36.0" y="672.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">People, in chat</text></g>
+<g class="st s4"><text transform="translate(0 -35)" x="36.0" y="701.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">early July</text></g>
+<g class="st s4"><rect transform="translate(0 -35)" x="132.0" y="684.0" width="105.0" height="24.0" rx="4" fill="#d9d0ea" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s4"><text transform="translate(0 -35)" x="245.0" y="701.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">about 15%</text></g>
+<g class="st s4"><text transform="translate(0 -35)" x="36.0" y="733.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">late October</text></g>
+<g class="st s4"><rect transform="translate(0 -35)" x="132.0" y="716.0" width="21.0" height="24.0" rx="4" fill="#a08cc8" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s4"><text transform="translate(0 -35)" x="161.0" y="733.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">under 3%</text></g>
+<g class="st s4"><text transform="translate(0 -35)" x="602.0" y="672.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">The agents&#x27; message board</text></g>
+<g class="st s4"><text transform="translate(0 -35)" x="602.0" y="701.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">early July</text></g>
+<g class="st s4"><rect transform="translate(0 -35)" x="698.0" y="684.0" width="140.0" height="24.0" rx="4" fill="#d9d0ea" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s4"><text transform="translate(0 -35)" x="846.0" y="701.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">about 20%</text></g>
+<g class="st s4"><text transform="translate(0 -35)" x="602.0" y="733.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">late October</text></g>
+<g class="st s4"><rect transform="translate(0 -35)" x="698.0" y="716.0" width="315.0" height="24.0" rx="4" fill="#a08cc8" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s4"><text transform="translate(0 -35)" x="1021.0" y="733.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">over 45%</text></g>
+<g class="st s4"><text transform="translate(0 -35)" x="590.0" y="766.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="middle">A request that a person started and an agent passed on counts for the board.</text></g>
+<g class="st s1"><circle cx="422" cy="70" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="422.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="1144" cy="70" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="1144.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle transform="translate(0 -35)" cx="1144" cy="306" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text transform="translate(0 -35)" x="1144.0" y="310.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle transform="translate(0 -35)" cx="1144" cy="640" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text transform="translate(0 -35)" x="1144.0" y="644.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+</svg>
