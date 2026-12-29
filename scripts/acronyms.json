@@ -442,7 +442,7 @@
     "DPAPI": "Data Protection API",
     "LAPS": "Local Administrator Password Solution"
   },
-  "literal": ["DePaul", "CORAL", "Q521", "Q520", "Q519", "GEMA", "Q518", "Q517", "Q516", "Q515", "OOPSLA", "ESET", "Q15", "Q14", "Q29", "ETV", "DLite", "ASSOCHAM", "Q28", "Q27", "ECML", "PKDD", "Q513", "Q514", "SciSec", "SSS", "Q511", "Q512", "CASRAI", "MATLAB", "BSC", "INVC", "Q507", "Q508", "Q509", "Q510", "Q504", "Q505", "Q506", "Q498", "Q499", "Q500", "Q501", "Q502", "Q503","XE", 
+  "literal": ["DePaul", "CORAL", "GovRAMP", "StateRAMP", "RAND", "Q525", "Q524", "Q523", "Q522", "Q521", "Q520", "Q519", "GEMA", "Q518", "Q517", "Q516", "Q515", "OOPSLA", "ESET", "Q15", "Q14", "Q29", "ETV", "DLite", "ASSOCHAM", "Q28", "Q27", "ECML", "PKDD", "Q513", "Q514", "SciSec", "SSS", "Q511", "Q512", "CASRAI", "MATLAB", "BSC", "INVC", "Q507", "Q508", "Q509", "Q510", "Q504", "Q505", "Q506", "Q498", "Q499", "Q500", "Q501", "Q502", "Q503","XE", 
     "TR",
     "CWE-79",
     "AAL2",

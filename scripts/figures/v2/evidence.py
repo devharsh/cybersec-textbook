@@ -57,7 +57,7 @@ def proves(name):
 
 def memo(name):
     alt = ("Three numbered panels. Step 1, bars of how many of the 28 remaining words a tiny model repeats in order in the demo. When the work appears once in the training data, 0 for the small model, 5 for the larger, and 10 for the largest. When it appears four times, 18, 28, and 28. "
-           "Step 2, who answers for the output. A Munich court held in November 2025 that the provider answers for repeated song texts and not the user; the case is on appeal, and a second judgment of July 2026 went the same way. "
+           "Step 2, who answers for the output. A Munich court held in November 2025 for OpenAI and in July 2026 for Suno that the operator answers for works that come out after simple prompts; both cases are on appeal. Left open is whether users are liable, and what holds for prompts that force a text out. "
            "Step 3, what an output filter catches at a limit of eight equal words in a row. Word for word is blocked. Every sixth word changed passes, retold in other words passes, and a short quotation passes.")
     p = Fig(1180, 620, LABELS[name], alt)
     panel(p, 14, 48, 660, 330, "Words repeated in order, of 28, in the demo", BLUE, "#f4f7fc", 1)
@@ -66,7 +66,7 @@ def memo(name):
     p.text(34, 250, "It appears four times", 14, INK, "bold", anchor="start", step=1)
     bars(p, 34, 260, (("small model", 18, "18", LIGHTRED), ("larger model", 28, "28, all of it", LIGHTRED), ("largest model", 28, "28, all of it", LIGHTRED)), 1, 14, 36, 150)
     panel(p, 690, 48, 476, 330, "Who answers for the output?", PURPLE, "#f7f4fb", 2)
-    for k, (ic, a, b) in enumerate((("bank", "Munich, November 2025", "the provider, not the user; on appeal"), ("bank", "Munich, July 2026", "a second judgment, the same way; not final"), ("document", "Elsewhere", "open, so a notice to users is no plan"))):
+    for k, (ic, a, b) in enumerate((("bank", "Munich, OpenAI, November 2025", "the operator, for simple prompts; on appeal"), ("bank", "Munich, Suno, July 2026", "the operator, for simple prompts; on appeal"), ("document", "Left open", "whether users are liable, and forced prompts"))):
         y = 96 + k * 92
         p.rect(706, y, 444, 80, "#ffffff", PURPLE, 1.4, rx=8, step=2)
         p.icon(ic, 746, y + 40, 48, step=2)
