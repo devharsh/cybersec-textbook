@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 620" width="1180" height="620" role="img" aria-labelledby="t d"><title id="t">Memorized text: what makes it worse, who answers for it, and what a filter catches</title><desc id="d">Three numbered panels. Step 1, bars of how many of the 28 remaining words a tiny model repeats in order in the demo. When the work appears once in the training data, 0 for the small model, 5 for the larger, and 10 for the largest. When it appears four times, 18, 28, and 28. Step 2, who answers for the output. A Munich court held in November 2025 that the provider answers for repeated song texts and not the user; the case is on appeal, and a second judgment of July 2026 went the same way. Step 3, what an output filter catches at a limit of eight equal words in a row. Word for word is blocked. Every sixth word changed passes, retold in other words passes, and a short quotation passes.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter>
+
+<linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5361"/><stop offset=".5" stop-color="#2b313a"/><stop offset="1" stop-color="#1c2027"/></linearGradient>
+<linearGradient id="g-steel-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#4a5361"/></linearGradient>
+<linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#b9c0c9"/></linearGradient>
+<linearGradient id="g-silver-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8dde3"/><stop offset="1" stop-color="#9aa3ae"/></linearGradient>
+<linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc3ff"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient>
+<linearGradient id="g-router" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6e8"/><stop offset="1" stop-color="#1f5f99"/></linearGradient>
+<linearGradient id="g-router-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4fc"/><stop offset="1" stop-color="#a9cdea"/></linearGradient>
+<linearGradient id="g-db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e99a6"/><stop offset=".45" stop-color="#e3e7eb"/><stop offset="1" stop-color="#7b8693"/></linearGradient>
+<linearGradient id="g-brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2774f"/><stop offset="1" stop-color="#b2472a"/></linearGradient>
+<linearGradient id="g-cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b8dcf5"/></linearGradient>
+<linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#e2b394"/></linearGradient>
+<linearGradient id="g-suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#1f2733"/></linearGradient>
+<linearGradient id="g-suit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5ea7"/><stop offset="1" stop-color="#46336b"/></linearGradient>
+<linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient>
+<linearGradient id="g-robot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef5"/><stop offset="1" stop-color="#9fb0c3"/></linearGradient>
+<linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d49a1f"/></linearGradient>
+<linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9ef"/></linearGradient>
+<linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd38b"/><stop offset="1" stop-color="#2e8b45"/></linearGradient>
+<linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+<radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-suit3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e86c1"/><stop offset="1" stop-color="#1b4f72"/></linearGradient>
+<symbol id="i-bank" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M12 34 L50 12 L88 34 Z" fill="url(#g-silver)" stroke="#5b6570" stroke-width="1.2"/>
+<rect x="14" y="34" width="72" height="6" fill="#cfd5dc" stroke="#5b6570" stroke-width="1"/>
+<rect x="18" y="42" width="8" height="38" fill="url(#g-silver-side)" stroke="#5b6570" stroke-width=".8"/><rect x="32" y="42" width="8" height="38" fill="url(#g-silver-side)" stroke="#5b6570" stroke-width=".8"/><rect x="46" y="42" width="8" height="38" fill="url(#g-silver-side)" stroke="#5b6570" stroke-width=".8"/><rect x="60" y="42" width="8" height="38" fill="url(#g-silver-side)" stroke="#5b6570" stroke-width=".8"/><rect x="74" y="42" width="8" height="38" fill="url(#g-silver-side)" stroke="#5b6570" stroke-width=".8"/>
+<rect x="10" y="80" width="80" height="8" fill="#b9c0c9" stroke="#5b6570" stroke-width="1"/>
+<circle cx="50" cy="25" r="4.5" fill="url(#g-gold)" stroke="#a5760e"/>
+</symbol>
+<symbol id="i-document" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M26 8 H62 L76 22 V90 H26 Z" fill="url(#g-paper)" stroke="#6b7785" stroke-width="1.2"/>
+<path d="M62 8 V22 H76" fill="#d5dbe2" stroke="#6b7785" stroke-width="1.2"/>
+<g stroke="#9aa6b3" stroke-width="2.4" stroke-linecap="round"><line x1="34" y1="34" x2="68" y2="34"/><line x1="34" y1="44" x2="68" y2="44"/><line x1="34" y1="54" x2="60" y2="54"/><line x1="34" y1="64" x2="66" y2="64"/></g>
+</symbol>
+</defs>
+<rect width="1180" height="620" fill="#ffffff"/>
+<text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">Memorized text: what makes it worse, who answers for it, and what a filter catches</text>
+<g class="st s1"><rect x="14.0" y="48.0" width="660.0" height="330.0" rx="12" fill="#f4f7fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s1"><text x="30.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="start">Words repeated in order, of 28, in the demo</text></g>
+<g class="st s1"><text x="34.0" y="106.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">The work appears once in the training data</text></g>
+<g class="st s1"><text x="34.0" y="136.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">small model</text></g>
+<g class="st s1"><rect x="184.0" y="116.0" width="3.0" height="28.0" rx="4" fill="#d6e6c0" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s1"><text x="195.0" y="136.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">0</text></g>
+<g class="st s1"><text x="34.0" y="172.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">larger model</text></g>
+<g class="st s1"><rect x="184.0" y="152.0" width="70.0" height="28.0" rx="4" fill="#d6e6c0" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s1"><text x="262.0" y="172.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">5</text></g>
+<g class="st s1"><text x="34.0" y="208.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">largest model</text></g>
+<g class="st s1"><rect x="184.0" y="188.0" width="140.0" height="28.0" rx="4" fill="#d6e6c0" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s1"><text x="332.0" y="208.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">10</text></g>
+<g class="st s1"><text x="34.0" y="250.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="start">It appears four times</text></g>
+<g class="st s1"><text x="34.0" y="280.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">small model</text></g>
+<g class="st s1"><rect x="184.0" y="260.0" width="252.0" height="28.0" rx="4" fill="#f0b7b7" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s1"><text x="444.0" y="280.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">18</text></g>
+<g class="st s1"><text x="34.0" y="316.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">larger model</text></g>
+<g class="st s1"><rect x="184.0" y="296.0" width="392.0" height="28.0" rx="4" fill="#f0b7b7" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s1"><text x="584.0" y="316.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">28, all of it</text></g>
+<g class="st s1"><text x="34.0" y="352.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">largest model</text></g>
+<g class="st s1"><rect x="184.0" y="332.0" width="392.0" height="28.0" rx="4" fill="#f0b7b7" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s1"><text x="584.0" y="352.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">28, all of it</text></g>
+<g class="st s2"><rect x="690.0" y="48.0" width="476.0" height="330.0" rx="12" fill="#f7f4fb" fill-opacity="1" stroke="#6a3d9a" stroke-width="2"/></g>
+<g class="st s2"><text x="706.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#6a3d9a" font-weight="bold" text-anchor="start">Who answers for the output?</text></g>
+<g class="st s2"><rect x="706.0" y="96.0" width="444.0" height="80.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#6a3d9a" stroke-width="1.4"/></g>
+<g class="st s2"><use href="#i-bank" x="722.0" y="112.0" width="48" height="48"/></g>
+<g class="st s2"><text x="788.0" y="131.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Munich, November 2025</text></g>
+<g class="st s2"><text x="788.0" y="154.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">the provider, not the user; on appeal</text></g>
+<g class="st s2"><rect x="706.0" y="188.0" width="444.0" height="80.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#6a3d9a" stroke-width="1.4"/></g>
+<g class="st s2"><use href="#i-bank" x="722.0" y="204.0" width="48" height="48"/></g>
+<g class="st s2"><text x="788.0" y="223.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Munich, July 2026</text></g>
+<g class="st s2"><text x="788.0" y="246.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">a second judgment, the same way; not final</text></g>
+<g class="st s2"><rect x="706.0" y="280.0" width="444.0" height="80.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#6a3d9a" stroke-width="1.4"/></g>
+<g class="st s2"><use href="#i-document" x="722.0" y="296.0" width="48" height="48"/></g>
+<g class="st s2"><text x="788.0" y="315.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="start">Elsewhere</text></g>
+<g class="st s2"><text x="788.0" y="338.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">open, so a notice to users is no plan</text></g>
+<g class="st s3"><rect x="14.0" y="394.0" width="1152.0" height="212.0" rx="12" fill="#f1f8f1" fill-opacity="1" stroke="#2e7d32" stroke-width="2"/></g>
+<g class="st s3"><text x="30.0" y="421.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e7d32" font-weight="bold" text-anchor="start">A filter that blocks eight equal words in a row</text></g>
+<g class="st s3"><rect x="28.0" y="440.0" width="271.0" height="118.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.6"/></g>
+<g class="st s3"><text x="163.0" y="472.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Word for word</text></g>
+<g class="st s3"><text x="163.0" y="500.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="middle">20 equal words</text></g>
+<g class="st s3"><text x="163.0" y="534.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e7d32" font-weight="bold" text-anchor="middle">blocked</text></g>
+<g class="st s3"><rect x="311.0" y="440.0" width="271.0" height="118.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="1.6"/></g>
+<g class="st s3"><text x="446.0" y="472.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Every sixth word changed</text></g>
+<g class="st s3"><text x="446.0" y="500.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="middle">5 equal words</text></g>
+<g class="st s3"><text x="446.0" y="534.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-weight="bold" text-anchor="middle">passes</text></g>
+<g class="st s3"><rect x="594.0" y="440.0" width="271.0" height="118.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#c0392b" stroke-width="1.6"/></g>
+<g class="st s3"><text x="729.0" y="472.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Retold in other words</text></g>
+<g class="st s3"><text x="729.0" y="500.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="middle">1 equal word</text></g>
+<g class="st s3"><text x="729.0" y="534.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-weight="bold" text-anchor="middle">passes</text></g>
+<g class="st s3"><rect x="877.0" y="440.0" width="271.0" height="118.0" rx="10" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.6"/></g>
+<g class="st s3"><text x="1012.0" y="472.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">A short quotation</text></g>
+<g class="st s3"><text x="1012.0" y="500.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="middle">6 equal words</text></g>
+<g class="st s3"><text x="1012.0" y="534.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e7d32" font-weight="bold" text-anchor="middle">passes, as it should</text></g>
+<g class="st s3"><text x="590.0" y="588.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">A filter lowers the risk. It does not replace a license or a clean training set.</text></g>
+<g class="st s1"><circle cx="652" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="652.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="1144" cy="70" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="1144.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="1144" cy="416" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="1144.0" y="420.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+</svg>
