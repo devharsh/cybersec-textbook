@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 700" width="1180" height="700" role="img" aria-labelledby="t d"><title id="t">Payment frauds in India: one table, four questions</title><desc id="d">Four numbered panels. Step 1, what went up from January to November 2026 against the same months of 2025. Money in frauds rose 28.0 percent, the number of frauds rose 40.5 percent, and the money per fraud fell 8.9 percent. Step 2, the same growth against all payments, January to October. Money in frauds rose 23.2 percent and money in all payments 16.4 percent, so fraud per rupee paid rose 5.9 percent, and frauds per payment rose 14.9 percent. Step 3, bars of the rupees in frauds for every 100,000 rupees paid, for each month from January 2025 to October 2026. Most months lie between 0.9 and 1.7, October 2026 has 1.75, and a line marks June 2024 at 2.06. Step 4, what the table counts. It has frauds reported by banks and issuers, provisional and domestic. It leaves out attempts, and it does not show causes or money that was recovered.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}.s4{animation-delay:2.70s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter>
+
+<linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5361"/><stop offset=".5" stop-color="#2b313a"/><stop offset="1" stop-color="#1c2027"/></linearGradient>
+<linearGradient id="g-steel-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#4a5361"/></linearGradient>
+<linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#b9c0c9"/></linearGradient>
+<linearGradient id="g-silver-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8dde3"/><stop offset="1" stop-color="#9aa3ae"/></linearGradient>
+<linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc3ff"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient>
+<linearGradient id="g-router" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6e8"/><stop offset="1" stop-color="#1f5f99"/></linearGradient>
+<linearGradient id="g-router-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4fc"/><stop offset="1" stop-color="#a9cdea"/></linearGradient>
+<linearGradient id="g-db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e99a6"/><stop offset=".45" stop-color="#e3e7eb"/><stop offset="1" stop-color="#7b8693"/></linearGradient>
+<linearGradient id="g-brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2774f"/><stop offset="1" stop-color="#b2472a"/></linearGradient>
+<linearGradient id="g-cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b8dcf5"/></linearGradient>
+<linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#e2b394"/></linearGradient>
+<linearGradient id="g-suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#1f2733"/></linearGradient>
+<linearGradient id="g-suit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5ea7"/><stop offset="1" stop-color="#46336b"/></linearGradient>
+<linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient>
+<linearGradient id="g-robot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef5"/><stop offset="1" stop-color="#9fb0c3"/></linearGradient>
+<linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d49a1f"/></linearGradient>
+<linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9ef"/></linearGradient>
+<linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd38b"/><stop offset="1" stop-color="#2e8b45"/></linearGradient>
+<linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+<radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-suit3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e86c1"/><stop offset="1" stop-color="#1b4f72"/></linearGradient>
+<symbol id="i-bank" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M12 34 L50 12 L88 34 Z" fill="url(#g-silver)" stroke="#5b6570" stroke-width="1.2"/>
+<rect x="14" y="34" width="72" height="6" fill="#cfd5dc" stroke="#5b6570" stroke-width="1"/>
+<rect x="18" y="42" width="8" height="38" fill="url(#g-silver-side)" stroke="#5b6570" stroke-width=".8"/><rect x="32" y="42" width="8" height="38" fill="url(#g-silver-side)" stroke="#5b6570" stroke-width=".8"/><rect x="46" y="42" width="8" height="38" fill="url(#g-silver-side)" stroke="#5b6570" stroke-width=".8"/><rect x="60" y="42" width="8" height="38" fill="url(#g-silver-side)" stroke="#5b6570" stroke-width=".8"/><rect x="74" y="42" width="8" height="38" fill="url(#g-silver-side)" stroke="#5b6570" stroke-width=".8"/>
+<rect x="10" y="80" width="80" height="8" fill="#b9c0c9" stroke="#5b6570" stroke-width="1"/>
+<circle cx="50" cy="25" r="4.5" fill="url(#g-gold)" stroke="#a5760e"/>
+</symbol>
+<symbol id="i-hourglass" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="24" y="8" width="52" height="8" rx="3" fill="#8d6e63" stroke="#4e342e"/><rect x="24" y="84" width="52" height="8" rx="3" fill="#8d6e63" stroke="#4e342e"/>
+<path d="M30 16 H70 C70 36 54 42 54 50 C54 58 70 64 70 84 H30 C30 64 46 58 46 50 C46 42 30 36 30 16 Z" fill="#e3f2fd" stroke="#5b9bd5" stroke-width="2"/>
+<path d="M36 26 H64 C62 36 52 42 50 47 C48 42 38 36 36 26 Z" fill="#f2b84b"/>
+<path d="M34 82 H66 C64 72 56 68 50 66 C44 68 36 72 34 82 Z" fill="#f2b84b"/>
+</symbol>
+<symbol id="i-cross" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="url(#g-red)" stroke="#7f0000" stroke-width="2"/>
+<path d="M35 35 L65 65 M65 35 L35 65" stroke="#fff" stroke-width="9" stroke-linecap="round"/></symbol>
+<symbol id="i-search" viewBox="0 0 100 100">
+<circle cx="42" cy="42" r="24" fill="#e3f2fd" stroke="#2f6fae" stroke-width="7"/>
+<line x1="60" y1="60" x2="86" y2="86" stroke="#5b6570" stroke-width="11" stroke-linecap="round"/>
+<path d="M30 34 a14 14 0 0 1 12 -8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+</symbol>
+</defs>
+<rect width="1180" height="700" fill="#ffffff"/>
+<text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">Payment frauds in India: one table, four questions</text>
+<g class="st s1"><rect x="14.0" y="48.0" width="568.0" height="250.0" rx="12" fill="#fdf3f3" fill-opacity="1" stroke="#c0392b" stroke-width="2"/></g>
+<g class="st s1"><text x="30.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-weight="bold" text-anchor="start">What went up? January to November</text></g>
+<g class="st s1"><text x="34.0" y="128.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">Money in frauds</text></g>
+<g class="st s1"><rect x="204.0" y="108.0" width="168.0" height="28.0" rx="4" fill="#f0b7b7" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s1"><text x="380.0" y="128.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">+28.0 %</text></g>
+<g class="st s1"><text x="34.0" y="176.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">Number of frauds</text></g>
+<g class="st s1"><rect x="204.0" y="156.0" width="243.0" height="28.0" rx="4" fill="#f0b7b7" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s1"><text x="455.0" y="176.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">+40.5 %</text></g>
+<g class="st s1"><text x="34.0" y="224.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">Money per fraud</text></g>
+<g class="st s1"><rect x="204.0" y="204.0" width="53.4" height="28.0" rx="4" fill="#bfe3c3" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s1"><text x="265.4" y="224.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">8.9 % lower</text></g>
+<g class="st s1"><text x="298.0" y="278.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="middle">More frauds, each a little smaller.</text></g>
+<g class="st s2"><rect x="598.0" y="48.0" width="568.0" height="250.0" rx="12" fill="#f4f7fc" fill-opacity="1" stroke="#1f4e9c" stroke-width="2"/></g>
+<g class="st s2"><text x="614.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f4e9c" font-weight="bold" text-anchor="start">Against all payments, January to October</text></g>
+<g class="st s2"><text x="618.0" y="110.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">Money in frauds</text></g>
+<g class="st s2"><rect x="798.0" y="90.0" width="232.0" height="28.0" rx="4" fill="#f0b7b7" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s2"><text x="1038.0" y="110.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">+23.2 %</text></g>
+<g class="st s2"><text x="618.0" y="152.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">Money in all payments</text></g>
+<g class="st s2"><rect x="798.0" y="132.0" width="164.0" height="28.0" rx="4" fill="#bcd4ef" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s2"><text x="970.0" y="152.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">+16.4 %</text></g>
+<g class="st s2"><text x="618.0" y="194.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">Fraud per rupee paid</text></g>
+<g class="st s2"><rect x="798.0" y="174.0" width="59.0" height="28.0" rx="4" fill="#f0b7b7" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s2"><text x="865.0" y="194.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">+5.9 %</text></g>
+<g class="st s2"><text x="618.0" y="236.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="normal" text-anchor="start">Frauds per payment</text></g>
+<g class="st s2"><rect x="798.0" y="216.0" width="149.0" height="28.0" rx="4" fill="#f0b7b7" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s2"><text x="955.0" y="236.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="start">+14.9 %</text></g>
+<g class="st s2"><text x="882.0" y="278.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="middle">Most of the extra money comes from more payments.</text></g>
+<g class="st s3"><rect x="14.0" y="314.0" width="740.0" height="372.0" rx="12" fill="#f7f4fb" fill-opacity="1" stroke="#6a3d9a" stroke-width="2"/></g>
+<g class="st s3"><text x="30.0" y="341.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#6a3d9a" font-weight="bold" text-anchor="start">Rupees in frauds for every 100,000 rupees paid</text></g>
+<g class="st s3"><rect x="66.0" y="576.0" width="672.0" height="0.8" rx="0" fill="#c9ced6" fill-opacity="1" stroke="#c9ced6" stroke-width="0"/></g>
+<g class="st s3"><text x="58.0" y="581.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#5b6472" font-weight="normal" text-anchor="end">0.5</text></g>
+<g class="st s3"><rect x="66.0" y="520.0" width="672.0" height="0.8" rx="0" fill="#c9ced6" fill-opacity="1" stroke="#c9ced6" stroke-width="0"/></g>
+<g class="st s3"><text x="58.0" y="525.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#5b6472" font-weight="normal" text-anchor="end">1.0</text></g>
+<g class="st s3"><rect x="66.0" y="464.0" width="672.0" height="0.8" rx="0" fill="#c9ced6" fill-opacity="1" stroke="#c9ced6" stroke-width="0"/></g>
+<g class="st s3"><text x="58.0" y="469.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#5b6472" font-weight="normal" text-anchor="end">1.5</text></g>
+<g class="st s3"><rect x="66.0" y="408.0" width="672.0" height="0.8" rx="0" fill="#c9ced6" fill-opacity="1" stroke="#c9ced6" stroke-width="0"/></g>
+<g class="st s3"><text x="58.0" y="413.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#5b6472" font-weight="normal" text-anchor="end">2.0</text></g>
+<g class="st s3"><rect x="72.0" y="475.2" width="23.0" height="156.8" rx="2" fill="#bcd4ef" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="102.2" y="496.5" width="23.0" height="135.5" rx="2" fill="#bcd4ef" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="132.4" y="526.7" width="23.0" height="105.3" rx="2" fill="#bcd4ef" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="162.6" y="496.5" width="23.0" height="135.5" rx="2" fill="#bcd4ef" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="192.8" y="487.5" width="23.0" height="144.5" rx="2" fill="#bcd4ef" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="223.0" y="507.7" width="23.0" height="124.3" rx="2" fill="#bcd4ef" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="253.2" y="452.8" width="23.0" height="179.2" rx="2" fill="#bcd4ef" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="283.4" y="446.1" width="23.0" height="185.9" rx="2" fill="#bcd4ef" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="313.6" y="464.0" width="23.0" height="168.0" rx="2" fill="#bcd4ef" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="343.8" y="468.5" width="23.0" height="163.5" rx="2" fill="#bcd4ef" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="374.0" y="476.3" width="23.0" height="155.7" rx="2" fill="#bcd4ef" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="404.2" y="486.4" width="23.0" height="145.6" rx="2" fill="#bcd4ef" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="434.4" y="481.9" width="23.0" height="150.1" rx="2" fill="#8fb6e0" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="464.6" y="478.6" width="23.0" height="153.4" rx="2" fill="#8fb6e0" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="494.8" y="523.4" width="23.0" height="108.6" rx="2" fill="#8fb6e0" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="525.0" y="474.1" width="23.0" height="157.9" rx="2" fill="#8fb6e0" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="555.2" y="478.6" width="23.0" height="153.4" rx="2" fill="#8fb6e0" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="585.4" y="464.0" width="23.0" height="168.0" rx="2" fill="#8fb6e0" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="615.6" y="473.0" width="23.0" height="159.0" rx="2" fill="#8fb6e0" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="645.8" y="461.8" width="23.0" height="170.2" rx="2" fill="#8fb6e0" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="676.0" y="467.4" width="23.0" height="164.6" rx="2" fill="#8fb6e0" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="706.2" y="436.0" width="23.0" height="196.0" rx="2" fill="#f0b7b7" fill-opacity="1" stroke="#1f2933" stroke-width="0.8"/></g>
+<g class="st s3"><rect x="66.0" y="401.3" width="672.0" height="2.0" rx="0" fill="#c0392b" fill-opacity="1" stroke="#c0392b" stroke-width="0"/></g>
+<g class="st s3"><text x="72.0" y="392.3" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="start">June 2024: 2.06</text></g>
+<g class="st s3"><text x="717.2" y="428.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="bold" text-anchor="middle">1.75</text></g>
+<g class="st s3"><text x="250.0" y="656.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="middle">January to December 2025</text></g>
+<g class="st s3"><text x="584.0" y="656.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="middle">January to October 2026</text></g>
+<g class="st s4"><rect x="770.0" y="314.0" width="396.0" height="372.0" rx="12" fill="#f1f8f1" fill-opacity="1" stroke="#2e7d32" stroke-width="2"/></g>
+<g class="st s4"><text x="786.0" y="341.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e7d32" font-weight="bold" text-anchor="start">What does the table count?</text></g>
+<g class="st s4"><rect x="786.0" y="358.0" width="364.0" height="70.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.4"/></g>
+<g class="st s4"><use href="#i-bank" x="799.0" y="372.0" width="42" height="42"/></g>
+<g class="st s4"><text x="854.0" y="388.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">Reported frauds</text></g>
+<g class="st s4"><text x="854.0" y="410.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b6472" font-weight="normal" text-anchor="start">by banks and issuers, domestic</text></g>
+<g class="st s4"><rect x="786.0" y="438.0" width="364.0" height="70.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.4"/></g>
+<g class="st s4"><use href="#i-hourglass" x="799.0" y="452.0" width="42" height="42"/></g>
+<g class="st s4"><text x="854.0" y="468.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">Provisional values</text></g>
+<g class="st s4"><text x="854.0" y="490.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b6472" font-weight="normal" text-anchor="start">later tables may change them</text></g>
+<g class="st s4"><rect x="786.0" y="518.0" width="364.0" height="70.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.4"/></g>
+<g class="st s4"><use href="#i-cross" x="799.0" y="532.0" width="42" height="42"/></g>
+<g class="st s4"><text x="854.0" y="548.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">No attempts</text></g>
+<g class="st s4"><text x="854.0" y="570.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b6472" font-weight="normal" text-anchor="start">only frauds that succeeded</text></g>
+<g class="st s4"><rect x="786.0" y="598.0" width="364.0" height="70.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.4"/></g>
+<g class="st s4"><use href="#i-search" x="799.0" y="612.0" width="42" height="42"/></g>
+<g class="st s4"><text x="854.0" y="628.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">No causes</text></g>
+<g class="st s4"><text x="854.0" y="650.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b6472" font-weight="normal" text-anchor="start">and no money that came back</text></g>
+<g class="st s1"><circle cx="560" cy="70" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="560.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="1144" cy="70" r="12" fill="#1f4e9c" stroke="#fff" stroke-width="2"/><text x="1144.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="732" cy="336" r="12" fill="#6a3d9a" stroke="#fff" stroke-width="2"/><text x="732.0" y="340.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+<g class="st s4"><circle cx="1144" cy="336" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="1144.0" y="340.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text></g>
+</svg>
