@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 690" width="1180" height="690" role="img" aria-labelledby="t d"><title id="t">The job offer that is the trap</title><desc id="d">Three numbered panels. Step 1, the path that the twelve people describe. An offer on the internet promises 1.5 lakh rupees a month, they fly to Thailand, people take them across a river into Myawaddy in Myanmar, their passports and phones are taken, and they must cheat strangers online. None of this was verified by an outside source when it was published. Step 2, signals before the trip. The pay is far above the usual pay, the recruiter writes only in a chat app, the trip starts within days on a tourist entry, and the place of work changes. Step 3, what helps. Ask your embassy about the employer, never hand over the passport, tell somebody at home the address and a date, and report the offer.</desc>
+<style>@media (prefers-reduced-motion: no-preference){.st{animation:fig-in .7s ease-out both}.s1{animation-delay:0.00s}.s2{animation-delay:0.90s}.s3{animation-delay:1.80s}}@keyframes fig-in{from{opacity:0}to{opacity:1}}</style>
+<defs><linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f8fe"/><stop offset="1" stop-color="#c9ddf4"/></linearGradient><filter id="f-drop" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".18"/></filter><marker id="a-c0392b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#c0392b"/></marker>
+
+<linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5361"/><stop offset=".5" stop-color="#2b313a"/><stop offset="1" stop-color="#1c2027"/></linearGradient>
+<linearGradient id="g-steel-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#4a5361"/></linearGradient>
+<linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#b9c0c9"/></linearGradient>
+<linearGradient id="g-silver-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8dde3"/><stop offset="1" stop-color="#9aa3ae"/></linearGradient>
+<linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fc3ff"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient>
+<linearGradient id="g-router" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6e8"/><stop offset="1" stop-color="#1f5f99"/></linearGradient>
+<linearGradient id="g-router-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f4fc"/><stop offset="1" stop-color="#a9cdea"/></linearGradient>
+<linearGradient id="g-db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e99a6"/><stop offset=".45" stop-color="#e3e7eb"/><stop offset="1" stop-color="#7b8693"/></linearGradient>
+<linearGradient id="g-brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2774f"/><stop offset="1" stop-color="#b2472a"/></linearGradient>
+<linearGradient id="g-cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b8dcf5"/></linearGradient>
+<linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#e2b394"/></linearGradient>
+<linearGradient id="g-suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#1f2733"/></linearGradient>
+<linearGradient id="g-suit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5ea7"/><stop offset="1" stop-color="#46336b"/></linearGradient>
+<linearGradient id="g-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f47"/><stop offset="1" stop-color="#0f1216"/></linearGradient>
+<linearGradient id="g-robot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef5"/><stop offset="1" stop-color="#9fb0c3"/></linearGradient>
+<linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d49a1f"/></linearGradient>
+<linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9ef"/></linearGradient>
+<linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd38b"/><stop offset="1" stop-color="#2e8b45"/></linearGradient>
+<linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+<radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-suit3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e86c1"/><stop offset="1" stop-color="#1b4f72"/></linearGradient>
+<symbol id="i-envelope" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="12" y="26" width="76" height="52" rx="3" fill="url(#g-paper)" stroke="#6b7785" stroke-width="1.4"/>
+<path d="M12 28 L50 56 L88 28" fill="none" stroke="#6b7785" stroke-width="1.6"/>
+</symbol>
+<symbol id="i-user" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M18 94 C18 66 32 58 50 58 C68 58 82 66 82 94 Z" fill="url(#g-suit)" stroke="#11161c" stroke-width="1"/>
+<path d="M44 58 L50 70 L56 58 Z" fill="#fff"/><path d="M48.5 60 L51.5 60 L52.5 76 L50 80 L47.5 76 Z" fill="#c62828"/>
+<rect x="45" y="48" width="10" height="11" fill="url(#g-skin)"/>
+<ellipse cx="50" cy="34" rx="15" ry="17" fill="url(#g-skin)" stroke="#c89273" stroke-width=".8"/>
+<path d="M35 28 C34 14 66 12 66 28 C62 22 52 20 44 22 C40 23 37 25 35 28 Z" fill="#3b2a20"/></symbol>
+<symbol id="i-group" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<g transform="translate(-18,4) scale(.8)">
+<path d="M18 94 C18 66 32 58 50 58 C68 58 82 66 82 94 Z" fill="url(#g-suit2)" stroke="#11161c" stroke-width="1"/>
+<path d="M44 58 L50 70 L56 58 Z" fill="#fff"/>
+<rect x="45" y="48" width="10" height="11" fill="url(#g-skin)"/>
+<ellipse cx="50" cy="34" rx="15" ry="17" fill="url(#g-skin)" stroke="#c89273" stroke-width=".8"/>
+<path d="M33 30 C33 12 67 12 67 30 L68 46 C64 40 62 34 60 30 C52 32 44 31 38 26 C36 34 34 40 32 46 Z" fill="#1f1a17"/></g>
+<g transform="translate(38,4) scale(.8)">
+<path d="M18 94 C18 66 32 58 50 58 C68 58 82 66 82 94 Z" fill="url(#g-suit)" stroke="#11161c" stroke-width="1"/>
+<path d="M44 58 L50 70 L56 58 Z" fill="#fff"/><path d="M48.5 60 L51.5 60 L52.5 76 L50 80 L47.5 76 Z" fill="#c62828"/>
+<rect x="45" y="48" width="10" height="11" fill="url(#g-skin)"/>
+<ellipse cx="50" cy="34" rx="15" ry="17" fill="url(#g-skin)" stroke="#c89273" stroke-width=".8"/>
+<path d="M35 28 C34 14 66 12 66 28 C62 22 52 20 44 22 C40 23 37 25 35 28 Z" fill="#3b2a20"/></g>
+<g transform="translate(10,14) scale(.86)">
+<path d="M18 94 C18 66 32 58 50 58 C68 58 82 66 82 94 Z" fill="url(#g-suit3)" stroke="#11161c" stroke-width="1"/>
+<path d="M44 58 L50 70 L56 58 Z" fill="#fff"/><path d="M48.5 60 L51.5 60 L52.5 76 L50 80 L47.5 76 Z" fill="#c62828"/>
+<rect x="45" y="48" width="10" height="11" fill="url(#g-skin)"/>
+<ellipse cx="50" cy="34" rx="15" ry="17" fill="url(#g-skin)" stroke="#c89273" stroke-width=".8"/>
+<path d="M35 28 C34 14 66 12 66 28 C62 22 52 20 44 22 C40 23 37 25 35 28 Z" fill="#3b2a20"/></g>
+</symbol>
+<symbol id="i-lock" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M32 44 V30 a18 18 0 0 1 36 0 V44" fill="none" stroke="#7d8796" stroke-width="7"/>
+<rect x="22" y="42" width="56" height="44" rx="6" fill="url(#g-gold)" stroke="#a5760e" stroke-width="1.4"/>
+<circle cx="50" cy="60" r="6" fill="#5d4006"/><rect x="47.5" y="62" width="5" height="12" rx="2" fill="#5d4006"/>
+</symbol>
+<symbol id="i-phone" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="32" y="10" width="36" height="80" rx="7" fill="#22272e" stroke="#0d1014" stroke-width="1.2"/>
+<rect x="35.5" y="18" width="29" height="62" rx="2" fill="url(#g-screen)"/>
+<path d="M35.5 18 h29 v18 Q50 30 35.5 40 Z" fill="#fff" opacity=".18"/>
+<rect x="44" y="13" width="12" height="2" rx="1" fill="#555d68"/>
+<circle cx="50" cy="85" r="2.2" fill="#3a414b"/>
+</symbol>
+<symbol id="i-money" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="14" y="40" width="72" height="38" rx="4" fill="#5aa469" stroke="#1d5e22" stroke-width="1.2" transform="rotate(-8 50 59)"/>
+<rect x="14" y="34" width="72" height="38" rx="4" fill="url(#g-green)" stroke="#1d5e22" stroke-width="1.4"/>
+<circle cx="50" cy="53" r="11" fill="#e8f5e9" stroke="#1d5e22" stroke-width="1.2"/>
+<text x="50" y="59" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1d5e22">$</text>
+<circle cx="24" cy="44" r="3" fill="#e8f5e9"/><circle cx="76" cy="62" r="3" fill="#e8f5e9"/>
+</symbol>
+<symbol id="i-clock" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<circle cx="50" cy="50" r="38" fill="url(#g-paper)" stroke="#2f6fae" stroke-width="5"/>
+<line x1="50" y1="17" x2="50" y2="23" stroke="#52606d" stroke-width="3" transform="rotate(0 50 50)"/><line x1="50" y1="17" x2="50" y2="23" stroke="#52606d" stroke-width="3" transform="rotate(30 50 50)"/><line x1="50" y1="17" x2="50" y2="23" stroke="#52606d" stroke-width="3" transform="rotate(60 50 50)"/><line x1="50" y1="17" x2="50" y2="23" stroke="#52606d" stroke-width="3" transform="rotate(90 50 50)"/><line x1="50" y1="17" x2="50" y2="23" stroke="#52606d" stroke-width="3" transform="rotate(120 50 50)"/><line x1="50" y1="17" x2="50" y2="23" stroke="#52606d" stroke-width="3" transform="rotate(150 50 50)"/><line x1="50" y1="17" x2="50" y2="23" stroke="#52606d" stroke-width="3" transform="rotate(180 50 50)"/><line x1="50" y1="17" x2="50" y2="23" stroke="#52606d" stroke-width="3" transform="rotate(210 50 50)"/><line x1="50" y1="17" x2="50" y2="23" stroke="#52606d" stroke-width="3" transform="rotate(240 50 50)"/><line x1="50" y1="17" x2="50" y2="23" stroke="#52606d" stroke-width="3" transform="rotate(270 50 50)"/><line x1="50" y1="17" x2="50" y2="23" stroke="#52606d" stroke-width="3" transform="rotate(300 50 50)"/><line x1="50" y1="17" x2="50" y2="23" stroke="#52606d" stroke-width="3" transform="rotate(330 50 50)"/>
+<line x1="50" y1="50" x2="50" y2="27" stroke="#1f2933" stroke-width="4" stroke-linecap="round"/>
+<line x1="50" y1="50" x2="68" y2="58" stroke="#c0392b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="50" cy="50" r="3.5" fill="#1f2933"/>
+</symbol>
+<symbol id="i-cross" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="url(#g-red)" stroke="#7f0000" stroke-width="2"/>
+<path d="M35 35 L65 65 M65 35 L35 65" stroke="#fff" stroke-width="9" stroke-linecap="round"/></symbol>
+<symbol id="i-search" viewBox="0 0 100 100">
+<circle cx="42" cy="42" r="24" fill="#e3f2fd" stroke="#2f6fae" stroke-width="7"/>
+<line x1="60" y1="60" x2="86" y2="86" stroke="#5b6570" stroke-width="11" stroke-linecap="round"/>
+<path d="M30 34 a14 14 0 0 1 12 -8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+</symbol>
+<symbol id="i-certificate" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<rect x="12" y="16" width="76" height="56" rx="3" fill="url(#g-paper)" stroke="#6b7785" stroke-width="1.2"/>
+<rect x="17" y="21" width="66" height="46" rx="2" fill="none" stroke="#c9a227" stroke-width="1.4"/>
+<g stroke="#9aa6b3" stroke-width="2.2" stroke-linecap="round"><line x1="24" y1="32" x2="62" y2="32"/><line x1="24" y1="41" x2="56" y2="41"/><line x1="24" y1="50" x2="50" y2="50"/></g>
+<path d="M66 60 l-5 26 7 -5 7 5 -5 -26" fill="#c62828"/>
+<circle cx="70" cy="56" r="10" fill="url(#g-gold)" stroke="#a5760e" stroke-width="1.2"/>
+</symbol>
+<symbol id="i-shield" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="38" ry="4.5" fill="url(#g-shadow)"/>
+<path d="M50 8 L84 20 V48 C84 70 68 84 50 92 C32 84 16 70 16 48 V20 Z" fill="url(#g-green)" stroke="#1b5e20" stroke-width="1.6"/>
+<path d="M36 50 L46 60 L66 38" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</symbol>
+</defs>
+<rect width="1180" height="690" fill="#ffffff"/>
+<text x="590.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1f2933" font-weight="bold" text-anchor="middle">The job offer that is the trap</text>
+<g class="st s1"><rect x="14.0" y="48.0" width="1152.0" height="220.0" rx="12" fill="#fdf3f3" fill-opacity="1" stroke="#c0392b" stroke-width="2"/></g>
+<g class="st s1"><text x="30.0" y="75.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#c0392b" font-weight="bold" text-anchor="start">The path that the twelve describe, not verified</text></g>
+<g class="st s1"><use href="#i-envelope" x="88.0" y="104.0" width="60" height="60"/></g>
+<g class="st s1"><text x="118.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Online offer</text></g>
+<g class="st s1"><text x="118.0" y="208.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5b6472" font-weight="normal" text-anchor="middle">1.5 lakh rupees a month</text></g>
+<g class="st s1"><use href="#i-user" x="324.0" y="104.0" width="60" height="60"/></g>
+<g class="st s1"><text x="354.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Thailand</text></g>
+<g class="st s1"><text x="354.0" y="208.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5b6472" font-weight="normal" text-anchor="middle">handed to strangers</text></g>
+<g class="st s1"><use href="#i-group" x="560.0" y="104.0" width="60" height="60"/></g>
+<g class="st s1"><text x="590.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Across a river</text></g>
+<g class="st s1"><text x="590.0" y="208.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5b6472" font-weight="normal" text-anchor="middle">to Myawaddy, Myanmar</text></g>
+<g class="st s1"><use href="#i-lock" x="796.0" y="104.0" width="60" height="60"/></g>
+<g class="st s1"><text x="826.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Compound</text></g>
+<g class="st s1"><text x="826.0" y="208.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5b6472" font-weight="normal" text-anchor="middle">passport and phone gone</text></g>
+<g class="st s1"><use href="#i-phone" x="1032.0" y="104.0" width="60" height="60"/></g>
+<g class="st s1"><text x="1062.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Forced fraud</text></g>
+<g class="st s1"><text x="1062.0" y="208.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5b6472" font-weight="normal" text-anchor="middle">strangers are cheated</text></g>
+<g class="st s1"><path d="M166.0 134.0 L306.0 134.0" fill="none" stroke="#c0392b" stroke-width="2.2" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M402.0 134.0 L542.0 134.0" fill="none" stroke="#c0392b" stroke-width="2.2" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M638.0 134.0 L778.0 134.0" fill="none" stroke="#c0392b" stroke-width="2.2" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s1"><path d="M874.0 134.0 L1014.0 134.0" fill="none" stroke="#c0392b" stroke-width="2.2" marker-end="url(#a-c0392b)" stroke-linejoin="round"/></g>
+<g class="st s1"><text x="590.0" y="246.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">Both ends are victims, the person who writes and the person who pays.</text></g>
+<g class="st s2"><rect x="14.0" y="284.0" width="568.0" height="390.0" rx="12" fill="#fdf7ee" fill-opacity="1" stroke="#d9822b" stroke-width="2"/></g>
+<g class="st s2"><text x="30.0" y="311.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#d9822b" font-weight="bold" text-anchor="start">Signals before the trip</text></g>
+<g class="st s2"><rect x="28.0" y="334.0" width="540.0" height="72.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="1.4"/></g>
+<g class="st s2"><use href="#i-money" x="41.0" y="349.0" width="42" height="42"/></g>
+<g class="st s2"><text x="96.0" y="365.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">Pay far above the usual pay</text></g>
+<g class="st s2"><text x="96.0" y="387.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b6472" font-weight="normal" text-anchor="start">for work that needs no training</text></g>
+<g class="st s2"><rect x="28.0" y="416.0" width="540.0" height="72.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="1.4"/></g>
+<g class="st s2"><use href="#i-phone" x="41.0" y="431.0" width="42" height="42"/></g>
+<g class="st s2"><text x="96.0" y="447.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">Only a chat app</text></g>
+<g class="st s2"><text x="96.0" y="469.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b6472" font-weight="normal" text-anchor="start">no address that you can look up</text></g>
+<g class="st s2"><rect x="28.0" y="498.0" width="540.0" height="72.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="1.4"/></g>
+<g class="st s2"><use href="#i-clock" x="41.0" y="513.0" width="42" height="42"/></g>
+<g class="st s2"><text x="96.0" y="529.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">Leave within days</text></g>
+<g class="st s2"><text x="96.0" y="551.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b6472" font-weight="normal" text-anchor="start">on a tourist entry, not a work visa</text></g>
+<g class="st s2"><rect x="28.0" y="580.0" width="540.0" height="72.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d9822b" stroke-width="1.4"/></g>
+<g class="st s2"><use href="#i-cross" x="41.0" y="595.0" width="42" height="42"/></g>
+<g class="st s2"><text x="96.0" y="611.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">The place of work changes</text></g>
+<g class="st s2"><text x="96.0" y="633.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b6472" font-weight="normal" text-anchor="start">after you land</text></g>
+<g class="st s3"><rect x="598.0" y="284.0" width="568.0" height="390.0" rx="12" fill="#f1f8f1" fill-opacity="1" stroke="#2e7d32" stroke-width="2"/></g>
+<g class="st s3"><text x="614.0" y="311.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2e7d32" font-weight="bold" text-anchor="start">What helps</text></g>
+<g class="st s3"><rect x="612.0" y="334.0" width="540.0" height="72.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.4"/></g>
+<g class="st s3"><use href="#i-search" x="625.0" y="349.0" width="42" height="42"/></g>
+<g class="st s3"><text x="680.0" y="365.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">Ask your embassy about the employer</text></g>
+<g class="st s3"><text x="680.0" y="387.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b6472" font-weight="normal" text-anchor="start">with a contact you looked up yourself</text></g>
+<g class="st s3"><rect x="612.0" y="416.0" width="540.0" height="72.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.4"/></g>
+<g class="st s3"><use href="#i-certificate" x="625.0" y="431.0" width="42" height="42"/></g>
+<g class="st s3"><text x="680.0" y="447.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">Keep the passport</text></g>
+<g class="st s3"><text x="680.0" y="469.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b6472" font-weight="normal" text-anchor="start">no employer needs to hold it</text></g>
+<g class="st s3"><rect x="612.0" y="498.0" width="540.0" height="72.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.4"/></g>
+<g class="st s3"><use href="#i-envelope" x="625.0" y="513.0" width="42" height="42"/></g>
+<g class="st s3"><text x="680.0" y="529.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">Tell somebody at home</text></g>
+<g class="st s3"><text x="680.0" y="551.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b6472" font-weight="normal" text-anchor="start">the address, and when you will call</text></g>
+<g class="st s3"><rect x="612.0" y="580.0" width="540.0" height="72.0" rx="8" fill="#ffffff" fill-opacity="1" stroke="#2e7d32" stroke-width="1.4"/></g>
+<g class="st s3"><use href="#i-shield" x="625.0" y="595.0" width="42" height="42"/></g>
+<g class="st s3"><text x="680.0" y="611.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="bold" text-anchor="start">Report the offer</text></g>
+<g class="st s3"><text x="680.0" y="633.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b6472" font-weight="normal" text-anchor="start">the next person may not check</text></g>
+<g class="st s1"><circle cx="1144" cy="70" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/><text x="1144.0" y="74.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">1</text></g>
+<g class="st s2"><circle cx="560" cy="306" r="12" fill="#d9822b" stroke="#fff" stroke-width="2"/><text x="560.0" y="310.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">2</text></g>
+<g class="st s3"><circle cx="1144" cy="306" r="12" fill="#2e7d32" stroke="#fff" stroke-width="2"/><text x="1144.0" y="310.6" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text></g>
+</svg>
